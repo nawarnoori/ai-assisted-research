@@ -1,0 +1,15 @@
+== 18n_hyp
+d=0 25507812
+d=1 12765552
+d=2 1530318
+d=3 60985
+d=4 1411
+d=5 17
+not a power of 3: 0; determinant not divisible by 3^d for d >= 4: 0
+== 19n_hyp
+d=0 162023011
+d=1 80889426
+d=2 10198904
+d=3 395596
+d=4 3891
+not a power of 3: 0; determinant not divisible by 3^d for d >= 4: 0

@@ -1,0 +1,21 @@
+[package]
+name = "jones-mod-p"
+version = "0.1.0"
+edition = "2021"
+description = "Fast Jones polynomials of braid closures and link diagrams, over the integers and modulo m, with table scans and braid searches."
+
+# No outside packages are used, so the package builds without network access.
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+# The tests run whole searches, so they are optimised too.
+[profile.test]
+opt-level = 3
+
+[[bin]]
+name = "braid-search"
+path = "src/bin/braid_search.rs"

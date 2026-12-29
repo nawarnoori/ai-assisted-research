@@ -1,0 +1,70 @@
+\section{The Alexander nullity does not give the bound}\label{sec:counter}
+
+Du Preez, Silva, Yu and Gong \cite[Definition~2.6]{DSYG} define the \emph{Alexander nullity} of a link as the rank of its Alexander module over $\Z[H_1(S^3\setminus L)]$ minus $1$, so with one variable for each component. Its largest value is $\mu-1$. Part~3 of their Conjecture~1.3 says that a link with this largest value has the order $\mu-1$ at $t=-1$. Their Theorem~1.4 proves the conjecture for links whose prime factors have at most $14$ crossings, for torus links, and for some satellites.
+
+\begin{proposition}\label{prop:counter}
+Part~3 of Conjecture~1.3 of \cite{DSYG} is false for links with $3$, $4$ and $6$ components. For $3$ and for $4$ components there are counterexamples with $30$ crossings.
+\end{proposition}
+
+The following table shows the examples. The Bing doubles in it are untwisted, and a fusion joins different components by one or more bands. The column ``leading'' contains the absolute value of the leading coefficient of $V_L$ at $t=-1$, and the last column the length of the shortest Milnor invariants that are not $0$.
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.4cm}lcccrc@{}}
+\toprule
+link & name & $\mu$ & crossings & order & leading & Milnor\\
+\midrule
+Bing double of both components of the Whitehead link & \texttt{BDwhitehead} & 4 & 30 & 2 & 1536 & 8\\
+a fusion of it & \texttt{fuse3Wh10} & 3 & 30 & 1 & 384 & 8\\
+Bing double of all components of the Borromean rings & \texttt{BDbor} & 6 & 36 & 3 & 24576 & 6\\
+a fusion of it & \texttt{f294} & 4 & 38 & 2 & 12288 & 6\\
+another fusion of it & \texttt{fuse3Bor46} & 3 & 40 & 1 & 768 & 7\\
+\bottomrule
+\end{tabular}
+\end{center}
+The diagrams are given by the following words, read from left to right as events from the bottom to the top. At each height the strands stand at the places $0,1,2,\dots$. The letter \texttt{u}$i$ is a minimum that inserts two new strands at the places $i$ and $i+1$, and \texttt{n}$i$ is a maximum that joins the strands at these places. The letters \texttt{+}$i$ and \texttt{{-}}$i$ are crossings of the strands at the places $i$ and $i+1$; for \texttt{+}$i$ the strand that goes from the place $i$ to the place $i+1$ is the upper one, and for \texttt{{-}}$i$ it is the lower one.
+\begin{itemize}\raggedright
+\item \texttt{BDwhitehead}: {\footnotesize\ttfamily u0 u1 {-}0 {-}0 u1 +0 +2 n1 u1 {-}0 {-}2 n1 u2 u3 u3 {-}2 {-}4 n3 u3 +2 +4 n3 u4 u5 +1 +2 +0 +1 +1 +2 +0 +1 {-}3 {-}4 {-}2 {-}3 +1 +2 +0 +1 {-}3 {-}4 {-}2 {-}3 n5 n4 n3 n2 n1 n0\par}
+\item \texttt{fuse3Wh10}: {\footnotesize\ttfamily u0 u1 {-}0 {-}0 u1 +0 +2 n1 u1 {-}0 {-}2 n1 u2 u3 u3 {-}2 {-}4 n3 n1 u1 u3 +2 +4 n3 u4 u5 +1 +2 +0 +1 +1 +2 +0 +1 {-}3 {-}4 {-}2 {-}3 +1 +2 +0 +1 {-}3 {-}4 {-}2 {-}3 n5 n4 n3 n2 n1 n0\par}
+\item \texttt{BDbor}: {\footnotesize\ttfamily u0 u1 u1 +0 +2 n1 u1 {-}0 {-}2 n1 u2 u3 u3 +2 +4 n3 u3 {-}2 {-}4 n3 u4 u5 u5 {-}4 {-}6 n5 u5 +4 +6 n5 +1 +2 +0 +1 {-}3 {-}4 {-}2 {-}3 +1 +2 +0 +1 {-}3 {-}4 {-}2 {-}3 +1 +2 +0 +1 {-}3 {-}4 {-}2 {-}3 n5 n4 n3 n2 n1 n0\par}
+\item \texttt{f294}: {\footnotesize\ttfamily u0 u1 u2 u3 u4 u5 +1 +0 +2 +1 {-}3 {-}4 {-}2 {-}3 +1 +0 +2 +1 {-}3 {-}4 {-}2 {-}3 +1 +0 +2 +1 {-}3 {-}4 {-}2 {-}3 u1 +0 +2 n1 u1 {-}0 {-}2 n1 u3 +2 +4 n3 u3 {-}2 {-}4 n3 u5 +4 +6 n5 u5 {-}4 {-}6 n5 {-}3 {-}1 n5 n4 n3 n2 n1 n0\par}
+\item \texttt{fuse3Bor46}: {\footnotesize\ttfamily u0 u1 u1 +0 +2 n1 u1 {-}0 {-}2 n1 u2 u3 u3 +2 +4 n3 u3 {-}2 {-}4 n3 u4 u5 u5 {-}4 {-}6 n5 +0 {-}7 n3 u3 +7 {-}0 n9 u9 u5 +4 +6 n5 +1 +2 +0 n3 u3 +1 {-}3 {-}4 {-}2 {-}3 +1 +2 +0 +1 {-}3 {-}4 {-}2 {-}3 +1 +2 +0 +1 {-}3 {-}4 {-}2 {-}3 n5 n4 n3 n2 n1 n0\par}
+\end{itemize}
+
+\emph{The bands.} If two strands at the places $i,i+1$ are cut and joined by \texttt{n}$i$ \texttt{u}$i$, this is a band. A crossing between two strands arises from the strands without the crossing by a band with a half twist.
+\begin{itemize}
+\item \texttt{fuse3Wh10}: without the letters \texttt{n1 u1} between \texttt{n3} and \texttt{u3} the word is that of \texttt{BDwhitehead}.
+\item \texttt{fuse3Bor46}: we remove \texttt{n3 u3} after \texttt{{-}7}, then \texttt{n9 u9}, and \texttt{n3 u3} after \texttt{+2 +0}. Then \texttt{+0 {-}7 +7 {-}0} cancels, and the word of \texttt{BDbor} remains.
+\item \texttt{f294}: we remove the last two crossings \texttt{{-}3 {-}1}. The rest is the closure of $\beta C$, where $\beta$ consists of the $24$ crossings after \texttt{u5}, and $C$ consists of two clasps \texttt{u}$i$ \texttt{+}$(i{-}1)$ \texttt{+}$(i{+}1)$ \texttt{n}$i$ and \texttt{u}$i$ \texttt{{-}}$(i{-}1)$ \texttt{{-}}$(i{+}1)$ \texttt{n}$i$ for each of $i=1,3,5$. In the word of \texttt{BDbor} the letters \texttt{u2}, \dots, \texttt{u5} can be moved to the beginning. This gives the closure of $C'\beta'$, where $\beta'$ differs from $\beta$ only by the order of crossings that commute, and $C'$ differs from $C$ only by the order of the two clasps for $i=5$. The closures of $C'\beta$ and $\beta C'$ are the same link. The braid $\beta$ is the $2$-parallel of the pure braid $(\sigma_1\sigma_2^{-1})^3$ or of its mirror image, so the strands at the places $4,5$ are two parallel strands that run once around the closed braid and return to these places. We slide one of the two clasps along them once around. It passes above or below all crossings that it meets, it turns by $360$ degrees in the plane, and it returns on the other side of the second clasp. So this link is \texttt{BDbor}. The program \texttt{V10\_bands.py} also verifies this: it carries the clasp around the braid by $130$ elementary moves and ends in the same diagram.
+\end{itemize}
+Each band lowers the number of components by one ($4$ to $3$, $6$ to $3$, $6$ to $4$), so it joins two components.
+
+\subsection{The Alexander nullities}
+The two components of the Whitehead link have the linking number $0$, and so have any two components of the Borromean rings. So the next lemma, applied to one band after the other, shows that all five links have the Alexander nullity $\mu-1$.
+
+\begin{lemma}\label{lem:nullity}
+\begin{enumerate}
+\item[\textup{(a)}] Let $L$ be a link with $\ell$ components whose pairwise linking numbers are $0$, and let $L'$ be the untwisted Bing double of all components of $L$. Then $L'$ has the Alexander nullity $2\ell-1$, which is the largest value.
+\item[\textup{(b)}] Let $L$ be a link with $\ell\ge2$ components and with the Alexander nullity $\ell-1$, and let $L'$ arise from $L$ by a band that joins two different components. Then $L'$ has the Alexander nullity $\ell-2$, which is the largest value.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Let $E_L$ be the exterior of $L$, and let $\Bbbk$ be the field of fractions of $\Z[H_1(E_L)]$. The Alexander nullity is the dimension of $H_1(E_L;\Bbbk)$ over $\Bbbk$, with the coefficients that are twisted by the natural map from $\pi_1(E_L)$. This holds because the Alexander module is the first homology of the covering space relative to the preimage of a point, and $H_0(E_L;\Bbbk)=0$.
+
+(a) Let $\Bbbk$ belong to $L'$. The exterior $E_{L'}$ is the union of $E_L$ and of $\ell$ copies $P_1,\dots,P_\ell$ of the exterior of the Bing pattern in a solid torus, glued along tori $T_1,\dots,T_\ell$. A meridian of the $i$-th component of $L$ bounds a disc in the solid torus that meets each of the two components of the pattern algebraically $0$ times. So it is $0$ in $H_1(E_{L'})$. The meridians generate $H_1(E_L)$. So the coefficients $\Bbbk$ are not twisted on $E_L$ and on the tori, and $H_1(E_L;\Bbbk)=\Bbbk^\ell$ with the meridians as a basis. The $i$-th longitude is $0$ in it, because all linking numbers are $0$. On $P_i$ the coefficients are twisted, so $H_0(P_i;\Bbbk)=0$. The Mayer--Vietoris sequence is
+\[
+\bigoplus_iH_1(T_i;\Bbbk)\to H_1(E_L;\Bbbk)\oplus\bigoplus_iH_1(P_i;\Bbbk)\to H_1(E_{L'};\Bbbk)\to\bigoplus_iH_0(T_i;\Bbbk)\to H_0(E_L;\Bbbk).
+\]
+The first and the last map are the same for every link $L$ with $\ell$ components and with linking numbers $0$: the maps into $H_*(E_L;\Bbbk)$ have just been described, and the twisting on $P_i$ and the maps into $H_1(P_i;\Bbbk)$ depend only on the pattern, because the longitude of the $i$-th component is $0$ in $H_1(E_{L'})$. So the dimension of $H_1(E_{L'};\Bbbk)$ is the same as for the trivial link with $\ell$ components. Its untwisted Bing double is the trivial link with $2\ell$ components, which has the Alexander nullity $2\ell-1$.
+
+(b) For $\ell=2$ there is nothing to prove, because the nullity is not negative. Let $\ell\ge3$. We choose orientations that are compatible with the band. The band gives a cobordism in $S^3\times[0,1]$ from $L$ to $L'$ with one saddle. Its exterior $\mathcal C$ arises from $E_L\times[0,1]$ by attaching one $2$-handle, and also from $E_{L'}\times[0,1]$ by attaching one $2$-handle. The inclusions give $H_1(E_{L'})\cong H_1(\mathcal C)$ and a map from $H_1(E_L)$ onto $H_1(\mathcal C)$ that identifies the meridians of the two components. Let $\Bbbk$ belong to $L'$, and use it on all three spaces. The dimension of $H_1(E_L;\Bbbk)$ is at least $\ell-1$, because the rank of a matrix of polynomials does not increase if two variables are set equal. So the dimension of $H_1(\mathcal C;\Bbbk)$ is at least $\ell-2$. Since $H_1(E_{L'};\Bbbk)$ maps onto $H_1(\mathcal C;\Bbbk)$, the Alexander nullity of $L'$ is at least $\ell-2$, and this is the largest value for a link with $\ell-1$ components.
+\end{proof}
+
+\subsection{The orders}\label{sec:hand}
+The orders and the leading coefficients come from the exact Kauffman bracket of the diagrams above, with integer coefficients. Two programs that were written separately agree on the orders. So Proposition~\ref{prop:counter} rests on Lemma~\ref{lem:nullity} and on an exact computation.
+
+For \texttt{BDbor} the order $3$ and the leading coefficient $24\cdot2^{10}$ also follow by hand from published formulas, namely Habiro's formula for the Borromean rings and Suzuki's formula for Bing doubles \cite[Theorem~3.2, Corollary~4.4 and Lemma~5.1]{SuzukiBing}; the supplement contains the calculation.
+
+\subsection{Remarks}
+These links have Milnor invariants that are not $0$, so \eqref{eq:M} fails and there is no contradiction to Theorem~\ref{thm:order}. The Alexander nullity depends only on the quotient of $\pi_L$ by its second commutator subgroup. It is known that a link with the Alexander module of a trivial link can have Milnor invariants that are not $0$ (Cochran \cite{CochranModule}; Garoufalidis \cite{GaroufalidisMilnor}).
+
+The examples also answer Question~7.1 of \cite{DSYG}, ``Is Alexander nullity a lower bound for Jones nullity?'', with no. For $\mu=2$ the statement with the Alexander nullity is true: the Alexander nullity $1$ implies $V_L(-1)=0$, and the order is at most $\mu-1$ for every link, by the argument for equality in Section~\ref{sec:prooforder}.

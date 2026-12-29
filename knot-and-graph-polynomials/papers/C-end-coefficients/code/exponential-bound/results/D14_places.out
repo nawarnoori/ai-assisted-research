@@ -1,0 +1,46 @@
+Example2(20 points; points in order l1 l2 c v m1 q1 z1 za1 zb1 y1 ya1 yb1 m2 q2 z2 za2 zb2 y2 ya2 yb2) : rank 13, |X| 17, |Y| 19, f = -1, reduced 1, connected 1, T and H together planar (circle graph) 0, |f|/bound 0.0084
+   cluster 2, x = 0: I3'                      sum with true losses 0.9994 at A', 1.0000 at the limit;  R-P1 f=-7 (2;3;5) reduced  G-u1-N[x] f=-6 (1;2;2) reduced
+   cluster 2, x = 0: I3'                      sum with true losses 0.9994 at A', 1.0000 at the limit;  R-P1 f=-7 (2;3;5) reduced  G-u1-N[x] f=-6 (1;2;2) reduced
+   cluster 6, x = 10: T I4.c                   sum with true losses 0.9983 at A', 1.0538 at the limit;  R-P1 f=-3 (2;3;4) reduced  R-N[w] f=-1 (3;5;3)  R-w-N[y] f=3 (3;5;4)
+   cluster 6, x = 10: T I4.c                   sum with true losses 0.9983 at A', 1.0538 at the limit;  R-P1 f=-3 (2;3;4) reduced  R-N[w] f=-1 (3;5;3)  R-w-N[y] f=3 (3;5;4)
+   cluster 9, x = 6: I3'                      sum with true losses 0.9994 at A', 1.0000 at the limit;  R-P1 f=2 (2;3;5) reduced  G-u1-N[x] f=3 (1;2;2)
+   cluster 14, x = 16: T I4.c                   sum with true losses 0.9983 at A', 1.0538 at the limit;  R-P1 f=-3 (2;3;4) reduced  R-N[w] f=-1 (3;5;3)  R-w-N[y] f=3 (3;5;4)
+   cluster 14, x = 16: T I4.c                   sum with true losses 0.9983 at A', 1.0538 at the limit;  R-P1 f=-3 (2;3;4) reduced  R-N[w] f=-1 (3;5;3)  R-w-N[y] f=3 (3;5;4)
+   cluster 17, x = 12: I3'                      sum with true losses 0.9994 at A', 1.0000 at the limit;  R-P1 f=2 (2;3;5) reduced  G-u1-N[x] f=3 (1;2;2)
+   term from end 1: rank 11, |X| 14, |Y| 14, f = -7, reduced 1, connected 1, loss (2;3;5), |f|/bound 0.1457, planar 1
+   term from end 1: rank 12, |X| 15, |Y| 17, f = -6, reduced 1, connected 1, loss (1;2;2), |f|/bound 0.0844, planar 0
+   term from end 2: rank 11, |X| 14, |Y| 14, f = -7, reduced 1, connected 1, loss (2;3;5), |f|/bound 0.1457, planar 1
+   term from end 2: rank 12, |X| 15, |Y| 17, f = -6, reduced 1, connected 1, loss (1;2;2), |f|/bound 0.0844, planar 0
+hexagon : rank 2, |X| 3, |Y| 3, f = 2, reduced 1, connected 1, T and H together planar (circle graph) 1, |f|/bound 0.8922
+   cluster 0, x = 0: I2                       sum with true losses 0.8922 at A', 0.9286 at the limit;  G-N[x]-N[y] f=1 (2;3;3) reduced  G-x-N[u1]-N[u2] f=1 (2;3;3) reduced
+   cluster 0, x = 0: I2                       sum with true losses 0.8922 at A', 0.9286 at the limit;  G-N[x]-N[y] f=1 (2;3;3) reduced  G-x-N[u1]-N[u2] f=1 (2;3;3) reduced
+   cluster 0, x = 1: I2                       sum with true losses 0.8922 at A', 0.9286 at the limit;  G-N[x]-N[y] f=1 (2;3;3) reduced  G-x-N[u1]-N[u2] f=1 (2;3;3) reduced
+   cluster 0, x = 1: I2                       sum with true losses 0.8922 at A', 0.9286 at the limit;  G-N[x]-N[y] f=1 (2;3;3) reduced  G-x-N[u1]-N[u2] f=1 (2;3;3) reduced
+   cluster 0, x = 2: I2                       sum with true losses 0.8922 at A', 0.9286 at the limit;  G-N[x]-N[y] f=1 (2;3;3) reduced  G-x-N[u1]-N[u2] f=1 (2;3;3) reduced
+   cluster 0, x = 2: I2                       sum with true losses 0.8922 at A', 0.9286 at the limit;  G-N[x]-N[y] f=1 (2;3;3) reduced  G-x-N[u1]-N[u2] f=1 (2;3;3) reduced
+Dbl(hexagon) : rank 3, |X| 6, |Y| 5, f = -4, reduced 1, connected 1, T and H together planar (circle graph) 0, |f|/bound 0.8922
+   cluster 0, x = 1: S1                       sum with true losses 1.0000 at A', 1.0000 at the limit;  G-N[e2]-w f=2 (1;3;2) reduced  G-e2-N[e1] f=2 (1;3;2) reduced
+   cluster 0, x = 1: S1                       sum with true losses 1.0000 at A', 1.0000 at the limit;  G-N[e2]-w f=2 (1;3;2) reduced  G-e2-N[e1] f=2 (1;3;2) reduced
+   cluster 1, x = 5: S1                       sum with true losses 1.0000 at A', 1.0000 at the limit;  G-N[e2]-w f=2 (1;3;2) reduced  G-e2-N[e1] f=2 (1;3;2) reduced
+   cluster 1, x = 5: S1                       sum with true losses 1.0000 at A', 1.0000 at the limit;  G-N[e2]-w f=2 (1;3;2) reduced  G-e2-N[e1] f=2 (1;3;2) reduced
+circle graph with a tight S1 place : rank 6, |X| 11, |Y| 8, f = 0, reduced 1, connected 1, T and H together planar (circle graph) 1, |f|/bound 0.0000
+   cluster 0, x = 0: I1                       sum with true losses 0.9704 at A', 0.9868 at the limit;  G-N[u1]-N[e2] f=2 (2;4;3)  G-u1-N[x] f=2 (1;2;2)
+   cluster 0, x = 1: I1                       sum with true losses 0.8168 at A', 0.8241 at the limit;  G-N[u1]-N[e2] f=-2 (2;7;3)  G-u1-N[x] f=-2 (1;2;2)
+   cluster 0, x = 2: I1                       sum with true losses 0.9704 at A', 0.9868 at the limit;  G-N[u1]-N[e2] f=2 (2;4;3)  G-u1-N[x] f=2 (1;2;2)
+   cluster 0, x = 3: I1                       sum with true losses 0.8168 at A', 0.8241 at the limit;  G-N[u1]-N[e2] f=-2 (2;7;3)  G-u1-N[x] f=-2 (1;2;2)
+   cluster 0, x = 4: S2                       sum with true losses 0.7465 at A', 0.7629 at the limit;  G-N[e1] f=-2 (1;3;1)  G-e1-N[e2]-N[e3] f=-2 (2;7;3)
+   cluster 0, x = 4: S2                       sum with true losses 0.6238 at A', 0.6351 at the limit;  G-N[e1] f=2 (1;6;1)  G-e1-N[e2]-N[e3] f=2 (2;5;3)
+   cluster 0, x = 4: S2                       sum with true losses 0.6842 at A', 0.6994 at the limit;  G-N[e1] f=2 (1;6;1)  G-e1-N[e2]-N[e3] f=2 (2;4;3)
+   cluster 0, x = 4: S2                       sum with true losses 0.5731 at A', 0.5814 at the limit;  G-N[e1] f=2 (1;6;1)  G-e1-N[e2]-N[e3] f=2 (2;6;3)
+   cluster 0, x = 6: S2                       sum with true losses 0.7465 at A', 0.7629 at the limit;  G-N[e1] f=-2 (1;3;1)  G-e1-N[e2]-N[e3] f=-2 (2;7;3)
+   cluster 0, x = 6: S2                       sum with true losses 0.6842 at A', 0.6994 at the limit;  G-N[e1] f=2 (1;6;1)  G-e1-N[e2]-N[e3] f=2 (2;4;3)
+   cluster 0, x = 6: S2                       sum with true losses 0.6238 at A', 0.6351 at the limit;  G-N[e1] f=2 (1;6;1)  G-e1-N[e2]-N[e3] f=2 (2;5;3)
+   cluster 0, x = 6: S2                       sum with true losses 0.5731 at A', 0.5814 at the limit;  G-N[e1] f=2 (1;6;1)  G-e1-N[e2]-N[e3] f=2 (2;6;3)
+   cluster 1, x = 10: S1                       sum with true losses 1.0000 at A', 1.0000 at the limit;  G-N[e2]-w f=0 (1;3;2) reduced  G-e2-N[e1] f=0 (1;3;2) reduced
+   cluster 1, x = 10: S1                       sum with true losses 1.0000 at A', 1.0000 at the limit;  G-N[e2]-w f=0 (1;3;2) reduced  G-e2-N[e1] f=0 (1;3;2) reduced
+circle graph with 12 points and a tight I3 place from both ends : rank 8, |X| 9, |Y| 11, f = 6, reduced 1, connected 1, T and H together planar (circle graph) 1, |f|/bound 0.4241
+   cluster 0, x = 0: I2                       sum with true losses 0.7276 at A', 0.8183 at the limit;  G-N[x]-N[y] f=2 (4;4;3)  G-x-N[u1]-N[u2] f=4 (3;3;4) reduced
+   cluster 3, x = 1: I3'                      sum with true losses 0.9381 at A', 1.0000 at the limit;  R-P1 f=2 (3;3;5)  G-u1-N[x] f=-4 (2;2;2)
+   cluster 4, x = 2: I3'                      sum with true losses 0.9747 at A', 1.0000 at the limit;  R-P1 f=3 (3;3;5) reduced  G-u1-N[x] f=-3 (1;2;2) reduced
+   cluster 4, x = 2: I3'                      sum with true losses 0.9747 at A', 1.0000 at the limit;  R-P1 f=3 (3;3;5) reduced  G-u1-N[x] f=-3 (1;2;2) reduced
+FAILURES: 0

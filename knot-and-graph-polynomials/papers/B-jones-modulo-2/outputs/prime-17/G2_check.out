@@ -1,0 +1,44 @@
+ok   p=0: inverses
+ok   p=0: braid relations
+ok   p=0: form preserved
+ok   p=2: inverses
+ok   p=2: braid relations
+ok   p=2: form preserved
+ok   p=3: inverses
+ok   p=3: braid relations
+ok   p=3: form preserved
+ok   p=5: inverses
+ok   p=5: braid relations
+ok   p=5: form preserved
+ok   p=7: inverses
+ok   p=7: braid relations
+ok   p=7: form preserved
+ok   p=17: inverses
+ok   p=17: braid relations
+ok   p=17: form preserved
+ok   full twist is t^4 times the identity
+letters of u: 52
+ok   p=2: v isotropic, orthogonal to c1
+ok   p=2: u fixes v
+ok   p=2: chi(u) = t^-4 (1+t)^4 (1+t+t^2)
+ok   p=2: chi(u') = t chi(u)
+ok   p=2: matrices of u and u' do not commute
+ok   p=2: c is not the identity modulo 2
+ok   [[u,u'],u] (518 letters): identity modulo 2
+ok   [[u,u'],u]: not the identity over Z
+ok   [[u,u'],u]: not the identity modulo 3
+ok   [[u,u'],u]: not the identity modulo 5
+ok   [[u,u'],u]: not the identity modulo 7
+ok   [[u,u'],u]: not the identity modulo 17
+ok   [[u,u'],u'] (416 letters): identity modulo 2
+ok   [[u,u'],u']: not the identity over Z
+ok   [[u,u'],u']: not the identity modulo 3
+ok   [[u,u'],u']: not the identity modulo 5
+ok   [[u,u'],u']: not the identity modulo 7
+ok   [[u,u'],u']: not the identity modulo 17
+letters of the GWY word: 162 after free reduction of Delta^-27 * word: 322
+ok   GWY element is the identity modulo 5
+ok   GWY element is not the identity over Z
+ok   commutator scalar (1/t - t) chi conj(chi) is never zero in 5 characteristics
+ok   p=17: v(4,8,0) isotropic, orthogonal to c1, fixed by sigma_1
+41 checks passed

@@ -1,0 +1,2 @@
+['D11_out/rank7.txt', 'D9_out/rank7.txt'] 43032 43032 common 43032 different 0 largest f 21 largest b 21 b>f 11004
+['WORK/D11w/me', 'WORK/D11w/d9'] 3940 3940 common 3940 different 0 largest f 34 largest b 34 b>f 1190

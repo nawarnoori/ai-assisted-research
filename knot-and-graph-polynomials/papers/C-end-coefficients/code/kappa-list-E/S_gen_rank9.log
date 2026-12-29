@@ -1,0 +1,714 @@
+done R 9 N 9 part 0/16 words 175 nodes 11 sets 0 classes 0
+done R 9 N 9 part 1/16 words 175 nodes 1900 sets 232 classes 0
+sizes 9 9 9 56 largest 4
+sizes 9 9 10 134 largest 4
+sizes 9 9 11 42 largest 2
+done R 9 N 9 part 2/16 words 175 nodes 4098 sets 1584 classes 0
+sizes 9 9 9 4 largest 1
+sizes 9 9 10 130 largest 2
+sizes 9 9 11 594 largest 4
+sizes 9 9 12 642 largest 2
+sizes 9 9 13 214 largest 3
+done R 9 N 9 part 3/16 words 175 nodes 11 sets 0 classes 0
+done R 9 N 9 part 4/16 words 175 nodes 1542 sets 139 classes 0
+sizes 9 9 9 19 largest 2
+sizes 9 9 10 80 largest 5
+sizes 9 9 11 40 largest 6
+done R 9 N 9 part 5/16 words 175 nodes 11 sets 0 classes 0
+done R 9 N 9 part 6/16 words 175 nodes 11 sets 0 classes 0
+done R 9 N 9 part 7/16 words 175 nodes 2551 sets 331 classes 0
+sizes 9 9 9 11 largest 2
+sizes 9 9 10 112 largest 4
+sizes 9 9 11 152 largest 4
+sizes 9 9 12 56 largest 3
+done R 9 N 9 part 8/16 words 175 nodes 1728 sets 464 classes 0
+sizes 9 9 9 10 largest 2
+sizes 9 9 10 122 largest 5
+sizes 9 9 11 248 largest 6
+sizes 9 9 12 84 largest 6
+done R 9 N 9 part 9/16 words 175 nodes 5715 sets 2138 classes 0
+sizes 9 9 9 14 largest 2
+sizes 9 9 10 332 largest 5
+sizes 9 9 11 874 largest 6
+sizes 9 9 12 710 largest 4
+sizes 9 9 13 208 largest 2
+done R 9 N 9 part 10/16 words 175 nodes 4474 sets 463 classes 0
+sizes 9 9 9 102 largest 5
+sizes 9 9 10 267 largest 5
+sizes 9 9 11 94 largest 6
+done R 9 N 9 part 11/16 words 175 nodes 154 sets 2 classes 0
+sizes 9 9 9 2 largest 2
+done R 9 N 9 part 12/16 words 175 nodes 11042 sets 3141 classes 0
+sizes 9 9 9 103 largest 4
+sizes 9 9 10 691 largest 5
+sizes 9 9 11 1325 largest 7
+sizes 9 9 12 842 largest 6
+sizes 9 9 13 180 largest 4
+done R 9 N 9 part 13/16 words 175 nodes 942 sets 178 classes 0
+sizes 9 9 9 18 largest 2
+sizes 9 9 10 118 largest 5
+sizes 9 9 11 42 largest 5
+done R 9 N 9 part 14/16 words 175 nodes 2725 sets 968 classes 0
+sizes 9 9 9 26 largest 2
+sizes 9 9 10 366 largest 4
+sizes 9 9 11 488 largest 6
+sizes 9 9 12 88 largest 4
+done R 9 N 9 part 15/16 words 175 nodes 6195 sets 1564 classes 0
+sizes 9 9 9 51 largest 3
+sizes 9 9 10 541 largest 5
+sizes 9 9 11 769 largest 6
+sizes 9 9 12 203 largest 5
+done R 9 N 10 part 0/16 words 490 nodes 19150 sets 6389 classes 0
+sizes 9 10 10 2321 largest 8
+sizes 9 10 11 2987 largest 9
+sizes 9 10 12 969 largest 7
+sizes 9 10 13 112 largest 5
+done R 9 N 10 part 1/16 words 490 nodes 70742 sets 40362 classes 0
+sizes 9 10 10 4873 largest 8
+sizes 9 10 11 14350 largest 10
+sizes 9 10 12 13780 largest 9
+sizes 9 10 13 6255 largest 7
+sizes 9 10 14 1048 largest 6
+sizes 9 10 15 56 largest 3
+done R 9 N 10 part 2/16 words 490 nodes 85446 sets 56101 classes 0
+sizes 9 10 10 1658 largest 5
+sizes 9 10 11 12804 largest 8
+sizes 9 10 12 23682 largest 8
+sizes 9 10 13 14554 largest 8
+sizes 9 10 14 3155 largest 8
+sizes 9 10 15 248 largest 6
+done R 9 N 10 part 3/16 words 490 nodes 33290 sets 21249 classes 0
+sizes 9 10 10 1148 largest 5
+sizes 9 10 11 5666 largest 9
+sizes 9 10 12 8808 largest 7
+sizes 9 10 13 4831 largest 8
+sizes 9 10 14 756 largest 7
+sizes 9 10 15 40 largest 2
+done R 9 N 10 part 4/16 words 490 nodes 102789 sets 74715 classes 0
+sizes 9 10 10 2019 largest 6
+sizes 9 10 11 11597 largest 9
+sizes 9 10 12 23383 largest 8
+sizes 9 10 13 22982 largest 8
+sizes 9 10 14 11772 largest 8
+sizes 9 10 15 2794 largest 8
+sizes 9 10 16 168 largest 6
+done R 9 N 10 part 5/16 words 490 nodes 50234 sets 26901 classes 0
+sizes 9 10 10 4602 largest 8
+sizes 9 10 11 12041 largest 10
+sizes 9 10 12 8096 largest 9
+sizes 9 10 13 1978 largest 5
+sizes 9 10 14 184 largest 3
+done R 9 N 10 part 6/16 words 490 nodes 57812 sets 33742 classes 0
+sizes 9 10 10 2496 largest 5
+sizes 9 10 11 10797 largest 8
+sizes 9 10 12 13570 largest 8
+sizes 9 10 13 5966 largest 8
+sizes 9 10 14 873 largest 7
+sizes 9 10 15 40 largest 3
+done R 9 N 10 part 7/16 words 490 nodes 104738 sets 71446 classes 0
+sizes 9 10 10 2715 largest 8
+sizes 9 10 11 7961 largest 9
+sizes 9 10 12 19056 largest 7
+sizes 9 10 13 23837 largest 8
+sizes 9 10 14 14020 largest 8
+sizes 9 10 15 3593 largest 8
+sizes 9 10 16 264 largest 5
+done R 9 N 10 part 8/16 words 490 nodes 46594 sets 26254 classes 0
+sizes 9 10 10 2997 largest 8
+sizes 9 10 11 9046 largest 10
+sizes 9 10 12 8713 largest 9
+sizes 9 10 13 4310 largest 8
+sizes 9 10 14 1088 largest 4
+sizes 9 10 15 100 largest 2
+done R 9 N 10 part 9/16 words 490 nodes 173285 sets 145626 classes 0
+sizes 9 10 10 372 largest 5
+sizes 9 10 11 2000 largest 4
+sizes 9 10 12 12893 largest 7
+sizes 9 10 13 37164 largest 8
+sizes 9 10 14 48735 largest 8
+sizes 9 10 15 32307 largest 8
+sizes 9 10 16 10725 largest 6
+sizes 9 10 17 1430 largest 4
+done R 9 N 10 part 10/16 words 490 nodes 95270 sets 64237 classes 0
+sizes 9 10 10 2561 largest 6
+sizes 9 10 11 16544 largest 9
+sizes 9 10 12 27218 largest 9
+sizes 9 10 13 15108 largest 8
+sizes 9 10 14 2662 largest 8
+sizes 9 10 15 144 largest 5
+done R 9 N 10 part 11/16 words 490 nodes 50704 sets 32306 classes 0
+sizes 9 10 10 2777 largest 8
+sizes 9 10 11 10590 largest 10
+sizes 9 10 12 12382 largest 9
+sizes 9 10 13 5672 largest 8
+sizes 9 10 14 845 largest 8
+sizes 9 10 15 40 largest 4
+done R 9 N 10 part 12/16 words 490 nodes 19495 sets 10239 classes 0
+sizes 9 10 10 2280 largest 8
+sizes 9 10 11 5214 largest 10
+sizes 9 10 12 2408 largest 8
+sizes 9 10 13 321 largest 4
+sizes 9 10 14 16 largest 2
+done R 9 N 10 part 13/16 words 490 nodes 69024 sets 51966 classes 0
+sizes 9 10 10 1003 largest 6
+sizes 9 10 11 5797 largest 6
+sizes 9 10 12 14145 largest 7
+sizes 9 10 13 17788 largest 7
+sizes 9 10 14 10567 largest 6
+sizes 9 10 15 2526 largest 5
+sizes 9 10 16 140 largest 2
+done R 9 N 10 part 14/16 words 490 nodes 30959 sets 15110 classes 0
+sizes 9 10 10 2416 largest 8
+sizes 9 10 11 7028 largest 10
+sizes 9 10 12 4715 largest 8
+sizes 9 10 13 895 largest 8
+sizes 9 10 14 56 largest 6
+done R 9 N 10 part 15/16 words 490 nodes 44408 sets 25751 classes 0
+sizes 9 10 10 2715 largest 8
+sizes 9 10 11 7911 largest 8
+sizes 9 10 12 9532 largest 8
+sizes 9 10 13 4897 largest 8
+sizes 9 10 14 664 largest 8
+sizes 9 10 15 32 largest 4
+done R 9 N 11 part 0/16 words 1473 nodes 493333 sets 355006 classes 0
+sizes 9 11 11 45950 largest 13
+sizes 9 11 12 85380 largest 12
+sizes 9 11 13 107423 largest 12
+sizes 9 11 14 81647 largest 12
+sizes 9 11 15 30564 largest 8
+sizes 9 11 16 4042 largest 8
+done R 9 N 11 part 1/16 words 1473 nodes 896835 sets 710054 classes 0
+sizes 9 11 11 71576 largest 10
+sizes 9 11 12 195631 largest 12
+sizes 9 11 13 245907 largest 14
+sizes 9 11 14 152393 largest 12
+sizes 9 11 15 41385 largest 12
+sizes 9 11 16 3162 largest 9
+done R 9 N 11 part 2/16 words 1473 nodes 243158 sets 184413 classes 0
+sizes 9 11 11 27929 largest 12
+sizes 9 11 12 60034 largest 12
+sizes 9 11 13 58006 largest 13
+sizes 9 11 14 30165 largest 12
+sizes 9 11 15 7707 largest 10
+sizes 9 11 16 572 largest 8
+done R 9 N 11 part 3/16 words 1473 nodes 109009 sets 67251 classes 0
+sizes 9 11 11 14017 largest 7
+sizes 9 11 12 27530 largest 8
+sizes 9 11 13 20050 largest 6
+sizes 9 11 14 5274 largest 8
+sizes 9 11 15 380 largest 8
+done R 9 N 11 part 4/16 words 1473 nodes 438356 sets 324607 classes 0
+sizes 9 11 11 51358 largest 13
+sizes 9 11 12 89800 largest 12
+sizes 9 11 13 84540 largest 12
+sizes 9 11 14 56404 largest 12
+sizes 9 11 15 30660 largest 8
+sizes 9 11 16 10415 largest 8
+sizes 9 11 17 1430 largest 4
+done R 9 N 11 part 5/16 words 1473 nodes 374424 sets 259647 classes 0
+sizes 9 11 11 59195 largest 12
+sizes 9 11 12 107277 largest 12
+sizes 9 11 13 73493 largest 14
+sizes 9 11 14 18338 largest 12
+sizes 9 11 15 1344 largest 8
+done R 9 N 11 part 6/16 words 1473 nodes 262629 sets 196558 classes 0
+sizes 9 11 11 40471 largest 11
+sizes 9 11 12 85529 largest 12
+sizes 9 11 13 57602 largest 12
+sizes 9 11 14 12176 largest 12
+sizes 9 11 15 780 largest 9
+done R 9 N 11 part 7/16 words 1473 nodes 227881 sets 177959 classes 0
+sizes 9 11 11 15189 largest 10
+sizes 9 11 12 51125 largest 12
+sizes 9 11 13 65294 largest 12
+sizes 9 11 14 36798 largest 12
+sizes 9 11 15 8905 largest 8
+sizes 9 11 16 648 largest 5
+done R 9 N 11 part 8/16 words 1473 nodes 505260 sets 381763 classes 0
+sizes 9 11 11 53106 largest 11
+sizes 9 11 12 133983 largest 12
+sizes 9 11 13 130701 largest 12
+sizes 9 11 14 53884 largest 12
+sizes 9 11 15 9627 largest 12
+sizes 9 11 16 462 largest 8
+done R 9 N 11 part 9/16 words 1473 nodes 500290 sets 388096 classes 0
+sizes 9 11 11 41952 largest 10
+sizes 9 11 12 102513 largest 12
+sizes 9 11 13 128760 largest 14
+sizes 9 11 14 85083 largest 14
+sizes 9 11 15 26837 largest 10
+sizes 9 11 16 2951 largest 8
+done R 9 N 11 part 10/16 words 1473 nodes 375417 sets 241550 classes 0
+sizes 9 11 11 75479 largest 13
+sizes 9 11 12 102929 largest 12
+sizes 9 11 13 52934 largest 12
+sizes 9 11 14 9637 largest 12
+sizes 9 11 15 571 largest 8
+done R 9 N 11 part 11/16 words 1473 nodes 522818 sets 406157 classes 0
+sizes 9 11 11 46257 largest 10
+sizes 9 11 12 107340 largest 12
+sizes 9 11 13 120865 largest 12
+sizes 9 11 14 81904 largest 12
+sizes 9 11 15 37573 largest 10
+sizes 9 11 16 10788 largest 8
+sizes 9 11 17 1430 largest 7
+done R 9 N 11 part 12/16 words 1473 nodes 621757 sets 459505 classes 0
+sizes 9 11 11 81485 largest 12
+sizes 9 11 12 150173 largest 12
+sizes 9 11 13 139923 largest 12
+sizes 9 11 14 70327 largest 12
+sizes 9 11 15 16529 largest 10
+sizes 9 11 16 1068 largest 7
+done R 9 N 11 part 13/16 words 1473 nodes 323324 sets 242319 classes 0
+sizes 9 11 11 34599 largest 10
+sizes 9 11 12 82062 largest 12
+sizes 9 11 13 79528 largest 12
+sizes 9 11 14 37320 largest 12
+sizes 9 11 15 8252 largest 8
+sizes 9 11 16 558 largest 5
+done R 9 N 11 part 14/16 words 1473 nodes 645532 sets 493257 classes 0
+sizes 9 11 11 62296 largest 12
+sizes 9 11 12 129860 largest 12
+sizes 9 11 13 138744 largest 14
+sizes 9 11 14 98719 largest 12
+sizes 9 11 15 49025 largest 12
+sizes 9 11 16 13183 largest 9
+sizes 9 11 17 1430 largest 5
+done R 9 N 11 part 15/16 words 1473 nodes 542211 sets 431933 classes 0
+sizes 9 11 11 49090 largest 10
+sizes 9 11 12 123389 largest 12
+sizes 9 11 13 129314 largest 14
+sizes 9 11 14 79977 largest 14
+sizes 9 11 15 37702 largest 10
+sizes 9 11 16 11031 largest 6
+sizes 9 11 17 1430 largest 4
+done R 9 N 12 part 0/16 words 4588 nodes 1382490 sets 1009694 classes 0
+sizes 9 12 12 313197 largest 16
+sizes 9 12 13 383235 largest 18
+sizes 9 12 14 223010 largest 16
+sizes 9 12 15 74366 largest 16
+sizes 9 12 16 14456 largest 11
+sizes 9 12 17 1430 largest 8
+done R 9 N 12 part 1/16 words 4588 nodes 1247713 sets 884179 classes 0
+sizes 9 12 12 240702 largest 15
+sizes 9 12 13 328643 largest 16
+sizes 9 12 14 218936 largest 16
+sizes 9 12 15 79566 largest 16
+sizes 9 12 16 14902 largest 12
+sizes 9 12 17 1430 largest 9
+done R 9 N 12 part 2/16 words 4588 nodes 1787736 sets 1278609 classes 0
+sizes 9 12 12 370780 largest 16
+sizes 9 12 13 475839 largest 17
+sizes 9 12 14 306602 largest 16
+sizes 9 12 15 105823 largest 16
+sizes 9 12 16 18135 largest 12
+sizes 9 12 17 1430 largest 10
+done R 9 N 12 part 3/16 words 4588 nodes 1756159 sets 1250928 classes 0
+sizes 9 12 12 396797 largest 16
+sizes 9 12 13 473535 largest 17
+sizes 9 12 14 262785 largest 16
+sizes 9 12 15 92470 largest 16
+sizes 9 12 16 22481 largest 16
+sizes 9 12 17 2860 largest 10
+done R 9 N 12 part 4/16 words 4588 nodes 1812771 sets 1338742 classes 0
+sizes 9 12 12 322250 largest 16
+sizes 9 12 13 488631 largest 16
+sizes 9 12 14 359666 largest 16
+sizes 9 12 15 137562 largest 16
+sizes 9 12 16 27773 largest 12
+sizes 9 12 17 2860 largest 11
+done R 9 N 12 part 5/16 words 4588 nodes 1554163 sets 1182259 classes 0
+sizes 9 12 12 291207 largest 16
+sizes 9 12 13 430334 largest 16
+sizes 9 12 14 310779 largest 16
+sizes 9 12 15 121447 largest 16
+sizes 9 12 16 25632 largest 12
+sizes 9 12 17 2860 largest 11
+done R 9 N 12 part 6/16 words 4588 nodes 1713254 sets 1279299 classes 0
+sizes 9 12 12 279851 largest 16
+sizes 9 12 13 468957 largest 16
+sizes 9 12 14 373414 largest 16
+sizes 9 12 15 135105 largest 16
+sizes 9 12 16 20542 largest 12
+sizes 9 12 17 1430 largest 8
+done R 9 N 12 part 7/16 words 4588 nodes 2183589 sets 1678855 classes 0
+sizes 9 12 12 341101 largest 16
+sizes 9 12 13 572909 largest 17
+sizes 9 12 14 489839 largest 16
+sizes 9 12 15 218494 largest 16
+sizes 9 12 16 50792 largest 13
+sizes 9 12 17 5720 largest 12
+done R 9 N 12 part 8/16 words 4588 nodes 1813266 sets 1303200 classes 0
+sizes 9 12 12 373565 largest 16
+sizes 9 12 13 491311 largest 17
+sizes 9 12 14 316663 largest 17
+sizes 9 12 15 104069 largest 16
+sizes 9 12 16 16162 largest 11
+sizes 9 12 17 1430 largest 6
+done R 9 N 12 part 9/16 words 4588 nodes 1893494 sets 1407587 classes 0
+sizes 9 12 12 338370 largest 16
+sizes 9 12 13 521855 largest 18
+sizes 9 12 14 386952 largest 16
+sizes 9 12 15 138411 largest 16
+sizes 9 12 16 20569 largest 12
+sizes 9 12 17 1430 largest 7
+done R 9 N 12 part 10/16 words 4588 nodes 1598313 sets 1118095 classes 0
+sizes 9 12 12 334635 largest 16
+sizes 9 12 13 414027 largest 17
+sizes 9 12 14 261251 largest 16
+sizes 9 12 15 90309 largest 16
+sizes 9 12 16 16443 largest 12
+sizes 9 12 17 1430 largest 5
+done R 9 N 12 part 11/16 words 4588 nodes 1113400 sets 770960 classes 0
+sizes 9 12 12 161269 largest 16
+sizes 9 12 13 251308 largest 17
+sizes 9 12 14 214265 largest 16
+sizes 9 12 15 108332 largest 14
+sizes 9 12 16 31496 largest 12
+sizes 9 12 17 4290 largest 7
+done R 9 N 12 part 12/16 words 4588 nodes 1833994 sets 1299642 classes 0
+sizes 9 12 12 364071 largest 16
+sizes 9 12 13 456235 largest 18
+sizes 9 12 14 306916 largest 18
+sizes 9 12 15 133352 largest 16
+sizes 9 12 16 34778 largest 12
+sizes 9 12 17 4290 largest 11
+done R 9 N 12 part 13/16 words 4588 nodes 679104 sets 436489 classes 0
+sizes 9 12 12 148332 largest 16
+sizes 9 12 13 162400 largest 16
+sizes 9 12 14 95872 largest 15
+sizes 9 12 15 27106 largest 12
+sizes 9 12 16 2779 largest 10
+done R 9 N 12 part 14/16 words 4588 nodes 876523 sets 623195 classes 0
+sizes 9 12 12 131878 largest 16
+sizes 9 12 13 187935 largest 16
+sizes 9 12 14 168511 largest 15
+sizes 9 12 15 98119 largest 13
+sizes 9 12 16 32462 largest 12
+sizes 9 12 17 4290 largest 9
+done R 9 N 12 part 15/16 words 4588 nodes 1428460 sets 1043465 classes 0
+sizes 9 12 12 261912 largest 16
+sizes 9 12 13 397176 largest 16
+sizes 9 12 14 280446 largest 16
+sizes 9 12 15 92794 largest 16
+sizes 9 12 16 11137 largest 12
+done R 9 N 13 part 0/16 words 14782 nodes 3590562 sets 2241665 classes 0
+sizes 9 13 13 885766 largest 21
+sizes 9 13 14 845342 largest 21
+sizes 9 13 15 405363 largest 21
+sizes 9 13 16 95184 largest 18
+sizes 9 13 17 10010 largest 18
+done R 9 N 13 part 1/16 words 14782 nodes 3525642 sets 2169799 classes 0
+sizes 9 13 13 854440 largest 21
+sizes 9 13 14 819559 largest 22
+sizes 9 13 15 393072 largest 20
+sizes 9 13 16 92718 largest 20
+sizes 9 13 17 10010 largest 16
+done R 9 N 13 part 2/16 words 14782 nodes 3803163 sets 2309005 classes 0
+sizes 9 13 13 940395 largest 20
+sizes 9 13 14 884194 largest 22
+sizes 9 13 15 392859 largest 20
+sizes 9 13 16 82977 largest 20
+sizes 9 13 17 8580 largest 16
+done R 9 N 13 part 3/16 words 14782 nodes 2582152 sets 1623452 classes 0
+sizes 9 13 13 634450 largest 20
+sizes 9 13 14 618416 largest 22
+sizes 9 13 15 291695 largest 20
+sizes 9 13 16 70311 largest 20
+sizes 9 13 17 8580 largest 12
+done R 9 N 13 part 4/16 words 14782 nodes 3644703 sets 2265627 classes 0
+sizes 9 13 13 883510 largest 21
+sizes 9 13 14 849479 largest 22
+sizes 9 13 15 418721 largest 20
+sizes 9 13 16 102477 largest 20
+sizes 9 13 17 11440 largest 14
+done R 9 N 13 part 5/16 words 14782 nodes 3758881 sets 2127702 classes 0
+sizes 9 13 13 934207 largest 21
+sizes 9 13 14 743328 largest 22
+sizes 9 13 15 348149 largest 20
+sizes 9 13 16 90578 largest 19
+sizes 9 13 17 11440 largest 14
+done R 9 N 13 part 6/16 words 14782 nodes 2948264 sets 1832341 classes 0
+sizes 9 13 13 622837 largest 20
+sizes 9 13 14 700886 largest 22
+sizes 9 13 15 388222 largest 20
+sizes 9 13 16 107526 largest 20
+sizes 9 13 17 12870 largest 15
+done R 9 N 13 part 7/16 words 14782 nodes 4064579 sets 2434500 classes 0
+sizes 9 13 13 993426 largest 20
+sizes 9 13 14 910001 largest 22
+sizes 9 13 15 418771 largest 20
+sizes 9 13 16 100862 largest 20
+sizes 9 13 17 11440 largest 15
+done R 9 N 13 part 8/16 words 14782 nodes 2790675 sets 1649672 classes 0
+sizes 9 13 13 676604 largest 20
+sizes 9 13 14 614035 largest 22
+sizes 9 13 15 285672 largest 20
+sizes 9 13 16 66211 largest 19
+sizes 9 13 17 7150 largest 15
+done R 9 N 13 part 9/16 words 14782 nodes 3196219 sets 1856303 classes 0
+sizes 9 13 13 730301 largest 20
+sizes 9 13 14 689122 largest 22
+sizes 9 13 15 339824 largest 20
+sizes 9 13 16 87046 largest 18
+sizes 9 13 17 10010 largest 15
+done R 9 N 13 part 10/16 words 14782 nodes 2535961 sets 1612717 classes 0
+sizes 9 13 13 562466 largest 20
+sizes 9 13 14 604722 largest 20
+sizes 9 13 15 335258 largest 20
+sizes 9 13 16 97401 largest 20
+sizes 9 13 17 12870 largest 15
+done R 9 N 13 part 11/16 words 14782 nodes 2838539 sets 1687603 classes 0
+sizes 9 13 13 635693 largest 20
+sizes 9 13 14 637976 largest 22
+sizes 9 13 15 322383 largest 20
+sizes 9 13 16 81541 largest 19
+sizes 9 13 17 10010 largest 16
+done R 9 N 13 part 12/16 words 14782 nodes 3500574 sets 2063481 classes 0
+sizes 9 13 13 818146 largest 20
+sizes 9 13 14 759571 largest 22
+sizes 9 13 15 376977 largest 20
+sizes 9 13 16 97347 largest 20
+sizes 9 13 17 11440 largest 17
+done R 9 N 13 part 13/16 words 14782 nodes 3139902 sets 1747843 classes 0
+sizes 9 13 13 729621 largest 20
+sizes 9 13 14 658328 largest 22
+sizes 9 13 15 293370 largest 20
+sizes 9 13 16 60804 largest 19
+sizes 9 13 17 5720 largest 12
+done R 9 N 13 part 14/16 words 14782 nodes 2936921 sets 1835437 classes 0
+sizes 9 13 13 689264 largest 21
+sizes 9 13 14 690021 largest 22
+sizes 9 13 15 355518 largest 20
+sizes 9 13 16 90624 largest 20
+sizes 9 13 17 10010 largest 19
+done R 9 N 13 part 15/16 words 14782 nodes 2765482 sets 1590104 classes 0
+sizes 9 13 13 697219 largest 21
+sizes 9 13 14 583923 largest 21
+sizes 9 13 15 254099 largest 20
+sizes 9 13 16 50573 largest 17
+sizes 9 13 17 4290 largest 15
+done R 9 N 14 part 0/16 words 48678 nodes 5045272 sets 1975106 classes 0
+sizes 9 14 14 1085771 largest 26
+sizes 9 14 15 670669 largest 26
+sizes 9 14 16 194356 largest 26
+sizes 9 14 17 24310 largest 20
+done R 9 N 14 part 1/16 words 48678 nodes 4527776 sets 1700657 classes 0
+sizes 9 14 14 918717 largest 26
+sizes 9 14 15 580576 largest 28
+sizes 9 14 16 178484 largest 26
+sizes 9 14 17 22880 largest 21
+done R 9 N 14 part 2/16 words 48678 nodes 4078445 sets 1599977 classes 0
+sizes 9 14 14 835908 largest 26
+sizes 9 14 15 559926 largest 29
+sizes 9 14 16 179833 largest 26
+sizes 9 14 17 24310 largest 25
+done R 9 N 14 part 3/16 words 48678 nodes 3962402 sets 1395603 classes 0
+sizes 9 14 14 717252 largest 26
+sizes 9 14 15 488495 largest 26
+sizes 9 14 16 166976 largest 26
+sizes 9 14 17 22880 largest 24
+done R 9 N 14 part 4/16 words 48678 nodes 4433783 sets 1678558 classes 0
+sizes 9 14 14 898708 largest 26
+sizes 9 14 15 574322 largest 26
+sizes 9 14 16 181218 largest 26
+sizes 9 14 17 24310 largest 20
+done R 9 N 14 part 5/16 words 48678 nodes 4197975 sets 1413584 classes 0
+sizes 9 14 14 783528 largest 26
+sizes 9 14 15 473796 largest 26
+sizes 9 14 16 139100 largest 25
+sizes 9 14 17 17160 largest 23
+done R 9 N 14 part 6/16 words 48678 nodes 4999179 sets 2039101 classes 0
+sizes 9 14 14 1137086 largest 26
+sizes 9 14 15 680764 largest 28
+sizes 9 14 16 195511 largest 26
+sizes 9 14 17 25740 largest 22
+done R 9 N 14 part 7/16 words 48678 nodes 3341416 sets 1141997 classes 0
+sizes 9 14 14 575982 largest 26
+sizes 9 14 15 400674 largest 26
+sizes 9 14 16 143891 largest 25
+sizes 9 14 17 21450 largest 18
+done R 9 N 14 part 8/16 words 48678 nodes 4213598 sets 1623206 classes 0
+sizes 9 14 14 863835 largest 26
+sizes 9 14 15 554708 largest 27
+sizes 9 14 16 178923 largest 25
+sizes 9 14 17 25740 largest 24
+done R 9 N 14 part 9/16 words 48678 nodes 4121358 sets 1638921 classes 0
+sizes 9 14 14 864145 largest 26
+sizes 9 14 15 570877 largest 26
+sizes 9 14 16 179589 largest 26
+sizes 9 14 17 24310 largest 24
+done R 9 N 14 part 10/16 words 48678 nodes 3331159 sets 1165286 classes 0
+sizes 9 14 14 603956 largest 26
+sizes 9 14 15 408541 largest 28
+sizes 9 14 16 134199 largest 25
+sizes 9 14 17 18590 largest 25
+done R 9 N 14 part 11/16 words 48678 nodes 4146878 sets 1625491 classes 0
+sizes 9 14 14 875598 largest 26
+sizes 9 14 15 560000 largest 28
+sizes 9 14 16 168443 largest 26
+sizes 9 14 17 21450 largest 21
+done R 9 N 14 part 12/16 words 48678 nodes 4777706 sets 1874961 classes 0
+sizes 9 14 14 1027312 largest 26
+sizes 9 14 15 637459 largest 28
+sizes 9 14 16 185880 largest 26
+sizes 9 14 17 24310 largest 19
+done R 9 N 14 part 13/16 words 48678 nodes 5086689 sets 2131681 classes 0
+sizes 9 14 14 1131538 largest 26
+sizes 9 14 15 728977 largest 29
+sizes 9 14 16 236846 largest 26
+sizes 9 14 17 34320 largest 24
+done R 9 N 14 part 14/16 words 48678 nodes 4374035 sets 1744889 classes 0
+sizes 9 14 14 929409 largest 26
+sizes 9 14 15 602664 largest 26
+sizes 9 14 16 187076 largest 26
+sizes 9 14 17 25740 largest 25
+done R 9 N 14 part 15/16 words 48678 nodes 5009637 sets 1930193 classes 0
+sizes 9 14 14 1080912 largest 26
+sizes 9 14 15 647600 largest 27
+sizes 9 14 16 180231 largest 25
+sizes 9 14 17 21450 largest 24
+done R 9 N 15 part 0/16 words 163414 nodes 5658183 sets 650678 classes 0
+sizes 9 15 15 447008 largest 32
+sizes 9 15 16 176500 largest 31
+sizes 9 15 17 27170 largest 27
+done R 9 N 15 part 1/16 words 163414 nodes 5277219 sets 578803 classes 0
+sizes 9 15 15 394527 largest 32
+sizes 9 15 16 158536 largest 26
+sizes 9 15 17 25740 largest 23
+done R 9 N 15 part 2/16 words 163414 nodes 5363445 sets 638509 classes 0
+sizes 9 15 15 427165 largest 32
+sizes 9 15 16 181314 largest 31
+sizes 9 15 17 30030 largest 26
+done R 9 N 15 part 3/16 words 163414 nodes 6219682 sets 861597 classes 0
+sizes 9 15 15 571246 largest 32
+sizes 9 15 16 247451 largest 31
+sizes 9 15 17 42900 largest 27
+done R 9 N 15 part 4/16 words 163414 nodes 5366281 sets 605272 classes 0
+sizes 9 15 15 410647 largest 32
+sizes 9 15 16 167455 largest 29
+sizes 9 15 17 27170 largest 26
+done R 9 N 15 part 5/16 words 163414 nodes 6319744 sets 746315 classes 0
+sizes 9 15 15 507913 largest 34
+sizes 9 15 16 204082 largest 29
+sizes 9 15 17 34320 largest 27
+done R 9 N 15 part 6/16 words 163414 nodes 5965399 sets 770556 classes 0
+sizes 9 15 15 513111 largest 32
+sizes 9 15 16 218835 largest 31
+sizes 9 15 17 38610 largest 26
+done R 9 N 15 part 7/16 words 163414 nodes 5870704 sets 767721 classes 0
+sizes 9 15 15 512259 largest 34
+sizes 9 15 16 216852 largest 34
+sizes 9 15 17 38610 largest 25
+done R 9 N 15 part 8/16 words 163414 nodes 5065943 sets 705158 classes 0
+sizes 9 15 15 453145 largest 32
+sizes 9 15 16 213403 largest 31
+sizes 9 15 17 38610 largest 26
+done R 9 N 15 part 9/16 words 163414 nodes 5638299 sets 694493 classes 0
+sizes 9 15 15 479979 largest 34
+sizes 9 15 16 183054 largest 31
+sizes 9 15 17 31460 largest 24
+done R 9 N 15 part 10/16 words 163414 nodes 5717339 sets 698542 classes 0
+sizes 9 15 15 471448 largest 34
+sizes 9 15 16 194204 largest 34
+sizes 9 15 17 32890 largest 27
+done R 9 N 15 part 11/16 words 163414 nodes 5979963 sets 798551 classes 0
+sizes 9 15 15 576302 largest 32
+sizes 9 15 16 196509 largest 32
+sizes 9 15 17 25740 largest 26
+done R 9 N 15 part 12/16 words 163414 nodes 5514373 sets 717071 classes 0
+sizes 9 15 15 469222 largest 32
+sizes 9 15 16 210669 largest 31
+sizes 9 15 17 37180 largest 29
+done R 9 N 15 part 13/16 words 163414 nodes 6230778 sets 783190 classes 0
+sizes 9 15 15 572817 largest 34
+sizes 9 15 16 184633 largest 34
+sizes 9 15 17 25740 largest 29
+done R 9 N 15 part 14/16 words 163414 nodes 5617672 sets 697656 classes 0
+sizes 9 15 15 460837 largest 32
+sizes 9 15 16 202499 largest 30
+sizes 9 15 17 34320 largest 27
+done R 9 N 15 part 15/16 words 163414 nodes 6115806 sets 856056 classes 0
+sizes 9 15 15 575198 largest 32
+sizes 9 15 16 240818 largest 30
+sizes 9 15 17 40040 largest 25
+done R 9 N 16 part 0/16 words 555885 nodes 10725392 sets 94393 classes 7
+sizes 9 16 16 78663 largest 42
+sizes 9 16 17 15730 largest 32
+done R 9 N 16 part 1/16 words 555885 nodes 10407380 sets 73583 classes 7
+sizes 9 16 16 62143 largest 42
+sizes 9 16 17 11440 largest 30
+done R 9 N 16 part 2/16 words 555885 nodes 10617250 sets 147387 classes 6
+sizes 9 16 16 120217 largest 40
+sizes 9 16 17 27170 largest 32
+done R 9 N 16 part 3/16 words 555885 nodes 10511761 sets 118629 classes 5
+sizes 9 16 16 97179 largest 40
+sizes 9 16 17 21450 largest 31
+done R 9 N 16 part 4/16 words 555885 nodes 10414560 sets 111762 classes 6
+sizes 9 16 16 91742 largest 40
+sizes 9 16 17 20020 largest 31
+done R 9 N 16 part 5/16 words 555885 nodes 10899413 sets 109460 classes 7
+sizes 9 16 16 90870 largest 42
+sizes 9 16 17 18590 largest 30
+done R 9 N 16 part 6/16 words 555885 nodes 10995632 sets 167533 classes 7
+sizes 9 16 16 137503 largest 42
+sizes 9 16 17 30030 largest 30
+done R 9 N 16 part 7/16 words 555885 nodes 11345845 sets 108797 classes 7
+sizes 9 16 16 90207 largest 42
+sizes 9 16 17 18590 largest 34
+done R 9 N 16 part 8/16 words 555885 nodes 11160973 sets 152547 classes 7
+sizes 9 16 16 126807 largest 42
+sizes 9 16 17 25740 largest 32
+done R 9 N 16 part 9/16 words 555885 nodes 10633243 sets 135206 classes 7
+sizes 9 16 16 110896 largest 42
+sizes 9 16 17 24310 largest 34
+done R 9 N 16 part 10/16 words 555885 nodes 10773365 sets 95615 classes 7
+sizes 9 16 16 78455 largest 42
+sizes 9 16 17 17160 largest 30
+done R 9 N 16 part 11/16 words 555885 nodes 11273619 sets 142413 classes 6
+sizes 9 16 16 116673 largest 40
+sizes 9 16 17 25740 largest 31
+done R 9 N 16 part 12/16 words 555885 nodes 11892899 sets 163942 classes 7
+sizes 9 16 16 133912 largest 42
+sizes 9 16 17 30030 largest 34
+done R 9 N 16 part 13/16 words 555885 nodes 11433573 sets 200790 classes 7
+sizes 9 16 16 165040 largest 42
+sizes 9 16 17 35750 largest 34
+done R 9 N 16 part 14/16 words 555885 nodes 11616000 sets 162860 classes 7
+sizes 9 16 16 134260 largest 42
+sizes 9 16 17 28600 largest 31
+done R 9 N 16 part 15/16 words 555885 nodes 10738628 sets 109750 classes 6
+sizes 9 16 16 89730 largest 42
+sizes 9 16 17 20020 largest 32
+done R 9 N 17 part 0/16 words 1913334 nodes 28165548 sets 5720 classes 12
+sizes 9 17 17 5720 largest 42
+done R 9 N 17 part 1/16 words 1913334 nodes 27740877 sets 7150 classes 10
+sizes 9 17 17 7150 largest 49
+done R 9 N 17 part 2/16 words 1913334 nodes 27091674 sets 10010 classes 25
+sizes 9 17 17 10010 largest 46
+done R 9 N 17 part 3/16 words 1913334 nodes 28868906 sets 7150 classes 25
+sizes 9 17 17 7150 largest 50
+done R 9 N 17 part 4/16 words 1913334 nodes 27860284 sets 8580 classes 25
+sizes 9 17 17 8580 largest 41
+done R 9 N 17 part 5/16 words 1913334 nodes 28444403 sets 2860 classes 4
+sizes 9 17 17 2860 largest 41
+done R 9 N 17 part 6/16 words 1913334 nodes 27742962 sets 8580 classes 25
+sizes 9 17 17 8580 largest 55
+done R 9 N 17 part 7/16 words 1913334 nodes 28131523 sets 7150 classes 8
+sizes 9 17 17 7150 largest 40
+done R 9 N 17 part 8/16 words 1913334 nodes 27729608 sets 17160 classes 45
+sizes 9 17 17 17160 largest 50
+done R 9 N 17 part 9/16 words 1913334 nodes 27891285 sets 1430 classes 0
+sizes 9 17 17 1430 largest 30
+done R 9 N 17 part 10/16 words 1913334 nodes 27642876 sets 7150 classes 14
+sizes 9 17 17 7150 largest 46
+done R 9 N 17 part 11/16 words 1913334 nodes 27206523 sets 5720 classes 15
+sizes 9 17 17 5720 largest 42
+done R 9 N 17 part 12/16 words 1913334 nodes 27475501 sets 7150 classes 13
+sizes 9 17 17 7150 largest 45
+done R 9 N 17 part 13/16 words 1913334 nodes 28191871 sets 10010 classes 10
+sizes 9 17 17 10010 largest 40
+done R 9 N 17 part 14/16 words 1913334 nodes 28581525 sets 8580 classes 29
+sizes 9 17 17 8580 largest 46
+done R 9 N 17 part 15/16 words 1913334 nodes 28480767 sets 2860 classes 9
+sizes 9 17 17 2860 largest 42

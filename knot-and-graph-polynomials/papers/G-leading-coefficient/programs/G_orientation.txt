@@ -1,0 +1,5 @@
+calibration, positive Hopf link: 1
+closure of sigma_1^2 as drawn by the program: -1
+T(3,6) l(ab;ab) in the orientation of the program -1  Q(a,b;a,b) 12
+T(4,4) l(ab;ab) in the orientation of the program -1/2  Q(a,b;a,b) 6
+T(3,12) l(ab;ab) in the orientation of the program -2  Q(a,b;a,b) 24

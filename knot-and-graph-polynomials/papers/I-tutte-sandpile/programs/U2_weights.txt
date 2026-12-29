@@ -1,0 +1,12 @@
+$ U2_check weights
+n=5 p=2: 300000 random weights prime to p, p-rank>=3 in 0, p does not divide N[0,1] in 0
+n=5 p=3: 300000 random weights prime to p, p-rank>=3 in 2928, p does not divide N[0,1] in 0
+n=5 p=5: 300000 random weights prime to p, p-rank>=3 in 52, p does not divide N[0,1] in 52
+n=5 p=7: 300000 random weights prime to p, p-rank>=3 in 4, p does not divide N[0,1] in 4
+n=5 p=11: 300000 random weights prime to p, p-rank>=3 in 1, p does not divide N[0,1] in 1
+n=6 p=2: 300000 random weights prime to p, p-rank>=3 in 0, p does not divide N[0,1] in 0
+n=6 p=3: 300000 random weights prime to p, p-rank>=3 in 1156, p does not divide N[0,1] in 0
+n=6 p=5: 300000 random weights prime to p, p-rank>=3 in 43, p does not divide N[0,1] in 43
+n=6 p=7: 300000 random weights prime to p, p-rank>=3 in 1, p does not divide N[0,1] in 1
+n=6 p=11: 300000 random weights prime to p, p-rank>=3 in 0, p does not divide N[0,1] in 0
+exit 0

@@ -1,0 +1,14 @@
+no reduction, sides <= 4, rank 0 |sum|: count {0: 24, 1: 1} fewest loops {0: 1, 1: 0}
+no reduction, sides <= 4, rank 2 |sum|: count {0: 244, 1: 16} fewest loops {0: 3, 1: 2}
+no reduction, sides <= 4, rank 4 |sum|: count {0: 1241, 1: 236, 2: 28} fewest loops {0: 4, 1: 4, 2: 6}
+no reduction, sides <= 4, rank 6 |sum|: count {0: 2103, 1: 658, 2: 39} fewest loops {0: 6, 1: 6, 2: 7}
+no reduction, sides <= 4, rank 8 |sum|: count {0: 606, 1: 229, 2: 4, 3: 1} fewest loops {0: 8, 1: 8, 2: 8, 3: 8}
+reduced tables, rank 2 {1: (1, 'fewest loops', 2)} the size-2 cases for rank 4: -
+reduced tables, rank 4 {0: (6, 'fewest loops', 4), 1: (9, 'fewest loops', 4), 2: (1, 'fewest loops', 6)} the size-2 cases for rank 4: [(6, [2, 2, 2, 2, 2, 2])]
+reduced tables, rank 6 {0: (3493, 'fewest loops', 6), 1: (3563, 'fewest loops', 6), 2: (980, 'fewest loops', 7), 3: (280, 'fewest loops', 10), 4: (112, 'fewest loops', 11), 5: (21, 'fewest loops', 12), 6: (14, 'fewest loops', 13), 8: (1, 'fewest loops', 14)} the size-2 cases for rank 4: -
+two hexagons joined by a matching: rank counts {8: 337, 10: 7692, 12: 5298} total 13327
+tangle identity P basis ({0: 1}, {}) left ({-3: -1}, {}) right ({0: 1}, {})
+tangle identity P basis ({}, {0: 1}) left ({-1: 1}, {1: 1}) right ({2: -1}, {4: -1})
+tangle identity N basis ({0: 1}, {}) left ({3: -1}, {}) right ({0: 1}, {})
+tangle identity N basis ({}, {0: 1}) left ({1: 1}, {-1: 1}) right ({-2: -1}, {-4: -1})
+rings (-1/k, 2/3^n) and (-1/k, 1/2^n), n = 2..13: span c-2, ends 1 and n, determinants as in the report: True

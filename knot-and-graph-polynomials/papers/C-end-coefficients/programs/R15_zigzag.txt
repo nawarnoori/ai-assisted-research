@@ -1,0 +1,25 @@
+m 2 sizes 1 1 rank 1 f -1 expected -1 reduced True
+m 3 sizes 3 3 rank 2 f 2 expected 2 reduced True
+m 4 sizes 5 5 rank 3 f -3 expected -3 reduced True
+m 5 sizes 7 7 rank 4 f 5 expected 5 reduced True
+m 6 sizes 9 9 rank 5 f -8 expected -8 reduced True
+m 7 sizes 11 11 rank 6 f 13 expected 13 reduced True
+m 8 sizes 13 13 rank 7 f -21 expected -21 reduced True
+m 9 sizes 15 15 rank 8 f 34 expected 34 reduced True
+m 10 sizes 17 17 rank 9 f -55 expected -55 reduced True
+m 11 sizes 19 19 rank 10 f 89 expected 89 reduced True
+m 12 sizes 21 21 rank 11 f -144 expected -144 reduced True
+m 13 sizes 23 23 rank 12 f 233 expected 233 reduced True
+m 14 sizes 25 25 rank 13 f -377 expected -377 reduced True
+m 15 sizes 27 27 rank 14 f 610 expected 610 reduced True
+mult 1 m 2 g 1 crossings 2 components 2 coefficient of A^c (potential end) -1 max degree is c: True other end -1 span V 1 c-g 1
+mult 1 m 3 g 2 crossings 6 components 3 coefficient of A^c (potential end) 2 max degree is c: True other end 1 span V 4 c-g 4
+mult 1 m 4 g 3 crossings 10 components 2 coefficient of A^c (potential end) -3 max degree is c: True other end 1 span V 7 c-g 7
+mult 1 m 5 g 4 crossings 14 components 3 coefficient of A^c (potential end) 5 max degree is c: True other end 1 span V 10 c-g 10
+mult 1 m 6 g 5 crossings 18 components 2 coefficient of A^c (potential end) -8 max degree is c: True other end 1 span V 13 c-g 13
+mult 1 m 7 g 6 crossings 22 components 3 coefficient of A^c (potential end) 13 max degree is c: True other end 1 span V 16 c-g 16
+mult 2 m 2 g 1 crossings 4 components 1 coefficient of A^c (potential end) -1 max degree is c: True other end 1 span V 3 c-g 3
+mult 2 m 3 g 2 crossings 12 components 1 coefficient of A^c (potential end) 2 max degree is c: True other end 1 span V 10 c-g 10
+mult 2 m 4 g 3 crossings 20 components 1 coefficient of A^c (potential end) -3 max degree is c: True other end 1 span V 17 c-g 17
+mult 2 m 5 g 4 crossings 28 components 1 coefficient of A^c (potential end) 5 max degree is c: True other end 1 span V 24 c-g 24
+mult 2 m 6 g 5 crossings 36 components 1 coefficient of A^c (potential end) -8 max degree is c: True other end 1 span V 31 c-g 31

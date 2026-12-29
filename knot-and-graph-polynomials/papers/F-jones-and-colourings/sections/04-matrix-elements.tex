@@ -1,0 +1,88 @@
+\section{Links as closed braids}\label{sec:matrix}
+
+Every link is the closure of a braid, by the theorem of Alexander; see \cite[Chapter~2]{Birman}. In this section we write $V_L$ as a weighted trace of the operator $S_\beta$ in which one strand is left open, we describe $H$ by the value of the Burau matrix at $t=-1$, and we compare the two.
+
+\subsection{A trace formula}
+We keep the notation of Section~\ref{sec:exterior} for $n$ strands. For a set $\Omega\subset\{1,\dots,n\}$ let $e_\Omega$ be the product of the $e_i$ with $i\in\Omega$, in increasing order. These products form a basis of $\Lambda$. For an operator $Y$ on $\Lambda$ let $\plat\Omega{Y|\Omega}$ be the coefficient of $e_\Omega$ in $Y(e_\Omega)$. For an operator $Y$ that preserves the degree we put
+\begin{equation}\label{eq:tr}
+\tr(Y)=\sum_{\Omega\subset\{2,\dots,n\}}t^{|\Omega|}\,\plat\Omega{Y|\Omega} .
+\end{equation}
+
+\begin{lemma}\label{lem:trace}
+\textup{(a)} Let $\beta$ be a braid word on $n$ strands and $L$ its closure. There are a sign and an integer $i$ with $\tr(S_\beta)=\pm s^i\,V_L$.
+
+\textup{(b)} More generally, let $Y$ be a product of operators $S_i$, $S_i^{-1}$ and $\Gamma_i$, $1\le i<n$. Let $D_Y$ be the diagram of a link that arises if we write the braid generator $\sigma_i$ for $S_i$, its inverse for $S_i^{-1}$ and the turn-back diagram $e_i^{\mathrm{TL}}$ for $\Gamma_i$, and close all $n$ strands. Let $L_Y$ be the link of $D_Y$ with any orientation. There are a sign and an integer $i$ with $\tr(Y)=\pm s^i\,V_{L_Y}$.
+\end{lemma}
+\begin{proof}
+Part (a) is a case of (b). Let $\Lambda_{n-1}\subset\Lambda$ be the exterior algebra of the span of $e_1,\dots,e_{n-1}$, so $\Lambda=\Lambda_{n-1}\oplus(\Lambda_{n-1}\wedge e_n)$. For the moment let $Y$ be any operator on $\Lambda$ that preserves the degree. For $v\in\Lambda_{n-1}$ let $Y_0(v)$ be the component of $Y(v)$ in $\Lambda_{n-1}$, and let $Y_1(v)\in\Lambda_{n-1}$ be the element for which $Y_1(v)\wedge e_n$ is the component of $Y(v\wedge e_n)$ in $\Lambda_{n-1}\wedge e_n$. We put $\tr_n(Y)=Y_0+t\,Y_1$, an operator on $\Lambda_{n-1}$.
+
+We compare $\tr_n$ with the operation on Temperley--Lieb diagrams that joins the upper and the lower end of the strand $n$ by an arc. Let $\mathrm{TL}_n$ be the algebra with the generators $e_1^{\mathrm{TL}},\dots,e_{n-1}^{\mathrm{TL}}$ and the usual relations, $(e_i^{\mathrm{TL}})^2=\delta e_i^{\mathrm{TL}}$, $e_i^{\mathrm{TL}}e_{i\pm1}^{\mathrm{TL}}e_i^{\mathrm{TL}}=e_i^{\mathrm{TL}}$, and $e_i^{\mathrm{TL}}e_k^{\mathrm{TL}}=e_k^{\mathrm{TL}}e_i^{\mathrm{TL}}$ if $|i-k|\ge2$. Each element of $\mathrm{TL}_n$ acts on $\Lambda$ (Section~\ref{sec:exterior}), and it has a picture, which is a linear combination of diagrams. We claim: for every element $y$ of $\mathrm{TL}_n$ there is an element $y'$ of $\mathrm{TL}_{n-1}$ such that $\tr_n$ sends the action of $y$ to $-s$ times the action of $y'$, and such that the picture of $y'$ arises from the picture of $y$ by joining the two ends of the strand $n$.
+
+For the identity we have $\tr_n(1)=1+t=x$, and the diagram gives a closed loop with the value $\delta=-s^{-1}x$. For $\Gamma_{n-1}$ we use \eqref{eq:haction}. If the strand $n-1$ is not occupied, the two components are $0$ and $1$, and $\tr_n(\Gamma_{n-1})$ has the value $0+t\cdot1=t$. If it is occupied, they are $t$ and $0$, and the value is again $t$. So $\tr_n(\Gamma_{n-1})=t$. In the diagram, closing the strand $n$ turns $e_{n-1}^{\mathrm{TL}}$ into the identity of $n-1$ strands, so it turns $\Gamma_{n-1}=-s\,e_{n-1}^{\mathrm{TL}}$ into $-s$; and $-s\cdot(-s)=t$. Finally, every element of $\mathrm{TL}_n$ is a linear combination of elements $a$ and $a\,e^{\mathrm{TL}}_{n-1}b$, where $a$ and $b$ belong to $\mathrm{TL}_{n-1}$, so it is enough to prove the claim for these elements. The operators $a$ and $b$ have even degree and do not involve $e_n$, so $\tr_n(aYb)=a\,\tr_n(Y)\,b$, and the same rule holds for the pictures. Hence we can take $y'=\delta a$ for $y=a$, and $y'=ab$ for $y=a\,e^{\mathrm{TL}}_{n-1}b$. This proves the claim.
+
+We apply $\tr_n,\tr_{n-1},\dots,\tr_2$ one after the other to the operator $Y$ of (b). By the claim the result is $(-s)^{n-1}$ times the action of an element of $\mathrm{TL}_1$. This element is a scalar, because the Temperley--Lieb algebra on one strand consists of scalars, and its picture is this scalar times one strand. So the result is a scalar operator on the exterior algebra of the span of $e_1$. We read off its value at the element $1$. It is the sum $\tr(Y)$. The operators $S_i^{\pm1}$ and $\Gamma_i$ are the actions of $A^{\mp1}\sigma_i^{\pm1}$ and of $-s\,e_i^{\mathrm{TL}}$, where $s=A^{-2}$ (Section~\ref{sec:exterior}). So by the claim $\tr(Y)$ is $\pm A^{j}$, with an integer $j$, times the bracket of the diagram in which the strands $2,\dots,n$ are closed and the strand $1$ is not. This bracket is the scalar $\langle D_Y\rangle/\delta=(-A^3)^wV_{L_Y}$, where $w$ is the writhe of $D_Y$; see \eqref{eq:VL}. So $\tr(Y)=\pm A^{i'}V_{L_Y}$ with an integer $i'$. The left side is a Laurent polynomial in $t=A^{-4}$, and $V_{L_Y}$ is not $0$ and contains only even powers of $A$. So $i'$ is even, and $A^{i'}$ is a power of $s$.
+\end{proof}
+
+If all $n$ strands were closed, the result would contain the additional factor $\delta=-s^{-1}x$. It is important for the exact form of Theorem~\ref{thm:A} that this factor $x$ does not occur.
+
+\subsection{The action at \texorpdfstring{$t=-1$}{t=-1}}\label{sec:action}
+Let $M=\Z^n$ with the basis $e_1,\dots,e_n$, and let $b^0(\beta)$ be the value of $b(\beta)$ at $t=-1$, an automorphism of $M$. Let $b_i^0$ be the value of $b_i$. The value of $\varphi_i$ at $t=-1$ is the form $y\mapsto y_{i+1}-y_i$, which we write as $\langle w_i,y\rangle$. So
+\begin{equation}\label{eq:transvection}
+b_i^0(y)=y-\langle w_i,y\rangle\,w_i .
+\end{equation}
+On the coordinates $i$ and $i+1$, the map $b_i^0$ sends $(y,y')$ to $(2y-y',y)$, and its inverse sends $(y,y')$ to $(y',2y'-y)$. These are the rules for Fox colourings at the two types of crossings, if we read the coordinates as the colours of the strands.
+
+Let $\alt(y)=y_1-y_2+y_3-\cdots\pm y_n$ be the alternating sum, let $W\subset M$ be its kernel, and let $f_0=(1,\dots,1)$. The elements $w_1,\dots,w_{n-1}$ form a basis of $W$. Since $\alt(w_i)=0$ and $\langle w_i,f_0\rangle=0$, the maps $b^0(\beta)$ preserve $\alt$ and fix $f_0$.
+
+Suppose now that $n$ is odd. Then $\alt(f_0)=1$, so $M=W\oplus\Z f_0$, and the maps $b^0(\beta)$ preserve this decomposition. We extend $\langle w_i,\cdot\rangle$ linearly to $\langle v,\cdot\rangle$ for $v\in W$. Then
+\[
+\langle w_i,w_{i+1}\rangle=1,\qquad\langle w_{i+1},w_i\rangle=-1,\qquad\langle w_i,w_k\rangle=0\ \text{ if }|i-k|\ne1 .
+\]
+So $\langle\cdot,\cdot\rangle$ is an alternating form on $W$. The determinant of its matrix is $1$, so the form is unimodular. By \eqref{eq:transvection} the maps $b^0(\beta)$ are isometries of this form, and $\langle b^0(\beta)v,b^0(\beta)y\rangle=\langle v,y\rangle$ also for $y\in M$. For a braid $g$ and an index $i$ put $v=b^0(g)w_i$. Then
+\begin{equation}\label{eq:conjugate}
+b^0(g\sigma_i^kg^{-1})=T_v^k,\qquad T_v^k(y)=y-k\langle v,y\rangle v\qquad(k\in\Z),
+\end{equation}
+because $\langle w_i,w_i\rangle=0$.
+
+Now let $n$ be arbitrary again, and let $L$ be the closure of a braid word $\beta$ on $n$ strands. Put $B=b^0(\beta)$. Let $M'$ be the span of $e_2,\dots,e_n$, let $\pr\colon M\to M'$ be the projection along $e_1$ and $\inc\colon M'\to M$ the inclusion. We define
+\begin{equation}\label{eq:N}
+N=1-\pr B\inc ,
+\end{equation}
+an integer matrix of size $n-1$. It arises from the matrix $1-B$ if we leave out the first row and the first column.
+
+\begin{lemma}\label{lem:M0}
+\textup{(a)} The cokernel of $N$ is isomorphic to $H$.
+\textup{(b)} If $n$ is odd, then $H\cong\coker\bigl((B-1)|_W\bigr)$.
+\end{lemma}
+\begin{proof}
+Let $K$ be an abelian group. A colouring of the closed braid with values in $K$ is a vector of $K^n$, the colours at the bottom of $\beta$, that is mapped to itself by the braid. So the kernel of $1-B$ on $K^n$ is the group of Fox colourings of the closed braid. (It may happen that $b_i$ belongs to the crossing $\sigma_i^{-1}$ in this way. Then we describe the colourings of the mirror image, which has the same group $H$. For $K=\F_p$ this description of the colourings is also \cite[Theorem~1]{GJOY}.) By Lemma~\ref{lem:colourings-H} this kernel is isomorphic to $\Hom(H\oplus\Z,K)$. It is also isomorphic to $\Hom(H',K)$, where $H'$ is the cokernel of the transpose of $1-B$. We take $K=\Z/q$ for all $q\ge1$. By the last paragraph of Section~\ref{sec:fitting}, $H'\cong H\oplus\Z$. A square matrix and its transpose have the same Smith normal form, so
+\[
+\coker(1-B)\cong H\oplus\Z .
+\]
+
+(a) Since $Bf_0=f_0$, the columns of $1-B$ add up to $0$. Since $\alt\circ B=\alt$, the alternating sum of the rows of $1-B$ is $0$. So by adding multiples of the other columns to the first column, and multiples of the other rows to the first row, we can change the first column and the first row into $0$. The rest of the matrix, which is $N$, does not change. Hence $\coker(1-B)\cong\Z\oplus\coker N$. A summand $\Z$ can be cancelled for finitely generated abelian groups, so $\coker N\cong H$.
+
+(b) Since $M=W\oplus\Z f_0$ and $1-B$ is $0$ on $f_0$, the cokernel of $1-B$ is the direct sum of $\Z$ and the cokernel of $(1-B)|_W$.
+\end{proof}
+
+\subsection{The coefficients and the minors}
+\begin{lemma}\label{lem:minors}
+Write $\tr(S_\beta)=\sum_jC_jx^j$ in $\Z[[x]]$. Then $C_j\in\Delta_{n-1-2j}(N)$ for all $j\ge0$.
+\end{lemma}
+\begin{proof}
+Put $r=n-1$. First let $G\colon E\to E$ be any $R$-linear map. The number $\plat\Omega{\Lambda(G)|\Omega}$ is the determinant of the submatrix of $G$ whose rows and columns belong to $\Omega$. So \eqref{eq:tr} is an expansion of a determinant into principal minors:
+\begin{equation}\label{eq:trdet}
+\tr(\Lambda(G))=\sum_{\Omega\subset\{2,\dots,n\}}t^{|\Omega|}\plat\Omega{\Lambda(G)|\Omega}=\det(1+t\,\pr G\inc) .
+\end{equation}
+Here $\pr$ and $\inc$ also denote the corresponding maps over $R$.
+
+By Lemma~\ref{lem:expansion}, $\tr(S_\beta)$ is a sum of terms $x^kg\tr(\Lambda(G))$ with $g\in R$, where $G$ is the sum of $b(\beta)$ and of $2k$ maps $f_l\otimes\psi_l$. Since $t=-1+x$ and $b(\beta)\equiv B$ modulo $x$, we have
+\begin{equation}\label{eq:perturbed}
+1+t\,\pr G\inc=N+x\,\Xi+\sum_{l=1}^{2k}u_l\otimes\psi'_l
+\end{equation}
+with a matrix $\Xi$ over $\Z[[x]]$, vectors $u_l=t\,\pr(f_l)$ and forms $\psi'_l=\psi_l\circ\inc$.
+
+\emph{Claim: for every $i\ge0$ the coefficient of $x^i$ in the determinant of \eqref{eq:perturbed} lies in $\Delta_{r-2k-i}(N)$.} We expand the determinant, which is linear in each column. So it is a sum of determinants in which each column is a column of $N$, or a column of $x\,\Xi$, or a multiple of one of the vectors $u_l$. If two columns are multiples of the same $u_l$, then the determinant is $0$. So we may assume that at most $2k$ columns are multiples of vectors $u_l$. Let $m$ be the number of columns that come from $x\,\Xi$. Then the determinant is $x^m$ times a determinant with at least $r-2k-m$ columns of $N$. We expand it along the other columns. The result lies in $x^m\Delta_{r-2k-m}(N)\,\Z[[x]]$. Its coefficient at $x^i$ is $0$ if $m>i$, and for $m\le i$ it lies in $\Delta_{r-2k-m}(N)\subset\Delta_{r-2k-i}(N)$. This proves the claim.
+
+Now consider the coefficient of $x^j$ in $x^kg\tr(\Lambda(G))$, where $g\in R\subset\Z[[x]]$. It is $0$ if $k>j$. For $k\le j$ it is a combination of the coefficients of $x^i$ in $\tr(\Lambda(G))$ with $i\le j-k$. So it lies in $\Delta_{q}(N)$ with $q=r-2k-(j-k)=r-j-k\ge r-2j$, and $\Delta_q(N)\subset\Delta_{r-2j}(N)$.
+\end{proof}

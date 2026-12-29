@@ -1,0 +1,16 @@
+worst-case left-hand sides at the weights, in exact fractions:
+  I1     0.970370
+  I2     0.892229
+  I3     0.999405
+  I4.0   0.848127
+  I4.b   0.967184
+  I4.b0  0.757817
+  I4.c   0.998321
+  N.a1   0.587694
+  N.a2   0.902487
+  N.c    0.963526
+  S1     1.000000
+  S2     0.900067
+  T.a2   0.849466
+  T.a3   0.995168
+lists: no violation; largest |f|/bound = 0.8922 at (rank, |X|, |Y|, |f|) = (2, 3, 3, 2)

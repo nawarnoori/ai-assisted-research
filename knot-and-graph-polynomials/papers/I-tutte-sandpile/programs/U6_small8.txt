@@ -1,0 +1,47 @@
+n=1: connected planar 1, non-planar 0
+  planar weights 1: tested 1 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  planar random integer weights: tested 0 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  NON-PLANAR weights 1: tested 0 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  NON-PLANAR random weights: tested 0 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+n=2: connected planar 1, non-planar 0
+  planar weights 1: tested 1 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  planar random integer weights: tested 6 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  NON-PLANAR weights 1: tested 0 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  NON-PLANAR random weights: tested 0 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+n=3: connected planar 2, non-planar 0
+  planar weights 1: tested 2 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  planar random integer weights: tested 12 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 2 | failures {} | Corollary-2 failures 0
+  NON-PLANAR weights 1: tested 0 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  NON-PLANAR random weights: tested 0 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+n=4: connected planar 6, non-planar 0
+  planar weights 1: tested 6 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  planar random integer weights: tested 36 skipped(overflow) 0 | Fitt_2,4,6 != Z: 17 0 0 | disconnected 0 infinite K 9 | failures {} | Corollary-2 failures 0
+  NON-PLANAR weights 1: tested 0 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  NON-PLANAR random weights: tested 0 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+n=5: connected planar 20, non-planar 1
+  planar weights 1: tested 20 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  planar random integer weights: tested 120 skipped(overflow) 0 | Fitt_2,4,6 != Z: 77 0 0 | disconnected 0 infinite K 20 | failures {} | Corollary-2 failures 0
+  NON-PLANAR weights 1: tested 1 skipped(overflow) 0 | Fitt_2,4,6 != Z: 1 0 0 | disconnected 0 infinite K 0 | failures {(0, 1): 1} | Corollary-2 failures 1
+   first failure: n=5 e=[(0, 1, 1), (0, 2, 1), (1, 2, 1), (0, 3, 1), (1, 3, 1), (2, 3, 1), (0, 4, 1), (1, 4, 1), (2, 4, 1), (3, 4, 1)] h=[1, 5, 5, 5] N[0,1]=222
+  NON-PLANAR random weights: tested 6 skipped(overflow) 0 | Fitt_2,4,6 != Z: 0 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+n=6: connected planar 99, non-planar 13
+  planar weights 1: tested 99 skipped(overflow) 0 | Fitt_2,4,6 != Z: 4 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  planar random integer weights: tested 594 skipped(overflow) 0 | Fitt_2,4,6 != Z: 461 145 0 | disconnected 0 infinite K 87 | failures {} | Corollary-2 failures 0
+  NON-PLANAR weights 1: tested 13 skipped(overflow) 0 | Fitt_2,4,6 != Z: 5 0 0 | disconnected 0 infinite K 0 | failures {(0, 1): 2} | Corollary-2 failures 2
+   first failure: n=6 e=[(0, 1, 1), (0, 2, 1), (1, 2, 1), (0, 3, 1), (1, 3, 1), (2, 3, 1), (0, 4, 1), (1, 4, 1), (2, 4, 1), (3, 4, 1), (0, 5, 1)] h=[1, 1, 5, 5, 5] N[0,1]=222
+  NON-PLANAR random weights: tested 78 skipped(overflow) 0 | Fitt_2,4,6 != Z: 37 5 0 | disconnected 0 infinite K 1 | failures {} | Corollary-2 failures 0
+n=7: connected planar 646, non-planar 207
+  planar weights 1: tested 646 skipped(overflow) 0 | Fitt_2,4,6 != Z: 25 0 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  planar random integer weights: tested 3876 skipped(overflow) 0 | Fitt_2,4,6 != Z: 3103 1327 0 | disconnected 0 infinite K 561 | failures {} | Corollary-2 failures 0
+  NON-PLANAR weights 1: tested 207 skipped(overflow) 0 | Fitt_2,4,6 != Z: 37 1 0 | disconnected 0 infinite K 0 | failures {(0, 1): 14} | Corollary-2 failures 15
+   first failure: n=7 e=[(0, 1, 1), (0, 2, 1), (1, 2, 1), (0, 3, 1), (1, 3, 1), (2, 3, 1), (0, 4, 1), (1, 4, 1), (2, 4, 1), (3, 4, 1), (0, 5, 1), (0, 6, 1)] h=[1, 1, 1, 5, 5, 5] N[0,1]=222
+  NON-PLANAR random weights: tested 1242 skipped(overflow) 0 | Fitt_2,4,6 != Z: 676 143 0 | disconnected 0 infinite K 38 | failures {(0, 1): 2} | Corollary-2 failures 0
+   first failure: n=7 e=[(0, 1, -8), (0, 2, 7), (1, 2, 3), (0, 3, 2), (1, 3, 6), (2, 3, 17), (3, 4, 13), (0, 5, 3), (1, 5, 14), (2, 5, 18), (0, 6, 11), (1, 6, 18), (2, 6, -9)] h=[1, 1, 1, 5, 5, 641225] N[0,1]=-420947501
+n=8: connected planar 5974, non-planar 5143
+  planar weights 1: tested 5974 skipped(overflow) 0 | Fitt_2,4,6 != Z: 286 2 0 | disconnected 0 infinite K 0 | failures {} | Corollary-2 failures 0
+  planar random integer weights: tested 35844 skipped(overflow) 0 | Fitt_2,4,6 != Z: 29635 15312 3567 | disconnected 0 infinite K 4460 | failures {} | Corollary-2 failures 0
+  NON-PLANAR weights 1: tested 5143 skipped(overflow) 0 | Fitt_2,4,6 != Z: 530 10 0 | disconnected 0 infinite K 0 | failures {(1, 1): 3, (0, 2): 1, (0, 1): 117} | Corollary-2 failures 119
+   first failure: n=8 e=[(0, 1, 1), (0, 2, 1), (1, 2, 1), (0, 3, 1), (1, 3, 1), (2, 3, 1), (0, 4, 1), (1, 4, 1), (2, 4, 1), (3, 4, 1), (0, 5, 1), (0, 6, 1), (0, 7, 1)] h=[1, 1, 1, 1, 5, 5, 5] N[0,1]=222
+  NON-PLANAR random weights: tested 30858 skipped(overflow) 0 | Fitt_2,4,6 != Z: 18696 6356 873 | disconnected 0 infinite K 964 | failures {(0, 1): 67} | Corollary-2 failures 0
+   first failure: n=8 e=[(0, 3, 4), (1, 3, -6), (2, 3, -8), (0, 4, 4), (1, 4, 4), (2, 4, -3), (0, 5, -13), (1, 5, 12), (2, 5, -4), (1, 6, -10), (0, 7, -3)] h=[1, 1, 1, 10, 10, 60, 360] N[0,1]=-9162240
+connected planar graphs in total 6749

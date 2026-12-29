@@ -1,0 +1,503 @@
+% Supplement to paper H, version m: the proofs of version f that the paper no longer needs, and some details.
+% The numbers of the paper are read from build/paper.aux, so compile.sh compiles the paper first.
+\documentclass[10pt,a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xr-hyper}
+\usepackage{hyperref}
+\externaldocument[][nocite]{build/paper}[noori-2026-slice-links.pdf]
+\makeatletter
+% The class stores four lengths as labels; those of the paper must not be read here.
+\@for\x:=-1,0,1,2,3\do{\expandafter\let\csname r@tocindent\x\endcsname\relax}
+\makeatother
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tors}{\operatorname{Tors}}
+\newcommand{\lk}{\operatorname{lk}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\TL}{\mathrm{TL}}
+\newcommand{\plat}[2]{\langle #1\,|\,#2\rangle}
+\newcommand{\pr}{\mathsf{p}}
+\newcommand{\inc}{\mathsf{i}}
+\hypersetup{pdftitle={Supplement to: The Jones polynomial of slice links},pdfauthor={Nawar Noori}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S.\arabic{equation}}
+
+\title[Supplement: earlier proofs]{Supplement to ``The Jones polynomial of slice links'': earlier proofs and details}
+\author{Nawar Noori}
+\address{Independent researcher}
+\email{nawar.noori1@gmail.com}
+\date{Preprint, 29 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+This supplement contains our first proofs of Theorems~\ref{thm:slice} and~\ref{thm:milnor} and of the case of linking number $0$ of Theorem~\ref{thm:mu}. They use the double branched cover, the factorisation of Alexander polynomials of slice links, and the classification of string links up to $C_5$-concordance by Meilhan and Yasuhara. They do not use the values of the Jones polynomial at the roots of unity of orders $3$ and $4$, so they are independent of Section~\ref{sec:values} of the paper. The supplement also contains a second proof of Lemma~\ref{lem:YS}(b) and some details.
+\end{abstract}
+
+\maketitle
+
+Numbers with the letter S belong to this supplement, all others to the paper. The notation is that of the paper, with these exceptions: we write $\mu(I)$ for the Milnor invariants $\bar\mu(I)$ of links and string links; the letters $\Lambda$, $F$, $D_i$, $X$ and $\lambda$ are explained where they occur; and $x_i$, $X_i$ are free generators and their Magnus variables. The proofs were written for an earlier version of the paper and are repeated here with changes of the references only.
+
+\section{Infections and fusions}\label{sec:Sfusion}
+The following lemma produces links with \eqref{eq:M}. It was used for the tests. An \emph{infection} of a link $L$ by a knot $J$ is the following operation. Let $c$ be an unknotted curve in the complement of $L$. One removes a tubular neighbourhood of $c$ and glues in the exterior of $J$, such that the meridian of $J$ is glued to the longitude of $c$ and the longitude of $J$ to the meridian of $c$. The result is again a link in $S^3$: the strands of $L$ that pass through a disc bounded by $c$ are tied into the knot $J$ with framing $0$. A \emph{fusion} of $L$ joins two different components of $L$ by a band.
+
+\begin{lemma}\label{lem:fusion}
+Let $L$ satisfy \eqref{eq:M}. Then every link that arises from $L$ by an infection or by a fusion satisfies \eqref{eq:M}.
+\end{lemma}
+\begin{proof}
+For every link the homomorphism from the free group to $\pi_L/\gamma_q\pi_L$ is onto, because the meridians generate $H_1$, and elements that generate a nilpotent group modulo its commutator subgroup generate the group. So only the injectivity has to be proved.
+
+\emph{Infection.} Let $L'$ be the new link. There is a map from the exterior of $J$ to the exterior of a trivial knot that is the identity on the boundary torus and maps meridian to meridian and longitude to longitude. Together with the identity on the rest it gives a map from the exterior of $L'$ to the exterior of $L$ that sends meridians to meridians. The composite $F_\mu/\gamma_qF_\mu\to\pi_{L'}/\gamma_q\pi_{L'}\to\pi_L/\gamma_q\pi_L$ is an isomorphism by assumption. So the first map is injective.
+
+\emph{Fusion.} Let $L$ have the components $1,\dots,\mu$, and let the band join the components $1$ and $2$. We orient the components such that the band is compatible with the orientations; this does not affect \eqref{eq:M}. The band gives a cobordism in $S^3\times[0,1]$ from $L$ to $L'$ with one saddle. Let $\mathcal Y$ be its exterior. It arises from the product of the exterior of $L$ with an interval by attaching one $2$-handle, and also from the product of the exterior of $L'$ with an interval by attaching one $2$-handle. So $\pi_1(\mathcal Y)$ is the quotient of $\pi_L$ by one relation $m_1=fm_2f^{-1}$ with an element $f\in\pi_L$, and meridians of $L'$ go to meridians of $L$. Fix $q$ and let $\tilde f\in F_\mu$ be an element with the same image as $f$ in $\pi_L/\gamma_q\pi_L=F_\mu/\gamma_qF_\mu$. Let $\Pi$ be the quotient of $F_\mu$ by the relation $m_1=\tilde fm_2\tilde f^{-1}$. Then $\pi_1(\mathcal Y)/\gamma_q\pi_1(\mathcal Y)\cong\Pi/\gamma_q\Pi$.
+
+The complex with one vertex that belongs to this presentation of $\Pi$ has $\mu$ edges and one $2$-cell. Its first homology is $\Z^{\mu-1}$, so its Euler characteristic $2-\mu$ shows that its second homology is $0$. Hence $H_2(\Pi)=0$. The homomorphism $F_{\mu-1}\to\Pi$ that maps the generators to $m_2,\dots,m_\mu$ is an isomorphism on $H_1$. By Stallings' integral theorem, which is quoted in the proof of Lemma~\ref{lem:closure}, it induces an isomorphism $F_{\mu-1}/\gamma_qF_{\mu-1}\cong\Pi/\gamma_q\Pi$. This isomorphism is the composite $F_{\mu-1}/\gamma_qF_{\mu-1}\to\pi_{L'}/\gamma_q\pi_{L'}\to\pi_1(\mathcal Y)/\gamma_q\pi_1(\mathcal Y)$ for suitable meridians of $L'$. So the first map is injective.
+\end{proof}
+
+
+\section{A second proof of Lemma \ref{lem:YS}(b): the universal \texorpdfstring{$sl_2$}{sl2} invariant}\label{sec:Ssecond}
+Let $L=\hat\sigma$ satisfy \eqref{eq:M}, with framings $0$. By Lemma~\ref{lem:closure} all Milnor invariants of $\sigma$ vanish.
+We use one theorem.
+\begin{enumerate}
+\item[(MS)] Meilhan and Suzuki \cite[Corollary~7.6]{MeilhanSuzuki}; read. Let $\sigma$ be a framed string link with $l$ strands and with vanishing Milnor invariants. Then its universal $sl_2$ invariant satisfies $J(\sigma)\in1+\prod_{1\le i\le j}(S^{\otimes l})_i\,\hbar^j$. Here $(S^{\otimes l})_i$ is spanned over $\Q$ by the tensors $x_1\otimes\dots\otimes x_l$ of ordered monomials $x_k=F^aH^bE^c$ whose degrees $i_k=a+b+c$ have the sum $i$. The authors deduce this from their Remark~7.5, that is, from (7.2) in the proof of their Theorem~5.2.
+\end{enumerate}
+
+\emph{A detail in the proof of (MS).} In their formula (7.3) the authors use $\pi\circ\Delta^{(p)}(J)=(\pi\circ\Delta^{(p)})(\pi^tJ)$, although the coproduct $\Delta$ agrees with the undeformed coproduct only modulo $\hbar$. The conclusion is still right. Suppose that $J(\sigma)$ has terms in $(S^{\otimes l})_i\hbar^j$ with $i>j\ge1$, and take the smallest such $j$. The terms with $i\le j$ give only terms with $i\le j$ under $\Delta^{(p)}$; this is their Claim~(i). Terms with $i>j$ and with a larger $j$ give only larger powers of $\hbar$. So nothing cancels the term with $i>j$ of lowest order, and (7.3) holds for it.
+
+\emph{The proof.} The polynomial $J_L$ is obtained from $J(\sigma)$ if one applies $x\mapsto\tr(K^{\pm1}x)$, in the $2$-dimensional representation, to every factor, where $K=\exp(\hbar H/2)$. This is due to Habiro, as cited by Meilhan and Suzuki; we did not read the original. So $W_L$ is obtained by applying $x\mapsto\tr(K^{\pm1}x)/[2]$ to every factor, again up to a sign that is $+$ by the value at $\hbar=0$. This map sends $1$ to $1$, it sends $E$ and $F$ to $0$, and it sends $H$ to $\pm(e^{\hbar/2}-e^{-\hbar/2})/[2]$, which is divisible by $\hbar$. So a term with the degrees $(i_k)$ and the power $\hbar^j$ gives a multiple of $\hbar^{j+e}$, where $e$ is the number of the $k$ with $i_k=1$. Since $j\ge\sum_ki_k$, we have $j+e\ge2\cdot\#\{k:i_k\ge1\}$. Removing a component means applying the counit to its factor, and this keeps exactly the terms with $i_k=0$. So $Y_S$ is the sum of the terms with $\{k:i_k\ge1\}=S$. \qed
+
+
+
+\section{The constant in Lemma \ref{lem:CWL}}\label{sec:Sconstant}
+We write $\lambda$ for the invariant $\lambda_{\mathrm{Ga}}$ of the theorem (Ga) in Section~\ref{sec:alexander}. Let $\lambda_{\mathrm{Le}}$ be the invariant of Lescop. We show that (Ga) holds for $\lambda=2\lambda_{\mathrm{Le}}$.
+
+Let a framed link in $S^3$ with integral framings and with the linking matrix $\mathsf F$ present the manifold. For a set $I$ of components let $I'$ be the complement, and let $\mathsf F(I')$ be the part of $\mathsf F$ that belongs to $I'$. Lescop's formula \cite[Sections~1.4.1, 1.4.7 and~1.4.8]{Lescop}, which we read on pp.~10--12, is the sum of $\det(\mathsf F)\,\sigma(\mathsf F)/8$ and, for every non-empty sublink $I$, of
+\[
+\det(\mathsf F(I'))\cdot\Bigl(\zeta_{\mathrm{Le}}(I)+\frac{(-1)^{|I|}M_8(I)}{24}\Bigr),
+\]
+all multiplied by the sign of the presentation. Here $M_8(I)=L_8(I)$ if $|I|>1$ and $M_8(I)=L_8(I)+1$ if $|I|=1$, where $L_8(I)$ is a number that depends only on $\mathsf F$. For a knot $K$ in $S^3$ we have $\zeta_{\mathrm{Le}}(K)=\Delta_K''(1)/2-1/24$, where $\Delta_K$ is the Alexander polynomial of $K$. The formula of Garoufalidis \cite[Section~4.1]{Garoufalidis}, which we read, has the same form. Its terms are $\det(\mathsf F)\,\sigma(\mathsf F)/4$, and $\det(\mathsf F(I'))\,(-1)^{|I|}L_8(I)/12$, and $-\det(\mathsf F(I'))/6$ for $|I|=1$, and $\det(\mathsf F(I'))\,\zeta(I)$.
+
+We double Lescop's formula and put $\zeta(I)=2\zeta_{\mathrm{Le}}(I)$ for $|I|>1$ and $\zeta(K)=\Delta_K''(1)$ for a knot $K$. For $|I|=1$ the constants in $2\lambda_{\mathrm{Le}}$ are $-1/12$ from $\zeta_{\mathrm{Le}}$ and $-1/12$ from $M_8$, together $-1/6$. So $2\lambda_{\mathrm{Le}}$ is the formula of Garoufalidis with this $\zeta$, and every term that is written out there agrees.
+
+Garoufalidis does not write $\zeta$ out. In the proof of Theorem~1 there, $\zeta$ occurs only in equation~(9), which is linear in $\zeta$ and uses only that $\zeta(I)$ does not depend on the framings. This is true for the $\zeta$ above. The other facts used there are that $\lambda$ is an invariant of the manifold, which is Lescop's property~T1, and that $\lambda(S^3)=0$. So the proof holds for $\lambda=2\lambda_{\mathrm{Le}}$. 
+
+
+
+\section{The order of \texttt{BDbor} by hand}
+Here is the calculation that Section~\ref{sec:hand} mentions. We use the notation of Suzuki \cite{SuzukiBing}: $\{n\}=q^{n/2}-q^{-n/2}$ and $[2]=\{2\}/\{1\}$. By Theorem~3.2 and Corollary~4.4 there, Bing doubling of a component replaces the colours $P_1',P_1'$ by $-\{4\}P_1'-\{2\}\{1\}P_2'$. By Lemma~5.1 there, which is Habiro's formula, the Borromean rings have the value $-\{3\}\{2\}/\{1\}$ at $P_1',P_1',P_1'$, the value $\{5\}\{4\}\{3\}/\{1\}$ at $P_2',P_2',P_2'$, and the value $0$ at mixed colours. So \texttt{BDbor} has the value
+\[
+J=\frac{\{4\}^3\{3\}\{2\}}{\{1\}}-\{2\}^3\{1\}^2\{5\}\{4\}\{3\}
+=\{2\}^4\Bigl((q+q^{-1})^3\frac{\{3\}}{\{1\}}-(q+q^{-1})\{1\}^2\{5\}\{3\}\Bigr)
+\]
+at $(P_1',\dots,P_1')$. At $q=-1$ the bracket is $8-32=-24$. All proper sublinks are trivial, so the unnormalised Jones polynomial is $[2]^6+\{1\}^6J$. The first term has a zero of order $6$ at $q=-1$, and the second one a zero of order $4$. After division by $[2]$ the order is $3$, and the leading coefficient has the absolute value $24\cdot2^{10}=24576$.
+
+
+
+\section{Reduction to pairs, and the criterion}\label{sec:Sreduction}
+This section does not use Section~\ref{sec:values}. Let $L$ satisfy \eqref{eq:M}. At $t=-1$ we have $(t-1)^{2|S|}=4^{|S|}$. So Lemma~\ref{lem:YS}(b) gives $Y_S(-1)\equiv0$ modulo $4^{|S|}$. Also $\prod_iV_{K_i}=\sum_SY_S'$ with $Y_S'=\prod_{i\in S}(V_{K_i}-1)$, and $4^{|S|}$ divides $Y'_S(-1)$. We subtract the two sums. The terms with $|S|\le1$ cancel, and those with $|S|\ge3$ are $0$ modulo $64$. So
+\begin{equation}\label{eq:mod64}
+W_L(-1)-\prod_iV_{K_i}(-1)\equiv\sum_{i<j}\Bigl(W_{K_i\cup K_j}(-1)-V_{K_i}(-1)V_{K_j}(-1)\Bigr)\pmod{64},
+\end{equation}
+and for every pair of components
+\begin{equation}\label{eq:mod16}
+W_{K_i\cup K_j}(-1)\equiv V_{K_i}(-1)\,V_{K_j}(-1)\pmod{16}.
+\end{equation}
+
+Let $\Delta$ be the Alexander polynomial of the double branched cover of a link with two components, normalised as in Section~\ref{sec:alexander}.
+\begin{proposition}\label{prop:Scriterion}
+Let $L$ have two components and satisfy \eqref{eq:M}. Then
+\[
+W_L(-1)\equiv V_{K_1}(-1)V_{K_2}(-1)\pmod{32}\quad\Longleftrightarrow\quad\Delta(1)\equiv\Delta(i)\pmod8 .
+\]
+\end{proposition}
+\begin{proof}
+Put $v=V_{K_1}(-1)V_{K_2}(-1)$, which is odd, and $\delta=\Delta(1)-\Delta(i)$, which is even. By Lemmas~\ref{lem:CWL} and~\ref{lem:arithmetic} there is a sign $\varepsilon$ with $W_L(-1)\equiv\varepsilon(\Delta(-1)-4\delta)$ modulo $32$. By Lemma~\ref{lem:minusone}, $\Delta(-1)=\varepsilon'v$ with a sign $\varepsilon'$. So $W_L(-1)\equiv\varepsilon\varepsilon'v$ modulo $8$. By \eqref{eq:mod16}, $W_L(-1)\equiv v$ modulo $16$. If $\varepsilon\varepsilon'=-1$, then $2v\equiv0$ modulo $8$, which is false. So $\varepsilon\varepsilon'=1$, and $W_L(-1)-v\equiv-4\varepsilon\delta$ modulo $32$.
+\end{proof}
+
+
+\section{Slice links: first proof of Theorem \ref{thm:slice}}\label{sec:slice}
+
+\subsection{The theorem that we use}
+\begin{enumerate}
+\item[(COT)] Cochran, Orr and Teichner \cite{COT}; read. The parts that we need are the following.
+\begin{itemize}
+\item Theorem~2.13: let $M$ be a closed, connected, oriented $3$-manifold with $b_1(M)=1$, let $\varphi\colon\pi_1(M)\to\Gamma$ be a non-trivial coefficient system, where $\Gamma$ is poly-torsion-free-abelian, and let $R$ be a principal ideal domain between $\Z\Gamma$ and its field of fractions $\mathcal K$. Then the linking form $B\ell\colon H_1(M;R)\to\Hom_R(H_1(M;R),\mathcal K/R)$ is nonsingular.
+\item Theorem~4.4: suppose in addition that $M$ is rationally $(n)$-solvable via $W$, that $\varphi$ extends to $\pi_1(W)$, that $\Gamma$ is $(n-1)$-solvable, and that $\Q\Gamma\subset R$. Then the kernel of $H_1(M;R)\to H_1(W;R)$ is its own orthogonal complement.
+\item Definition~4.1: ``rationally $(n)$-solvable via $W$'' means that $W$ is a compact $4$-manifold with the boundary $M$, that $H_1(M;\Q)\to H_1(W;\Q)$ is an isomorphism, and that $H_2(W;\Q)$ has a basis formed by a rational $(n)$-Lagrangian and its duals. If $H_2(W;\Q)=0$, the last condition is empty.
+\end{itemize}
+\end{enumerate}
+
+\subsection{Two components}
+Let $L=K_1\cup K_2$ bound two disjoint locally flat discs $D_1,D_2$ in $B^4$. By Lemma~\ref{lem:discs}, $L$ satisfies \eqref{eq:M}. Let $X$ be the exterior of $D_1\cup D_2$, let $\Gamma_X=\pi_1(X)$, and let $P$ be the double cover of $B^4$ branched along $D_1\cup D_2$. Locally flat discs have normal bundles, so $P$ is a compact oriented $4$-manifold, with $\partial P=\Sigma$. Let $\Delta$ be the Alexander polynomial of $\Sigma$, as in Section~\ref{sec:alexander}.
+
+\smallskip
+\textbf{Step 1.} \emph{The manifold $P$ has the rational homology of a circle, and the covering involution acts on $H_1(P;\Q)=\Q$ by $-1$.} By duality $H_*(X;\F_2)$ has the dimensions $1,2,0,0,0$. Let $\Q_-$ be the coefficients $\Q$ on which both meridians act by $-1$. By universal coefficients $\dim H_k(X;\Q_-)\le\dim H_k(X;\F_2)$, so $H_k(X;\Q_-)=0$ for $k\ge2$. Also $H_0(X;\Q_-)=0$. The Euler characteristic of $X$ is $-1$, so $H_1(X;\Q_-)=\Q$. The invariant part of $H_*(P;\Q)$ is $H_*(B^4;\Q)$. The part on which the involution is $-1$ is $H_*(X;\Q_-)$: the manifold $P$ is obtained from the double cover of $X$ by gluing in copies of $D_j\times D^2$ along $D_j\times S^1$, and on both of these the involution acts trivially on the homology.
+
+\smallskip
+\textbf{Step 2.} \emph{The map $H_1(\Sigma)/\text{torsion}\to H_1(P)/\text{torsion}$ is the multiplication $\Z\to\Z$ by an odd number $m$, up to sign.} Let $\varphi\colon H_1(P)\to\Z$ be onto. As in the proof of Lemma~\ref{lem:minusone}, $\varphi$ extends to a homomorphism of $\Gamma_X$ onto $D_\infty$ that sends meridians to reflections. The meridians of $D_1$ and $D_2$ go to $T^{a_1}r$ and $T^{a_2}r$. The group $H_1(X)=\Z^2$ maps onto the abelianisation $(\Z/2)^2$ of $D_\infty$, so $a_1-a_2$ is odd. Conjugation changes $a_1$ and $a_2$ only by even numbers. The product of a meridian of $K_1$ and one of $K_2$ is a loop in $\Sigma$ on which $\varphi$ takes the odd value $\pm(a_1-a_2)$. This value is a multiple of $m$. So $m$ is odd. In particular $m\ne0$. We do not claim that $m=1$.
+
+Put $\Lambda=\Q[T,T^{-1}]$, with the coefficients that are given by $\varphi$. In this section $\Lambda$ is this ring and not an exterior algebra. The cover of $\Sigma$ that is given by $\varphi$ consists of $|m|$ copies of the infinite cyclic cover. So the order of $\mathcal H=H_1(\Sigma;\Lambda)$ is $\mathcal D(T):=\Delta(T^m)$, up to units of $\Lambda$.
+
+\smallskip
+\textbf{Step 3.} \emph{We have $\mathcal D=c\,F(T)F(T^{-1})$ up to units, with $c\in\Q$, where $F$ is the order of the kernel $\mathcal N$ of $\mathcal H\to H_1(P;\Lambda)$.} We apply (COT) with $M=\Sigma$, $W=P$, $n=1$, $\Gamma=\Z$ and $R=\Lambda$. The hypotheses hold for the following reasons.
+\begin{itemize}
+\item The ring $\Lambda$ is a principal ideal domain, and $\Lambda=\Q\Gamma$.
+\item The group $\Z$ is poly-torsion-free-abelian, and it is $(0)$-solvable, because it is abelian.
+\item The map $\varphi$ is defined on $P$, and it is non-trivial on $\Sigma$ because $m\ne0$.
+\item The map $H_1(\Sigma;\Q)\to H_1(P;\Q)$ is an isomorphism because $m\ne0$, and $H_2(P;\Q)=0$ by Step~1.
+\end{itemize}
+So $\mathcal N=\mathcal N^\perp$ for a nonsingular form. Let $\mathcal K=\Q(T)$. Since $\mathcal K/\Lambda$ is an injective $\Lambda$-module, the map $\mathcal H\to\Hom_\Lambda(\mathcal N,\mathcal K/\Lambda)$ that sends $h$ to the restriction of $B\ell(h)$ is onto. Its kernel is $\mathcal N^\perp=\mathcal N$. So $\mathcal H/\mathcal N$ is the conjugate dual of $\mathcal N$, and its order is $F(T^{-1})$. Orders are multiplicative in exact sequences.
+
+\emph{A direct argument, which does not need Theorem~4.4 of} \cite{COT}. Let $C$ be the chain complex of the infinite cyclic cover of $P$. The sequence $0\to C\to C\to C(P;\Q)\to0$ with $T-1$ as the first map is exact, and it gives a long exact sequence. (This is known as Milnor's exact sequence \cite{MilnorCyclic}. We did not obtain that paper, so we give no theorem number, but this line proves it.) By Step~1, $T-1$ maps $H_k(P;\Lambda)$ onto itself for $k\ge1$; for $k=1$ this holds because $H_1(P;\Q)=\Q$ maps isomorphically onto $H_0(P;\Lambda)=\Q$. A finitely generated $\Lambda$-module $A$ with $(T-1)A=A$ has the rank $0$, so $H_*(P;\Lambda)$ is torsion. Hence $H^2(P;\Lambda)=\Ext(H_1(P;\Lambda),\Lambda)$, and $H_2(P,\Sigma;\Lambda)\cong H^2(P;\Lambda)$ is torsion. The module $\mathcal N$ is its image, and the duality of the exact sequence of the pair $(P,\Sigma)$ gives $\mathcal N=\mathcal N^\perp$.
+
+\smallskip
+\textbf{Step 4.} \emph{The polynomial $F$ can be chosen symmetric, and then $\mathcal D=c\,F^2$ with an integer $c$ and $F\in\Z[T,T^{-1}]$.} A meridian of $D_1$ acts on the cover of $P$ and on the cover of $\Sigma$ that are given by $\varphi$. It gives an additive automorphism of $\mathcal H$ that maps $\mathcal N$ to $\mathcal N$ and $T$ to $T^{-1}$. So $F(T^{-1})=q\,T^kF(T)$ with $q\in\Q$. If we apply this twice, we get $q^2=1$. Since $\mathcal D(1)=\Delta(1)\ne0$, we have $F(1)\ne0$ and $q=1$. Since $m$ is odd, $\mathcal D(-1)=\Delta(-1)\ne0$. So $F(-1)\ne0$, and $k$ is even. We replace $F$ by $T^{k/2}F$ and scale it, so that $F$ is symmetric, has integer coefficients and is primitive. Then $\mathcal D=cF^2$, because both sides are symmetric, and $c$ is an integer by the lemma of Gauss.
+
+\smallskip
+\textbf{Step 5.} \emph{We have $\Delta(1)\equiv\Delta(i)$ modulo $8$.} The number $cF(1)^2=\Delta(1)$ is odd, so $c$ and $F(1)$ are odd. Since $F$ is symmetric, $F(i)$ is an integer with $F(i)\equiv F(1)$ modulo $2$. So $F(1)^2\equiv F(i)^2\equiv1$ modulo $8$, and $\mathcal D(1)\equiv c\equiv\mathcal D(i)$ modulo $8$. Here $\mathcal D(1)=\Delta(1)$ and $\mathcal D(i)=\Delta(i^m)=\Delta(\pm i)=\Delta(i)$, because $m$ is odd and $\Delta$ is symmetric. By Proposition~\ref{prop:Scriterion} the congruence modulo $32$ holds for $L$.
+
+\subsection{The general case}
+Let $L$ have $\mu$ components. Every pair of components bounds two disjoint discs, so all terms on the right side of \eqref{eq:mod64} are $0$ modulo $32$. This proves the congruence modulo $32$. For every knot $K$ we have $V_K(-1)=\Delta_K(-1)$ for the Conway-normalised Alexander polynomial $\Delta_K$, and this number is $\equiv1$ modulo $4$. For a slice knot, $|\Delta_K(-1)|$ is an odd square, by the theorem of Fox and Milnor \cite{FoxMilnor}. So $V_{K_i}(-1)$ is an odd square with the sign $+$, and it is $\equiv1$ modulo $8$. This proves Theorem~\ref{thm:slice} for discs in the $4$-ball. \qed
+
+\subsection{Earlier results of this kind}\label{sec:factorisation}
+The factorisation in Steps~3 and~4 is a standard argument, and we do not claim it as new. For the exterior of a slice link, the Alexander polynomial has the form $F(t_1,\dots,t_\mu)F(t_1^{-1},\dots,t_\mu^{-1})$ with $|F(1,\dots,1)|=1$, by Kawauchi \cite[Corollary~2]{Kawauchi} and Nakagawa \cite[Theorem]{Nakagawa}. We read these two statements. See also Turaev \cite[Theorem~5.4.2]{Turaev}, and Cha and Friedl \cite{ChaFriedl} with twisted coefficients. We found no source that states the factorisation for the double branched cover.
+
+
+\section{All links with vanishing Milnor invariants: first proof of Theorem \ref{thm:milnor}}\label{sec:milnorlinks}
+
+Modulo $32$ the statement depends only on finite type invariants of degree at most $4$. For these, a link with \eqref{eq:M} cannot be distinguished from a slice link, after a change by local trefoils. Then Theorem~\ref{thm:slice} applies. We use string links as in Section~\ref{sec:stringlinks}.
+
+\subsection{The theorems that we use}
+Let $\mathcal J_k\subset\Z[\SL(\mu)]$ be spanned by the alternating sums over the resolutions of singular string links with $k$ double points. An invariant with values in an abelian group has \emph{degree at most $k$} if its linear extension vanishes on $\mathcal J_{k+1}$.
+\begin{enumerate}
+\item[(Ha)] Habiro \cite[Corollary~6.8]{HabiroClaspers}; the statement was read. The result was found independently by Goussarov. Links that are $C_{k+1}$-equivalent are $V_k$-equivalent. By Definition~6.4 there this means that their difference lies in $\mathcal J_{k+1}$, so that no invariant of degree at most $k$ with values in any abelian group distinguishes them. Habiro's links in a $3$-manifold include string links.
+\item[(MY)] Meilhan and Yasuhara \cite{MeilhanYasuhara}; both versions read. Two string links are \emph{$C_k$-concordant} if they are joined by a chain in which each step is a $C_k$-equivalence or a concordance. The theorems have the form ``two string links with $\mu$ strands are \dots\ if and only if \dots'':
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.55\textwidth}ll@{}}
+\toprule
+statement & published & arXiv, version 1\\
+\midrule
+definition of $C_k$-concordance & Definition~5.1 & Definition~3\\
+\addlinespace[2pt]
+$C_3$-concordant: they share all $\mathrm{Arf}_i$, $\mu(ij)$, $\mu(ijk)$ and $\mu(jiij)$ mod $2$ & Theorem~5.8 & Theorem~5.9\\
+\addlinespace[2pt]
+$C_4$-concordant: they are $C_3$-concordant and share all $\mu(jiij)$, $\mu(kijk)$, $\mu(kijl)$ & Theorem~5.9 & Theorem~5.10\\
+\addlinespace[2pt]
+$C_5$-concordant: they are $C_4$-concordant and share all $\mu(jiiiij)$ mod $2$, $\mu(kijjik)$ mod $2$ and certain $\mu(I)$ of length $5$ & Theorem~5.10 & Theorem~5.11\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{enumerate}
+In these lists distinct letters stand for distinct strands (Convention~2.1 there). Here $\mathrm{Arf}_i$ is the Arf invariant of the $i$-th component, and $\mu(I)$ is the Milnor invariant for the sequence $I$ of components. The two versions number the theorems differently, so ``Theorem~5.10'' means a different statement in each. The arXiv Definition~3 is printed with $C_{k+1}$-moves instead of $C_k$-moves. The published definition and all proofs have $C_k$. The argument below works with either reading, because $C_6$-equivalent string links are $C_5$-equivalent.
+
+There is a second source for the list of invariants. Conant, Schneiderman and Teichner \cite[Corollary~5.11]{CST}, which we read, prove that a link bounds a Whitney tower of order $n$ if and only if its Milnor, Sato--Levine and Arf invariants vanish up to the order $n$. The introduction of that paper says that the relation with $C_{n+1}$-concordance will be shown in a later paper. So this source supports (MY) but does not replace it.
+
+\subsection{The inverse up to concordance}
+Let $\varrho(x,z)=(x,1-z)$ be the reflection of $D^2\times[0,1]$ in a horizontal plane. For $\sigma\in\SL(\mu)$ let $\bar\sigma$ be the image of $\sigma$ under $\varrho$, with the orientation of every strand reversed after the reflection. The reversal is necessary: without it the strands run downwards, and one does not have a string link.
+
+\begin{lemma}\label{lem:inverse}
+$\sigma\bar\sigma$ is concordant to the trivial string link $1$.
+\end{lemma}
+\begin{proof}
+This is well known; see Habegger and Masbaum \cite[Section~1]{HabeggerMasbaum}, and Meilhan and Yasuhara \cite[p.~1]{MeilhanYasuharaMonoid}: ``The inverse of a string link up to concordance is simply its horizontal mirror image with reversed orientation''. We read both. Here is the argument. Consider the strips $\sigma\times[0,1]$ in the $4$-ball $\mathcal B=D^2\times[0,1]\times[0,1]$. The part
+\[
+(D^2\times[0,1]\times\{0\})\cup(D^2\times\{1\}\times[0,1])\cup(D^2\times[0,1]\times\{1\})
+\]
+of $\partial\mathcal B$ is a copy of $D^2\times[0,1]$ when it is flattened. In it one sees $\sigma$, then straight strands, then $\sigma$ traversed from top to bottom, that is, $\sigma\bar\sigma$. The remaining face $D^2\times\{0\}\times[0,1]$ contains the straight strands $x_i\times[0,1]$, that is, the trivial string link. On $\partial D^2\times[0,1]^2$ there is nothing. So after the corners are rounded the strips are a concordance from $\sigma\bar\sigma$ to $1$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:milnor}}
+\textbf{Step 1: an invariant $g$.} For \emph{every} $\sigma\in\SL(\mu)$ put $L=\hat\sigma$, $u=t-1$ and
+\[
+\mathsf N(\sigma)=(-1)^{\mu-1}s^{\mu-1}V_L\in\Z[t,t^{-1}],\qquad\mathsf D(\sigma)=\mathsf N(\sigma)-(1+t)^{\mu-1}\prod_iV_{K_i}=\sum_{k\ge0}d_k(\sigma)\,u^k .
+\]
+Then $d_k$ is an integral invariant of degree at most $k$. To see this, we use the skein relation in the form
+\[
+V_+-V_-=(t^2-1)V_-+s(t-1)V_0 .
+\]
+By induction on the number $k$ of double points it shows that $s^{c-1}V$ of a singular link with $c$ components is divisible by $(t-1)^k$ in $\Z[t,t^{-1}]$. If the double point lies on one component, $V_0$ has $c+1$ components, and $s\cdot s^{c-1}=s^c$ is the correct power. If it joins two components, $V_0$ has $c-1$ components, and $s^c=t\cdot s^{c-2}$. The product $\prod_iV_{K_i}$ is also divisible by $(t-1)^k$: a double point between two components gives $0$, and one on a single component changes only one factor.
+
+If $W_L$ is a Laurent polynomial, then so is $Y=W_L-\prod_iV_{K_i}=\sum_ka_ku^k$, and $\mathsf D(\sigma)=(2+u)^{\mu-1}Y$. At $t=-1$ we have $u=-2$. The series converges $2$-adically, so $Y(-1)\equiv\sum_{k\le4}a_k(-2)^k$ modulo $32$. If one expands $(2+u)^{-(\mu-1)}$ up to $u^4$, denominators of at most $2^{\mu+3}$ occur. So there are integers $e_0,\dots,e_4$, which depend only on $\mu$, with
+\[
+2^{\mu+3}\sum_{k\le4}a_k(-2)^k=\sum_{k\le4}e_kd_k .
+\]
+Define $g(\sigma)=\sum_{k\le4}e_kd_k(\sigma)$ modulo $2^{\mu+8}$ for every $\sigma$. Then $g$ has degree at most $4$, and
+\begin{equation}\label{eq:g}
+\text{if }W_{\hat\sigma}\text{ is a Laurent polynomial, then }W_{\hat\sigma}(-1)\equiv\prod_iV_{K_i}(-1)\ (\mathrm{mod}\ 32)\ \Longleftrightarrow\ g(\sigma)=0 .
+\end{equation}
+
+\smallskip
+\textbf{Step 2: a finite group.} Let $\mathcal A=(\Z/2^{\mu+8})[\SL(\mu)]/\mathcal J_5$. This ring is finite: $\Z[\SL(\mu)]/\mathcal J_1=\Z$, and each quotient $\mathcal J_k/\mathcal J_{k+1}$ is generated by the finitely many chord diagrams with $k$ chords on $\mu$ strands. We have $\mathcal J_a\mathcal J_b\subset\mathcal J_{a+b}$. Every string link becomes trivial by crossing changes, so $\sigma-1\in\mathcal J_1$ and $(\sigma-1)^5=0$ in $\mathcal A$. So the images $[\sigma]$ of all string links are invertible in $\mathcal A$. They form a finite set $\mathcal Q$ that is closed under products, so $\mathcal Q$ is a finite group. The invariant $g$ depends only on $[\sigma]$.
+
+Let $\mathcal E\subset\mathcal Q$ be the set of the images of the string links that are concordant to $1$. Products of such string links are again concordant to $1$. A non-empty subset of a finite group that is closed under products is a subgroup. So $\mathcal E$ is a \emph{subgroup} of $\mathcal Q$.
+
+\smallskip
+\textbf{Step 3: $C_5$-concordance.} \emph{If $\sigma$ is $C_5$-concordant to $1$, then $[\sigma]\in\mathcal E$.}
+\begin{itemize}
+\item If $\sigma$ and $\sigma'$ are $C_5$-equivalent, then $[\sigma]=[\sigma']$, by (Ha) with $k=4$.
+\item If $\tau$ and $\tau'$ are concordant, then $[\tau'][\tau]^{-1}\in\mathcal E$. Indeed, $\tau\bar\tau$ is concordant to $1$ by Lemma~\ref{lem:inverse}. Concordances can be stacked, so $\tau'\bar\tau$ is concordant to $\tau\bar\tau$, and hence to $1$. So $[\tau'][\tau]^{-1}=[\tau'\bar\tau][\tau\bar\tau]^{-1}\in\mathcal E$.
+\end{itemize}
+Along a chain from $1$ to $\sigma$ the image therefore stays in $\mathcal E$. We use only two facts on $\bar\tau$: it is a string link, and $\tau\bar\tau$ is concordant to $1$. We never use that $\mathcal E$, $g$ or any other invariant is unchanged under reversal or reflection.
+
+\smallskip
+\textbf{Step 4.} \emph{If the Arf invariants of the components of $\sigma$ are $0$, all Milnor invariants of $\sigma$ of length at most $5$ vanish, and all $\mu_\sigma(jiiiij)$ and $\mu_\sigma(kijjik)$ are even, then $\sigma$ is $C_5$-concordant to $1$.} This is (MY) for $\sigma$ and $1$. These hypotheses are more than the theorem needs.
+
+\smallskip
+\textbf{Step 5: end of the proof.} Let $L$ satisfy \eqref{eq:M}. We tie a local trefoil into each component with the Arf invariant $1$. This keeps \eqref{eq:M}, and it multiplies both $W_L(-1)$ and $\prod_iV_{K_i}(-1)$ by the same odd number, a power of the value $-3$ of the trefoil. So we may assume that all Arf invariants are $0$. Let $L=\hat\sigma$ with framings $0$. By Lemma~\ref{lem:closure} all Milnor invariants of $\sigma$ vanish. By Steps~3 and~4, $[\sigma]\in\mathcal E$. So there is a string link $\sigma_0$, concordant to $1$, with $g(\sigma)=g(\sigma_0)$. The closure of $\sigma_0$ is a slice link: we close the concordance and fill in the discs of the trivial link. By Corollary~\ref{cor:discs}, Theorem~\ref{thm:slice} and \eqref{eq:g}, $g(\sigma_0)=0$. So $g(\sigma)=0$. By Theorem~\ref{thm:order}, $W_L$ is a Laurent polynomial, and \eqref{eq:g} gives the congruence. Boundary links satisfy \eqref{eq:M} by Lemma~\ref{lem:sublinks}(b). \qed
+
+\subsection{Consequences}
+The proof uses less than \eqref{eq:M}.
+
+\begin{corollary}\label{cor:length5}
+Let $L=\hat\sigma$. Assume that $W_L$ is a Laurent polynomial, that all Milnor invariants of $\sigma$ of length at most $5$ vanish, and that all $\mu_\sigma(jiiiij)$ and $\mu_\sigma(kijjik)$ are even. Then $W_L(-1)\equiv\prod_iV_{K_i}(-1)$ modulo $32$.
+\end{corollary}
+\begin{proof}
+Local trefoils do not change the Milnor invariants of $\sigma$, and $W_L$ stays a Laurent polynomial. Now argue as in Step~5.
+\end{proof}
+
+
+
+\section{Two components with linking number \texorpdfstring{$0$}{0}: first proof of \eqref{eq:rulezero}}\label{sec:mu}
+
+In this section all links and string links have two components and the linking number $0$. The condition \eqref{eq:M} is not assumed. The letter $\mu$ stands only for Milnor invariants. We write $L=\hat\sigma$ for a string link $\sigma$ and define $\mu(1122)$ as the coefficient of $X_1X_1X_2$ in the Magnus expansion of the second longitude of $\sigma$ (Section~\ref{sec:mulongitudes}). Lemma~\ref{lem:mufox} shows that it is $\pm a_3(L)$. The proof uses the finite computations of the programs \texttt{M1\_lie.py} (a basis of a lattice of rank $3$) and \texttt{M1\_stack.py} (the values in Section~\ref{sec:mufour}).
+
+\emph{Classical facts that we use.}
+\begin{enumerate}
+\item[(C1)] The skein relation $\nabla_{L_+}-\nabla_{L_-}=z\nabla_{L_0}$. For a link with two components, $a_1$ is the linking number. For a link with three components, $a_2$ is the sum of the three products of two of the linking numbers. For a knot, $a_2$ changes by the linking number of the two components of $L_0$.
+\item[(C2)] $V_K(-1)=\nabla_K(2i)$ for a knot $K$, and $|V_L(-1)|=|\nabla_L(2i)|$ for every link $L$.
+\item[(C3)] The order of the first homology of the infinite cyclic cover of the exterior of $L$, in which every meridian acts as $t$, is $\nabla_L(s-s^{-1})$, up to a sign and a power of $s$.
+\item[(C4)] Let $F$ be free on $x_1,x_2$, and let $x_i\mapsto1+X_i$ be the Magnus expansion. An element of $F$ lies in $\gamma_kF$ if and only if its expansion is $1$ plus terms of degree at least $k$. In this case the term of degree $k$ lies in the part $\mathcal L_k$ of degree $k$ of the free Lie ring on $X_1,X_2$.
+\end{enumerate}
+From other authors we use the theorem of Stallings, quoted in the proof of Lemma~\ref{lem:closure}, and the theorems (Ha) and (MY), quoted in Section~\ref{sec:milnorlinks}. From the paper and this supplement we use Theorem~\ref{thm:order}, Corollary~\ref{cor:discs}, Theorem~\ref{thm:slice}, and Steps~1 to~3 in Section~\ref{sec:milnorlinks}.
+
+\subsection{Three identities}\label{sec:muidentities}
+For a string link $\sigma$ with two strands and $L=\hat\sigma$, the function of Step~1 in Section~\ref{sec:milnorlinks} is
+\[
+\mathsf D(\sigma)=\mathsf N(\sigma)-(2+u)V_{K_1}V_{K_2}=\sum_{k\ge0}d_k(\sigma)\,u^k ,
+\]
+and $d_k$ is an integral invariant of string links of degree at most $k$. Every string link $\sigma$ with linking number $0$ can be changed into the trivial string link $1$ by changing crossings of strands with themselves. At such a crossing, the smoothing cuts the component into two closed curves, the \emph{lobes}. Let $\lambda$ and $-\lambda$ be their linking numbers with the other component, and $x$ their linking number with each other.
+
+Let $P_\sigma$ be the knot that arises from $\sigma$ if the two bottom ends are joined by an arc, the two top ends are joined by an arc, and the second strand is reversed.
+
+\begin{lemma}\label{lem:Sskein}
+Let $\sigma$ be a string link with two strands and linking number $0$, and let $L=K_1\cup K_2$ be its closure.
+\begin{enumerate}
+\item[\textup{(a)}] At a crossing of a component with itself, $a_3(L_+)-a_3(L_-)=-\lambda^2$.
+\item[\textup{(b)}] $d_0(\sigma)=d_1(\sigma)=d_2(\sigma)=0$ and $d_3(\sigma)=3a_3(L)$.
+\item[\textup{(c)}] $a_2(P_\sigma)\equiv a_2(K_1)+a_2(K_2)+a_3(L)$ modulo $2$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) By (C1) the difference is $a_2(L_0)$. The link $L_0$ has three components with the linking numbers $\lambda$, $-\lambda$ and $x$. So $a_2(L_0)=-\lambda^2+\lambda x-\lambda x$.
+
+(b) This is Lemma~\ref{lem:muskein} for $l=0$, multiplied by $2+u$.
+
+(c) At a crossing of the first strand with itself, $a_2(K_1)$ changes by $x$, by (C1), and $a_2(K_2)$ does not change. The two lobes for the knot $P_\sigma$ are one lobe of $K_1$ and the union of the other lobe with the reversed second strand. So their linking number is $x-\lambda$ or $x+\lambda$. The sign of a crossing of a strand with itself does not change if the strand is reversed. So $a_2(P_\sigma)-a_2(K_1)-a_2(K_2)$ changes by $\mp\lambda$, and $a_3$ changes by $-\lambda^2$. These numbers are congruent modulo $2$. The same holds for the second strand. For the trivial string link all terms are $0$.
+\end{proof}
+
+\subsection{The longitudes}\label{sec:mulongitudes}
+Let $F$ be free on $x_1,x_2$. For $k\ge2$ let $\mathcal D_k$ be the group of all pairs $(A,B)\in\mathcal L_k\times\mathcal L_k$ with
+\[
+[X_1,A]+[X_2,B]=0 .
+\]
+The map $(A,B)\mapsto[X_1,A]+[X_2,B]$ from $\mathcal L_k\times\mathcal L_k$ to $\mathcal L_{k+1}$ is onto, because the free Lie ring is generated by $X_1$ and $X_2$. The ranks of $\mathcal L_2,\dots,\mathcal L_6$ are $1,2,3,6,9$. So the ranks of $\mathcal D_2,\mathcal D_3,\mathcal D_4,\mathcal D_5$ are
+\[
+2\cdot1-2=0,\qquad2\cdot2-3=1,\qquad2\cdot3-6=0,\qquad2\cdot6-9=3 .
+\]
+All these groups are free abelian, so $\mathcal D_2=\mathcal D_4=0$. With $C=[X_1,X_2]$ the group $\mathcal D_3$ is generated by $\bigl([X_2,C],-[X_1,C]\bigr)$; this pair lies in $\mathcal D_3$ by the Jacobi identity. A program confirmed the ranks and computed a basis of $\mathcal D_5$ (\texttt{M1\_lie.py}).
+
+Let $\sigma$ be a string link with two strands and linking number $0$. As in the proof of Lemma~\ref{lem:closure}, the theorem of Stallings identifies the group of the complement of $\sigma$ modulo its $q$-th term with $F/\gamma_qF$, and the longitudes $l_1,l_2$ with framing $0$ are elements of $F/\gamma_qF$. We fix some $q\ge7$. Let $A_k$ and $B_k$ be the terms of degree $k$ of the expansions of $l_1$ and $l_2$, for $k<q$. \emph{These terms are in general not Lie elements;} by (C4) only the first term that is not $0$ must be one. We put
+\begin{align*}
+m(\sigma)&=\mu(1122)=\text{the coefficient of }X_1X_1X_2\text{ in }B_3,\\
+\varepsilon_1(\sigma)&=\mu(211112)=\text{the coefficient of }X_2X_1X_1X_1X_1\text{ in }B_5,\\
+\varepsilon_2(\sigma)&=\mu(122221)=\text{the coefficient of }X_1X_2X_2X_2X_2\text{ in }A_5 .
+\end{align*}
+
+\emph{The leading terms.} The meridian of the $i$-th strand at the top is $l_i^{-1}x_il_i$. The product of these two elements, in the order of the diagram, is equal to the product of $x_1$ and $x_2$ in the same order, because both are represented by a loop around both strands. Suppose that $l_1,l_2\in\gamma_kF$. Then the expansion of $l_1^{-1}x_1l_1$ is $1+X_1+[X_1,A_k]$ plus terms of degree at least $k+2$, and similarly for the second strand. In degree $k+1$ the relation between the products gives $[X_1,A_k]+[X_2,B_k]=0$. So
+\begin{equation}\label{eq:muleading}
+\text{if }l_1,l_2\in\gamma_kF,\text{ then }(A_k,B_k)\in\mathcal D_k .
+\end{equation}
+
+The linking number and the framings are $0$, so $l_1,l_2\in\gamma_2F$. Since $\mathcal D_2=0$, they lie in $\gamma_3F$. So $(A_3,B_3)$ lies in $\mathcal D_3$, and it is a multiple of the generator. In $[X_1,C]=X_1X_1X_2-2X_1X_2X_1+X_2X_1X_1$ the word $X_1X_1X_2$ has the coefficient $1$. Hence
+\begin{equation}\label{eq:muthree}
+(A_3,B_3)=m(\sigma)\cdot\bigl(-[X_2,C],[X_1,C]\bigr).
+\end{equation}
+
+\begin{lemma}\label{lem:compare}
+Let $\omega$ be a string link with two strands, linking number $0$ and $m(\omega)=1$. Then for every string link $\sigma$ with two strands and linking number $0$, with $m=m(\sigma)$,
+\begin{enumerate}
+\item[\textup{(i)}] $A_k(\sigma)=m\,A_k(\omega)$ and $B_k(\sigma)=m\,B_k(\omega)$ for $k=3,4$;
+\item[\textup{(ii)}] $A_5(\sigma)=m\,A_5(\omega)+A^*$ and $B_5(\sigma)=m\,B_5(\omega)+B^*$ with $(A^*,B^*)\in\mathcal D_5$.
+\end{enumerate}
+Such an $\omega$ exists. Moreover, $A_k$ and $B_k$ are additive under stacking for $k=3,4,5$; so $m$, $\varepsilon_1$ and $\varepsilon_2$ are additive.
+\end{lemma}
+\begin{proof}
+\emph{Existence.} Cut the Whitehead link open. This gives a string link with $m=\pm1$. If $m=-1$, take the mirror image.
+
+\emph{Stacking.} In the longitudes of $\sigma\tau$, the element $l_i(\sigma\tau)$ is the product of $l_i(\sigma)$ and $\varphi(l_i(\tau))$, where $\varphi$ replaces $x_j$ by $l_j(\sigma)^{-1}x_jl_j(\sigma)$. Since $l_j(\sigma)\in\gamma_3F$, the map $\varphi$ changes $x_j$ by a factor in $\gamma_4F$. So it changes an element of $\gamma_3F$ only by a factor in $\gamma_6F$. Hence $\sigma\mapsto(l_1,l_2)$ is a homomorphism from the string links with linking number $0$ to $(\gamma_3F/\gamma_6F)^2$. This group is abelian, because $[\gamma_3F,\gamma_3F]\subset\gamma_6F$. The terms of degree $3$, $4$ and $5$ of the expansion are additive on $\gamma_3F/\gamma_6F$, because products of two such terms have degree at least $6$.
+
+\emph{Inverses.} By the theorem of Stallings the longitudes in $F/\gamma_qF$ do not change under a concordance. By Lemma~\ref{lem:inverse}, $\omega\bar\omega$ is concordant to $1$. So its longitudes in $F/\gamma_qF$ are trivial, and by additivity $A_k(\bar\omega)=-A_k(\omega)$ and $B_k(\bar\omega)=-B_k(\omega)$ for $k=3,4,5$.
+
+\emph{Comparison.} Let $\tau$ be the product of $\sigma$ and $m$ copies of $\bar\omega$ if $m\ge0$, and of $\sigma$ and $|m|$ copies of $\omega$ if $m<0$. Then $A_k(\tau)=A_k(\sigma)-m\,A_k(\omega)$ for $k=3,4,5$, and the same holds for $B_k$. By \eqref{eq:muthree}, $A_3(\tau)=B_3(\tau)=0$. So the longitudes of $\tau$ lie in $\gamma_4F$. Now \eqref{eq:muleading} applies with $k=4$, and $(A_4(\tau),B_4(\tau))\in\mathcal D_4=0$. So the longitudes of $\tau$ lie in $\gamma_5F$. Now \eqref{eq:muleading} applies with $k=5$, and $(A_5(\tau),B_5(\tau))\in\mathcal D_5$.
+\end{proof}
+
+So all Milnor invariants of $\sigma$ of length at most $5$ are $m$ times those of $\omega$, and they are determined by $m$.
+
+For $k\ge2$ let $S_k=S_k(\sigma)$ be the sum of the coefficients in $l_1$ of all words of length $k+1$ that end in $X_2$.
+
+\begin{lemma}\label{lem:mufox}
+Let $L$ be the closure of $\sigma$. Then $a_3(L)=\pm S_2=\pm m(\sigma)$, and $a_5(L)\equiv\pm S_4$ modulo $a_3(L)$.
+\end{lemma}
+\begin{proof}
+Let $\Lambda=\Z[t,t^{-1}]$, and let $\Lambda_S$ be the ring that arises from $\Lambda$ by inverting all $f$ with $f(1)=\pm1$. It is contained in $\Z[[u]]$. Let $D_2$ be the disc at the bottom without the two points of $\sigma$, and let $E$ be the exterior of $\sigma$. The inclusion $D_2\to E$ is an isomorphism on homology with coefficients in $\Z$. A square matrix over $\Lambda$ that is invertible at $t=1$ is invertible over $\Lambda_S$. So the inclusion is also an isomorphism on homology with coefficients in $\Lambda_S$, where every $x_i$ acts as $t$.
+
+\emph{Coordinates.} Let $*$ be a base point in $D_2$. By the last sentence $H_1(E,*;\Lambda_S)\cong H_1(D_2,*;\Lambda_S)$, and this is $\Lambda_S^2$ with the classes of $x_1$ and $x_2$ as a basis. Every $g\in\pi_1(E)$ has a class $[g]$ in this module, with $[gh]=[g]+\bar g\,[h]$, where $\bar g$ is the image of $g$ in $\Lambda$. For $g\in\pi_1(E)$ we define $\partial g/\partial x_i$ as the $i$-th coordinate of $[g]$. If $g$ is the image of a word in $x_1,x_2$, this is the image of the usual Fox derivative of the word. For a commutator we have $[ghg^{-1}h^{-1}]=(1-\bar h)[g]+(\bar g-1)[h]$. By induction, the coordinates of an element of $\gamma_q\pi_1(E)$ are divisible by $u^{q-1}$. So the coordinates of $l_1\in\pi_1(E)$ modulo $u^{q-1}$ depend only on the class of $l_1$ in $\pi_1(E)/\gamma_q\pi_1(E)\cong F/\gamma_qF$. Their coefficients up to $u^{q-2}$ are those that the Magnus expansion of $l_1$ gives. We need them only up to $u^4$, and $q\ge7$ is enough for this.
+
+\emph{The exterior of $L$.} The exterior of $L$ arises from $E$ by gluing $D_2\times[0,1]$. Relative to $E$ this has two cells of dimension $2$ and one cell of dimension $3$. The two $2$-cells belong to the relations $l_i^{-1}x_il_i=x_i$ for $i=1,2$. The product of the two meridians at the top is equal to the product of the two meridians at the bottom. So the relation for the second strand follows from the relation for the first one. The boundary of the $3$-cell expresses this: it contains each of the $2$-cells with a unit as its coefficient. So the $3$-cell cancels the $2$-cell for the second strand. The other $2$-cell is glued along $r=l_1^{-1}x_1l_1x_1^{-1}$. Since $l_1\mapsto1$ in $\Lambda$, we have $\partial r/\partial x_2=(t-1)\,\partial l_1/\partial x_2$. The kernel of the boundary map from the $1$-chains to the $0$-chains of $D_2$ is free with one generator. So the first homology of the infinite cyclic cover of the exterior of $L$, with coefficients in $\Lambda_S$, is
+\[
+\Lambda_S\big/\bigl((t-1)\,\partial l_1/\partial x_2\bigr).
+\]
+
+By (C3), $(t-1)\,\partial l_1/\partial x_2$ is $\nabla_L(s-s^{-1})$, up to a power of $s$ and a unit of $\Lambda_S$. In terms of $u$ we have $\partial l_1/\partial x_2=S_2u^2+S_3u^3+S_4u^4+\cdots$, because $l_1\in\gamma_3F$. The units have the form $\pm(1+c_1u+c_2u^2+\cdots)$ with integers $c_i$. For $z=s-s^{-1}$ we have $z^2=u^2/(1+u)$, and $a_1(L)=0$ is the linking number. So
+\[
+u^3\Bigl(a_3+\frac{a_5u^2}{1+u}+\cdots\Bigr)=\pm(1+c_1u+c_2u^2+\cdots)\,u^3\,(S_2+S_3u+S_4u^2+\cdots).
+\]
+The three lowest coefficients give $a_3=\pm S_2$, then $S_3\equiv0$ modulo $a_3$, and then $a_5\equiv\pm S_4$ modulo $a_3$. By \eqref{eq:muthree}, $A_3=-m\,(2X_2X_1X_2-X_2X_2X_1-X_1X_2X_2)$, so $S_2=-m$.
+\end{proof}
+
+\begin{lemma}\label{lem:muparity}
+\begin{enumerate}
+\item[\textup{(a)}] If $4$ divides $m(\sigma)$, then $S_4\equiv\varepsilon_1+\varepsilon_2$ modulo $2$.
+\item[\textup{(b)}] If $V_{\hat\sigma}(-1)=0$, then $4$ divides $m(\sigma)$, and $\varepsilon_1+\varepsilon_2\equiv m(\sigma)/4$ modulo $2$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) By Lemma~\ref{lem:compare}, $(A_5,B_5)\equiv(A^*,B^*)$ modulo $4$ with $(A^*,B^*)\in\mathcal D_5$. The numbers $S_4$, $\varepsilon_1$ and $\varepsilon_2$ are sums of coefficients of $A_5$ and $B_5$. So it is enough to prove the congruence for the elements of $\mathcal D_5$. There both sides are linear, so it is enough to check it on a basis of $\mathcal D_5$ over $\Z$. This was done by a program (\texttt{M1\_lie.py}). On the basis that it computes, the values $(S_4;\varepsilon_1,\varepsilon_2)$ are
+\[
+(-1;1,0),\qquad(2;0,0),\qquad(1;0,-1).
+\]
+
+(b) By (C2), $\nabla_L(2i)=0$ for $L=\hat\sigma$. Since $a_1=0$, this says that $a_3-4a_5+16a_7-\cdots=0$. Hence $4$ divides $a_3=\pm m$, and $a_5\equiv a_3/4$ modulo $4$. By Lemma~\ref{lem:mufox}, $S_4\equiv a_5$ modulo $2$, because $a_3$ is even. So $S_4\equiv a_3/4\equiv m/4$ modulo $2$. Now use (a).
+\end{proof}
+
+\subsection{The invariant \texorpdfstring{$r$}{r}}\label{sec:mur}
+Let $\mathcal M$ be the set of the string links $\sigma$ with two strands, linking number $0$ and $V_{\hat\sigma}(-1)=0$. For $\sigma\in\mathcal M$ we write $W=W_{\hat\sigma}$ and $v=V_{K_1}(-1)V_{K_2}(-1)$.
+
+\begin{lemma}\label{lem:mudfour}
+Let $\sigma\in\mathcal M$. Then $W(-1)-v\equiv-8\,d_4(\sigma)$ modulo $32$, and $d_4(\sigma)$ is even. So $W(-1)\equiv v$ modulo $16$, and the number
+\[
+r(\sigma)=\frac{W(-1)-v}{16}\bmod2
+\]
+is defined. It depends only on $d_4(\sigma)$ modulo $4$.
+\end{lemma}
+\begin{proof}
+We have $\mathsf D(\sigma)=(2+u)(W-V_{K_1}V_{K_2})$. At $t=-1$, that is, at $u=-2$, this gives $\mathsf D=0$, and $W(-1)-v$ is the derivative of $\mathsf D$ with respect to $u$. The series in $u$ converge $2$-adically at $u=-2$. By Lemma~\ref{lem:Sskein}(b) they begin with $d_3u^3$. So
+\begin{gather*}
+0=-8d_3+16d_4-32d_5+64d_6-\cdots,\qquad\text{that is,}\qquad d_3=2d_4-4d_5+8d_6-\cdots,\\
+W(-1)-v=12d_3-32d_4+80d_5-\cdots\equiv12d_3+16d_5\pmod{32}.
+\end{gather*}
+We insert the first line in the second one and get $24d_4-48d_5+16d_5\equiv-8d_4$ modulo $32$. By Lemmas~\ref{lem:muparity}(b) and~\ref{lem:mufox}, $4$ divides $d_3=3a_3$. So the first line shows that $d_4$ is even.
+\end{proof}
+
+\begin{lemma}\label{lem:mustack}
+If $\sigma,\sigma'\in\mathcal M$, then $\sigma\sigma'\in\mathcal M$ and $r(\sigma\sigma')=r(\sigma)+r(\sigma')$.
+\end{lemma}
+\begin{proof}
+\emph{The bracket.} We expand $\sigma$ with the Kauffman bracket and include the factor for the writhe: $\sigma=a\cdot1+b\cdot e$. Here $1$ is the trivial string link, $e$ is a cap below a cup, and $e^2=\delta e$ with $\delta=-(s+s^{-1})$. The writhe does not depend on the orientations of the strands, because the linking number is $0$. We normalise the bracket such that the unknot has the value $1$. Then
+\[
+V_{\hat\sigma}=a\delta+b,\qquad V_{P_\sigma}=a+b\delta .
+\]
+Hence $a(1-\delta^2)=V_{P_\sigma}-\delta V_{\hat\sigma}\in\Z[t,t^{-1}]$. Since $1-\delta^2=-(t+1+t^{-1})$, the coefficient $a$ also lies in $\Z[t,t^{-1}]$. By $V_{\hat\sigma}(-1)=0$ the polynomial $\delta$ divides $V_{\hat\sigma}$, and so it divides $b$. Put $b=\delta b'$. Then $W=a+b'$, so $b'\in\Z[t,t^{-1}]$. At $t=-1$ we have $\delta=0$, so $a(-1)=V_{P_\sigma}(-1)$.
+
+\emph{The product.} Let $a_1,b_1,b_1',W_1,v_1$ belong to $\sigma'$ in the same way. The coefficients of $\sigma\sigma'$ are $aa_1$ and $ab_1+a_1b+\delta bb_1$. So $\delta$ divides the second one, and $\sigma\sigma'\in\mathcal M$. At $t=-1$ the quotient for $\sigma\sigma'$ is
+\[
+aa_1+ab_1'+a_1b'=(a+b')(a_1+b_1')-b'b_1'=W(-1)W_1(-1)-b'(-1)\,b_1'(-1).
+\]
+
+\emph{Claim: $b'(-1)\equiv0$ modulo $8$.} We have $b'(-1)=W(-1)-V_{P_\sigma}(-1)$, and $W(-1)\equiv v$ modulo $16$ by Lemma~\ref{lem:mudfour}. For a knot $K$, (C2) gives $V_K(-1)=\nabla_K(2i)\equiv1-4a_2(K)$ modulo $8$. The number $a_3(\hat\sigma)$ is even. So Lemma~\ref{lem:Sskein}(c) gives $V_{P_\sigma}(-1)\equiv1-4a_2(K_1)-4a_2(K_2)\equiv v$ modulo $8$. This proves the claim.
+
+So the quotient for $\sigma\sigma'$ at $t=-1$ is $\equiv W(-1)W_1(-1)$ modulo $64$, and the product of the values of the components is $vv_1$. With $W(-1)\equiv v+16r(\sigma)$ and $W_1(-1)\equiv v_1+16r(\sigma')$ modulo $32$, and since $v$ and $v_1$ are odd, the quotient is $\equiv vv_1+16(r(\sigma)+r(\sigma'))$ modulo $32$.
+\end{proof}
+
+\begin{lemma}\label{lem:muconcordant}
+If $\sigma$ is concordant to the trivial string link, then $\sigma\in\mathcal M$ and $r(\sigma)=0$.
+\end{lemma}
+\begin{proof}
+The closure $\hat\sigma$ is a slice link, as in Step~5 of Section~\ref{sec:milnorlinks}. Its linking number is $0$. By Theorem~\ref{thm:order} and Corollary~\ref{cor:discs}, $W$ is a Laurent polynomial, so $V_{\hat\sigma}(-1)=0$. By Theorem~\ref{thm:slice}, $W(-1)\equiv v$ modulo $32$.
+\end{proof}
+
+\begin{lemma}\label{lem:mudetermined}
+Let $\sigma,\tau\in\mathcal M$ with $m(\sigma)=m(\tau)$, and suppose that $\varepsilon_1(\sigma)\equiv\varepsilon_1(\tau)$ and $\varepsilon_2(\sigma)\equiv\varepsilon_2(\tau)$ modulo $2$. Then $r(\sigma)=r(\tau)$.
+\end{lemma}
+\begin{proof}
+\emph{The Arf invariants.} A local trefoil multiplies $W(-1)$ and $v$ by $-3$. So it does not change $r$, and it does not change $m$, $\varepsilon_1$ and $\varepsilon_2$. We tie a local trefoil into each strand of $\sigma$ with the Arf invariant $1$, and separately into each strand of $\tau$ with the Arf invariant $1$. Both string links stay in $\mathcal M$, because $W$ stays a Laurent polynomial and the linking number stays $0$. So we may assume that all Arf invariants are $0$.
+
+\emph{$C_5$-concordance.} We use (MY) for $\sigma$ and $\tau$. It holds for any two string links and does not ask that invariants vanish. For two strands its list consists of the two Arf invariants, $\mu(12)$, $\mu(1221)$, and $\mu(211112)$ and $\mu(122221)$ modulo $2$. All others in the list need at least three strands; and by Lemma~\ref{lem:compare} those of length at most $5$ would be determined by $m$ in any case. So $\sigma$ and $\tau$ agree in the whole list.
+
+The conventions for $\mu(I)$ in \cite{MeilhanYasuhara} may differ from ours by signs, by the order of the words, or by $x_i\mapsto x_i^{-1}$. This does no harm. Since $m(\sigma)=m(\tau)$, Lemma~\ref{lem:compare} shows that the longitudes of $\sigma$ and $\tau$ differ, up to $\gamma_6F$, by an element of $\gamma_5F$. So they agree up to degree $4$ in every convention. In degree $5$ they differ by the leading term of that element, and there a change of the convention changes only signs. Indeed, this term is a Lie element of degree $5$. Reading all words backwards multiplies a Lie element of degree $k$ by $(-1)^{k-1}$, which is $1$ for $k=5$, and $x_i\mapsto x_i^{-1}$ multiplies the leading term by $(-1)^5$. So the two string links agree in the list for every convention. Hence $\sigma$ and $\tau$ are $C_5$-concordant.
+
+\emph{The finite group.} Let $\mathcal Q$ and $\mathcal E$ be the finite group and its subgroup in Step~2 of Section~\ref{sec:milnorlinks}, for two strands. Step~3 there is stated for a chain that begins at the trivial string link. But its two arguments hold for one step between any two string links $\rho$ and $\rho'$: if they are $C_5$-equivalent, then $[\rho']=[\rho]$, and if they are concordant, then $[\rho']\in\mathcal E\,[\rho]$. Since $\mathcal E$ is a group, the image stays in the coset $\mathcal E\,[\tau]$ along a chain from $\tau$ to $\sigma$. So there is a string link $\sigma_0$ that is concordant to $1$ with $[\sigma]=[\sigma_0][\tau]=[\sigma_0\tau]$.
+
+By Lemmas~\ref{lem:muconcordant} and~\ref{lem:mustack}, $\sigma_0\tau\in\mathcal M$. The group $\mathcal Q$ consists of images in $(\Z/2^{10})[\SL(2)]/\mathcal J_5$, since the number of strands is $2$. The invariant $d_4$ modulo $4$ has degree at most $4$ and values in $\Z/4$. So its linear extension vanishes on $\mathcal J_5$ and on all multiples of $2^{10}$, and it depends only on the image in $\mathcal Q$. By Lemma~\ref{lem:mudfour},
+\[
+r(\sigma)=r(\sigma_0\tau)=r(\sigma_0)+r(\tau)=r(\tau).\qedhere
+\]
+\end{proof}
+
+\subsection{Four string links}\label{sec:mufour}
+In this subsection $\sigma_1,\sigma_2,\sigma_3$ are the usual generators of the braid group on $4$ strands. Consider the braid with $10$ crossings
+\begin{equation}\label{eq:mubraid}
+\sigma_1\sigma_3^{-1}\sigma_2^{-1}\sigma_3\sigma_1\sigma_2^{-1}\sigma_3^{-1}\sigma_1\sigma_2\sigma_2 .
+\end{equation}
+Its closure has two components, which are trivial knots, and the linking number $0$, and $V(-1)=0$ and $W(-1)=17$. We cut the closed braid open at the bottom at two neighbouring strands and leave the other strands closed. If we cut at the strands $1$ and $2$, we get a string link $\rho_1$, and if we cut at the strands $2$ and $3$, we get a string link $\rho_2$. The following values are exact computations (\texttt{M1\_stack.py}).
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+string link & $m$ & $\varepsilon_1$ & $\varepsilon_2$ & $W(-1)$ & $v$ & $r$\\
+\midrule
+$\rho_1$ & $4$ & $4$ & $5$ & $17$ & $1$ & $1$\\
+$\rho_2$ & $4$ & $5$ & $4$ & $17$ & $1$ & $1$\\
+mirror image of $\rho_1$ & $-4$ & $-4$ & $-5$ & $17$ & $1$ & $1$\\
+mirror image of $\rho_2$ & $-4$ & $-5$ & $-4$ & $17$ & $1$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+A second program with other conventions gave the same values with $\rho_1$ and $\rho_2$ interchanged. This makes no difference for the proof.
+
+\subsection{Proof of \eqref{eq:rulezero}}\label{sec:Smuproof}
+Let $L$ be as in the theorem, and let $L=\hat\sigma$. Then $\sigma\in\mathcal M$. By Lemma~\ref{lem:muparity}(b) we have $m(\sigma)=4n$ with an integer $n$, and $\varepsilon_1(\sigma)+\varepsilon_2(\sigma)\equiv n$ modulo $2$. We choose a product $\tau$ of the four string links in Section~\ref{sec:mufour} with $m(\tau)=m(\sigma)$ and with the same $\varepsilon_1$ and $\varepsilon_2$ modulo $2$:
+\begin{itemize}
+\item If $n>0$, take $n$ factors. If $\varepsilon_1(\sigma)$ is odd, exactly one of them is $\rho_2$ and the others are $\rho_1$; if $\varepsilon_1(\sigma)$ is even, all are $\rho_1$. If $n<0$, take $|n|$ factors in the same way from the mirror images. Then $\varepsilon_1$ has the right parity, and so has $\varepsilon_2$, because $\varepsilon_1+\varepsilon_2\equiv n$ for both $\sigma$ and $\tau$.
+\item If $n=0$ and $\varepsilon_1(\sigma),\varepsilon_2(\sigma)$ are even, take the trivial string link.
+\item If $n=0$ and both are odd, take the product of $\rho_2$ and the mirror image of $\rho_1$.
+\end{itemize}
+These are all cases. By Lemma~\ref{lem:mustack}, $\tau\in\mathcal M$ and $r(\tau)\equiv n$ modulo $2$, because each of the four string links has $r=1$. By Lemma~\ref{lem:mudetermined}, $r(\sigma)=r(\tau)\equiv n=m(\sigma)/4$ modulo $2$. So $W_L(-1)\equiv v+16\cdot\mu(1122)/4$ modulo $32$. \qed
+
+
+
+{\footnotesize
+\input{supplement/references}
+}
+
+\end{document}

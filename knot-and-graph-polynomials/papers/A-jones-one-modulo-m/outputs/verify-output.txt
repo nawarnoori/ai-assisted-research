@@ -1,0 +1,821 @@
+
+=============== output of paper-1/verify.py
+--- test of own_jones on the two trefoils
+ok      own_jones on the left-handed trefoil
+ok      own_jones on the right-handed trefoil
+SKIPPED the table of counts of the census and its comparison with Regina's lists and with Eliahou and Fromentin: the extract of Burton's census in knot-tables/moduli is not included (see README.md of the paper folder)
+SKIPPED both programs read the same numbers of knots with 17 to 19 crossings: knot-tables/scan_mod5_17to19.log is not included (see README.md of the paper folder)
+ok      Regina read 1701935 knots up to 16 crossings with no hit modulo 5
+SKIPPED the knots of the census whose Jones polynomial is a single power of t modulo m: the extract of Burton's census in knot-tables/moduli is not included (see README.md of the paper folder)
+--- the six knots whose codes are printed
+ok      17nh_1956596: 17 crossings, one component
+ok      17nh_1956596: own_jones agrees with Regina
+ok      17nh_1956596: SageMath agrees with Regina
+SKIPPED 17nh_1956596: agrees with the census output: the extract of Burton's census in knot-tables/moduli is not included (see README.md of the paper folder)
+ok      17nh_1956596: PD code is the one in found/small-knots
+ok      17nh_1956596: V has the factored form
+ok      17nh_1956596: g = 5 and V is not 1
+ok      17nh_1956596: HOMFLY-PT polynomial is not 1 modulo 5
+ok      17nh_1956596: determinant 361 is +-1 modulo 120
+ok      17nh_1956596: determinant from SageMath's Alexander polynomial
+    volume 24.76954556830357 a2 10 span (0, 11)
+ok      17nh_1956596: 10 divides a2 = 10
+ok      19nh_026709103: 19 crossings, one component
+ok      19nh_026709103: own_jones agrees with Regina
+ok      19nh_026709103: SageMath agrees with Regina
+SKIPPED 19nh_026709103: agrees with the census output: the extract of Burton's census in knot-tables/moduli is not included (see README.md of the paper folder)
+ok      19nh_026709103: PD code is the one in found/small-knots
+ok      19nh_026709103: V has the factored form
+ok      19nh_026709103: g = 5 and V is not 1
+ok      19nh_026709103: HOMFLY-PT polynomial is not 1 modulo 5
+ok      19nh_026709103: determinant 359 is +-1 modulo 120
+ok      19nh_026709103: determinant from SageMath's Alexander polynomial
+    volume 26.714892719910274 a2 10 span (0, 10)
+ok      19nh_026709103: 10 divides a2 = 10
+ok      19nh_089725130: 19 crossings, one component
+ok      19nh_089725130: own_jones agrees with Regina
+ok      19nh_089725130: SageMath agrees with Regina
+SKIPPED 19nh_089725130: agrees with the census output: the extract of Burton's census in knot-tables/moduli is not included (see README.md of the paper folder)
+ok      19nh_089725130: PD code is the one in found/small-knots
+ok      19nh_089725130: V has the factored form
+ok      19nh_089725130: g = 5 and V is not 1
+ok      19nh_089725130: HOMFLY-PT polynomial is not 1 modulo 5
+ok      19nh_089725130: determinant 719 is +-1 modulo 120
+ok      19nh_089725130: determinant from SageMath's Alexander polynomial
+    volume 29.546344465943424 a2 0 span (-2, 9)
+ok      19nh_089725130: 10 divides a2 = 0
+ok      19nh_093843735: 19 crossings, one component
+ok      19nh_093843735: own_jones agrees with Regina
+ok      19nh_093843735: SageMath agrees with Regina
+SKIPPED 19nh_093843735: agrees with the census output: the extract of Burton's census in knot-tables/moduli is not included (see README.md of the paper folder)
+ok      19nh_093843735: PD code is the one in found/small-knots
+ok      19nh_093843735: V has the factored form
+ok      19nh_093843735: g = 5 and V is not 1
+ok      19nh_093843735: HOMFLY-PT polynomial is not 1 modulo 5
+ok      19nh_093843735: determinant 721 is +-1 modulo 120
+ok      19nh_093843735: determinant from SageMath's Alexander polynomial
+    volume 29.678477227257368 a2 0 span (-4, 7)
+ok      19nh_093843735: 10 divides a2 = 0
+ok      17nh_1956596: the Dowker-Thistlethwaite code gives the same polynomial
+ok      17nh_1956596: the printed code is the diagram of the Lean certificate, after renaming the crossings
+ok      16nh_0186985: 16 crossings, one component
+ok      16nh_0186985: own_jones agrees with Regina
+ok      16nh_0186985: SageMath agrees with Regina
+SKIPPED 16nh_0186985: agrees with the census output: the extract of Burton's census in knot-tables/moduli is not included (see README.md of the paper folder)
+ok      16nh_0186985: g = 4
+     1-4t\,f\,(1-t) determinant 193
+ok      18nh_00594480: 18 crossings, one component
+ok      18nh_00594480: own_jones agrees with Regina
+ok      18nh_00594480: SageMath agrees with Regina
+SKIPPED 18nh_00594480: agrees with the census output: the extract of Burton's census in knot-tables/moduli is not included (see README.md of the paper folder)
+ok      18nh_00594480: V is t^18 modulo 3
+ok      18nh_00594480: Arf invariant 1, V(i) = -1 (V is -1 modulo 1 + t^2)
+ok      18nh_00594480: determinant not divisible by 3
+    determinant 35 volume 21.299665973943608
+ok      18nh_00594480: the printed code is the diagram of the Lean certificate, after renaming the crossings
+ok      the sum of two copies has V = t^36 modulo 3
+ok      12n237 (diagram of the Lean certificate): V is t^12 modulo 2
+--- the simplest shape 1 - m t f(t)
+SKIPPED 12nh_229, 12nh_509 and 15nh_015386 have V = 1 - m t f(t), and f divides V - 1 for all knots of the census with g = 3, 4, 5: the extract of Burton's census in knot-tables/moduli is not included (see README.md of the paper folder)
+ok      f and s f written out
+ok      values used in the proofs: P(-1) = 8, f(-1) = 24, P''(1) = 12
+--- the knots beyond the tables
+SKIPPED the 27 knots for 5 beyond the tables that this earlier draft lists (the script of the merged paper checks its own list of 89): the list of these knots with the names of the census is not included (see README.md of the paper folder)
+--- numbers of searches, read from the last count in each log, and their place in paper.tex
+ok      A_triples_17to19: 81671 is printed in the paper
+ok      A_triples_17to19: 38224169928 is printed in the paper
+ok      B_quads_17to19: 81671 is printed in the paper
+ok      B_quads_17to19: 1220457172800 is printed in the paper
+ok      C_quads3_upto16: 18890 is printed in the paper
+ok      C_quads3_upto16: 125150295360 is printed in the paper
+ok      1701935 is printed in the paper
+ok      6283385 is printed in the paper
+ok      39866095 is printed in the paper
+ok      253510828 is printed in the paper
+ok      352152252 is printed in the paper
+ok      Montesinos rings of 3 tangles up to 28 crossings: no hit
+ok      Montesinos rings of 4 tangles up to 28 crossings: no hit
+ok      Montesinos rings of 5 tangles up to 28 crossings: no hit
+ok      Montesinos rings of 6 tangles up to 28 crossings: no hit
+ok      Montesinos rings of 7 tangles up to 26 crossings: no hit
+--- paper.tex
+ok      block 'four knots' of paper.tex
+ok      block 'poly 17nh_1956596' of paper.tex
+ok      block 'pd 17nh_1956596' of paper.tex
+ok      block 'dt 17nh_1956596' of paper.tex
+ok      block 'alexander 17nh_1956596' of paper.tex
+ok      block 'pd 19nh_026709103' of paper.tex
+ok      block 'pd 19nh_089725130' of paper.tex
+ok      block 'pd 19nh_093843735' of paper.tex
+SKIPPED block 'counts' of paper.tex is what this script computes: the table from which it is made is not included (see README.md of the paper folder)
+ok      block 'poly 16nh_0186985' of paper.tex
+SKIPPED block 'pd 16nh_0186985' of paper.tex is what this script computes: the table from which it is made is not included (see README.md of the paper folder)
+ok      block 'poly 18nh_00594480' of paper.tex
+SKIPPED block 'pd 18nh_00594480' of paper.tex is what this script computes: the table from which it is made is not included (see README.md of the paper folder)
+SKIPPED block 'beyond' of paper.tex is what this script computes: the table from which it is made is not included (see README.md of the paper folder)
+SKIPPED block 'beyond signatures' of paper.tex is what this script computes: the table from which it is made is not included (see README.md of the paper folder)
+SKIPPED block 'four signatures' of paper.tex is what this script computes: the table from which it is made is not included (see README.md of the paper folder)
+blocks made but not used in paper.tex: []
+
+ALL CHECKS PASSED  (117 seconds)
+
+
+=============== output of paper-2/verify.py
+[    0.0s] PASS: positive braid letter gives a positive crossing
+[    0.0s] PASS: HOMFLY-PT of the positive trefoil is 2a^2 - a^4 + a^2 z^2 in our convention
+[    0.0s] PASS: Jones polynomial of the positive trefoil is t + t^3 - t^4
+[    0.0s] PASS: a = t, z = t^1/2 - t^-1/2 turns HOMFLY-PT into Jones on the trefoil
+[    0.0s] PASS: each of the five matrices assignments satisfies g^2 = z g + 1 and the braid relations
+[    0.1s] PASS: B(sigma_i)^-1 is B(sigma_i) with s replaced by 1/s
+[    0.2s] PASS: the 24 x 24 matrix of the five representations on the basis g_w has determinant with first and last coefficient +-1; factorisation s^94 * (s^2 - s + 1)^3 * (s^2 + s + 1)^3 * (s^2 + 1)^24 * (s^4 + 1)^10 (all entries multiplied by s^6)
+[    0.2s] PASS: Burau at s = 1 sends every non-trivial permutation to a matrix differing from 1 by an entry +-1, so B(k) = 1 modulo m forces k to be a pure braid
+SKIPPED braid 1 of Gibson-Williamson-Yacobi has reduced Burau matrix 1 modulo 5 (needs vendor/braids-project/MagmaCheck.m)
+SKIPPED braid 2 of Gibson-Williamson-Yacobi has reduced Burau matrix 1 modulo 5 (needs vendor/braids-project/MagmaCheck.m)
+SKIPPED braid 3 of Gibson-Williamson-Yacobi has reduced Burau matrix 1 modulo 5 (needs vendor/braids-project/MagmaCheck.m)
+[    0.2s] PASS: Phi(g_e) = delta^3 and Phi(g_{s1 s2 s3}) = a^-3 (closure is the unknot)
+[    0.2s] PASS: the braid word in smallest_knot_171.txt agrees with the JSON record
+[    0.2s] PASS: its closure is a knot (one component)
+[    0.5s] PASS: Jones polynomial by Regina equals the recorded one
+[    0.5s] PASS: Jones polynomial is 1 modulo 5 and not 1; largest modulus 5
+[   11.8s] PASS: HOMFLY-PT by Regina is 1 modulo 5 and not 1; largest modulus 5; 11 s
+[   11.8s] PASS: HOMFLY-PT is not 1 modulo 25
+[   11.8s] PASS: the powers of a in it span 6, so the Morton and Franks-Williams bound gives braid index 4; from 0 to 6
+[   11.8s] PASS: the exponent sum of the braid is 3
+[   12.0s] PASS: the products of s1, s2, s3 in the six orders are conjugate in B_4
+[   12.1s] PASS: HOMFLY-PT by our own Hecke algebra code equals Regina's
+[   12.1s] PASS: a = t, z = t^1/2 - t^-1/2 turns this HOMFLY-PT into the Jones polynomial
+SKIPPED the recorded commutator braid is (s1 s2)^3 k' (s1 s2)^-3 k'^-1 s1 s2 s3 with k' the first Gibson-Williamson-Yacobi braid; the number 324 of its letters is not checked (needs vendor/braids-project/MagmaCheck.m)
+[   12.8s] PASS: this braid, and its shortened form, equal g_{s1 s2 s3} in the Hecke algebra modulo 5 (Theorem 3.x)
+[   13.3s] PASS: its closure (347 crossings) has Jones polynomial 1 modulo 5 and not 1
+[   13.4s] PASS: (information) the 171-letter braid is a different braid; its closure has a different Jones polynomial from the 347-crossing knot
+[   13.5s] PASS: (consistency) modulo 5 the Burau and two-row matrices of the 171-letter braid have the characteristic polynomials of those of s1 s2 s3, as they must if it is conjugate to a braid of the form of Theorem 3.x
+[   13.5s] PASS: 13nh_0546: HOMFLY-PT is 1 modulo 2, not 1, by Regina; largest modulus 2
+[   13.6s] PASS: 13nh_0714: HOMFLY-PT is 1 modulo 2, not 1, by Regina; largest modulus 2
+[   13.6s] PASS: 13nh_2375: HOMFLY-PT is 1 modulo 2, not 1, by Regina; largest modulus 2
+[   13.6s] PASS: 16nh_0037902: HOMFLY-PT is 1 modulo 3, not 1, by Regina; largest modulus 3
+[   13.7s] PASS: 16nh_0199857: HOMFLY-PT is 1 modulo 3, not 1, by Regina; largest modulus 3
+[   13.8s] PASS: 18nh_02734553: HOMFLY-PT is 1 modulo 4, not 1, by Regina; largest modulus 4
+[   13.9s] PASS: 18nh_03297906: HOMFLY-PT is 1 modulo 4, not 1, by Regina; largest modulus 4
+[   14.0s] PASS: 18nh_03393565: HOMFLY-PT is 1 modulo 4, not 1, by Regina; largest modulus 4
+[   14.0s] PASS: SageMath's HOMFLY-PT convention matches ours on the trefoil after a -> a or a -> a^-1
+[   14.0s] PASS: 13nh_0546: SageMath's HOMFLY-PT agrees with Regina's
+[   14.0s] PASS: 13nh_0714: SageMath's HOMFLY-PT agrees with Regina's
+[   14.0s] PASS: 13nh_2375: SageMath's HOMFLY-PT agrees with Regina's
+[   14.0s] PASS: 16nh_0037902: SageMath's HOMFLY-PT agrees with Regina's
+[   14.0s] PASS: 16nh_0199857: SageMath's HOMFLY-PT agrees with Regina's
+[   14.0s] PASS: 18nh_02734553: SageMath's HOMFLY-PT agrees with Regina's
+[   14.0s] PASS: 18nh_03297906: SageMath's HOMFLY-PT agrees with Regina's
+[   14.0s] PASS: 18nh_03393565: SageMath's HOMFLY-PT agrees with Regina's
+SKIPPED the numbers of knots of the census with HOMFLY-PT polynomial 1 modulo 2, 3, 4 and 5, and that the printed knots are the smallest: knot-tables/homfly/recorded.csv is not included (see README.md of the paper folder)
+[  116.0s] PASS: knot for 6 from 19nh_098441015 (23 crossings): Jones polynomial is 1 modulo 6, not 1 modulo 12 or 18; largest modulus 6
+[  116.0s] PASS:   the Kauffman bracket code of twist_family.py gives the same Jones polynomial
+[  116.0s] PASS:   SageMath's Jones polynomial agrees with Regina's
+[  117.4s] PASS: knot for 6 from 19nh_172105015 (24 crossings): Jones polynomial is 1 modulo 6, not 1 modulo 12 or 18; largest modulus 6
+[  117.4s] PASS:   the Kauffman bracket code of twist_family.py gives the same Jones polynomial
+[  117.4s] PASS:   SageMath's Jones polynomial agrees with Regina's
+[  237.6s] PASS: knot for 6 from 19nh_037518253 (23 crossings): Jones polynomial is 1 modulo 6, not 1 modulo 12 or 18; largest modulus 6
+[  237.6s] PASS:   the Kauffman bracket code of twist_family.py gives the same Jones polynomial
+  (SageMath's Jones polynomial did not finish within 120 s; not used for this knot)
+[  345.3s] PASS: knot for 6 from 19nh_035689157 (23 crossings): Jones polynomial is 1 modulo 6, not 1 modulo 12 or 18; largest modulus 6
+[  345.3s] PASS:   the Kauffman bracket code of twist_family.py gives the same Jones polynomial
+[  345.3s] PASS:   SageMath's Jones polynomial agrees with Regina's
+[  345.3s] PASS: the four knots for 6 have pairwise different HOMFLY-PT polynomials, also up to mirror image
+SKIPPED the signatures of the two knots in the test of the gluing rule for V are those of the recorded list: knot-tables/twist/tangles_recorded.csv is not included (see README.md of the paper folder)
+[  345.4s] PASS:   crossing 4 of 16nh_0267000 is entry [2] of the PD code that Regina writes
+[  345.4s] PASS:   crossing 4 of 16nh_0267000 in our order is crossing [4] as numbered by Regina 7.4, with the same sign and linking number
+[  345.4s] PASS:   crossing 3 of 15nh_010865 is entry [11] of the PD code that Regina writes
+[  345.4s] PASS:   crossing 3 of 15nh_010865 in our order is crossing [3] as numbered by Regina 7.4, with the same sign and linking number
+[  345.4s] PASS: gluing rule for V, exact form, on 16nh_0267000 crossing 4 with 15nh_010865 crossing 3: opening gives the unknot (True, True); signs 1, 1; linking numbers 0, 4; (1+t+t^2)(V(G)-1) = -t^(1-(e1+e2)/2)(W1-1)(W2-1); G has 29 crossings, V(G) = 1 modulo 6
+[  345.4s] PASS:   crossing 4 of 16nh_0267000 is entry [2] of the PD code that Regina writes
+[  345.4s] PASS:   crossing 4 of 16nh_0267000 in our order is crossing [4] as numbered by Regina 7.4, with the same sign and linking number
+[  345.4s] PASS:   crossing 3 of 15nh_010865 is entry [11] of the PD code that Regina writes
+[  345.4s] PASS:   crossing 3 of 15nh_010865 in our order is crossing [3] as numbered by Regina 7.4, with the same sign and linking number
+[  345.4s] PASS: gluing rule for V, exact form, on 16nh_0267000 crossing 4 with 15nh_010865 crossing 3 (mirrored): opening gives the unknot (True, True); signs 1, -1; linking numbers 0, -4; (1+t+t^2)(V(G)-1) = -t^(1-(e1+e2)/2)(W1-1)(W2-1); G has 29 crossings, V(G) = 1 modulo 6
+[  345.4s] PASS:   crossing 4 of 16nh_0267000 is entry [2] of the PD code that Regina writes
+[  345.4s] PASS:   crossing 4 of 16nh_0267000 in our order is crossing [4] as numbered by Regina 7.4, with the same sign and linking number
+[  345.4s] PASS:   crossing 12 of 16nh_0007662 is entry [11] of the PD code that Regina writes
+[  345.4s] PASS:   crossing 12 of 16nh_0007662 in our order is crossing [12] as numbered by Regina 7.4, with the same sign and linking number
+[  345.4s] PASS: gluing rule for V, exact form, on 16nh_0267000 crossing 4 with 16nh_0007662 crossing 12 (mirrored): opening gives the unknot (True, True); signs 1, 1; linking numbers 0, 0; (1+t+t^2)(V(G)-1) = -t^(1-(e1+e2)/2)(W1-1)(W2-1); G has 30 crossings, V(G) = 1 modulo 6
+[  345.5s] PASS:   crossing 4 of 16nh_0267000 is entry [2] of the PD code that Regina writes
+[  345.5s] PASS:   crossing 4 of 16nh_0267000 in our order is crossing [4] as numbered by Regina 7.4, with the same sign and linking number
+[  345.5s] PASS:   crossing 12 of 16nh_0007662 is entry [11] of the PD code that Regina writes
+[  345.5s] PASS:   crossing 12 of 16nh_0007662 in our order is crossing [12] as numbered by Regina 7.4, with the same sign and linking number
+[  345.5s] PASS: gluing rule for V, exact form, on 16nh_0267000 crossing 4 with 16nh_0007662 crossing 12: opening gives the unknot (True, True); signs 1, -1; linking numbers 0, 0; (1+t+t^2)(V(G)-1) = -t^(1-(e1+e2)/2)(W1-1)(W2-1); G has 30 crossings, V(G) = 1 modulo 6
+[  345.5s] PASS: the exact gluing rule for V was tested on at least three glued knots
+SKIPPED the gluing rule for P on 15nh_019788 and 15nh_107268: knot-tables/homfly/recorded.csv is not included (see README.md of the paper folder)
+[  345.6s] PASS: gluing rule for P on 15nh_019788 crossing 7 (sign -1) and 15nh_019788 crossing 7: (P(T)-1)(P(G)-1) = (P(K1)-1)(P(K2)-1) for one of the two crossings put back; (True, 29, 4, 4)
+[  345.8s] PASS: gluing rule for P on 17nh_2646527 crossing 2 (sign 1) and 14nh_08463 crossing 7: (P(T)-1)(P(G)-1) = (P(K1)-1)(P(K2)-1) for one of the two crossings put back; (True, 30, 1, 6)
+SKIPPED the gluing rule for P on 15nh_107268 and 15nh_107268: knot-tables/homfly/recorded.csv is not included (see README.md of the paper folder)
+[  345.8s] PASS: the gluing rule for P was tested on the two glued knots whose signatures are in this script
+[  345.9s] PASS: M (30 crossings): changing any non-empty set of the crossings [24, 26, 28] gives the unknot
+[  346.0s] PASS: V(M) is not 1 and P(M) is not 1; signs of the marked crossings [1, 1, 1]
+[  346.0s] PASS: P(M) at a = 1 is 1, so M and every knot glued through it has Alexander-Conway polynomial 1
+[  346.1s] PASS: braid piece for 2 has the form a s1^-2 a^-1 s1 s2 s3
+[  346.1s] PASS: braid piece for 2 (149 crossings): Jones 1 modulo 2 and not 1; PD file is the same knot by V; changing crossing 72 gives the unknot; braid equals g_1^-1 g_2 g_3 in the Hecke algebra modulo 2, so P = 1 modulo 2; largest modulus of V: 2
+[  346.2s] PASS: the braid a_2 (72 letters) is 1 in the Hecke algebra modulo 2, but not 1 in B_4
+[  346.2s] PASS: a_2 equals in B_4 the braid of Maria and Queffelec for 2 (78 letters as printed); a different word
+[  346.2s] PASS:   the printed braid is 1 in the Hecke algebra modulo 2
+[  347.0s] PASS: braid piece for 3 has the form a s1^-2 a^-1 s1 s2 s3
+[  347.0s] PASS: braid piece for 3 (349 crossings): Jones 1 modulo 3 and not 1; PD file is the same knot by V; changing crossing 172 gives the unknot; braid equals g_1^-1 g_2 g_3 in the Hecke algebra modulo 3, so P = 1 modulo 3; largest modulus of V: 3
+[  347.0s] PASS: the braid a_3 (172 letters) is 1 in the Hecke algebra modulo 3, but not 1 in B_4
+[  347.0s] PASS: a_3 equals in B_4 the braid of Maria and Queffelec for 3 (172 letters as printed); letter by letter the same
+[  347.1s] PASS:   the printed braid is 1 in the Hecke algebra modulo 3
+[  347.1s] PASS:   a_3 is the printed word letter by letter
+[  348.0s] PASS: braid piece for 4 has the form a s1^-2 a^-1 s1 s2 s3
+[  348.0s] PASS: braid piece for 4 (373 crossings): Jones 1 modulo 4 and not 1; PD file is the same knot by V; changing crossing 184 gives the unknot; braid equals g_1^-1 g_2 g_3 in the Hecke algebra modulo 4, so P = 1 modulo 4; largest modulus of V: 4
+[  348.1s] PASS: the braid a_4 (184 letters) is 1 in the Hecke algebra modulo 4, but not 1 in B_4
+[  348.1s] PASS: a_4 equals in B_4 the braid of Maria and Queffelec for 4 (184 letters as printed); letter by letter the same
+[  348.2s] PASS:   the printed braid is 1 in the Hecke algebra modulo 4
+[  348.2s] PASS:   a_4 is the printed word letter by letter
+[  357.9s] PASS: braid piece for 5 has the form a s1^-2 a^-1 s1 s2 s3
+[  357.9s] PASS: braid piece for 5 (369 crossings): Jones 1 modulo 5 and not 1; PD file is the same knot by V; changing crossing 182 gives the unknot; braid equals g_1^-1 g_2 g_3 in the Hecke algebra modulo 5, so P = 1 modulo 5; largest modulus of V: 5
+[  358.0s] PASS: the braid a_5 (182 letters) is 1 in the Hecke algebra modulo 5, but not 1 in B_4
+[  358.0s] PASS: chain-joined.txt: CHAIN 17nh_2646527 14nh_08463: 30 crossings, Jones 1 modulo 6
+[  358.0s] PASS: chain-joined.txt: CHAIN 14nh_08463 16nh_0910128 14nh_08463: 42 crossings, Jones 1 modulo 8
+[  358.0s] PASS: chain-joined.txt: CHAIN 17nh_2646527 16nh_0910128 14nh_08463: 45 crossings, Jones 1 modulo 12
+[  358.1s] PASS: chain-joined.txt: CHAIN 17nh_2646527 16nh_0910128 17nh_2887784: 48 crossings, Jones 1 modulo 18
+[  358.1s] PASS: chain-joined.txt: CHAIN 14nh_08463 16nh_0910128 17nh_4082646 14nh_08463: 58 crossings, Jones 1 modulo 16
+[  358.1s] PASS: chain-joined.txt: CHAIN 17nh_2646527 16nh_0910128 17nh_4082646 14nh_08463: 61 crossings, Jones 1 modulo 24
+[  358.1s] PASS: chain-joined.txt: CHAIN 17nh_2646527 16nh_0910128 17nh_4082646 17nh_2887784: 64 crossings, Jones 1 modulo 36
+[  362.0s] PASS: chain-joined.txt: CHAIN piece_mod5 16nh_0910128 17nh_2646527: 400 crossings, Jones 1 modulo 30
+[  365.9s] PASS: chain-joined.txt: CHAIN piece_mod5 16nh_0910128 14nh_08463: 397 crossings, Jones 1 modulo 20
+[  370.0s] PASS: chain-joined.txt: CHAIN piece_mod5 16nh_0910128 17nh_4082646 17nh_2646527: 416 crossings, Jones 1 modulo 60
+[  381.7s] PASS: chain-joined.txt: CHAIN piece_mod5 piece_mod5: 737 crossings, Jones 1 modulo 25
+[  384.4s] PASS: chain-joined.txt: CHAIN piece_mod5 14nh_08463: 382 crossings, Jones 1 modulo 10
+[  387.1s] PASS: chain-joined.txt: CHAIN piece_mod5 17nh_2646527: 385 crossings, Jones 1 modulo 15
+[  387.1s] PASS: tree-joined.txt: TREE 17nh_2646527 17nh_2646527 17nh_2646527: 78 crossings, Jones 1 modulo 27
+[  387.1s] PASS: tree-joined.txt: TREE M 17nh_2646527 17nh_2646527 17nh_2646527 17nh_2646527: 123 crossings, Jones 1 modulo 81
+[  390.3s] PASS: tree-joined.txt: TREE 17nh_2646527 17nh_2646527 piece_mod5: 430 crossings, Jones 1 modulo 45
+[  398.0s] PASS: tree-joined.txt: TREE 17nh_2646527 piece_mod5 piece_mod5: 782 crossings, Jones 1 modulo 75
+[  401.4s] PASS: tree-joined.txt: TREE 14nh_08463 17nh_2646527 piece_mod5: 427 crossings, Jones 1 modulo 30
+[  423.2s] PASS: tree-joined.txt: TREE piece_mod5 piece_mod5 piece_mod5: 1134 crossings, Jones 1 modulo 125
+[  423.2s] PASS: tree-joined.txt: TREE 15nh_019788 15nh_019788 15nh_019788: 72 crossings, Jones 1 modulo 8
+[  423.6s] PASS:   its HOMFLY-PT polynomial is 1 modulo 8 and not 1; largest modulus 8
+[  423.6s] PASS: mod12-and-16-from-pieces4.txt: CHAIN piece4_24_from_18nh_14071042 17nh_2646527: 40 crossings, Jones 1 modulo 12
+[  423.6s] PASS: mod12-and-16-from-pieces4.txt: CHAIN piece4_24_from_18nh_14071042 piece4_25_from_19nh_050679993: 48 crossings, Jones 1 modulo 16
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 29 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 30 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 30 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 30 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 30 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 30 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 30 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 30 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 31 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.6s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 32 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 33 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 34 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 35 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 35 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod6-joined.txt: FOUND g=6: 35 crossings, Jones 1 modulo 6
+[  423.7s] PASS: mod9-joined.txt: FOUND g=9: 30 crossings, Jones 1 modulo 9
+[  423.7s] PASS: mod9-joined.txt: FOUND g=9: 32 crossings, Jones 1 modulo 9
+[  423.7s] PASS: mod9-joined.txt: FOUND g=9: 32 crossings, Jones 1 modulo 9
+[  423.7s] PASS: mod9-joined.txt: FOUND g=9: 34 crossings, Jones 1 modulo 9
+[  423.7s] PASS: mod9-joined.txt: FOUND g=9: 35 crossings, Jones 1 modulo 9
+SKIPPED the table that compares the glued knots with sums of copies of one knot (code/version-f/checks.py computes the table of the merged paper): the list of knots of the census that this table uses is not included (see README.md of the paper folder)
+SKIPPED the generated blocks sigs_small_homfly, table_census, sigs_rule_j, table_rule_h, table_compare, compare_key, compare_summary and the number homflyFiveCount are what this script computes: a list from the census is not included (see README.md of the paper folder)
+[  423.7s] PASS: every generated block in paper.tex that was computed is exactly what this script computes
+finished in 424 s; 0 failures
+
+
+=============== output of paper-3/verify.py
+ok     0. closure of sigma_1^3 has V = t + t^3 - t^4  [0 s]
+ok     0. SageMath agrees, up to one choice of mirror image, on 31 random closed braids  [3 s]
+ok     1. psi(full twist) = t^3  [3 s]
+ok     1. trace formula agrees with the bracket on 200 random 3-braid words  [3 s]
+ok     1. 118097 reduced 3-braid words of length <= 10, times d full twists with |d| <= 3: 414568 knot closures, 18264 with V = 1, none with V = 1 modulo some m >= 2 and V not 1  [6 s]
+ok     1. extreme terms and the formula for h^d w on 84 alternating words  [6 s]
+ok     1. V(T(3,q)) = t^(q-1) + t^(q+1) - t^(2q) for |q| <= 20  [6 s]
+ok     2. V(4_1) and V(5_2)  [6 s]
+ok     2. V(5_1)  [6 s]
+ok     2. V(8_21) = 1 + h(t - 1), with V(8_21) as printed by Aiello, Baader and Ferretti  [6 s]
+ok     2. V(3_1) - V(5_1) = t h  [6 s]
+       values (V(i), V(z)) with V(z) = x + y z: 3_1 (-1, 0) (-1, 2)  mirror (-1, 0) (1, -2)  4_1 (-1, 0) (-1, 0)  5_2 (1, 0) (-1, 0)
+ok     2. the values at i and at exp(i pi/3) used in the proof  [6 s]
+ok     2. modulo (2, f): 8 classes, all from sums of 3_1, its mirror image, 4_1, 5_2  [6 s]
+ok     2. modulo (3, f): 10 classes allowed, all realised by such sums  [6 s]
+ok     2. 4|H| classes for p = 5: |H|=4, 4|H|=16, 4p=20, 7: |H|=6, 4|H|=24, 4p=28, 11: |H|=10, 4|H|=40, 4p=44, 13: |H|=6, 4|H|=24, 4p=52, 17: |H|=16, 4|H|=64, 4p=68, 19: |H|=18, 4|H|=72, 4p=76, 37: |H|=18, 4|H|=72, 4p=148, 41: |H|=8, 4|H|=32, 4p=164, 61: |H|=10, 4|H|=40, 4p=244, 73: |H|=12, 4|H|=48, 4p=292, 97: |H|=48, 4|H|=192, 4p=388  [6 s]
+ok     2. the four families and the connected sums give the same classes for p = 2, 5, 7, 11, 13, 17, 19, 37, 41  [6 s]
+ok     2. values of the four families at i and at exp(i pi/3)  [6 s]
+       coincidences modulo 3: family (iv) n=1 is family (i) n=1: True ; family (ii) n=1 is family (iii) n=2: True
+ok     2. the polynomial of Drube and Pongtanapaisan is f(1 + t)  [6 s]
+ok     3. 12n237 (diagram of KnotInfo) has V = t^12 modulo 2: V = [(2, 2), (3, -4), (4, 8), (5, -10), (6, 12), (7, -12), (8, 10), (9, -8), (10, 4), (11, -2), (12, 1)]  [6 s]
+ok     3. the fast computation modulo 2 agrees with the bracket on sample braids  [6 s]
+       3068 polynomials modulo 2, up to multiplication by t^12, from closed braids
+       3068 after connected sums
+ok     3. width 7: all 12 windows modulo 12 hold exactly 2^3 = 8 polynomials  [129 s]
+ok     3. width 8: all 12 windows modulo 12 hold exactly 2^4 = 16 polynomials  [129 s]
+ok     3. width 9: all 12 windows modulo 12 hold exactly 2^5 = 32 polynomials  [129 s]
+ok     3. width 10: all 12 windows modulo 12 hold exactly 2^6 = 64 polynomials  [129 s]
+ok     3. width 11: all 12 windows modulo 12 hold exactly 2^7 = 128 polynomials  [129 s]
+ok     3. width 12: all 12 windows modulo 12 hold exactly 2^8 = 256 polynomials  [129 s]
+       width 13: not completed by these knots (smallest count 510 of 512); paper relies on the census output
+ok     4. twisting formula on closure of s1^3 s2^-1 s1^-3 s2^-1: 8 crossings, j = -2..3; crossings whose exchange gives V = 1: [4, 5, 6]  [129 s]
+ok     4. twisting formula on 15nh_040778: 15 crossings, j = -2..3; crossings whose exchange gives V = 1: [2, 3]  [129 s]
+ok     4. twisting formula on 19nh_010757968: 19 crossings, j = -2..3; crossings whose exchange gives V = 1: []  [129 s]
+ok     5. the twist matrices and their inverses  [129 s]
+ok     5. matrix formula against drawn rows on 15nh_040778  [129 s]
+ok     5. reg 18nh_10765893:12:-1:0: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 18nh_10765893:12:-1:0: 20 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-7 f s^1 (1-t)^1 * [(0, -1)]  [129 s]
+ok     5. reg 18nh_22595366:9:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 18nh_22595366:9:-1:1: 20 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^1 f s^1 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_010757968:2:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_010757968:2:-1:1: 20 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-2 f s^2 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_014558225:11:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_014558225:11:-1:1: 20 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-2 f s^1 (1-t)^1 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_017170941:16:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_017170941:16:-1:1: 20 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-5 f s^1 (1-t)^1 * [(0, 1)]  [129 s]
+ok     5. reg 19nh_057418615:1:-1:0: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_057418615:1:-1:0: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-7 f s^1 (1-t)^1 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_095567336:17:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_095567336:17:-1:1: 20 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^1 f s^1 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_176272521:12:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_176272521:12:-1:1: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-2 f s^2 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_176617162:3:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_176617162:3:-1:1: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-8 f s^2 (1-t)^1 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_217352598:11:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_217352598:11:-1:1: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-3 f s^2 (1-t)^1 * [(0, 1)]  [129 s]
+ok     5. reg 19nh_007815365:8:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_007815365:8:-1:1: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^2 f s^1 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_103835569:1:-1:0: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_103835569:1:-1:0: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-5 f s^1 (1-t)^0 * [(0, 1)]  [129 s]
+ok     5. reg 19nh_032254937:1:3:0: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_032254937:1:3:0: 23 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-1 f s^1 (1-t)^0 * [(0, -1), (1, 1), (2, -1), (3, 1), (4, -1)]  [129 s]
+ok     5. reg 19nh_037518253:14:-2:0: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_037518253:14:-2:0: 23 crossings drawn, gcd of V - 1 is 6; V = 1 + 6 t^-6 f s^1 (1-t)^0 * [(0, -1), (1, 1), (2, -1), (3, 1), (4, -1)]  [129 s]
+ok     5. reg 19nh_071712755:10:-1:0: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_071712755:10:-1:0: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-7 f s^1 (1-t)^1 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_035689157:3:-2:0: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_035689157:3:-2:0: 23 crossings drawn, gcd of V - 1 is 6; V = 1 + 6 t^2 f s^1 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. reg 19nh_087422813:9:-1:0: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_087422813:9:-1:0: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-9 f s^1 (1-t)^2 * [(0, 1)]  [129 s]
+ok     5. reg 19nh_177149010:4:-1:1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. reg 19nh_177149010:4:-1:1: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-10 f s^2 (1-t)^1 * [(0, -1)]  [129 s]
+ok     5. tangle 18nh_15683979:5:v3: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_15683979:5:v3: 20 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^1 f s^1 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. tangle 18nh_20867608:15:v-2h-1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_20867608:15:v-2h-1: 20 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-2 f s^2 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. tangle 18nh_36408895:10:v-2h-1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_36408895:10:v-2h-1: 20 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^1 f s^1 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. tangle 18nh_26906360:7:v-2h-1v-1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_26906360:7:v-2h-1v-1: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-5 f s^2 (1-t)^1 * [(0, -1)]  [129 s]
+ok     5. tangle 18nh_34607252:5:v-2h-1v-1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_34607252:5:v-2h-1v-1: 21 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-7 f s^2 (1-t)^1 * [(0, 1)]  [129 s]
+ok     5. tangle 18nh_04968141:6:h-2v-1h-2: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_04968141:6:h-2v-1h-2: 22 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-2 f s^2 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. tangle 18nh_00720820:1:v-2h-2v-1h-1: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_00720820:1:v-2h-2v-1h-1: 23 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^1 f s^1 (1-t)^0 * [(0, -1), (2, -1), (3, 1)]  [129 s]
+ok     5. tangle 18nh_08312501:10:h2v4: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_08312501:10:h2v4: 23 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-4 f s^1 (1-t)^1 * [(0, 1)]  [129 s]
+ok     5. tangle 18nh_08456536:17:h2v4: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_08456536:17:h2v4: 23 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^-4 f s^1 (1-t)^1 * [(0, 1)]  [129 s]
+ok     5. tangle 18nh_09893293:7:h-11: V - 1 is divisible by f(1 - t + t^2)  [129 s]
+ok     5. tangle 18nh_09893293:7:h-11: 28 crossings drawn, gcd of V - 1 is 5; V = 1 + 5 t^2 f s^1 (1-t)^0 * [(0, -1)]  [129 s]
+ok     5. 26 knots with V = 1 modulo 5 (16 from rows, 10 from tangles) and 2 with V = 1 modulo 6  [129 s]
+ok     5. orientation: the table knots have the Jones polynomials that Regina gives for their signatures  [130 s]
+ok     5. 18nh_15683979 with the tangle of fraction 3/1 at crossing 5, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. 18nh_20867608 with the tangle of fraction -2/3 at crossing 15, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. 18nh_36408895 with the tangle of fraction -2/3 at crossing 10, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. 18nh_26906360 with the tangle of fraction -5/3 at crossing 7, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. 18nh_34607252 with the tangle of fraction -5/3 at crossing 5, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. 18nh_04968141 with the tangle of fraction -3/8 at crossing 6, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. 18nh_00720820 with the tangle of fraction -7/12 at crossing 1, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. 18nh_08312501 with the tangle of fraction 9/2 at crossing 10, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. 18nh_08456536 with the tangle of fraction 9/2 at crossing 17, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. 18nh_09893293 with the tangle of fraction -1/11 at crossing 7, in the convention of the paper, gives the recorded V  [130 s]
+ok     5. the inverse fraction -8/3 at crossing 6 of 18nh_04968141 gives no knot for 5  [130 s]
+ok     5. the inverse fraction -12/7 at crossing 1 of 18nh_00720820 gives no knot for 5  [130 s]
+ok     5. 18nh_15683979: the row of 3 crossings has strands in the same direction  [130 s]
+ok     5. 18nh_09893293: the row of 11 crossings has strands in the same direction  [130 s]
+ok     5. 18nh_10765893 with crossing 12 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 18nh_22595366 with crossing 9 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_010757968 with crossing 2 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_014558225 with crossing 11 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_017170941 with crossing 16 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_057418615 with crossing 1 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_095567336 with crossing 17 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_176272521 with crossing 12 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_176617162 with crossing 3 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_217352598 with crossing 11 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_007815365 with crossing 8 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_103835569 with crossing 1 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_032254937 with crossing 1 replaced by a row of 5 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_037518253 with crossing 14 replaced by a row of 5 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_071712755 with crossing 10 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_035689157 with crossing 3 replaced by a row of 5 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_087422813 with crossing 9 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. 19nh_177149010 with crossing 4 replaced by a row of 3 crossings, strands running oppositely, gives the recorded V  [130 s]
+ok     5. single powers modulo 2, 5, 7 beyond the bound occur only in families where every n gives one (6 such families, 36 values beyond the bound)  [130 s]
+ok     5. (lambda - mu) B(n) = lambda^n X + mu^n Y on 128 families, n = -3..3  [130 s]
+ok     6. V = 1 modulo r passes both criteria only for k = +-1 modulo 2r: {3: [1, 5, 7, 11, 13], 5: [1, 9, 11, 19, 21], 7: [1, 13, 15, 27, 29], 11: [1, 21, 23, 43, 45], 13: [1, 25, 27, 51, 53]}  [130 s]
+ok     6. the two criteria hold on 177 closures of r-th powers of braids (142 with an even number of strands)  [130 s]
+ok     6. p divides the determinant in all 142 cases with an even number of strands  [130 s]
+ok     6. V(T(p,p-1)) = 1 modulo (p, t^p - 1) for p = 5, 7, 11, 13, satisfies Yokota's criterion, and is not 1 modulo p  [130 s]
+ok     7. psi modulo 2  [130 s]
+ok     7. psi M = A^-18 psi modulo 2  [130 s]
+ok     7. trace A^-18 + A^22 modulo 2, determinant A^4; M is not a scalar modulo 2: True  [130 s]
+ok     7. n = -1: fractions 1/2, -1/3, 0; V modulo 2 = {0: 1}; span of V: 0  [130 s]
+ok     7. n = 0: fractions 1/2, -1/3, 10/13; V modulo 2 = {12: 1}; span of V: 10  [130 s]
+ok     7. n = 1: fractions 1/2, -1/3, 500/649; V modulo 2 = {24: 1}; span of V: 20  [130 s]
+ok     7. n = 2: fractions 1/2, -1/3, 24990/32437; V modulo 2 = {36: 1}; span of V: 30  [130 s]
+ok     7. n = 3: fractions 1/2, -1/3, 1249000/1621201; V modulo 2 = {48: 1}; span of V: 40  [130 s]
+ok     7. n = 4: fractions 1/2, -1/3, 62425010/81027613; V modulo 2 = {60: 1}; span of V: 50  [130 s]
+ok     7. n = 5: fractions 1/2, -1/3, 3120001500/4049759449; V modulo 2 = {72: 1}; span of V: 60  [130 s]
+
+all checks passed in 130 seconds
+
+=============== checks of the merged paper
+ok      paper-1/verify.py ran to its end with 86 checks passed and 0 failed
+ok      paper-2/verify.py ran to its end with 193 checks passed and 0 failed
+ok      paper-3/verify.py ran to its end with 137 checks passed and 0 failed
+ok      the first crossing of the stored drawing of M is a loop: (60,59,1,60)
+ok      the drawing of M with 29 crossings has the same Jones and HOMFLY-PT polynomials as the one with 30, and neither is 1
+ok      one Reidemeister move removes the loop and gives the printed drawing
+ok      the own bracket program gives the same Jones polynomial for the printed code
+ok      changing any of the 7 non-empty sets of the crossings [23, 25, 27] of the printed drawing of M gives the unknot
+ok      the three marked crossings of M have the same sign: [1, 1, 1]
+SKIPPED the names, crossings, fractions and signatures of the 89 knots for 5 and of two knots for 6 are those of the project's lists; the checks below take them from the tables that the paper prints (needs knot-tables/twist/all-lengths/new_knots_registry.csv, knot-tables/tangle-all/new_knots_all_tangles.csv, knot-tables/twist/all-lengths/twisted_knots.csv, found/small-knots/twisted-A-triples.txt, found/small-knots/mod5-twisted-search-C.txt; see README.md)
+ok      18nh_10765893 12 $-3$: 20 crossings, Regina and own_jones agree, g = 5, volume 29.841940859327188
+ok      18nh_22595366 9 $-3$: 20 crossings, Regina and own_jones agree, g = 5, volume 27.598527945509293
+ok      19nh_010757968 2 $-3$: 20 crossings, Regina and own_jones agree, g = 5, volume 31.563664047835978
+ok      19nh_014558225 11 $-3$: 20 crossings, Regina and own_jones agree, g = 5, volume 29.913118107764994
+ok      19nh_017170941 16 $-3$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.591732250898502
+ok      19nh_095567336 17 $-3$: 20 crossings, Regina and own_jones agree, g = 5, volume 28.691617001142397
+ok      19nh_007815365 8 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 27.83450044661069
+ok      19nh_051346842 8 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 30.862660396974004
+ok      19nh_051346843 11 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 30.862660396974032
+ok      19nh_057418615 1 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 30.300934087192836
+ok      19nh_071712755 10 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 30.396312512750278
+ok      19nh_087422813 9 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 33.99956530209416
+ok      19nh_103835569 1 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 27.48483027165484
+ok      19nh_176272521 12 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 30.862660396974004
+ok      19nh_176617162 3 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 35.84271299660292
+ok      19nh_177149010 4 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 35.0555408724524
+ok      19nh_217352598 11 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 35.60624194271813
+ok      19nh_032254937 1 $+5$: 23 crossings, Regina and own_jones agree, g = 5, volume 33.53473157213677
+ok      18nh_15683979 5 $3$: 20 crossings, Regina and own_jones agree, g = 5, volume 28.54143997355395
+ok      18nh_20867608 15 $-2/3$: 20 crossings, Regina and own_jones agree, g = 5, volume 31.261617227931662
+ok      18nh_36408895 10 $-2/3$: 20 crossings, Regina and own_jones agree, g = 5, volume 28.460478959036664
+ok      19nh_002012436 6 $-1/2$: 20 crossings, Regina and own_jones agree, g = 5, volume 29.97023310704616
+ok      19nh_006064609 14 $-1/2$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.806720989745553
+ok      19nh_008526750 14 $-1/2$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.82244035291253
+ok      19nh_023059611 4 $-1/2$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.129935894556837
+ok      19nh_038318889 1 $1/2$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.62267436519732
+ok      19nh_043508642 14 $-2$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.404642645781635
+ok      19nh_072805419 10 $-1/2$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.088267584948586
+ok      19nh_073269144 4 $-1/2$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.371878125169168
+ok      19nh_089539736 7 $-1/2$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.652006173993083
+ok      19nh_143262707 5 $-2$: 20 crossings, Regina and own_jones agree, g = 5, volume 30.672755781045893
+ok      18nh_26906360 7 $-5/3$: 21 crossings, Regina and own_jones agree, g = 5, volume 35.70746091782719
+ok      18nh_34607252 5 $-5/3$: 21 crossings, Regina and own_jones agree, g = 5, volume 35.84399198112545
+ok      19nh_011502796 2 $1/3$: 21 crossings, Regina and own_jones agree, g = 5, volume 31.503909275563075
+ok      19nh_020575673 1 $3$: 21 crossings, Regina and own_jones agree, g = 5, volume 31.877925458920075
+ok      19nh_021257636 1 $3$: 21 crossings, Regina and own_jones agree, g = 5, volume 28.47772438394402
+ok      19nh_032937617 17 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 31.72142460738288
+ok      19nh_035594046 13 $-3/2$: 21 crossings, Regina and own_jones agree, g = 5, volume 29.6092223827603
+ok      19nh_056317369 14 $-3$: 21 crossings, Regina and own_jones agree, g = 5, volume 30.86266039697401
+ok      19nh_082033358 16 $-2/3$: 21 crossings, Regina and own_jones agree, g = 5, volume 35.90555741346371
+ok      19nh_111161648 18 $2/3$: 21 crossings, Regina and own_jones agree, g = 5, volume 35.17900600370169
+ok      19nh_122013103 13 $3/2$: 21 crossings, Regina and own_jones agree, g = 5, volume 35.63492360516126
+ok      19nh_142130184 16 $-2/3$: 21 crossings, Regina and own_jones agree, g = 5, volume 31.616184167308962
+ok      19nh_154559111 7 $-3/2$: 21 crossings, Regina and own_jones agree, g = 5, volume 35.72280074644509
+ok      19nh_180744815 7 $1/3$: 21 crossings, Regina and own_jones agree, g = 5, volume 36.34908035482578
+ok      19nh_223833172 11 $-2/3$: 21 crossings, Regina and own_jones agree, g = 5, volume 33.06282620232597
+ok      18nh_00720820 1 $-7/12$: 22 crossings, Regina and own_jones agree, g = 5, volume 31.180494136902205
+ok      18nh_04968141 6 $-3/8$: 22 crossings, Regina and own_jones agree, g = 5, volume 31.384548139833377
+ok      19nh_012575963 2 $4/3$: 22 crossings, Regina and own_jones agree, g = 5, volume 31.68562638172364
+ok      19nh_025021060 7 $-1/4$: 22 crossings, Regina and own_jones agree, g = 5, volume 31.1804941369022
+ok      19nh_046592501 6 $3/5$: 22 crossings, Regina and own_jones agree, g = 5, volume 35.40955249175087
+ok      19nh_047962274 0 $-7/2$: 22 crossings, Regina and own_jones agree, g = 5, volume 34.85768047958722
+ok      19nh_052064476 3 $-1/4$: 22 crossings, Regina and own_jones agree, g = 5, volume 27.937716466403096
+ok      19nh_060612537 18 $-7/3$: 22 crossings, Regina and own_jones agree, g = 5, volume 31.95819079115204
+ok      19nh_065812526 15 $-5/3$: 22 crossings, Regina and own_jones agree, g = 5, volume 32.415431240454865
+ok      19nh_068454570 2 $5/3$: 22 crossings, Regina and own_jones agree, g = 5, volume 35.364217812461106
+ok      19nh_083493920 4 $-3/4$: 22 crossings, Regina and own_jones agree, g = 5, volume 28.60194129565137
+ok      19nh_084497788 15 $-3/4$: 22 crossings, Regina and own_jones agree, g = 5, volume 31.72836444418545
+ok      19nh_101186716 7 $-5/3$: 22 crossings, Regina and own_jones agree, g = 5, volume 35.64473512469461
+ok      19nh_102551487 2 $3/5$: 22 crossings, Regina and own_jones agree, g = 5, volume 37.741171882357655
+ok      19nh_109081984 13 $5/2$: 22 crossings, Regina and own_jones agree, g = 5, volume 37.76815037359244
+ok      19nh_118474558 5 $-1/4$: 22 crossings, Regina and own_jones agree, g = 5, volume 32.12542650012916
+ok      19nh_198112896 10 $-5/3$: 22 crossings, Regina and own_jones agree, g = 5, volume 39.48193190303096
+ok      19nh_213075640 17 $-5/3$: 22 crossings, Regina and own_jones agree, g = 5, volume 35.66389341183142
+ok      19nh_217522676 14 $-4/3$: 22 crossings, Regina and own_jones agree, g = 5, volume 36.847450625945044
+ok      19nh_233171043 14 $-1/4$: 22 crossings, Regina and own_jones agree, g = 5, volume 37.23782082914503
+ok      18nh_08312501 10 $9/2$: 23 crossings, Regina and own_jones agree, g = 5, volume 31.72103558792378
+ok      18nh_08456536 17 $9/2$: 23 crossings, Regina and own_jones agree, g = 5, volume 31.788813097433067
+ok      19nh_045188430 9 $-8/3$: 23 crossings, Regina and own_jones agree, g = 5, volume 36.44413714966857
+ok      19nh_077133714 18 $7/2$: 23 crossings, Regina and own_jones agree, g = 5, volume 37.68452624647065
+ok      19nh_078501658 15 $-6/5$: 23 crossings, Regina and own_jones agree, g = 5, volume 29.329061123309256
+ok      19nh_102059533 12 $-9/7$: 23 crossings, Regina and own_jones agree, g = 5, volume 32.064249272214035
+ok      19nh_105190344 18 $1/5$: 23 crossings, Regina and own_jones agree, g = 5, volume 32.207785478006
+ok      19nh_175262862 5 $-5/7$: 23 crossings, Regina and own_jones agree, g = 5, volume 37.73939644255691
+ok      19nh_105694735 10 $11/4$: 24 crossings, Regina and own_jones agree, g = 5, volume 37.53568151221009
+ok      19nh_204834558 5 $-17/5$: 25 crossings, Regina and own_jones agree, g = 5, volume 41.34215248818021
+ok      18nh_09893293 7 $-1/11$: 27 crossings, Regina and own_jones agree, g = 5, volume 29.138867395472857
+ok      19nh_018500584 16 $1/9$: 27 crossings, Regina and own_jones agree, g = 5, volume 29.138867395472865
+ok      19nh_150926850 16 $27/5$: 27 crossings, Regina and own_jones agree, g = 5, volume 41.65633976378687
+ok      19nh_191279045 7 $-5/27$: 27 crossings, Regina and own_jones agree, g = 5, volume 41.5540224397823
+ok      19nh_120058680 (1, 9, 11) ('3', '-3', '-1'): 21 crossings, Regina and own_jones agree, g = 5, volume 34.823125490631014
+ok      16nh_0244218 (6, 9, 11, 15) ('-3', '-3', '1/3', '-1/3'): 22 crossings, Regina and own_jones agree, g = 5, volume 35.992077913917846
+ok      18nh_07591374 (6, 13, 15) ('3', '-1/3', '-1/3'): 22 crossings, Regina and own_jones agree, g = 5, volume 27.52268686655227
+ok      18nh_22318862 (7, 8, 17) ('-1', '1/3', '1/3'): 22 crossings, Regina and own_jones agree, g = 5, volume 32.39543374836114
+ok      18nh_38665759 (7, 9, 10) ('-3', '3', '-1/3'): 22 crossings, Regina and own_jones agree, g = 5, volume 31.536271645124437
+ok      19nh_161628030 (1, 9, 16) ('1/3', '-3', '-3'): 22 crossings, Regina and own_jones agree, g = 5, volume 32.28826022552625
+ok      19nh_170649459 (2, 6, 16) ('-3', '-3', '-3'): 25 crossings, Regina and own_jones agree, g = 5, volume 39.02403465338708
+ok      19nh_172408197 (1, 6, 11) ('3', '-3', '-1/3'): 25 crossings, Regina and own_jones agree, g = 5, volume 39.23082527395988
+ok      18nh_04806813 (1, 6, 10) ('1/5', '1/3', '3'): 26 crossings, Regina and own_jones agree, g = 5, volume 36.7975003374612
+ok      19nh_037518253 14 $-5$: 23 crossings, Regina and own_jones agree, g = 6, volume 33.56464273999956
+ok      19nh_035689157 3 $-5$: 23 crossings, Regina and own_jones agree, g = 6, volume 29.267964331307173
+SKIPPED the drawings of Paper 1 and the listed ones show the same knots, for the knots made by replacing several crossings (needs knot-tables/twist/all-lengths/new_knots_registry.csv, knot-tables/tangle-all/new_knots_all_tangles.csv, knot-tables/twist/all-lengths/twisted_knots.csv, found/small-knots/twisted-A-triples.txt, found/small-knots/mod5-twisted-search-C.txt; see README.md)
+SKIPPED each knot of the table, drawn again from its census knot with the printed crossings and fractions, is the listed knot (needs knot-tables/tangle-all/seeds_for_hits.csv, check-outputs/settle-2026-12-24/L_seeds.json, knot-tables/twist/seeds_hosts_ordered.csv; see README.md)
+SKIPPED in some of the knots made by several rows the strands of a row run in the same direction, as the text says (needs knot-tables/tangle-all/seeds_for_hits.csv, check-outputs/settle-2026-12-24/L_seeds.json, knot-tables/twist/seeds_hosts_ordered.csv; see README.md)
+knots for 5 outside the census: 89 by kind {'row': 18, 'tangle': 62, 'several': 9}
+ok      the canonical decompositions of the complements of these knots and of the four census knots are pairwise different
+ok      no knot of the table has the HOMFLY-PT polynomial of a census knot for 5
+facts: numbers of coverings with 2 to 6 sheets [('19nh_051346842', [1, 1, 1, 2, 34]), ('19nh_051346843', [1, 1, 1, 2, 34]), ('19nh_176272521', [1, 1, 1, 2, 34]), ('19nh_056317369', [1, 1, 1, 2, 36])]
+ok      same HOMFLY-PT polynomial, but told apart by the homology of the coverings with 2 to 6 sheets (6 sheets suffice): [('19nh_051346842', '8', '$-3$', 30.86266), ('19nh_051346843', '11', '$-3$', 30.86266), ('19nh_176272521', '12', '$-3$', 30.86266), ('19nh_056317369', '14', '$-3$', 30.86266)]
+facts: numbers of coverings with 2 to 6 sheets [('19nh_057418615', [1, 1, 1, 6, 20]), ('19nh_006064609', [1, 1, 1, 6, 10])]
+ok      same HOMFLY-PT polynomial, but told apart by the homology of the coverings with 2 to 6 sheets (5 sheets suffice): [('19nh_057418615', '1', '$-3$', 30.30093), ('19nh_006064609', '14', '$-1/2$', 30.80672)]
+facts: numbers of coverings with 2 to 6 sheets [('18nh_00720820', [1, 1, 2, 6, 14]), ('19nh_025021060', [1, 1, 2, 6, 14])]
+ok      same HOMFLY-PT polynomial, but told apart by the homology of the coverings with 2 to 6 sheets (5 sheets suffice): [('18nh_00720820', '1', '$-7/12$', 31.18049), ('19nh_025021060', '7', '$-1/4$', 31.18049)]
+facts: numbers of coverings with 2 to 6 sheets [('19nh_084497788', [1, 1, 2, 4, 14]), ('19nh_161628030', [1, 1, 2, 5, 21])]
+ok      same HOMFLY-PT polynomial, but told apart by the homology of the coverings with 2 to 6 sheets (5 sheets suffice): [('19nh_084497788', '15', '$-3/4$', 31.72836), ('19nh_161628030', (1, 9, 16), ('1/3', '-3', '-3'), 32.28826)]
+facts: numbers of coverings with 2 to 6 sheets [('18nh_08312501', [1, 1, 2, 3, 15]), ('19nh_102059533', [1, 1, 2, 8, 22])]
+ok      same HOMFLY-PT polynomial, but told apart by the homology of the coverings with 2 to 6 sheets (4 sheets suffice): [('18nh_08312501', '10', '$9/2$', 31.72104), ('19nh_102059533', '12', '$-9/7$', 32.06425)]
+facts: numbers of coverings with 2 to 6 sheets [('18nh_09893293', [1, 1, 1, 10, 16]), ('19nh_018500584', [1, 1, 1, 10, 20])]
+ok      same HOMFLY-PT polynomial, but told apart by the homology of the coverings with 2 to 6 sheets (5 sheets suffice): [('18nh_09893293', '7', '$-1/11$', 29.13887), ('19nh_018500584', '16', '$1/9$', 29.13887)]
+ok      one mutation (6 of 21 crossings inside, half turn about the axis between a,b and c,d) leads from 19nh_051346842 to 19nh_056317369
+ok      one mutation (8 of 21 crossings inside, half turn in the plane) leads from 19nh_051346842 to 19nh_051346843
+ok      one mutation (8 of 21 crossings inside, half turn about the axis between a,d and b,c) leads from 19nh_051346842 to 19nh_176272521
+ok      one mutation (13 of 21 crossings inside, half turn about the axis between a,b and c,d) leads from 19nh_051346843 to 19nh_056317369
+ok      one mutation (13 of 21 crossings inside, half turn about the axis between a,d and b,c) leads from 19nh_051346843 to 19nh_176272521
+ok      one mutation (8 of 21 crossings inside, half turn in the plane) leads from 19nh_056317369 to 19nh_176272521
+ok      one mutation (7 of 22 crossings inside, half turn in the plane) leads from 19nh_025021060 to 18nh_00720820
+ok      one mutation (21 of 27 crossings inside, half turn about the axis between a,b and c,d) leads from 18nh_09893293 to 19nh_018500584
+ok      the complements of 89 knots of the table have an ideal triangulation with a strict angle structure, tested in fractions
+ok      the two knots for 6 are different and are the knots 3 and 4 of the table for 6
+ok      the number 89 is the one in the project's count file
+ok      the numbers of knots by crossings are those in the count file
+ok      determinants of the knots for 5 are 1 or -1 modulo 120
+ok      f divides V - 1 for all knots for 5 and 6 (the form with the factor f exists)
+ok      no drawing has fewer than 20 crossings
+ok      f theta divides V - 1 for the knots of the test (a), also for the two knots for 6
+ok      f theta divides V - 1 for the four census knots
+facts: shared Jones polynomials {'17nh_1956596': [2, 6, 19, 21, 36, 57, 71], '19nh_026709103': [], '19nh_089725130': [4], '19nh_093843735': [1, 10, 11, 23, 25, 26, 27, 29, 31, 67, 68, 72, 73]} | 20-crossing drawings [1, 2, 3, 4, 5, 6, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+facts: knots for which f theta does not divide V - 1: [(79, '19nh_150926850'), (89, '18nh_04806813')]
+facts: numbers of knots by crossings {20: 19, 21: 27, 22: 25, 23: 9, 24: 1, 25: 3, 26: 1, 27: 4}
+facts: different Jones polynomials among them: 45
+facts: the knots for 6 have volumes [33.56464273999956, 29.267964331307173]
+--- version f
+SKIPPED the stored planar diagram codes are those of the 103 signatures printed in the paper; read_codes.py made the codes again from these signatures (needs version-f/codes.json; see README.md)
+ok      both programs give the same Jones polynomial for these 123 diagrams
+ok      the code from which Figure 1 was drawn is the printed one
+ok      the four knots for 5 and their mirror images have 8 different HOMFLY-PT polynomials
+ok      the mirror image has the polynomial P(1/a, z) in this notation
+ok      Thistlethwaite's Table 3 (copied by hand) adds up to 352152252 up to 19 crossings and to 1701935 up to 16, and his numbers of non-alternating knots with 17 to 19 crossings are the hyperbolic and satellite ones of the census
+ok      in the 93 diagrams of knots for 5 none of the 2011 single crossing changes gives V = 1
+ok      smoothing one crossing against the orientation gives V = 1 only for {'outside 77': 10, 'outside 78': 10}, with linking number -4 and W not 1 modulo anything
+ok      g = 2 for 13nh_0546, g = 4 for 16nh_0186985, and g = 8 for the sum of four copies of the first and two of the second
+ok      in both cases (V - 1)/g has two coprime coefficients, as Pagel's Proposition 19 assumes
+ok      for each 6-trivial knot K of Table 9 the sum K # K is 6-trivial
+ok      18nh_03297906 and 18nh_06987234: the Jones polynomials add up to 2, both are symmetric, the sum has 36 crossings and g = 16
+ok      19nh_089725130 and knot 30 of Table 3 with the printed codes: the polynomials add up to 2, 39 crossings, g = 25; five copies: 195, g = 125
+ok      with one of these two knots replaced by its mirror image the sum is not 25-trivial
+ok      16nh_0258007 and the mirror image of 16nh_0267000: 32 crossings, g = 9
+facts: smallest sums of two knots in the search {4: (24, '12nh_229', '12nh_229'), 8: (30, '15nh_015386', '15nh_015386'), 16: (36, '18nh_03297906', '18nh_06987234'), 9: (32, '16nh_0258007', '16nh_0267000*'), 25: (39, '19nh_089725130', 'outside 30')}
+ok      in the output of the search the smallest sums for 8, 9, 16, 25 have 30, 32, 36 and 39 crossings
+SKIPPED the Jones polynomials of 12nh_229, 12nh_509 and 15nh_015386 are those of the census computation; Table 10 is computed with the formula 1 - m t f(t) that the paper gives for them (needs knot-tables/moduli/rust_upto16.csv; see README.md)
+ok      the knots whose copies are used have g = 2, 3, 4, 5, 6 and 12, 12, 15, 17, 23 crossings
+ok      glued knot for 6 from c, b: 29 crossings, 29 after simplification, g = 6
+ok      glued knot for 8 from Q_4', a: 37 crossings, 35 after simplification, g = 8
+ok      glued knot for 9 from c, c: 30 crossings, 30 after simplification, g = 9
+ok      glued knot for 10 from Q_5, a: 382 crossings, 378 after simplification, g = 10
+ok      glued knot for 12 from Q_4', e: 40 crossings, 38 after simplification, g = 12
+ok      glued knot for 15 from Q_5, e: 385 crossings, 381 after simplification, g = 15
+ok      glued knot for 16 from Q_4', Q_4': 47 crossings, 45 after simplification, g = 16
+ok      glued knot for 18 from e, d, f: 48 crossings, 48 after simplification, g = 18
+ok      glued knot for 20 from Q_5, Q_4': 392 crossings, 388 after simplification, g = 20
+ok      glued knot for 24 from Q_4', d, e: 55 crossings, 53 after simplification, g = 24
+ok      glued knot for 25 from Q_5, Q_5: 737 crossings, 731 after simplification, g = 25
+ok      glued knot for 27 from M, e, e, e: 77 crossings, 77 after simplification, g = 27
+ok      glued knot for 30 from Q_5, d, e: 400 crossings, 396 after simplification, g = 30
+ok      glued knot for 32 from Q_4', d, Q_4': 62 crossings, 60 after simplification, g = 32
+ok      glued knot for 36 from e, d, d, e: 63 crossings, 63 after simplification, g = 36
+ok      glued knot for 45 from M, e, e, Q_5: 429 crossings, 427 after simplification, g = 45
+ok      glued knot for 60 from Q_5, d, d, e: 415 crossings, 411 after simplification, g = 60
+ok      glued knot for 75 from M, e, Q_5, Q_5: 781 crossings, 777 after simplification, g = 75
+ok      glued knot for 81 from M, M, e, e, e, e: 121 crossings, 121 after simplification, g = 81
+ok      glued knot for 125 from M, Q_5, Q_5, Q_5: 1133 crossings, 1127 after simplification, g = 125
+facts: glued knots with a strict angle structure: [6, 8, 9, 12, 16, 18, 24, 32, 36] | V also by Regina: [6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 27, 30, 32, 36, 45, 60, 81]
+ok      the piece a is the knot 14nh_08463 and its marked crossings are unknotting or satisfy (*)
+ok      the piece b is the knot 15nh_010865 and its marked crossings are unknotting or satisfy (*)
+ok      the piece c is the knot 16nh_0267000 and its marked crossings are unknotting or satisfy (*)
+ok      the piece d is the knot 16nh_0910128 and its marked crossings are unknotting or satisfy (*)
+ok      the piece e is the knot 17nh_2646527 and its marked crossings are unknotting or satisfy (*)
+ok      the piece f is the knot 17nh_2887784 and its marked crossings are unknotting or satisfy (*)
+ok      changing the marked crossing of Q_4' gives the unknot, and g = 4
+SKIPPED the printed signature of Q_4' gives the stored code (needs version-f/codes.json; see README.md)
+ok      the complements of the knots [1, 2, 3, 4] of Table 9 have strict angle structures, tested in fractions
+ok      Theorem A: 171 crossings, writhe 3, powers of t from -49 to 55, end coefficients 93750 and 31250, g = 5
+ok      the marked crossings of M are positive and the seven changes give the unknot
+ok      V_M - 1 has span 18, V_trefoil - 1 has span 4, their quotient has span 14 and content 1
+ok      P_M(1, z) = 1 and the degree of P_M in z is 12
+ok      the degree of P_trefoil - 1 in z is 2, and P_trefoil = 2a^2 - a^4 + a^2 z^2
+ok      G_1 for 2: 42 crossings, V - 1 = q^1(V_K - 1), g = 2, span 23, V = 1 after changing c2, c3 or both; Regina finds the unknot after each change, Alexander polynomial 1
+ok      G_2 for 2: 70 crossings, V - 1 = q^2(V_K - 1), g = 2, span 37, V = 1 after changing c2, c3 or both; Regina finds the unknot after each change, Alexander polynomial 1
+ok      G_3 for 2: 98 crossings, V - 1 = q^3(V_K - 1), g = 2, span 51, V = 1 after changing c2, c3 or both; Regina finds the unknot after each change, Alexander polynomial 1
+ok      G_1 for 3: 45 crossings, V - 1 = q^1(V_K - 1), g = 3, span 25, V = 1 after changing c2, c3 or both; Regina finds the unknot after each change, Alexander polynomial 1
+ok      G_2 for 3: 73 crossings, V - 1 = q^2(V_K - 1), g = 3, span 39, V = 1 after changing c2, c3 or both; Regina finds the unknot after each change, Alexander polynomial 1
+ok      G_3 for 3: 101 crossings, V - 1 = q^3(V_K - 1), g = 3, span 53, V = 1 after changing c2, c3 or both; Regina finds the unknot after each change, Alexander polynomial 1
+ok      G_1 for 4: 52 crossings, V - 1 = q^1(V_K - 1), g = 4, span 25, V = 1 after changing c2, c3 or both; Regina finds the unknot after each change, Alexander polynomial 1
+ok      G_2 for 4: 80 crossings, V - 1 = q^2(V_K - 1), g = 4, span 39, V = 1 after changing c2, c3 or both; Regina finds the unknot after each change, Alexander polynomial 1
+ok      G_3 for 4: 108 crossings, V - 1 = q^3(V_K - 1), g = 4, span 53, V = 1 after changing c2, c3 or both; Regina finds the unknot after each change, Alexander polynomial 1
+ok      G_1 for 5: 397 crossings, V - 1 = q^1(V_K - 1), g = 5, span 232, V = 1 after changing c2, c3 or both
+ok      G_2 for 5: 425 crossings, V - 1 = q^2(V_K - 1), g = 5, span 246, V = 1 after changing c2, c3 or both
+ok      G_3 for 5: 453 crossings, V - 1 = q^3(V_K - 1), g = 5, span 260, V = 1 after changing c2, c3 or both
+ok      the span grows by 14 in each step
+ok      stored output of large_knot.py: the Alexander polynomial of G_1 for 5 is 1, and changing c2 or c3 gives the unknot
+ok      stored output of the second reader's program: all 12 knots G_n become the unknot after changing c2, c3 or both, and pass the test of the Alexander polynomial; 17nh_1956596 fails it
+facts: crossings of G_n for m {(2, 1): 42, (2, 2): 70, (2, 3): 98, (3, 1): 45, (3, 2): 73, (3, 3): 101, (4, 1): 52, (4, 2): 80, (4, 3): 108, (5, 1): 397, (5, 2): 425, (5, 3): 453} spans {2: [23, 37, 51], 3: [25, 39, 53], 4: [25, 39, 53], 5: [232, 246, 260]} degree of P_M in z 12
+ok      the stored set of polynomials modulo 3 has 6018 elements of width at most 10
+ok      it contains the mirror images
+ok      the rule for connected sums gives 14451 polynomials and the recorded counts for all ranges
+ok      width 8: 30 polynomials exactly for a = [1, 2, 4, 5, 6, 8, 9, 12, 16] modulo 18, otherwise 28 or 29
+ok      width 7: 10 polynomials except 9 for a = [0, 11, 14, 15] modulo 18; widths 9 and 10: at most 89 and 267
+ok      the formula of Jones for torus knots gives V = 1 modulo (p, t^p - 1) but not modulo p for T(p, p-1), p = 5, 7, 11, 13
+ok      the same formula gives the Jones polynomials of the closed braids for T(3, 2), T(4, 3) and T(5, 4)
+ok      the knot (1) for 6: the SnapPea kernel finds a hyperbolic structure, volume 33.52461979048993; f theta divides V - 1: False
+ok      the knot (2) for 6: the SnapPea kernel finds a hyperbolic structure, volume 36.88472490234554; f theta divides V - 1: True
+ok      the knot (3) for 6: the SnapPea kernel finds a hyperbolic structure, volume 33.56464273999956; f theta divides V - 1: True
+ok      the knot (4) for 6: the SnapPea kernel finds a hyperbolic structure, volume 29.26796433130717; f theta divides V - 1: True
+ok      the earlier run found a hyperbolic structure for the glued knots for 10, 15 and 25
+--- notation
+ok      diag(1, -1/s) turns C(sigma_1), C(sigma_2) into the matrices with entries -t, 1, 0, 1 and 1, 0, t, -t
+ok      C(Delta^2) = t^3 I with t = s^2
+ok      the eigenvalues of C(sigma_1 sigma_2) are t times the primitive cube roots of unity
+ok      Birman's trace formula with C and t = s^2 agrees with Regina on 60 random closed 3-braids
+ok      the closure of sigma_1^3 sigma_2 has V = t + t^3 - t^4
+ok      P = 2a^2 - a^4 + a^2 z^2 at a = t, z = t^(1/2) - t^(-1/2) is t + t^3 - t^4
+ok      h = (t^3 - 1)(t - 1)(t^2 + 1), the form used by Aiello, Baader and Ferretti
+ok      f is the polynomial f of paper-1/verify.py
+ok      f = h theta written out
+ok      theta(zeta) = 0, h(zeta) = 2, i sqrt 3 = 2 zeta - 1
+ok      h''(1) = 12, h(-1) = 8, f(-1) = 24
+ok      V''(1) = -6 nabla_2 for the four knots, with nabla_2 from the Alexander polynomial
+--- paper.tex
+ok      block 'macros' of paper.tex is what this script computes
+ok      block 'outside macros' of paper.tex is what this script computes
+ok      block 'four knots' of paper.tex is what this script computes
+ok      block 'poly 17nh_1956596' of paper.tex is what this script computes
+ok      block 'pd 17nh_1956596' of paper.tex is what this script computes
+ok      block 'dt 17nh_1956596' of paper.tex is what this script computes
+ok      block 'alexander 17nh_1956596' of paper.tex is what this script computes
+ok      block 'figure 1' of paper.tex is what this script computes
+ok      block 'pd 19nh_026709103' of paper.tex is what this script computes
+ok      block 'pd 19nh_089725130' of paper.tex is what this script computes
+ok      block 'pd 19nh_093843735' of paper.tex is what this script computes
+SKIPPED block 'counts' of paper.tex is what this script computes (needs knot-tables/moduli/rust_upto16.csv, knot-tables/moduli/rust_17n-hyp.csv, knot-tables/moduli/rust_18n-hyp.csv, knot-tables/moduli/rust_19n-hyp.csv, knot-tables/moduli/upto16.csv, knot-tables/moduli/python_partial_17_18.csv; see README.md)
+ok      block 'poly 16nh_0186985' of paper.tex is what this script computes
+SKIPPED block 'pd 16nh_0186985' of paper.tex is what this script computes (needs knot-tables/moduli/rust_upto16.csv, knot-tables/moduli/rust_17n-hyp.csv, knot-tables/moduli/rust_18n-hyp.csv, knot-tables/moduli/rust_19n-hyp.csv, knot-tables/moduli/upto16.csv, knot-tables/moduli/python_partial_17_18.csv; see README.md)
+ok      block 'poly 18nh_00594480' of paper.tex is what this script computes
+SKIPPED block 'pd 18nh_00594480' of paper.tex is what this script computes (needs knot-tables/moduli/rust_upto16.csv, knot-tables/moduli/rust_17n-hyp.csv, knot-tables/moduli/rust_18n-hyp.csv, knot-tables/moduli/rust_19n-hyp.csv, knot-tables/moduli/upto16.csv, knot-tables/moduli/python_partial_17_18.csv; see README.md)
+ok      block 'outside sizes' of paper.tex is what this script computes
+ok      block 'outside table' of paper.tex is what this script computes
+ok      block 'determinant' of paper.tex is what this script computes
+ok      block 'braid171' of paper.tex is what this script computes
+ok      block 'table_small_homfly' of paper.tex is what this script computes
+SKIPPED block 'sigs_small_homfly' of paper.tex is what this script computes (needs knot-tables/homfly/recorded.csv; see README.md)
+SKIPPED block 'table_census' of paper.tex is what this script computes (needs knot-tables/homfly/recorded.csv; see README.md)
+ok      block 'table_rule_j' of paper.tex is what this script computes
+SKIPPED block 'sigs_rule_j' of paper.tex is what this script computes (needs knot-tables/twist/tangles_recorded.csv; see README.md)
+SKIPPED block 'table_rule_h' of paper.tex is what this script computes (needs knot-tables/homfly/recorded.csv; see README.md)
+ok      block 'pd_M' of paper.tex is what this script computes
+ok      block 'poly M' of paper.tex is what this script computes
+ok      block 'family_checks' of paper.tex is what this script computes
+ok      block 'table_pieces' of paper.tex is what this script computes
+ok      block 'table_six' of paper.tex is what this script computes
+ok      block 'sigs_six' of paper.tex is what this script computes
+ok      block 'six rows' of paper.tex is what this script computes
+ok      block 'compare_summary' of paper.tex is what this script computes
+ok      block 'sums signatures' of paper.tex is what this script computes
+ok      block 'table_compare' of paper.tex is what this script computes
+ok      block 'compare_key' of paper.tex is what this script computes
+SKIPPED block 'outside signatures' of paper.tex is what this script computes (needs knot-tables/twist/all-lengths/new_knots_registry.csv, knot-tables/tangle-all/new_knots_all_tangles.csv, knot-tables/twist/all-lengths/twisted_knots.csv, found/small-knots/twisted-A-triples.txt, found/small-knots/mod5-twisted-search-C.txt; see README.md)
+SKIPPED block 'four signatures' of paper.tex is what this script computes (needs knot-tables/moduli/rust_upto16.csv, knot-tables/moduli/rust_17n-hyp.csv, knot-tables/moduli/rust_18n-hyp.csv, knot-tables/moduli/rust_19n-hyp.csv, knot-tables/moduli/upto16.csv, knot-tables/moduli/python_partial_17_18.csv; see README.md)
+ok      block 'braids_a' of paper.tex is what this script computes
+ok      every computed block is used, except the signatures of the knots printed by code: []
+ok      printed in the text: The polynomial $1-5\,t\,f\,\theta$ of \texttt{17nh\_1956596} belongs also to the knots $2$, $6$, $19$, $21$, $36$, $57$ and $71$ of the table
+ok      printed in the text: that of \texttt{19nh\_093843735} to the knots $1$, $10$, $11$, $23$, $25$, $26$, $27$, $29$, $31$, $67$, $68$, $72$ and $73$
+ok      printed in the text: that of \texttt{19nh\_089725130} to the knot $4$
+ok      one knot of the table has the polynomial of 19nh_089725130, none has that of 19nh_026709103
+ok      printed in the text: In all $\knotsOutside+4$ cases $V-1$ is divisible by $5f$, and the determinant is $\pm1$ modulo $120$
+ok      exactly two knots of the table have no second factor theta, one from test (b) and one from several crossings
+ok      printed in the text: for the glued knots for $6$, $8$, $9$, $12$, $16$, $18$, $24$, $32$ and $36$ in Table~\ref{tab:compare}
+ok      printed in the text: For the glued knots for $10$, $15$ and $25$ the SnapPea kernel reported a hyperbolic structure in a single run
+ok      printed in the text: and also by Regina for all moduli in the table except $25$, $75$ and $125$
+ok      printed in the text: the highest power of $z$ in $P_M$ is $z^{12}$
+ok      printed in the text: is that of $P_K-1$ plus $10n$: the degree in $z$ of $P_M-1$ is $12$
+ok      printed in the text: does not hold for the knots $79$ and $89$
+ok      18 knots for 5 from rows and 62 from tangles, as in the prose
+facts: rows in the second part [(19, '$3$', None), (22, '$-1/2$', None), (23, '$-1/2$', None), (24, '$-1/2$', None), (25, '$-1/2$', None), (26, '$1/2$', None), (27, '$-2$', None), (28, '$-1/2$', None), (29, '$-1/2$', None), (30, '$-1/2$', None), (31, '$-2$', None), (34, '$1/3$', None), (35, '$3$', None), (36, '$3$', None), (37, '$-3$', None), (39, '$-3$', None), (45, '$1/3$', None), (50, '$-1/4$', None), (53, '$-1/4$', None), (62, '$-1/4$', None), (66, '$-1/4$', None), (73, '$1/5$', None), (77, '$-1/11$', None), (78, '$1/9$', None)]
+SKIPPED each of these rows has an even number of crossings or strands in the same direction, so test (a) does not cover it (needs knot-tables/tangle-all/seeds_for_hits.csv, check-outputs/settle-2026-12-24/L_seeds.json, knot-tables/twist/seeds_hosts_ordered.csv; see README.md)
+ok      printed in the text: In the second part $24$ entries are rows
+ok      printed in the text: These are the knots $8$, $9$, $14$ and $39$; $10$ and $23$; $47$ and $50$; $58$ and $86$; $67$ and $72$; $77$ and $78$
+ok      the clashes are five pairs and one group of four, so 81 polynomials belong to the 89 knots
+ok      printed in the text: the knot $81$, which had been found before by replacing three crossings
+ok      printed in the text: The knot $89$ comes from a further search
+ok      in every group with equal volumes each two knots are joined by one mutation
+ok      printed in the text: Each two of the knots $8$, $9$, $14$ and $39$, the knots $47$ and $50$, and the knots $77$ and $78$
+SKIPPED two programs read the same lists of knots with 17 to 19 crossings (needs knot-tables/scan_mod5_17to19.log; see README.md)
+SKIPPED the starting lists of test (b) with at most 17 crossings have these lengths (needs knot-tables/twist/anchored/seeds_all_upto16.csv, knot-tables/census/seeds_17n.csv; see LARGE-FILES.md)
+SKIPPED test (b), all knots with at most 17 crossings: the numbers of knots add up (needs knot-tables/census/seeds_17a.csv; see LARGE-FILES.md)
+SKIPPED test (b), list 00 of the knots with 18 crossings: no knot is left out (needs the lists of names of the knots with 18 crossings; see LARGE-FILES.md)
+SKIPPED test (b), list 01 of the knots with 18 crossings: no knot is left out (needs the lists of names of the knots with 18 crossings; see LARGE-FILES.md)
+SKIPPED the file with the rest of the two lists has no other knots (needs the lists of names of the knots with 18 crossings; see LARGE-FILES.md)
+SKIPPED test (b), knots with 18 crossings: the runs cover the census lists (needs the lists of names of the knots with 18 crossings; see LARGE-FILES.md)
+ok      test (b), non-alternating knots with 19 crossings: 30 parts, 253510828 knots, 9612 lines
+ok      test (b): the hit lines of all runs are for the moduli {'5'}, none for 7
+ok      test (b), alternating knots with 17 to 19 crossings: 28 parts, 50789647 knots, 0 lines
+ok      the 352151890 knots of test (b) are the census without the 360 satellite knots and the 2 torus knots with 17 to 19 crossings
+ok      printed in the text: hyperbolic knots, together with $29$, $86$ and $245$ satellite knots
+SKIPPED the hits of test (b) are 85 knots: the four census knots, 18 from rows, 62 from tangles and one of the others (needs check-outputs/all_tangles_by_complement_upto19_2026-12-25.json, check-outputs/all_lengths_hits_by_complement_2026-12-25.json; see README.md)
+SKIPPED the hits of test (a) are 24 knots: the four census knots, 18 for 5 and two for 6 (needs check-outputs/all_tangles_by_complement_upto19_2026-12-25.json, check-outputs/all_lengths_hits_by_complement_2026-12-25.json; see README.md)
+ok      printed in the text: 1{,}701{,}935
+ok      printed in the text: 6{,}283{,}385
+ok      printed in the text: 39{,}866{,}095
+ok      printed in the text: 253{,}510{,}828
+ok      printed in the text: 352{,}152{,}252
+ok      printed in the text: 50{,}789{,}647
+ok      printed in the text: 352{,}151{,}890
+ok      printed in the text: 300{,}870{,}655
+ok      printed in the text: 81{,}671
+ok      printed in the text: 38{,}224{,}169{,}928
+ok      printed in the text: 1{,}220{,}457{,}172{,}800
+ok      printed in the text: 18{,}890
+ok      printed in the text: 125{,}150{,}295{,}360
+ok      printed in the text: 9{,}565{,}936
+ok      printed in the text: 4{,}781{,}216
+ok      printed in the text: 118{,}097
+ok      printed in the text: 16{,}626
+ok      printed in the text: 81{,}671
+ok      printed in the text: 38{,}224{,}169{,}928
+ok      printed in the text: 81{,}671
+ok      printed in the text: 1{,}220{,}457{,}172{,}800
+ok      printed in the text: 18{,}890
+ok      printed in the text: 125{,}150{,}295{,}360
+ok      no trace of the old notation for 1 - t + t^2 or of citations between the drafts
+ok      every reference has a label, and no label is used twice
+ok      every citation has an entry and every entry is cited: []
+
+416 checks passed in the three old scripts, 296 in this one; 0 failures (550 seconds)
+27 checks of the three old scripts and 26 of this one were SKIPPED for missing files

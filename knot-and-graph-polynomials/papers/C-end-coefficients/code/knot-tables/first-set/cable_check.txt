@@ -1,0 +1,4 @@
+loops on this side D: 0 double of D: 0 | sides: 176 | first: 10nh_01
+loops on this side D: 1 double of D: 0 | sides: 34 | first: 10nh_04
+loops on this side D: 2 double of D: 0 | sides: 12 | first: 11nh_071
+no loops D: 1 double of D: 1 | sides: 1380 | first: 10ah_001

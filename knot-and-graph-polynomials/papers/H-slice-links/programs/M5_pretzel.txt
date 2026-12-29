@@ -1,0 +1,2 @@
+pretzel links with at most 44 crossings, 3 to 6 columns, sum 1/p=0: 15175; two components and linking number 0: 2522
+  theorem ok 2522  corollary ok 2522  Lemma 10.1 ok 2522  Lemma 10.2 ok 2522  mu=4 mod 8: 217  mu=0 mod 8 not 0: 154  largest |mu| 120

@@ -1,0 +1,12 @@
+1. s1,s2 automorphisms: True  s1s2s1=s2s1s2: True
+   in B4: s1 b s1^-1=b a^-1 True  s2 b s2^-1=b a^-1 b True  s1 a s1^-1=a True  (control) b=a False
+   (s1s2s3)^4 central: True ; (s1s2s1)^4=((s1s2s1)^2)^2, (s1s2s1)^2=(s1s2)^3: True
+2. all 32768 Laurent polynomials with exponents in [-7,7]: disagreements 0
+   D2=D3=Arf (Arf from the determinant modulo 8, computed by Burau at t=-1), closed 3- and 5-braids: 300 of 300
+3. J0=K(0,{6,8,10}): V mod 2 {12: 1}  V(J) mod 2 {0: 1}  V(J)=1 over Z: False  V(J)(1)= 1
+4. at z6 (coordinates 1,z): h (2, 0) V31 (-1, 2) V51 (-1, 0) V821 (-1, 2) h(2t-1) (-2, 4)
+   at i: V31,V51,V821 = (-1+0j) (-1+0j) (1+0j)
+5. F_9, c = (1, 1)  w wbar = {1: (2, 0), -1: (2, 0)} (should be 2,2 at t^1,t^-1) ; sigma_1 fixes v: True ; words of length<=7: lines 4373 coincidences 0
+5. F_9, c = (2, 2)  w wbar = {1: (2, 0), -1: (2, 0)} (should be 2,2 at t^1,t^-1) ; sigma_1 fixes v: True ; words of length<=7: lines 4373 coincidences 0
+6. lifts reduce to the references: True
+   conditions (1)-(5) for random lifts: 300 of 300

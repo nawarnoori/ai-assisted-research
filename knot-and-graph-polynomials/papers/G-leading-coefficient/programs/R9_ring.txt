@@ -1,0 +1,4 @@
+j 3 strands 7 letters 154 nu 6 |Tors| 1 c_j 422779200 v3 1 gcd with T(2j+1,4j+2) and T(3,6)^#j: 192 = 3*4^j: 192
+   from Kauffman states: [0, 0, 0, 422779200]
+j 4 strands 9 letters 228 nu 8 |Tors| 1 c_j 5219831009280 v3 1 gcd with T(2j+1,4j+2) and T(3,6)^#j: 768 = 3*4^j: 768
+j 5 strands 11 letters 310 nu 10 |Tors| 1 c_j 846802372780032 v3 1 gcd with T(2j+1,4j+2) and T(3,6)^#j: 3072 = 3*4^j: 3072

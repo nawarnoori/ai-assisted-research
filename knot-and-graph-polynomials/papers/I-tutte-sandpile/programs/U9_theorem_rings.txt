@@ -1,0 +1,12 @@
+Z/2[y]/y^3: samples 33006, pairs with proper ideal: c+m=1 12985, c+m=2 507; N nonzero: 3078 / 0
+Z/3[y]/y^3: samples 33006, pairs with proper ideal: c+m=1 8313, c+m=2 246; N nonzero: 2396 / 0
+Z/4[y]/y^1: samples 33007, pairs with proper ideal: c+m=1 12999, c+m=2 561; N nonzero: 0 / 0
+Z/4[y]/y^2: samples 33007, pairs with proper ideal: c+m=1 13074, c+m=2 486; N nonzero: 2446 / 0
+Z/4[y]/y^3: samples 33006, pairs with proper ideal: c+m=1 12824, c+m=2 516; N nonzero: 5704 / 101
+Z/5[y]/y^2: samples 33006, pairs with proper ideal: c+m=1 5364, c+m=2 78; N nonzero: 0 / 0
+Z/8[y]/y^1: samples 33007, pairs with proper ideal: c+m=1 13036, c+m=2 540; N nonzero: 3040 / 0
+Z/9[y]/y^1: samples 33007, pairs with proper ideal: c+m=1 8298, c+m=2 174; N nonzero: 4 / 0
+Z/9[y]/y^2: samples 33006, pairs with proper ideal: c+m=1 8337, c+m=2 177; N nonzero: 2428 / 0
+Z/12[y]/y^1: samples 33006, pairs with proper ideal: c+m=1 13588, c+m=2 549; N nonzero: 6225 / 222
+Z/25[y]/y^1: samples 33007, pairs with proper ideal: c+m=1 5352, c+m=2 114; N nonzero: 4 / 0
+control K5 violations 17829; FAILURES 0

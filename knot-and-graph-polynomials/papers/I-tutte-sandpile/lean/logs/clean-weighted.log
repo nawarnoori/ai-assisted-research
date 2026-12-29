@@ -1,0 +1,93 @@
+ok  TauCeti.Logic.Function.Update 1s
+ok  TauCeti.LinearAlgebra.Matrix.ExtendLast 1s
+ok  TauCeti.Algebra.TemperleyLieb.Basic 2s
+ok  TauCeti.Algebra.TemperleyLieb.Tower 1s
+ok  Weighted.PathSum 3s
+ok  TauCeti.Algebra.TemperleyLieb.Trace.Basic 1s
+ok  TauCeti.Data.Int.Cast.Basic 0s
+ok  Weighted.Gen 4s
+ok  TauCeti.GroupTheory.GroupAction.Closure 1s
+ok  TauCeti.GroupTheory.Perm.Basic 2s
+ok  TauCeti.GroupTheory.Coxeter.Basic 1s
+ok  TauCeti.Algebra.TemperleyLieb.MarkovTrace 3s
+ok  TauCeti.GroupTheory.Coxeter.Artin 1s
+ok  TauCeti.GroupTheory.Perm.Partition 2s
+ok  TauCeti.GroupTheory.Coxeter.Matrix 1s
+ok  Weighted.NormalForm 2s
+ok  TauCeti.GroupTheory.Perm.OrbitCount.Basic 1s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Basic 2s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Word 1s
+ok  JonesFitting.Minors 3s
+ok  TauCeti.KnotTheory.Markov.Basic 1s
+ok  Weighted.Curves 4s
+ok  TauCeti.LinearAlgebra.QuadraticForm.Basic 1s
+ok  TauCeti.LinearAlgebra.Determinant.Prod 1s
+ok  TauCeti.KnotTheory.TemperleyLieb 3s
+ok  TauCeti.LinearAlgebra.BilinearForm.Basic 2s
+ok  Weighted.Potts 4s
+ok  TauCeti.LinearAlgebra.Multilinear.Span 1s
+ok  TauCeti.LinearAlgebra.BilinearMap.Multilinear 1s
+ok  JonesFitting.CutTrace 4s
+ok  JonesFitting.Fock 6s
+ok  TauCeti.LinearAlgebra.Determinant.Basic 2s
+ok  TauCeti.LinearAlgebra.Matrix.Block 1s
+ok  TauCeti.RingTheory.FittingIdeal.Basic 2s
+ok  TauCeti.Algebra.BigOperators.Finset.Range 2s
+ok  TauCeti.RingTheory.FittingIdeal.Generators 1s
+ok  TauCeti.LinearAlgebra.Matrix.Diagonal 1s
+ok  TauCeti.LinearAlgebra.Matrix.Determinant.Basic 1s
+ok  Weighted.Operators 6s
+ok  TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse 2s
+ok  TauCeti.LinearAlgebra.Matrix.Rank 2s
+ok  TauCeti.RingTheory.FittingIdeal.Matrix 1s
+ok  TauCeti.LinearAlgebra.Matrix.Determinant.SumElim 1s
+ok  TauCeti.LinearAlgebra.Matrix.Gram 1s
+ok  TutteSandpile.Defs 3s
+ok  TauCeti.LinearAlgebra.Submodule.Primitive 1s
+ok  Weighted.TraceFormula 6s
+ok  TauCeti.LinearAlgebra.ExteriorPower.Plucker 3s
+ok  TutteSandpile.Linear 5s
+ok  Weighted.Coefficients 5s
+/proj/src/Weighted/Coefficients.lean:176:30: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [wt, diagonal_mul, (Fin.succ_ne_zero i).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  TutteSandpile.Minor 4s
+ok  Weighted.StateSum 3s
+ok  Weighted.Faces 4s
+ok  Weighted.CokerIso 4s
+ok  Weighted.Potential 5s
+ok  Weighted.Kernel 5s
+ok  Weighted.Count 3s
+ok  Weighted.Main 6s
+ok  Weighted.CheckWeighted 3s
+'Weighted.hop_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.hop_mul_hop_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.hop_mul_hop_pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.hop_mul_hop_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.toLin_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.even_curves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.tr_turnOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.lemma_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.lemma_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.one_add_smul_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.coeff_tr_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.stateSum_eq_tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.fittingIdeal_coker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.coeff_stateSum_mem_fittingIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.coker_redM_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.fitting_sandpile_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.curves_eq_corank_add_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.card_vert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.comps_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.corank_nullity_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.exponent_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.stateSum_eq_Fsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.coeff_Fsum_mem_fittingIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ALL OK 59 of 59
+exit=0

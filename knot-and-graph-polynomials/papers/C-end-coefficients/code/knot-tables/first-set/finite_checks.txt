@@ -1,0 +1,7 @@
+rank of M 1 {1: (1, 'patterns, fewest loops', 2)}
+rank of M 2 {0: (6, 'patterns, fewest loops', 4), 1: (9, 'patterns, fewest loops', 4), 2: (1, 'patterns, fewest loops', 6)}
+rank of M 3 {0: (3493, 'patterns, fewest loops', 6), 1: (3563, 'patterns, fewest loops', 6), 2: (980, 'patterns, fewest loops', 7), 3: (280, 'patterns, fewest loops', 10), 4: (112, 'patterns, fewest loops', 11), 5: (21, 'patterns, fewest loops', 12), 6: (14, 'patterns, fewest loops', 13), 8: (1, 'patterns, fewest loops', 14)}
+two hexagons: matchings 13327 ranks {8: 337, 10: 7692, 12: 5298}
+tangle identity, sign + [-A**3, -A**3]
+tangle identity, sign - [-1/A**3, -1/A**3]
+rings (-1/k, 2/3^n), k=2,3,4, n=2..10: c-span=2, ends 1 and n=floor((c-2)/3), knots: True

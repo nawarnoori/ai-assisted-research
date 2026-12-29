@@ -1,0 +1,5 @@
+# MACHINE WORKERS FIRST_PROCESS: the machine runs the processes FIRST_PROCESS to FIRST_PROCESS+WORKERS-1. The names are placeholders.
+# The numbers must cover 0 to PROCESSES-1 without gaps or overlaps; print-commands.sh checks this.
+HOST1 2 0
+HOST2 6 2
+HOST3 2 8

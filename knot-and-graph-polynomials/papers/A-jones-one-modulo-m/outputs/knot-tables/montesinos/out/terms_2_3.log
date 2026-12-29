@@ -1,0 +1,6 @@
+262142 rational tangles with 2 to 18 crossings
+3 tangles in a ring, at most 22 crossings, shift up to 3: 119535033 rings tested, 4594226 passed the quick test, 208 different hit lines
+65534 rational tangles with 2 to 16 crossings
+4 tangles in a ring, at most 22 crossings, shift up to 3: 189681799 rings tested, 4709147 passed the quick test, 386 different hit lines
+16382 rational tangles with 2 to 14 crossings
+5 tangles in a ring, at most 22 crossings, shift up to 3: 203831081 rings tested, 2476005 passed the quick test, 744 different hit lines

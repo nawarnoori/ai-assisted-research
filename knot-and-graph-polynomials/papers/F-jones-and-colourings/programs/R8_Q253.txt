@@ -1,0 +1,10 @@
+groups 400 failures 0
+  d=1: pairs (group,j) 567
+  d=2: pairs (group,j) 440
+  d=3: pairs (group,j) 448
+  d=4: pairs (group,j) 315
+  d=5: pairs (group,j) 378
+  d=6: pairs (group,j) 222
+  d=7: pairs (group,j) 222
+  d=8: pairs (group,j) 180
+  d=9: pairs (group,j) 85

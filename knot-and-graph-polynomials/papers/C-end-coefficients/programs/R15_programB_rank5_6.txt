@@ -1,0 +1,2 @@
+program B, rank 5 different graphs by |f|: {6: 2, 7: 1, 8: 1}
+program B, rank 6 different graphs by |f|: {9: 7, 10: 4, 11: 1, 12: 1, 13: 1}

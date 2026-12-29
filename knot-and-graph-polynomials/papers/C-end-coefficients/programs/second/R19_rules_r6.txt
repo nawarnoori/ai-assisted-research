@@ -1,0 +1,63 @@
+R=6 n=6: 12 chord systems; sets X without rules 10, largest |f| 3, by |X|: [(6, 4), (7, 6)]
+   rule none     sets         10 steps          316 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule T1       sets         10 steps          307 cut          0 times,      9 systems left out, systems with a different result: 0
+   rule T2       sets         10 steps          316 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule A joins  sets         10 steps          316 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule A size   sets         10 steps          316 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule B        sets         10 steps          316 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule C        sets         10 steps          316 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule all      sets         10 steps          307 cut          0 times,      9 systems left out, systems with a different result: 0
+R=6 n=7: 27 chord systems; sets X without rules 1118, largest |f| 5, by |X|: [(7, 140), (8, 342), (9, 394), (10, 200), (11, 42)]
+   rule none     sets       1118 steps         2129 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule T1       sets       1118 steps         2108 cut          0 times,     21 systems left out, systems with a different result: 0
+   rule T2       sets       1118 steps         2129 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule A joins  sets       1118 steps         2129 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule A size   sets       1118 steps         2129 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule B        sets       1118 steps         2129 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule C        sets       1118 steps         2129 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule all      sets       1118 steps         2108 cut          0 times,     21 systems left out, systems with a different result: 0
+R=6 n=8: 65 chord systems; sets X without rules 2856, largest |f| 7, by |X|: [(8, 900), (9, 1283), (10, 589), (11, 84)]
+   rule none     sets       2856 steps         6048 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule T1       sets       2856 steps         5994 cut          0 times,     54 systems left out, systems with a different result: 0
+   rule T2       sets       2856 steps         6048 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule A joins  sets       2856 steps         5801 cut         57 times,      0 systems left out, systems with a different result: 0
+   rule A size   sets       2856 steps         6048 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule B        sets       2856 steps         6048 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule C        sets       2856 steps         6048 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule all      sets       2856 steps         5747 cut         57 times,     54 systems left out, systems with a different result: 0
+R=6 n=9: 175 chord systems; sets X without rules 3884, largest |f| 8, by |X|: [(9, 2328), (10, 1304), (11, 252)]
+   rule none     sets       3884 steps        12999 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule T1       sets       3884 steps        12849 cut          0 times,    150 systems left out, systems with a different result: 0
+   rule T2       sets       3884 steps        12998 cut          0 times,      1 systems left out, systems with a different result: 0
+   rule A joins  sets       3884 steps        11781 cut        130 times,      0 systems left out, systems with a different result: 0
+   rule A size   sets       3884 steps        12999 cut          1 times,      0 systems left out, systems with a different result: 0
+   rule B        sets       3884 steps        12985 cut         23 times,      0 systems left out, systems with a different result: 0
+   rule C        sets       3884 steps        12999 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule all      sets       3884 steps        11624 cut        135 times,    150 systems left out, systems with a different result: 0
+R=6 n=10: 490 chord systems; sets X without rules 1394, largest |f| 10, by |X|: [(10, 1100), (11, 294)]
+   rule none     sets       1394 steps        17993 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule T1       sets       1394 steps        17557 cut          0 times,    436 systems left out, systems with a different result: 0
+   rule T2       sets       1394 steps        12867 cut          0 times,    308 systems left out, systems with a different result: 0
+   rule A joins  sets       1394 steps        12580 cut        649 times,      0 systems left out, systems with a different result: 0
+   rule A size   sets       1394 steps        10936 cut        706 times,      0 systems left out, systems with a different result: 0
+   rule B        sets       1394 steps        17349 cut       1603 times,      0 systems left out, systems with a different result: 0
+   rule C        sets       1394 steps        17993 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule all      sets       1394 steps        10247 cut        826 times,    449 systems left out, systems with a different result: 0
+R=6 n=11: 1473 chord systems; sets X without rules 168, largest |f| 13, by |X|: [(11, 168)]
+   rule none     sets        168 steps        34798 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule T1       sets        168 steps        33459 cut          0 times,   1339 systems left out, systems with a different result: 0
+   rule T2       sets        168 steps        14383 cut          0 times,   1323 systems left out, systems with a different result: 0
+   rule A joins  sets        168 steps        14108 cut       2511 times,      0 systems left out, systems with a different result: 0
+   rule A size   sets        168 steps         9546 cut       1949 times,      0 systems left out, systems with a different result: 0
+   rule B        sets        168 steps        31122 cut      12598 times,      0 systems left out, systems with a different result: 0
+   rule C        sets        168 steps        34798 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule all      sets        168 steps         7146 cut       2507 times,   1416 systems left out, systems with a different result: 0
+R=6 n=12: 4588 chord systems; sets X without rules 0, largest |f| 0, by |X|: []
+   rule none     sets          0 steps        80064 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule T1       sets          0 steps        75813 cut          0 times,   4251 systems left out, systems with a different result: 0
+   rule T2       sets          0 steps         9260 cut          0 times,   4530 systems left out, systems with a different result: 0
+   rule A joins  sets          0 steps        15867 cut       6607 times,      0 systems left out, systems with a different result: 0
+   rule A size   sets          0 steps         8031 cut       4908 times,      0 systems left out, systems with a different result: 0
+   rule B        sets          0 steps        72267 cut      39235 times,      0 systems left out, systems with a different result: 0
+   rule C        sets          0 steps        80064 cut          0 times,      0 systems left out, systems with a different result: 0
+   rule all      sets          0 steps         2931 cut       1871 times,   4552 systems left out, systems with a different result: 0

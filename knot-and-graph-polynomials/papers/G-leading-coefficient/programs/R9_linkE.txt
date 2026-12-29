@@ -1,0 +1,5 @@
+E strands 5 letters 53 nu 3 |Tors| 1 Q=0 on K True c_0.. [0, 0, 288, -145]
+mirror image of E strands 5 letters 53 nu 3 |Tors| 1 Q=0 on K True c_0.. [0, 0, 288, -431]
+signed Theorem B for E: [links, c!=0, T-term!=0, odd n, signed failures, failures] {3: [1, 1, 1, 1, 0, 0]}
+E # U_2 strands 6 letters 53 nu 4 |Tors| 1 Q=0 on K True c_0.. [0, 0, 0, 288, -145]
+V_E, powers of s: {23: 1, 21: -1, 19: -2, 17: 8, 15: -11, 13: 3, 11: 12, 9: -24, 7: 20, 5: -3, 3: -16, 1: 22, -1: -26, -3: 14, -7: -17, -9: 28, -11: -25, -13: 7, -15: 11, -17: -18, -19: 12, -21: -2, -23: -3, -25: 3, -27: -1}

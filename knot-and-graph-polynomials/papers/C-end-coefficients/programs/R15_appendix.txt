@@ -1,0 +1,22 @@
+S1 1.0 True
+S2 0.900067 True
+I1 0.97037 True
+I2 0.892229 True
+I3 0.999405 True
+I4.0 0.848127 True
+I4.b 0.967184 True
+I4.c 0.998321 True
+T.a2 0.849466 True
+T.a3 0.995168 True
+N.a1 0.587694 True
+N.a2 0.902487 True
+N.c 0.963526 True
+random pictures 60000 largest ratio f/Phi 0.8922294280965021
+complete, leaves 2 rank 1 |f| 1
+complete, leaves 3 rank 2 |f| 2
+complete, leaves 4 rank 3 |f| 4
+complete, leaves 5 rank 4 |f| 8
+complete, leaves 6 rank 5 |f| 16
+complete, leaves 7 rank 6 |f| 32
+fans a+b=4..12 agree
+m(11,19)<= 97  m(11,18)<= 81  2m(10,17)= 110  G1,G2 thresholds for 117: 49 62  m(12,21)<= 162  G1 for 189: 73

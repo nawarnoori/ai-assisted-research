@@ -1,0 +1,116 @@
+A': d=2 j=1 finite, equal exponents: 595
+A': d=3 j=1 cap/INF: 128
+A': d=3 j=1 finite, equal exponents: 309
+A': d=3 j=1 finite, mixed exponents: 121
+A': d=4 j=1 cap/INF: 97
+A': d=4 j=1 finite, equal exponents: 110
+A': d=4 j=1 finite, mixed exponents: 108
+A': d=4 j=2 finite, equal exponents: 347
+A': d=5 j=1 cap/INF: 108
+A': d=5 j=1 finite, equal exponents: 91
+A': d=5 j=1 finite, mixed exponents: 139
+A': d=5 j=2 cap/INF: 68
+A': d=5 j=2 finite, equal exponents: 172
+A': d=5 j=2 finite, mixed exponents: 118
+A': d=6 j=1 cap/INF: 144
+A': d=6 j=1 finite, equal exponents: 67
+A': d=6 j=1 finite, mixed exponents: 97
+A': d=6 j=2 cap/INF: 88
+A': d=6 j=2 finite, equal exponents: 101
+A': d=6 j=2 finite, mixed exponents: 125
+A': d=7 j=1 cap/INF: 145
+A': d=7 j=1 finite, equal exponents: 74
+A': d=7 j=1 finite, mixed exponents: 39
+A': d=7 j=2 cap/INF: 72
+A': d=7 j=2 finite, equal exponents: 87
+A': d=7 j=2 finite, mixed exponents: 84
+A': d=8 j=1 cap/INF: 98
+A': d=8 j=1 finite, equal exponents: 74
+A': d=8 j=1 finite, mixed exponents: 11
+A': d=8 j=2 cap/INF: 82
+A': d=8 j=2 finite, equal exponents: 81
+A': d=8 j=2 finite, mixed exponents: 30
+A': sign changed in the exceptional case: 270
+A': sign changed in the first factor: 892
+B: p=11 d=2 j=1 finite, equal exponents: 357
+B: p=11 d=3 j=1 cap/INF: 167
+B: p=11 d=3 j=1 finite, equal exponents: 96
+B: p=11 d=3 j=1 finite, mixed exponents: 59
+B: p=11 d=4 j=1 cap/INF: 122
+B: p=11 d=4 j=1 finite, equal exponents: 47
+B: p=11 d=4 j=1 finite, mixed exponents: 57
+B: p=11 d=4 j=2 finite, equal exponents: 219
+B: p=11 d=5 j=1 cap/INF: 126
+B: p=11 d=5 j=1 finite, equal exponents: 31
+B: p=11 d=5 j=1 finite, mixed exponents: 42
+B: p=11 d=5 j=2 cap/INF: 100
+B: p=11 d=5 j=2 finite, equal exponents: 51
+B: p=11 d=5 j=2 finite, mixed exponents: 69
+B: p=11 d=6 j=1 cap/INF: 167
+B: p=11 d=6 j=2 cap/INF: 83
+B: p=11 d=6 j=2 finite, equal exponents: 36
+B: p=11 d=6 j=2 finite, mixed exponents: 47
+B: p=11 d=7 j=1 cap/INF: 139
+B: p=11 d=7 j=2 cap/INF: 71
+B: p=11 d=7 j=2 finite, equal exponents: 37
+B: p=11 d=7 j=2 finite, mixed exponents: 23
+B: p=11 d=8 j=1 cap/INF: 68
+B: p=11 d=8 j=2 cap/INF: 89
+B: p=5 d=2 j=1 finite, equal exponents: 405
+B: p=5 d=3 j=1 cap/INF: 174
+B: p=5 d=3 j=1 finite, equal exponents: 114
+B: p=5 d=3 j=1 finite, mixed exponents: 72
+B: p=5 d=4 j=1 cap/INF: 123
+B: p=5 d=4 j=1 finite, equal exponents: 42
+B: p=5 d=4 j=1 finite, mixed exponents: 52
+B: p=5 d=4 j=2 finite, equal exponents: 241
+B: p=5 d=5 j=1 cap/INF: 110
+B: p=5 d=5 j=1 finite, equal exponents: 37
+B: p=5 d=5 j=1 finite, mixed exponents: 48
+B: p=5 d=5 j=2 cap/INF: 98
+B: p=5 d=5 j=2 finite, equal exponents: 57
+B: p=5 d=5 j=2 finite, mixed exponents: 47
+B: p=5 d=6 j=1 cap/INF: 111
+B: p=5 d=6 j=1 finite, equal exponents: 37
+B: p=5 d=6 j=1 finite, mixed exponents: 28
+B: p=5 d=6 j=2 cap/INF: 82
+B: p=5 d=6 j=2 finite, equal exponents: 46
+B: p=5 d=6 j=2 finite, mixed exponents: 35
+B: p=5 d=7 j=1 cap/INF: 88
+B: p=5 d=7 j=1 finite, equal exponents: 34
+B: p=5 d=7 j=1 finite, mixed exponents: 10
+B: p=5 d=7 j=2 cap/INF: 62
+B: p=5 d=7 j=2 finite, equal exponents: 38
+B: p=5 d=7 j=2 finite, mixed exponents: 39
+B: p=5 d=8 j=1 cap/INF: 64
+B: p=5 d=8 j=2 cap/INF: 56
+B: p=5 d=8 j=2 finite, equal exponents: 25
+B: p=5 d=8 j=2 finite, mixed exponents: 2
+B: p=7 d=2 j=1 finite, equal exponents: 399
+B: p=7 d=3 j=1 cap/INF: 162
+B: p=7 d=3 j=1 finite, equal exponents: 96
+B: p=7 d=3 j=1 finite, mixed exponents: 83
+B: p=7 d=4 j=1 cap/INF: 129
+B: p=7 d=4 j=1 finite, equal exponents: 44
+B: p=7 d=4 j=1 finite, mixed exponents: 54
+B: p=7 d=4 j=2 finite, equal exponents: 232
+B: p=7 d=5 j=1 cap/INF: 112
+B: p=7 d=5 j=1 finite, equal exponents: 26
+B: p=7 d=5 j=1 finite, mixed exponents: 31
+B: p=7 d=5 j=2 cap/INF: 90
+B: p=7 d=5 j=2 finite, equal exponents: 53
+B: p=7 d=5 j=2 finite, mixed exponents: 46
+B: p=7 d=6 j=1 cap/INF: 123
+B: p=7 d=6 j=1 finite, equal exponents: 29
+B: p=7 d=6 j=1 finite, mixed exponents: 23
+B: p=7 d=6 j=2 cap/INF: 82
+B: p=7 d=6 j=2 finite, equal exponents: 42
+B: p=7 d=6 j=2 finite, mixed exponents: 48
+B: p=7 d=7 j=1 cap/INF: 127
+B: p=7 d=7 j=2 cap/INF: 74
+B: p=7 d=7 j=2 finite, equal exponents: 46
+B: p=7 d=7 j=2 finite, mixed exponents: 21
+B: p=7 d=8 j=1 cap/INF: 63
+B: p=7 d=8 j=2 cap/INF: 52
+B: p=7 d=8 j=2 finite, equal exponents: 31
+failures 0

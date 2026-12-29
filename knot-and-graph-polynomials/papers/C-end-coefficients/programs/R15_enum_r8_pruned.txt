@@ -1,0 +1,10 @@
+r=8 n=8 mode=1 mindeg=2 Ysystems=65 nodes=24331 sets=998 iso=0 max|f|=5 graphs_at_max=5 max|X|=11 by|X|(sets,max)=[(8, (51, 4)), (9, (421, 5)), (10, (406, 3)), (11, (120, 3))] t=0.0s
+r=8 n=9 mode=1 mindeg=2 Ysystems=175 nodes=202242 sets=78624 iso=0 max|f|=8 graphs_at_max=7 max|X|=15 by|X|(sets,max)=[(9, (6327, 8)), (10, (18383, 7)), (11, (23014, 8)), (12, (17977, 8)), (13, (9532, 6)), (14, (2962, 3)), (15, (429, 3))] t=1.5s
+r=8 n=10 mode=1 mindeg=2 Ysystems=490 nodes=867428 sets=410874 iso=0 max|f|=11 graphs_at_max=3 max|X|=15 by|X|(sets,max)=[(10, (77151, 10)), (11, (142202, 11)), (12, (122571, 10)), (13, (55280, 8)), (14, (12383, 8)), (15, (1287, 7))] t=5.2s
+r=8 n=11 mode=1 mindeg=2 Ysystems=1473 nodes=2495932 sets=1096478 iso=0 max|f|=14 graphs_at_max=1 max|X|=15 by|X|(sets,max)=[(11, (363321, 13)), (12, (428460, 14)), (13, (236403, 12)), (14, (61001, 12)), (15, (7293, 11))] t=13.8s
+r=8 n=12 mode=1 mindeg=2 Ysystems=4588 nodes=4295108 sets=1316104 iso=0 max|f|=18 graphs_at_max=1 max|X|=15 by|X|(sets,max)=[(12, (649625, 16)), (13, (485036, 18)), (14, (159564, 16)), (15, (21879, 15))] t=20.8s
+r=8 n=13 mode=1 mindeg=2 Ysystems=14782 nodes=6482638 sets=757127 iso=0 max|f|=21 graphs_at_max=13 max|X|=15 by|X|(sets,max)=[(13, (498506, 21)), (14, (220440, 21)), (15, (38181, 17))] t=16.3s
+r=8 n=14 mode=1 mindeg=2 Ysystems=48678 nodes=12310736 sets=168458 iso=0 max|f|=26 graphs_at_max=1 max|X|=15 by|X|(sets,max)=[(14, (136712, 26)), (15, (31746, 21))] t=12.9s
+r=8 n=15 mode=1 mindeg=2 Ysystems=163414 nodes=30858350 sets=11583 iso=0 max|f|=34 graphs_at_max=1 max|X|=15 by|X|(sets,max)=[(15, (11583, 34))] t=30.5s
+r=8 n=16 mode=1 mindeg=2 Ysystems=555885 nodes=81720267 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=120.4s
+TOTAL r=8 different graphs=0 max|f|=34

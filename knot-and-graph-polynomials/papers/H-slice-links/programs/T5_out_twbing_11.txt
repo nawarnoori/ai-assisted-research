@@ -1,0 +1,1 @@
+twbing 1500 seed 11 {'links': 1491, 'W not Laurent': 1491, 'repeated diagrams (skipped)': 9, 'distinct (W,prod)': 0}

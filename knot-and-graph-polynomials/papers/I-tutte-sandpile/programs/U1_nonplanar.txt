@@ -1,0 +1,7 @@
+{'graphs': 2500, 'Fitt_2!=1': 754, 'Fitt_4!=1': 50, 'two-variable fails': 220, 'hyperbola fails': 220, 'Thm 1.6 analogue fails': 24, 'Thm 1.7 analogue fails': 169}
+two-variable failures by (c,m): {(0, 1): 220}
+violations of |T(-t,-1/t)|^2=3^d at t=e^{i pi/3}: 0
+forest formula checked on 400 weighted graphs, c=1,2; mismatches 0
+K_n: n, connected unicyclic subgraphs mod n, by the transfer program: [(5, 2), (7, 3)]
+K_p by the cycle-length formula: [(5, 2, 2), (7, 3, 3), (11, 5, 5), (13, 6, 6), (17, 8, 8), (19, 9, 9)]
+K33 N: {(1, 0): 117, (0, 0): 81, (0, 1): 78}

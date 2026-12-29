@@ -1,0 +1,13 @@
+wh2 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 248, (1, 3): 1, (2, 4): 132, (2, 5): 3} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+wh3 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 371, (2, 4): 372, (3, 6): 120, (3, 7): 8} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+wh4 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 485, (2, 4): 706, (3, 6): 472, (3, 7): 19, (4, 8): 124, (4, 9): 5, (4, 10): 1} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+rib2 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 32, (2, 4): 34, (2, 5): 1, (2, 6): 1, (2, 8): 2} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+rib3 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 8, (2, 4): 13, (3, 6): 4, (3, 9): 1} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+rib4 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 10, (2, 4): 6, (3, 6): 1} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+bdry 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 247, (1, 3): 10, (2, 4): 125, (2, 5): 7} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+bing2 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(2, 4): 56} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+bing3 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 3, (2, 4): 3, (3, 6): 3} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+whrib 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 121, (2, 4): 2, (2, 5): 5} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+inf2 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 59, (2, 4): 30, (2, 6): 1} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+inf3 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 78, (2, 4): 47, (3, 6): 8} ; links whose Milnor numbers of length <=5 were computed and vanish: 25
+inf4 150 links; violations of Lemma 3: 0 ; number of nonzero Y_S by (|S|, order at t=1): {(1, 2): 79, (2, 4): 45, (3, 6): 5} ; links whose Milnor numbers of length <=5 were computed and vanish: 25

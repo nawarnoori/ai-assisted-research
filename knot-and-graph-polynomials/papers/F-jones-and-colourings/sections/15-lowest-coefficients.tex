@@ -1,0 +1,108 @@
+\section{The lowest coefficients of a closed braid}\label{sec:lowest}
+
+In this section $\beta$ is a braid on an odd number $n$ of strands, $L$ is its closure, and $B=b^0(\beta)$. By Lemma~\ref{lem:trace}, $\tr(S_\beta)$ is $\pm s^iV_L$, and it lies in $R$. So we can take
+\begin{equation}\label{eq:trbeta}
+\tr(S_\beta)=\sum_jc_jx^j
+\end{equation}
+as the expansion \eqref{eq:expansion} of $V_L$; the sign does not matter for the statements below. The letter $q$ is $3$ or $9$.
+
+\subsection{A formula for the first coefficient}
+Suppose that $(B-1)|_W$ is equivalent over $\Z/q$ to $\operatorname{diag}(C,0_r)$, where $C$ is invertible, $0_r$ is the zero matrix of size $r$, and $r=2$ or $r=4$. For $q=3$ this only says that $d(L)=r$. The module $\mathcal K_q=\ker(B-1\,|\,W\otimes\Z/q)$ is then free of rank $r$. Let $k_1,\dots,k_r$ be a basis of $\mathcal K_q$, and let $k_{j,1}$ be the first coordinate of $k_j$.
+
+For a subset $I=\{i_1<i_2\}$ of $\{1,2,3,4\}$ let $I'$ be its complement, let $\varepsilon_I$ be the sign of the permutation $(I,I')$, and write $Q_\beta(k_I;k_J)$ for $Q_\beta(k_{i_1},k_{i_2};k_{j_1},k_{j_2})$.
+
+\begin{lemma}\label{lem:lowest}
+There is an invertible element $\mathcal D$ of $\Z/q$ with the following properties. It depends only on $B$ and on the basis $k_1,\dots,k_r$.
+\begin{enumerate}
+\item[\textup{(a)}] For $r=2$ we have $c_1\equiv \mathcal D\cdot Q_\beta(k_1,k_2;k_1,k_2)$ modulo $q$.
+\item[\textup{(b)}] For $r=4$ we have $c_2\equiv \mathcal D\cdot\mathcal T$ modulo $q$ with
+\[
+\mathcal T=\tfrac12\sum_{I,J}\varepsilon_I\varepsilon_J\,Q_\beta(k_I;k_J)\,Q_\beta(k_{I'};k_{J'}),
+\]
+where $I$ and $J$ run over the subsets of $\{1,2,3,4\}$ with two elements.
+\item[\textup{(c)}] For $f_1,\dots,f_r\in W$ and $\psi_1,\dots,\psi_r\in M^*$ we have, modulo $q$,
+\[
+\sum_{\Omega\subset\{2,\dots,n\}}(-1)^{|\Omega|}\plat\Omega{f_1\cdots f_r\,\iota_{\psi_r}\cdots\iota_{\psi_1}\Lambda(B)|\Omega}\equiv \mathcal D\cdot\det\bigl(\langle k_j,f_i\rangle\bigr)\cdot\det\bigl(\psi_i(y_j)\bigr),
+\]
+where $y_j=k_j-k_{j,1}f_0$. With fewer than $r$ factors $f_i$ and $\psi_i$ the sum is $0$ modulo $q$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Let $M'$, $\pr$, $\inc$ and $N=1-\pr B\inc$ be as in \eqref{eq:N}. All modules are taken over $\Z/q$.
+
+\emph{$N$ is equivalent to $(1-B)|_W$.} For $y\in M'$ we have $\pr(y)=y$, and $f_0$ is fixed by $B$. So
+\[
+Ny=\pr(1-B)y=\pr(1-B)(y-\alt(y)f_0).
+\]
+The map $M'\to W$, $y\mapsto y-\alt(y)f_0$, and the map $\pr\colon W\to M'$ are isomorphisms, because $M=W\oplus\Z e_1=M'\oplus\Z f_0$; the first coordinate of $f_0$ is $1$.
+
+\emph{The kernels of $N$.} The right kernel of $N$ is spanned by the vectors $y_j=k_j-k_{j,1}f_0$. Let $\kappa$ be a form on $M'$ with $\kappa N=0$. Then $\kappa\circ\pr$ vanishes on $(1-B)M$, because $(1-B)M=(1-B)M'$. So it is a form on $M$ that is invariant under $B$ and vanishes on $e_1$. Every form on $M$ is $\langle v,\cdot\rangle+k\,\alt$ with $v\in W$, and it is invariant if and only if $v\in\mathcal K_q$. So the left kernel of $N$ is spanned by the forms $\kappa_j$ with
+\begin{equation}\label{eq:kappa}
+\kappa_j\circ\pr=\langle k_j,\cdot\rangle-\langle k_j,e_1\rangle\,\alt .
+\end{equation}
+
+\emph{A determinant.} Let $u_1,\dots,u_l\in M'$ and let $\psi'_1,\dots,\psi'_l$ be forms on $M'$. We write $u\otimes\psi'$ for the map $y\mapsto\psi'(y)u$. Let $\epsilon_1,\dots,\epsilon_l$ be variables. The coefficient of $\epsilon_1\cdots\epsilon_l$ in $\det(N+\sum_i\epsilon_iu_i\otimes\psi'_i)$ is a combination of minors of $N$ of size $n-1-l$. For $l<r$ all these minors are $0$ modulo $q$. For $l=r$ choose invertible matrices $\mathsf U,\mathsf V$ with $\mathsf UN\mathsf V=\operatorname{diag}(C',0_r)$ such that the last rows of $\mathsf U$ are the $\kappa_j$ and the last columns of $\mathsf V$ are the $y_j$. Then the coefficient is
+\begin{equation}\label{eq:D}
+\mathcal D\cdot\det\bigl(\kappa_j(u_i)\bigr)\cdot\det\bigl(\psi'_i(y_j)\bigr),\qquad \mathcal D=\frac{\det C'}{\det\mathsf U\,\det\mathsf V},
+\end{equation}
+because the coefficient of $\epsilon_1\cdots\epsilon_r$ in $\det(\sum_i\epsilon_i\,a_i\otimes b_i)$, for columns $a_i$ and rows $b_i$ of length $r$, is $\det(a)\det(b)$. The forms $\kappa_j$ and the vectors $y_j$ are determined by the $k_j$. By \eqref{eq:D}, applied to vectors and forms for which the two determinants are invertible, $\mathcal D$ depends only on $N$, the $\kappa_j$ and the $y_j$. So it depends only on $B$ and on the basis.
+
+\emph{The operators.} Let $Z=f_1\cdots f_l\,\iota_{\psi_l}\cdots\iota_{\psi_1}$ with $f_i\in M$ and $\psi_i\in M^*$. This is the coefficient of $\epsilon_1\cdots\epsilon_l$ in $\Lambda(1+\sum_i\epsilon_if_i\otimes\psi_i)$. For a linear map $G\colon M\to M$ and a variable $z$ we have
+\[
+\sum_{\Omega\subset\{2,\dots,n\}}z^{|\Omega|}\plat\Omega{\Lambda(G)|\Omega}=\det(1+z\,\pr G\inc).
+\]
+So $\tr(Z\Lambda(B))$ is the coefficient of $\epsilon_1\cdots\epsilon_l$ in
+\begin{equation}\label{eq:detseries}
+\det\Bigl(1+t\,\pr B\inc+t\sum_i\epsilon_i\,\pr(f_i)\otimes(\psi_i\circ B\inc)\Bigr),\qquad t=-1+x .
+\end{equation}
+At $x=0$ this is $\det\bigl(N-\sum_i\epsilon_i\,\pr(f_i)\otimes(\psi_i\circ B\inc)\bigr)$. For $l<r$ the coefficient is $0$ modulo $q$. For $l=r$ it is, by \eqref{eq:D},
+\[
+(-1)^rD\cdot\det\bigl(\kappa_j(\pr f_i)\bigr)\cdot\det\bigl(\psi_i(By_j)\bigr),
+\]
+and $By_j=y_j$. If $f_i\in W$, then $\kappa_j(\pr f_i)=\langle k_j,f_i\rangle$ by \eqref{eq:kappa}, since $\alt(f_i)=0$. As $r$ is even, this proves (c).
+
+\emph{Which terms contribute to $c_{r/2}$.} By Lemma~\ref{lem:symbol}(c), $S_\beta=F_\beta\Lambda(B)$ with $F_\beta=\sum_kx^kY_k$, and $Y_k$ is a combination of operators with at most $2k$ pairs. In \eqref{eq:detseries} the matrix is $N+x\,\pr B\inc$ plus the terms with the $\epsilon_i$. So the coefficient of $x^m$ in the coefficient of $\epsilon_1\cdots\epsilon_l$ is a combination of minors of $N$ of size at least $n-1-l-m$. It is $0$ modulo $q$ if $l+m<r$. A term of $Y_k$ with $l$ pairs can contribute to the coefficient of $x^{r/2}$ in $\tr(S_\beta)$ only through $m=r/2-k\ge0$, and
+\[
+l+m\le2k+\tfrac r2-k=\tfrac r2+k\le r .
+\]
+Equality holds only for $k=r/2$, $l=2k=r$ and $m=0$. So $c_{r/2}$ is determined by the part of $Y_{r/2}$ with exactly $r$ pairs. This part is the coefficient of $x^{r/2}$ in the symbol $\exp(x\,Q_\beta)$ of $F_\beta$ (Lemma~\ref{lem:Q}). It is $Q_\beta$ for $r=2$ and $\frac12Q_\beta^2$ for $r=4$.
+
+\emph{Evaluation.} A term $f_1\cdots f_r\,\psi_r\cdots\psi_1$ of this part contributes $\mathcal D\cdot\det(\kappa_j(\pr f_i))\cdot\det(\psi_i(y_j))$. This is $\mathcal D$ times the value of the function \eqref{eq:function} at the forms $\kappa_1\circ\pr,\dots,\kappa_r\circ\pr$ and the vectors $y_1,\dots,y_r$. So for $r=2$ we get
+\[
+c_1\equiv \mathcal D\cdot Q_\beta(\kappa_1\circ\pr,\kappa_2\circ\pr;\,y_1,y_2).
+\]
+For $r=4$ the function that belongs to a product of two elements of $\Lambda^2M\otimes\Lambda^2M^*$ is a sum of products of two determinants of size $4$. We expand both determinants by the rule of Laplace along pairs of arguments. For $\frac12Q_\beta^2$ this gives the sum in (b), with $\kappa_j\circ\pr$ and $y_j$ in the place of $\langle k_j,\cdot\rangle$ and $k_j$. The forms $\kappa_j\circ\pr$ differ from $\langle k_j,\cdot\rangle$ by multiples of $\alt$, and the vectors $y_j$ differ from $k_j$ by multiples of $f_0$. By Lemma~\ref{lem:curvature}(c), with $R'=\Z/q$, this does not change the values of $Q_\beta$.
+\end{proof}
+
+If the basis $k_1,\dots,k_r$ is replaced by another one with determinant $\theta$, then $\mathcal D$ is multiplied by $\theta^{-2}$. So for $q=3$ the number $\mathcal D\in\{1,-1\}$ does not depend on the basis.
+
+\subsection{The tensor is alternating modulo \texorpdfstring{$3$}{3}}
+\begin{lemma}\label{lem:alternating}
+Let $d(L)=4$, and let $k_1,\dots,k_4$ be a basis of $\mathcal K_3$. Then $Q_\beta$ modulo $3$, restricted to $\mathcal K_3$, is an alternating function of its four arguments. So
+\begin{equation}\label{eq:lambda}
+Q_\beta(v,v';y,y')=\lambda\cdot\det(v,v',y,y')\quad\text{for }v,v',y,y'\in\mathcal K_3,\qquad\lambda=Q_\beta(k_1,k_2;k_3,k_4)\in\F_3,
+\end{equation}
+where $\det$ is the determinant with respect to the basis $k_1,\dots,k_4$.
+\end{lemma}
+\begin{proof}
+\emph{Step 1: $Q_\beta(k,k';k,k')=0$ for all $k,k'\in\mathcal K_3$.} We may assume that $k$ and $k'$ are linearly independent. Let $\Pi$ be their span, and let $\mu_1,\mu_2$ be two independent functionals on $\mathcal K_3$ whose common kernel is $\Pi$. By Lemma~\ref{lem:vectors} there are braids $g_1,g_2$ and indices $i_1,i_2$ such that for $v_j=b^0(g_j)w_{i_j}$ we have $\langle v_j,\cdot\rangle=\mu_j$ on $\mathcal K_3$. Let
+\[
+\gamma_j=g_j\sigma_{i_j}g_j^{-1},\qquad\beta''=\beta\gamma_1\gamma_2,\qquad T_j=T_{v_j}=b^0(\gamma_j).
+\]
+
+\emph{The kernel of $b^0(\beta'')-1$ on $W\otimes\F_3$ is $\Pi$.} Clearly $\Pi$ lies in it. Let $BT_1T_2y=y$. Then $y-T_1T_2y$ is a combination of $v_1$ and $v_2$, and it is equal to $y-B^{-1}y$, which is orthogonal to $\mathcal K_3$. A combination of $v_1$ and $v_2$ that is orthogonal to $\mathcal K_3$ is $0$, because $\mu_1$ and $\mu_2$ are independent. So $B^{-1}y=y$, that is, $y\in\mathcal K_3$, and $T_1T_2y=y$. Hence $T_2y=T_1^{-1}y$, that is, $-\langle v_2,y\rangle v_2=\langle v_1,y\rangle v_1$. Since $v_1$ and $v_2$ are independent, both products are $0$, and $y\in\Pi$.
+
+\emph{The coefficient $c_1$.} So the closure $L''$ of $\beta''$ has $d(L'')=2$. By Theorem~\ref{thm:F}, $V_{L''}\in J_2$, and so $3$ divides its coefficient $c_1$. By Lemma~\ref{lem:lowest}(a) for $q=3$ we get $Q_{\beta''}(k,k';k,k')=0$.
+
+\emph{$Q_{\beta''}(k,k';k,k')=Q_\beta(k,k';k,k')$.} By \eqref{eq:cocycle}, $Q_{\beta''}=Q_\beta+BQ_{\gamma_1}+BT_1Q_{\gamma_2}$. On vectors that are fixed by $B$, $T_1$ and $T_2$ this is $Q_\beta+Q_{\gamma_1}+Q_{\gamma_2}$. Moreover
+\[
+Q_{\gamma_j}=Q_{g_j}+b^0(g_j)\,\pi_{i_j}-T_j\,Q_{g_j},
+\]
+because \eqref{eq:cocycle} gives $Q_{g^{-1}}=-b^0(g)^{-1}Q_g$. On vectors that are fixed by $T_j$ the first and the third term cancel. The value of $b^0(g_j)\pi_{i_j}$ at $(k,k';k,k')$ has the factor
+\[
+\det\begin{pmatrix}y_i&y_{i+1}\\y'_i&y'_{i+1}\end{pmatrix},\qquad y=b^0(g_j)^{-1}k,\quad y'=b^0(g_j)^{-1}k',\quad i=i_j .
+\]
+Since $y_{i+1}-y_i=\langle w_i,y\rangle=\langle v_j,k\rangle=0$, and in the same way $y'_{i+1}=y'_i$, this factor is $0$.
+
+\emph{Step 2: polarisation.} Write $Q$ for $Q_\beta$ on $\mathcal K_3$, with four arguments. It changes its sign if we exchange the first two or the last two arguments, and by Lemma~\ref{lem:curvature}(a) it does not change if we exchange the two pairs. Let $k,k',l,l'\in\mathcal K_3$. In $Q(k,k';k,k')=0$ we replace $k$ by $k+l$ and get $2\,Q(k,k';l,k')=0$. Here we replace $k'$ by $k'+l'$ and get $Q(k,k';l,l')=-Q(k,l';l,k')$. So $Q$ changes its sign under the transpositions $(1\,2)$, $(3\,4)$ and $(2\,4)$ of the four places. These generate all permutations, so $Q$ changes by the sign of each permutation. Since $2$ is invertible, $Q$ is $0$ if two arguments are equal. An alternating function of four arguments on a space of dimension $4$ is a multiple of the determinant.
+\end{proof}

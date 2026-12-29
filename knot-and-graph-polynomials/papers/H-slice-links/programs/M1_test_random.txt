@@ -1,0 +1,26 @@
+M1_t_br {'lk 0, V(-1) != 0': 33449, 'lk 0, V(-1)=0': 116547, 'W != v': 193, 'mu computed': 6115, 'mu != 0': 82, 'mu = 4 mod 8': 80, 'repeated diagram': 4}
+   mu mod 16 = 0, W-v mod 128 = 0 5923
+   mu mod 16 = 0, W-v mod 128 = 32 13
+   mu mod 16 = 0, W-v mod 128 = 64 1
+   mu mod 16 = 0, W-v mod 128 = 96 96
+   mu mod 16 = 12, W-v mod 128 = 112 18
+   mu mod 16 = 12, W-v mod 128 = 16 13
+   mu mod 16 = 12, W-v mod 128 = 48 5
+   mu mod 16 = 12, W-v mod 128 = 80 4
+   mu mod 16 = 4, W-v mod 128 = 112 18
+   mu mod 16 = 4, W-v mod 128 = 16 18
+   mu mod 16 = 4, W-v mod 128 = 48 2
+   mu mod 16 = 4, W-v mod 128 = 80 2
+   mu mod 16 = 8, W-v mod 128 = 32 1
+   mu mod 16 = 8, W-v mod 128 = 96 1
+M1_t_pl {'lk 0, V(-1) != 0': 13193, 'lk != 0': 15586, 'lk 0, V(-1)=0': 121221, 'W != v': 18, 'mu computed': 5244, 'mu != 0': 14, 'mu = 4 mod 8': 13, 'no place to cut': 983}
+   mu mod 16 = 0, W-v mod 128 = 0 5226
+   mu mod 16 = 0, W-v mod 128 = 32 1
+   mu mod 16 = 0, W-v mod 128 = 64 1
+   mu mod 16 = 0, W-v mod 128 = 96 2
+   mu mod 16 = 12, W-v mod 128 = 112 4
+   mu mod 16 = 12, W-v mod 128 = 16 4
+   mu mod 16 = 4, W-v mod 128 = 112 2
+   mu mod 16 = 4, W-v mod 128 = 16 2
+   mu mod 16 = 4, W-v mod 128 = 48 1
+   mu mod 16 = 8, W-v mod 128 = 32 1

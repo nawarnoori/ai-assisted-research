@@ -1,0 +1,15 @@
+det 0 (P,Q) != 0 1190
+det 0 4 | m 1786
+det 0 4 | m, eps1+eps2 odd 952
+det 0 A4 Lie: False 982
+det 0 A5 Lie: False 982
+det 0 all 1786
+det 0 m != 0 982
+random (P,Q) != 0 426
+random 4 | m 3139
+random 4 | m, eps1+eps2 odd 6
+random A4 Lie: False 873
+random A5 Lie: False 873
+random all 4000
+random m != 0 873
+no failure of (b), (c), (d)

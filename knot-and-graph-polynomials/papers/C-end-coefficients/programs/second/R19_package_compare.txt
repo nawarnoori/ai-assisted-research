@@ -1,0 +1,17 @@
+rank 2 sets by (n,|X|) equal to the search without rules: True 1 largest b 2 F 2
+rank 3 sets by (n,|X|) equal to the search without rules: True 5 largest b 3 F 3
+rank 4 sets by (n,|X|) equal to the search without rules: True 52 largest b 5 F 5
+rank 5 sets by (n,|X|) equal to the search without rules: True 605 largest b 8 F 8
+rank 6 sets by (n,|X|) equal to the search without rules: True 9430 largest b 13 F 13
+rank 7 sets by (n,|X|) equal to the search without rules: True 174037 largest b 21 F 21
+rank 8 sets by (n,|X|) equal to the search without rules: True 3840246 largest b 34 F 34
+largest b for rank <= 2 by size of the smaller class s = 2..: [1, 2]
+largest b for rank <= 3 by size of the smaller class s = 2..: [1, 2, 2, 3]
+largest b for rank <= 4 by size of the smaller class s = 2..: [1, 2, 2, 3, 4, 5]
+largest b for rank <= 5 by size of the smaller class s = 2..: [1, 2, 2, 3, 4, 5, 6, 8]
+largest b for rank <= 6 by size of the smaller class s = 2..: [1, 2, 2, 3, 4, 5, 7, 8, 10, 13]
+largest b for rank <= 7 by size of the smaller class s = 2..: [1, 2, 2, 3, 4, 5, 7, 8, 11, 13, 16, 21]
+largest b for rank <= 8 by size of the smaller class s = 2..: [1, 2, 2, 3, 4, 5, 7, 8, 11, 14, 18, 21, 26, 34]
+m(5,8), m(6,10), m(7,12), m(8,14) = 6 10 16 26
+m(9,15) <= 37 ; m(10,16) <= 52 ; m(10,17) <= 63 ; m(11,19) <= 105  (paper: 37, -, 63, 105)
+with the lists for (9,16), (10,18), (11,20):  2m(9,16) = 84 <= 89;  2m(10,18) = 136 <= 144;  2m(11,20) = 220 <= 233

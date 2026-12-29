@@ -1,0 +1,2 @@
+doubled diagrams 400 with f != 0: 19 : knot, other potential end +-1, span = c-g
+random Montesinos diagrams with c(D)-span=2: 2553 refined bound holds, attained with e>1 in 93

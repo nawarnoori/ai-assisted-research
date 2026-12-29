@@ -1,0 +1,4 @@
+rib22_4285 mu 2 cr 24 states 42 lk0 1 | 0:9 1:1 01:-23
+braid1_6317 mu 2 cr 12 states 14 lk0 1 | 0:1 1:-3 01:-19
+split_fig8_unknot mu 2 cr 4 states 5 lk0 1 | 0:5 1:1 01:5
+ribbr1_138:rb mu 2 cr 18 states 14 lk0 1 | 0:9 1:1 01:-23

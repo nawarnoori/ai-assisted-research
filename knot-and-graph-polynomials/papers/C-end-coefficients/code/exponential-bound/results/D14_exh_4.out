@@ -1,0 +1,18 @@
+tree 0, parents 0 0 0: sets with pairwise incomparable paths 18, reduced connected pictures 1
+tree 1, parents 0 0 1: sets with pairwise incomparable paths 14, reduced connected pictures 0
+mode exh, 4 points, part 0 of 1, 2 trees in all; sets of edges of H with pairwise incomparable paths: 32
+reduced connected pictures checked: 1; instances (picture, cluster, x in B): 3; terms checked: 12
+pictures on which the inequality was tested: 1; second evaluator used 30 times, definition used 1 times; single edges skipped: 0
+of the reduced connected pictures checked, with at least 9 points: 0
+cases (number of times checked):
+   I2                             6
+smallest losses seen, as (rank; X; Y), against the claimed losses:
+   I2 / G-N[x]-N[y]                                 claimed (2;3;3)  smallest seen (2;3;3)
+   I2 / G-x-N[u1]-N[u2]                             claimed (2;3;3)  smallest seen (2;3;3)
+largest sum of weights with the TRUE losses, at the weights of A' and at the limit weights:
+   I2                             0.892229  0.928617
+places with y1 = y2: 0, at 0 of them (NT) as printed gives a wrong value; places with y1 != y2 whose neighbourhoods in R overlap: 0
+largest |f|/bound over non-empty pictures: 0.892229 at T: 0-1 0-2 0-3 ; H: 1-2 1-3 2-3
+largest |f|/bound by rank:
+   rank  2: 0.892229 at T: 0-1 0-2 0-3 ; H: 1-2 1-3 2-3
+FAILURES: 0

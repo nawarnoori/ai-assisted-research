@@ -1,0 +1,5 @@
+Rank 10, smaller class 18: search of program E against program C. For E the column 'max b' and the three columns after it use an upper bound for b (exact only above 72).
+classes  different(E) different(C)  only E  only C  other f  max|f|E max|f|C  max b  graphs with max b  b>|f|  torsion  b=0  widest range of degrees
+18 18    8607532    8607532      0      0    0    68    68    68      3    4387742    0    440498 0
+18 19    4298106    4298106      0      0    0    55    55    55      5    2229189    0    204013 0
+all: 12905638 12905638, only E 0, only C 0, other f 0, torsion 0

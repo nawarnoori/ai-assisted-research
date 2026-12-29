@@ -1,0 +1,37 @@
+\section{The values for \texorpdfstring{$d=4$}{d=4} and \texorpdfstring{$d=5$}{d=5}}\label{sec:values}
+
+For $d(L)\le5$ we have $f(d)=d$. So $V_L\in J_d$ by Theorem~\ref{thm:F}, and the type \eqref{eq:type} of $L$ is defined. In this section we determine which types occur for $d=4$ and $d=5$.
+
+\begin{corollary}[the types for $d=4$]\label{cor:dfour}
+Let $d(L)=4$. Up to units, $V_L$ is congruent modulo $J_5$ to $x^4$ or to $x^4-x^2\Phi$. So the type of $L$ is $(1,0,0)$ if $\rho(L)=0$, and $(0,1,0)$ if $\rho(L)=-1$. Both cases occur, for the trivial link with five components and for the Chen link.
+\end{corollary}
+\begin{proof}
+By Proposition~\ref{prop:rho}, $V_L\equiv s^a(\alpha x^4+\alpha'x^2\Phi)$ with $\alpha=\pm1$, and $\alpha'/\alpha=\rho(L)$ is $0$ or $-1$ by Theorem~\ref{thm:P}. Since $x^2\Phi\equiv x^4+3x^2$ modulo $J_5$, the type is $(\alpha+\alpha',\alpha',0)$ up to a factor; the last entry is $0$ because $81\mid c_0$. The examples are in Table~\ref{tab:named}.
+\end{proof}
+
+\begin{proposition}[the types for $d=5$]\label{prop:dfive}
+Let $d(L)=5$. Then $V_L\equiv s^a(\alpha x^5+\alpha'x^3\Phi)$ modulo $J_6$ with $\alpha,\alpha'\in\F_3$ and $\alpha\ne0$. So the type of $L$ is $(1,0,0)$, $(0,1,0)$ or $(1,2,0)$, for $\alpha'/\alpha=0$, $-1$ and $1$. All three types occur.
+\end{proposition}
+\begin{proof}
+By Theorem~\ref{thm:F}, $V_L\in J_5$. So modulo $J_6$ only the terms $c_5x^5$, $c_3x^3$ and $c_1x$ can remain, with $3\mid c_3$ and $9\mid c_1$. By Theorem~\ref{thm:X}, $81\mid c_1$. So the last term lies in $J_6$, and the third entry of the type is $0$. Since $x^3\Phi\equiv x^5+3x^3$ modulo $J_6$, the claim holds with $\alpha'=c_3/3$ and $\alpha=c_5-c_3/3$ modulo $3$. As in the proof of Proposition~\ref{prop:rho}, the value of $V_L$ at $\zeta$ is not a multiple of $\xi^6$ by \eqref{eq:LM}, while $\Phi(\zeta)=0$ and $J_6$ is mapped into the multiples of $\xi^6$. So $\alpha\ne0$. The type is $(\alpha+\alpha',\alpha',0)$ up to a factor, which gives the three vectors.
+
+The first type belongs to the trivial link with six components, and the second one to the Chen link with an additional trivial component. For the third one let $\gamma=(\sigma_1^{-1}\sigma_2\sigma_3\sigma_4^{-1}\sigma_3)^4$ be the braid whose closure is the Chen link. The closure of $\gamma\sigma_5\gamma\sigma_5^{-1}$ on six strands is a link with $42$ crossings and six components. It has $d=5$, and with the factor $t^{-23/2}$ in \eqref{eq:expansion}
+\begin{align*}
+c_0&=0,&c_1&=-2198016,&c_2&=26388288,\\
+c_3&=-151816416,&c_4&=553241688,&c_5&=-1418276107 .
+\end{align*}
+So $c_5\equiv-1$, $c_3/3\equiv1$ and $c_1/9\equiv0$ modulo $3$. The type is $(-1,1,0)$, which is $(1,2,0)$ after scaling. These numbers were computed (Section~\ref{sec:computations}). The $2$-parallel of the Borromean rings is another link with this type (Table~\ref{tab:named}).
+\end{proof}
+
+So for $d=5$ there is no analogue of Theorem~\ref{thm:P}: with $\alpha$ and $\alpha'$ as in the proposition, the quotient $\alpha'/\alpha$ takes all three values. The type $(1,1,0)$ and all types whose third entry is not $0$ are impossible for $d=5$.
+
+\begin{proposition}\label{prop:smoothings}
+Let $L$ be a link with $d(L)=5$ that has a crossing whose two smoothings $L_0$ and $L_\infty$ both have $d=4$. Then $\rho(L_0)=\rho(L_\infty)$.
+\end{proposition}
+\begin{proof}
+The Kauffman bracket gives $V_L=u_0V_{L_0}+u_\infty V_{L_\infty}$ with units of the form $\pm A^i$. As in the proof of Lemma~\ref{lem:skein} both are of the form $\pm s^i$. We put the powers $s^a$ of \eqref{eq:VJ5} into the units, and we write $\alpha_0,\alpha_0'$ and $\alpha_\infty,\alpha_\infty'$ for the numbers \eqref{eq:alpha} of $L_0$ and $L_\infty$. In $J_4/J_5$, a vector space over $\F_9$, the class of $V_L$ is
+\[
+(u_0\alpha_0+u_\infty\alpha_\infty)\,x^4+(u_0\alpha'_0+u_\infty\alpha'_\infty)\,x^2\Phi .
+\]
+Since $d(L)=5$, the value of $V_L$ at $\zeta$ is a multiple of $\xi^5$. So $u_0\alpha_0+u_\infty\alpha_\infty=0$, and the second coefficient is $u_0\alpha_0(\rho(L_0)-\rho(L_\infty))$. By Theorem~\ref{thm:F}, $V_L\in J_5$. So this coefficient is $0$.
+\end{proof}

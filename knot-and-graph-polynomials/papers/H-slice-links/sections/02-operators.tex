@@ -1,0 +1,51 @@
+\section{The braid operators and the trace formula}\label{sec:operators}
+
+This section contains the facts on the Jones polynomial from which the proof of Theorem~\ref{thm:order} starts. They are Lemmas~3.1 and~4.1(a) of the companion paper \cite{PaperF}. We repeat them with their proofs, so that this paper does not depend on that one. Throughout, $s=t^{1/2}$ and $x=t+1$.
+
+\subsection{The Temperley--Lieb action on an exterior algebra}
+Let $n\ge1$, and let $\Lambda$ be the exterior algebra of the free $\Z[t,t^{-1}]$-module with the basis $e_1,\dots,e_n$. For $1\le i<n$ put $w_i=e_i+e_{i+1}$. Let $h_i$ be the linear operator on $\Lambda$ that involves only $e_i$ and $e_{i+1}$ and acts on the exterior algebra of their span by
+\begin{equation}\label{eq:haction}
+1\mapsto0,\qquad e_i\mapsto t\,w_i,\qquad e_{i+1}\mapsto w_i,\qquad e_i\wedge e_{i+1}\mapsto0 .
+\end{equation}
+In detail, $h_i(a\wedge b\wedge c)=a\wedge h_i(b)\wedge c$ if $a$ is a product of elements $e_j$ with $j<i$, $b$ is in the exterior algebra of the span of $e_i,e_{i+1}$, and $c$ is a product of elements $e_j$ with $j>i+1$. This operator preserves the degree.
+
+\begin{lemma}\label{lem:TL}
+We have $h_i^2=x\,h_i$, $h_ih_{i\pm1}h_i=t\,h_i$, and $h_ih_j=h_jh_i$ if $|i-j|\ge2$.
+\end{lemma}
+\begin{proof}
+The first relation holds because the image of $h_i$ on the span of $e_i$ and $e_{i+1}$ consists of multiples of $w_i$, and $h_i(w_i)=(t+1)w_i$. The third one holds because the two operators preserve the degree and involve different basis elements. For the second one it is enough to look at three strands. We write $e_{12}=e_1\wedge e_2$ and so on. By \eqref{eq:haction}, $h_1$ is $0$ on $1,e_3,e_{12},e_{123}$, $h_2$ is $0$ on $1,e_1,e_{23},e_{123}$, and
+\begin{align*}
+h_1&:\ e_1\mapsto tw_1,& e_2&\mapsto w_1,& e_{13}&\mapsto t(e_{13}+e_{23}),& e_{23}&\mapsto e_{13}+e_{23},\\
+h_2&:\ e_2\mapsto tw_2,& e_3&\mapsto w_2,& e_{12}&\mapsto t(e_{12}+e_{13}),& e_{13}&\mapsto e_{12}+e_{13}.
+\end{align*}
+So the image of $h_1$ is spanned by $w_1$ and $e_{13}+e_{23}$, and $h_1h_2$ multiplies both by $t$: we have $w_1\mapsto tw_2\mapsto tw_1$ and $e_{13}+e_{23}\mapsto e_{12}+e_{13}\mapsto t(e_{13}+e_{23})$. The image of $h_2$ is spanned by $w_2$ and $e_{12}+e_{13}$, and $h_2h_1$ multiplies both by $t$: we have $w_2\mapsto w_1\mapsto tw_2$ and $e_{12}+e_{13}\mapsto t(e_{13}+e_{23})\mapsto t(e_{12}+e_{13})$.
+\end{proof}
+
+We put
+\begin{equation}\label{eq:Sdef}
+U_i=1-h_i ,\qquad\text{so that}\qquad U_i^{-1}=1-t^{-1}h_i ,
+\end{equation}
+because $(1-h_i)(1-t^{-1}h_i)=1-(1+t^{-1}-t^{-1}x)h_i=1$. These operators satisfy the braid relations: by Lemma~\ref{lem:TL} and $x-t=1$,
+\[
+U_iU_{i+1}U_i=1-2h_i-h_{i+1}+h_ih_{i+1}+h_{i+1}h_i+(x-t)h_i=1-h_i-h_{i+1}+h_ih_{i+1}+h_{i+1}h_i ,
+\]
+and this is symmetric in $i$ and $i+1$. For a word $\beta$ in the letters $\sigma_1^{\pm1},\dots,\sigma_{n-1}^{\pm1}$ let $U_\beta$ be the product of the operators $U_i^{\pm1}$ of its letters.
+
+\subsection{The trace formula}
+Every link is the closure of a braid, by a theorem of Alexander. For a set $I\subset\{1,\dots,n\}$ let $e_I$ be the product of the $e_i$ with $i\in I$ in increasing order. For an operator $G$ on $\Lambda$ let $\plat I{G|I}$ be the coefficient of $e_I$ in $G(e_I)$. Put
+\begin{equation}\label{eq:trace}
+\mathcal V(\beta)=\sum_{I\subset\{2,\dots,n\}}t^{|I|}\,\plat I{U_\beta|I} .
+\end{equation}
+
+\begin{lemma}\label{lem:trace}
+Let $L$ be the closure of the braid word $\beta$, with any orientation. Then $\mathcal V(\beta)=\pm s^j\,V_L$ for some sign and some integer $j$.
+\end{lemma}
+\begin{proof}
+We use the bracket $\langle\mathcal D\rangle$ of Kauffman and call its variable $\kappa$, with $s=\kappa^{-2}$. A closed loop has the value $\delta=-\kappa^2-\kappa^{-2}=-s^{-1}x$, a crossing is $\kappa$ times one smoothing plus $\kappa^{-1}$ times the other one, and $\langle\mathcal D\rangle=\delta\,(-\kappa^3)^wV_L$ for a diagram $\mathcal D$ of $L$ with the writhe $w$. Let $e_i^{\TL}$ be the turn-back diagram on the strands $i,i+1$. By Lemma~\ref{lem:TL} the $h_i$ satisfy the same relations as the elements $-s\,e_i^{\TL}$ of the Temperley--Lieb algebra: $(-s\,e_i^{\TL})^2=s^2\delta\,e_i^{\TL}=x\,(-s\,e_i^{\TL})$ and $(-s)^3e_i^{\TL}e_{i\pm1}^{\TL}e_i^{\TL}=t\,(-s\,e_i^{\TL})$. So $\Lambda\otimes\Z[\kappa^{\pm1}]$ is a module over the Temperley--Lieb algebra on $n$ strands, in which $e_i^{\TL}$ acts as $-s^{-1}h_i$. The crossing $\sigma_i=\kappa+\kappa^{-1}e_i^{\TL}=\kappa(1+s\,e_i^{\TL})$ acts as $\kappa\,U_i$, and $\sigma_i^{-1}=\kappa^{-1}+\kappa\,e_i^{\TL}$ acts as $\kappa^{-1}U_i^{-1}$.
+
+Let $\Lambda_{n-1}$ be the exterior algebra of the span of $e_1,\dots,e_{n-1}$, so $\Lambda=\Lambda_{n-1}\oplus(\Lambda_{n-1}\wedge e_n)$. Let $G$ be an operator on $\Lambda$ that preserves the degree. For $v\in\Lambda_{n-1}$ let $G_0(v)$ be the component of $G(v)$ in $\Lambda_{n-1}$, and let $G_1(v)\wedge e_n$ be the component of $G(v\wedge e_n)$ in $\Lambda_{n-1}\wedge e_n$. We put $\tau_n(G)=G_0+t\,G_1$, an operator on $\Lambda_{n-1}$.
+
+We claim that on the image of the Temperley--Lieb algebra $\tau_n$ is $-s$ times the operation on diagrams that joins the upper and the lower end of the strand $n$ by an arc. For the identity we have $\tau_n(1)=1+t=x$, and the diagram gives a closed loop with the value $\delta=-s^{-1}x$. For $h_{n-1}$ we use \eqref{eq:haction}. If the strand $n-1$ is not occupied, the two components are $0$ and $1$, and $\tau_n(h_{n-1})$ has the value $t$. If it is occupied, they are $t$ and $0$, and the value is again $t$. In the diagram, closing the strand $n$ turns $e_{n-1}^{\TL}$ into the identity of $n-1$ strands, so it turns $h_{n-1}=-s\,e_{n-1}^{\TL}$ into $-s$; and $-s\cdot(-s)=t$. Finally, every element of the algebra is a linear combination of elements $a$ and $a\,e^{\TL}_{n-1}b$, where $a$ and $b$ belong to the algebra on the first $n-1$ strands. The operators $a$ and $b$ preserve the degree and do not involve $e_n$, so $\tau_n(aGb)=a\,\tau_n(G)\,b$, and the same rule holds for the diagrams. This proves the claim.
+
+We apply $\tau_n,\tau_{n-1},\dots,\tau_2$ one after the other to $U_\beta$. The result is an operator on the exterior algebra of the span of $e_1$, and it is a scalar because the Temperley--Lieb algebra on one strand consists of scalars. Its value at the element $1$ is the sum $\mathcal V(\beta)$. By the claim it is, up to a factor $\pm\kappa^j$, the bracket of the diagram in which the strands $2,\dots,n$ are closed and the strand $1$ is not. This bracket is the scalar $\langle\mathcal D\rangle/\delta=(-\kappa^3)^wV_L$ for the diagram $\mathcal D$ of the closure. So $\mathcal V(\beta)=\pm\kappa^{j}V_L$ with an integer $j$. The left side is a Laurent polynomial in $t=\kappa^{-4}$, and $V_L$ is not $0$ and contains only even powers of $\kappa$. So $j$ is even, and $\kappa^{j}$ is a power of $s$.
+\end{proof}

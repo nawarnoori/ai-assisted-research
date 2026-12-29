@@ -1,0 +1,5 @@
+nu: links, c!=0, T-term!=0, odd n (sign tested), signed-B failures, failures
+1 [2099, 2099, 0, 2099, 0, 0]
+2 [1835, 1399, 0, 1835, 0, 0]
+3 [275, 86, 60, 275, 0, 0]
+seconds 500

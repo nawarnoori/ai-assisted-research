@@ -1,0 +1,6 @@
+n=6
+15 pairs, G without the LV property although H has it: 0
+n=7
+2961 pairs, G without the LV property although H has it: 0
+n=8
+190792 pairs, G without the LV property although H has it: 0

@@ -1,0 +1,7 @@
+base braids j = 3 letters [172, 170, 170]
+mode Ap groups 150 failures 0
+  j=3 different finite exponents 33
+  j=3 finite prediction, H infinite 35
+  j=3 groups 150
+  j=3 prediction infinite or at the cap 5
+  step 1: steps 900

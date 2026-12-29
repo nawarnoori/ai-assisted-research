@@ -1,0 +1,18 @@
+small_tables: knots 9755660, bad 0, lines without a polynomial 0; d = 0..7: 6266853 3091122 383545 13951 189 0 0 0
+   d=4 level(<=7)=4: 189
+   d=4 rho=0: 189
+alternating_18: knots 8400285, bad 0, lines without a polynomial 0; d = 0..7: 5365145 2679252 341630 13926 327 5 0 0
+   d=4 level(<=7)=4: 327
+   d=4 rho=0: 327
+   d=5 level(<=7)=5: 5
+alternating_19: knots 40619384, bad 0, lines without a polynomial 0; d = 0..7: 25766830 13078502 1699815 73068 1161 8 0 0
+   d=4 level(<=7)=4: 1161
+   d=4 rho=0: 1161
+   d=5 level(<=7)=5: 8
+nonalternating_18: knots 39866095, bad 0, lines without a polynomial 0; d = 0..7: 25507812 12765552 1530318 60985 1411 17 0 0
+   d=4 level(<=7)=4: 1411
+   d=4 rho=0: 1411
+   d=5 level(<=7)=5: 17
+nonalternating_19: knots 253510828, bad 0, lines without a polynomial 0; d = 0..7: 162023011 80889426 10198904 395596 3891 0 0 0
+   d=4 level(<=7)=4: 3891
+   d=4 rho=0: 3891

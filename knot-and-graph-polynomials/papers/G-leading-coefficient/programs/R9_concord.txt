@@ -1,0 +1,5 @@
+pairs; |Tors| differs; |Tors||Tors'| not a square; 2-part of |Tors| differs; nullity or signature differs; c!=0; product of the signed limits not a positive square; 2-part of c differs; c differs
+nu 0 [51433, 11356, 0, 0, 0, 51433, 0, 0, 11356] 
+nu 1 [17893, 1552, 0, 0, 0, 17893, 936, 0, 2397] (odd nullity: no claim on c)
+nu 2 [29885, 1529, 0, 0, 0, 23617, 0, 0, 3926] 
+nu 3 [7383, 166, 0, 0, 0, 6254, 139, 40, 462] (odd nullity: no claim on c)

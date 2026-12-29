@@ -1,0 +1,16 @@
+('knot', 'c-span', 0) 1243
+('knot', 'c-span', 1) 374
+('knot', 'c-span', 2) 930
+('knot', 'c-span', 3) 833
+('knot', 'c-span', 4) 8023
+('link', 'c-span', 0) 568
+('link', 'c-span', 1) 405
+('link', 'c-span', 2) 632
+('link', 'c-span', 3) 652
+('link', 'c-span', 4) 5357
+drawings 19017
+genus 3, both extreme states contribute 45
+reduced, genus 2, one end 2 2
+thrown away 983
+failures: {} {}
+c-span=2, largest end: {('knot', 5): 1, ('knot', 6): 1, ('knot', 7): 1, ('knot', 8): 1, ('knot', 9): 1, ('knot', 10): 2, ('knot', 11): 2, ('knot', 12): 2, ('knot', 13): 2, ('link', 4): 1, ('link', 5): 1, ('link', 6): 1, ('link', 7): 2, ('link', 8): 1, ('link', 9): 2, ('link', 10): 2, ('link', 11): 1, ('link', 12): 2}

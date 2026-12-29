@@ -1,0 +1,5 @@
+family bing seed 16 limit 90: made 3094239, two components with linking number 0: 637831, of these V(-1)=0: 37557, different (W,mu,v1,v2): 6
+  counterexamples 0  (mu not divisible by 4: 0)  W-v not 0 mod 32: 0  a knotted component with V(-1)!=1: 0  a_3 and Delta(-1)=0 confirmed by the Alexander matrix: 6  largest |mu| 0
+  mu=0: 6  mu=4 mod 8: 0  mu=0 mod 8, not 0: 0
+  classes (mu/4 mod 2, eps1 mod 2, eps2 mod 2, mu=0): {(0, 0, 0, true): 6}
+  |mu| histogram: {0: 6}

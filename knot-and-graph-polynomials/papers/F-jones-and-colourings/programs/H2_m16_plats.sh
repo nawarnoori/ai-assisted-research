@@ -1,0 +1,4 @@
+#!/bin/bash
+# plats and smoothed plats of M16's generator (its seeds, first part of its lists, words of at most 90 letters) turned into closed braids; rho from M16's routine on the plat
+cd "$(dirname "$0")"
+for j in "plat 5 1 700" "plat 6 1 700" "plat 7 1 500" "plat 8 1 200" "plat 9 1 60" "smooth 6 1 150" "smooth 7 1 150" "smooth 8 1 80"; do ./H2_m16_words $j | sed 's/^smooth0/smooth/;s/^smoothinf/smooth/;s/^change/smooth/' | awk -v f="${j%% *}" '{$1=f; m=$2; print}' | grep -v FOUND | python3 H2_vogel.py 90 | sed "s/-braid /_$(echo $j | cut -d' ' -f1,2 | tr ' ' '_')_as_braid /"; done | awk '{print}' | ./H2_lambda 9 | awk '/TOTAL/{t=$0;next}{split($1,a,"_as");k=a[1];n[k]+=$4;z[k]+=substr($5,1)=="lambda=0"?$6:0;o[k]+=$8;v[k]+=$14;f[k]+=$16;if($2>mx[k])mx[k]=$2;if($0~/FAIL/)print}END{for(k in n)print k,"links",n[k],"lambda=0",z[k],"lambda=+-1",o[k],"own V checked",v[k],"failures",f[k],"largest number of strands",mx[k];print t}'

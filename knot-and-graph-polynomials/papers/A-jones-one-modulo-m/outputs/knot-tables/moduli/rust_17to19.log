@@ -1,0 +1,41 @@
+== 17n-satellite 17:17:00
+done: 29 knots read, 0 lines could not be read as knots, 0 lines written, 0 seconds
+== 18n-satellite 17:17:00
+done: 86 knots read, 0 lines could not be read as knots, 0 lines written, 0 seconds
+== 19n-satellite 17:17:00
+done: 245 knots read, 0 lines could not be read as knots, 0 lines written, 0 seconds
+== 17n-hyp 17:17:00
+done: 6283385 knots read, 0 lines could not be read as knots, 3574 lines written, 48 seconds
+== 18n-hyp 17:17:48
+progress: 10002432 knots after 79 seconds, 6178 lines written
+progress: 20000768 knots after 130 seconds, 10141 lines written
+progress: 30003200 knots after 183 seconds, 13120 lines written
+done: 39866095 knots read, 0 lines could not be read as knots, 14803 lines written, 236 seconds
+== 19n-hyp 17:21:43
+progress: 10002432 knots after 79 seconds, 5589 lines written
+progress: 20000768 knots after 170 seconds, 10494 lines written
+progress: 30003200 knots after 257 seconds, 14872 lines written
+progress: 40001536 knots after 343 seconds, 18729 lines written
+progress: 50003968 knots after 426 seconds, 22233 lines written
+progress: 60002304 knots after 508 seconds, 25731 lines written
+progress: 70000640 knots after 596 seconds, 28816 lines written
+progress: 80003072 knots after 689 seconds, 31668 lines written
+progress: 90001408 knots after 779 seconds, 34464 lines written
+progress: 100003840 knots after 871 seconds, 37131 lines written
+progress: 110002176 knots after 960 seconds, 39725 lines written
+progress: 120000512 knots after 1043 seconds, 42306 lines written
+progress: 130002944 knots after 1131 seconds, 44658 lines written
+progress: 140001280 knots after 1221 seconds, 46898 lines written
+progress: 150003712 knots after 1318 seconds, 49082 lines written
+progress: 160002048 knots after 1409 seconds, 51259 lines written
+progress: 170000384 knots after 1506 seconds, 53204 lines written
+progress: 180002816 knots after 1600 seconds, 54928 lines written
+progress: 190001152 knots after 1688 seconds, 56631 lines written
+progress: 200003584 knots after 1775 seconds, 58217 lines written
+progress: 210001920 knots after 1870 seconds, 59528 lines written
+progress: 220000256 knots after 1988 seconds, 60746 lines written
+progress: 230002688 knots after 2112 seconds, 61790 lines written
+progress: 240001024 knots after 2232 seconds, 62567 lines written
+progress: 250003456 knots after 2346 seconds, 63145 lines written
+done: 253510828 knots read, 0 lines could not be read as knots, 63305 lines written, 2388 seconds
+all done 18:01:31

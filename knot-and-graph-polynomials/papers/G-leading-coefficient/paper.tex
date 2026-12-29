@@ -1,0 +1,104 @@
+% Paper G: the first coefficient of the Jones polynomial at t=-1 and the Bianchi-Massey tensor of the double branched cover.
+% 27 December 2026, version q.
+% The sections are in the folder sections, one file for each.
+% The theorems are tested by verify.py.
+\documentclass[11pt,a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem*{thmAprime}{Theorem A$'$}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\cs}{\mathbin{\#}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\coker}{\operatorname{coker}}
+\newcommand{\Tors}{\operatorname{Tors}}
+\newcommand{\Top}{\operatorname{Top}}
+\newcommand{\Topc}{\operatorname{Top}_{\mathcal K}}
+\newcommand{\lk}{\operatorname{lk}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\K}{\mathcal K}
+\newcommand{\Curv}{\mathcal R}
+\newcommand{\BI}{\mathcal{BI}}
+\newcommand{\plat}[2]{\langle #1\,|\,#2\rangle}
+\newcommand{\bracket}[1]{\langle #1\rangle}
+\newcommand{\pr}{\mathsf{p}}
+\newcommand{\inc}{\mathsf{i}}
+\newcommand{\At}{\mathsf A}
+\newcommand{\Tt}{\mathsf T}
+\newcommand{\alt}{\operatorname{alt}}
+\newcommand{\res}{\operatorname{res}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\sign}{\operatorname{sign}}% the signature of a link
+\newcommand{\wri}{\operatorname{wr}}% the exponent sum of a braid
+\newcommand{\bu}{\mathfrak b}% the action of the braid group at t=-1
+\newcommand{\Gr}{\mathsf G}% the contraction factor
+\newcommand{\F}[1]{\cite[#1]{PaperF}}
+\hypersetup{pdftitle={The first coefficient of the Jones polynomial at t=-1 and the Bianchi-Massey tensor of the double branched cover},pdfauthor={Nawar Noori}}
+
+\title[The first coefficient of the Jones polynomial at $t=-1$]{The first coefficient of the Jones polynomial at $t=-1$ and the Bianchi--Massey tensor of the double branched cover}
+\author{Nawar Noori}
+\address{Independent researcher}
+\email{nawar.noori1@gmail.com}
+\date{Preprint, 29 December 2026}
+\subjclass[2020]{57K14 (primary), 57K31, 57K20, 57M12, 55S30 (secondary)}
+\keywords{Jones polynomial, double branched cover, nullity, Bianchi--Massey tensor, Massey products, Burau representation, Torelli group, slice links}
+
+% The address of the public repository.
+\input{publication-details}
+
+\begin{document}
+
+\begin{abstract}
+Let $\Sigma$ be the double cover of $S^3$ branched along an oriented link $L$, let $\nu$ be its first Betti number, and let $\sigma$ be the signature of $L$. Write the Jones polynomial of $L$ as a power of $t^{1/2}$ times $c_0+c_1(t+1)+c_2(t+1)^2+\cdots$ with integers $c_j$. It is known from a companion paper that $c_j=0$ for $j<\nu/2$, and we prove this again. We compute the first coefficient that is not forced to vanish, for the closure of any braid and with its sign, by a formula with sums over the crossings. For even $\nu=2j$ we show what this sum means: at $t^{1/2}=i$ the coefficient is $(-12)^j\,i^\sigma$ times the order of the torsion subgroup of $H_1(\Sigma;\Z)$ times the top coefficient of $R^j/j!$, where $R$ is the Bianchi--Massey tensor of $\Sigma$ on $H^1(\Sigma)$. This tensor was defined by Crowley and Nordstr\"om. Here it is given by linking numbers of the curves in which surfaces dual to the classes intersect. For $\nu\le2$ the formula was known through the work of Mullins, Garoufalidis and Lescop. For some parallel links of larger nullity the coefficient follows from a theorem of Sakuma. Our proof reduces the general case to $\nu=2$, by restricting $R$ to planes. The paper uses lemmas on the Jones polynomial of closed braids from the companion paper, an unrefereed preprint, whose proofs are repeated in an appendix.
+
+There are three applications. First, let two links of even nullity $2j$ be concordant by locally flat annuli. Then their coefficients $c_j$ are both $0$, or, after division by $i^\sigma$, they have the same sign and their quotient is the square of a quotient of odd integers. So a link with $\nu\equiv2$ modulo $4$ and $c_{\nu/2}\ne0$ is not concordant to its mirror image. The order of vanishing at $t=-1$ itself is not an invariant of concordance, which answers a question of Eisermann for the Jones polynomial. Second, the Jones polynomial vanishes at $t=-1$ at least to the order $\lceil2\nu/3\rceil$ if $R=0$, for example for slice links, and this bound is attained for every $\nu$ by a link with $R=0$. For slice links the exact order is determined in another companion paper, by a different method. Third, for every $j\ge1$ the greatest common divisor of the numbers $c_j$ of all links of nullity $2j$ is $6\cdot2^j$, and it is $3\cdot4^j$ for those with torsion of odd order. This uses two further propositions of the companion paper on colourings, whose proofs are not repeated. For closures of braids, the formulas for the first coefficient have been checked, up to sign, in the proof assistant Lean.
+\end{abstract}
+
+\maketitle
+
+\begin{center}
+\fbox{\begin{minipage}{0.94\textwidth}\small
+\textbf{Status of this paper.} The results, proofs, programs and text were produced by AI models (Claude, by Anthropic), directed by the author, who chose the problems. The author is not able to check the proofs, and no human mathematician has read them yet. The computed results can be rerun with the programs in the public repository \repositoryaddress{}, with the exceptions that the file \texttt{README.md} lists. Theorems~\ref{thm:A} and~\ref{thm:B} were checked in part, for closures of braid words and up to sign, by the proof assistant Lean (Section~\ref{sec:lean}). All other proofs were checked only by further AI agents and should be treated as unrefereed. Corrections are welcome. The text of this paper is released under the Creative Commons Attribution 4.0 licence; the programs in the repository are released under the MIT licence.
+\end{minipage}}
+\end{center}
+
+\input{sections/01-introduction}
+\input{sections/02-setup}
+\input{sections/03-even}
+\input{sections/04-odd}
+\input{sections/05-tensor}
+\input{sections/06-theorem-C}
+\input{sections/07-consequences}
+\input{sections/08-slice}
+\input{sections/15-conjectures}
+\input{sections/16-literature}
+\input{sections/17-computations}
+\input{sections/20-machine-checked}
+\input{sections/18-open-points}
+
+\appendix
+\input{sections/21-appendix}
+
+
+\input{sections/19-references}
+
+\end{document}

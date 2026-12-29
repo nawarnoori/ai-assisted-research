@@ -1,0 +1,5 @@
+['D11_out/rank2.txt', 'D9_out/rank2.txt'] 1 1 common 1 different 0 largest f 2 largest b 2 b>f 0
+['D11_out/rank3.txt', 'D9_out/rank3.txt'] 3 3 common 3 different 0 largest f 3 largest b 3 b>f 0
+['D11_out/rank4.txt', 'D9_out/rank4.txt'] 15 15 common 15 different 0 largest f 5 largest b 5 b>f 1
+['D11_out/rank5.txt', 'D9_out/rank5.txt'] 145 145 common 145 different 0 largest f 8 largest b 8 b>f 39
+['D11_out/rank6.txt', 'D9_out/rank6.txt'] 2145 2145 common 2145 different 0 largest f 13 largest b 13 b>f 592

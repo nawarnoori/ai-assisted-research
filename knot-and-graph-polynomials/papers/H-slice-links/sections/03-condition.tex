@@ -1,0 +1,54 @@
+\section{Links with vanishing Milnor invariants}\label{sec:condition}
+
+\subsection{The condition}
+Let $L$ be an oriented link in $S^3$ with $\mu$ components, and let $\pi_L=\pi_1(S^3\setminus L)$. For a group $\Pi$ we write $\gamma_1\Pi=\Pi$ and $\gamma_{q+1}\Pi=[\gamma_q\Pi,\Pi]$. Let $F_\mu$ be the free group on $x_1,\dots,x_\mu$. We choose one meridian $m_j$ for each component. This gives a homomorphism $F_\mu\to\pi_L$, and we consider the condition
+\begin{equation}\tag{M}\label{eq:M}
+F_\mu\to\pi_L\ \text{ induces an isomorphism }\ F_\mu/\gamma_qF_\mu\to\pi_L/\gamma_q\pi_L\ \text{ for every }q\ge1 .
+\end{equation}
+The map in \eqref{eq:M} is onto for every link: the meridians generate $H_1$, and elements that generate a nilpotent group modulo its commutator subgroup generate the group. So \eqref{eq:M} only says that these maps are injective.
+
+\begin{lemma}\label{lem:meridians}
+If \eqref{eq:M} holds for one choice of meridians, then it holds for every choice.
+\end{lemma}
+\begin{proof}
+Let $m_j$ be the given meridians and $m_j'$ other ones, with the same orientation. (If a generator is replaced by its inverse, nothing changes.) Then $m_j'$ is conjugate to $m_j$. If we identify $\pi_L/\gamma_q\pi_L$ with $F_\mu/\gamma_qF_\mu$ by means of the $m_j$, the $m_j'$ define an endomorphism of $F_\mu/\gamma_qF_\mu$ that is onto. A finitely generated nilpotent group is residually finite, so every endomorphism of it that is onto is an isomorphism.
+\end{proof}
+
+\subsection{Milnor invariants}\label{sec:milnor}
+We say that \emph{all Milnor invariants of $L$ vanish} if $\bar\mu_L(i_1\dots i_r)=0$ for all $r\ge2$ and all $i_1,\dots,i_r\in\{1,\dots,\mu\}$. Repeated indices are allowed, and the linking numbers $\bar\mu(ij)$ are included. It is not enough to ask this for indices without repetition: for the Whitehead link the only such invariant is the linking number, which is $0$, but $\bar\mu(1122)=\pm1$ and $V_L(-1)\ne0$.
+
+We use Milnor's theorem \cite{Milnor57} as Meilhan states it \cite[Theorem~3.1]{Meilhan}: $\pi_L/\gamma_q\pi_L$ has the generators $m_1,\dots,m_\mu$ and the relations $[m_i,\lambda_i]=1$ and $\gamma_qF_\mu=1$, where $\lambda_i$ is a word that represents the $i$-th preferred longitude modulo $\gamma_q\pi_L$. All Milnor invariants of $L$ vanish if and only if all longitudes lie in $\gamma_q\pi_L$ for every $q$; Garoufalidis \cite[Section~1.1]{GaroufalidisMilnor} states this and refers to Milnor.
+
+\begin{lemma}\label{lem:milnor}
+The condition \eqref{eq:M} holds if and only if all Milnor invariants of $L$ vanish.
+\end{lemma}
+\begin{proof}
+Let all Milnor invariants vanish, and suppose that $F_\mu/\gamma_{q-1}F_\mu\to\pi_L/\gamma_{q-1}\pi_L$ is an isomorphism. The longitudes are trivial in the second group, so $\lambda_i\in\gamma_{q-1}F_\mu$. Hence all relations $[m_i,\lambda_i]$ lie in $\gamma_qF_\mu$, and $F_\mu/\gamma_qF_\mu\to\pi_L/\gamma_q\pi_L$ is an isomorphism. The claim follows by induction on $q$. Conversely, let \eqref{eq:M} hold. Then $[x_i,\lambda_i]\in\gamma_qF_\mu$ for all $q$. In a free group this implies that $\lambda_i$ is a power of $x_i$ modulo $\gamma_{q-1}F_\mu$; this is proved in the proof of Lemma~\ref{lem:closure}. The preferred longitude has the exponent sum $0$ in $x_i$, so $\lambda_i\in\gamma_{q-1}F_\mu$.
+\end{proof}
+
+The proofs below use \eqref{eq:M} only. Milnor's theorem is needed only for the wording with Milnor invariants.
+
+\subsection{Links that bound disjoint discs}
+\begin{lemma}\label{lem:discs}
+Let $X$ be a compact connected $4$-manifold with the boundary $S^3$ and with the rational homology of a point, and let $L\subset S^3=\partial X$ be the boundary of $\mu$ disjoint locally flat discs that are properly embedded in $X$. Then $L$ satisfies \eqref{eq:M}.
+\end{lemma}
+\begin{proof}
+The discs have disjoint tubular neighbourhoods. For locally flat submanifolds this is \cite[Theorem~5.5]{FNOP}, where it is taken from the book of Freedman and Quinn. Let $X_0$ be the complement of the open neighbourhoods, and let $\Pi=\pi_1(X_0)$. By excision, $H_i(X,X_0;\Q)$ is $\Q^\mu$ for $i=2$ and $0$ for all other $i$. So $H_1(X_0;\Q)\cong H_2(X,X_0;\Q)=\Q^\mu$, with the meridians of the discs as a basis, and $H_2(X_0;\Q)\cong H_3(X,X_0;\Q)=0$. The group $H_2(\Pi;\Q)$ is a quotient of $H_2(X_0;\Q)$, so it is $0$.
+
+For a group $G$ let $G^r_1=G$, and let $G^r_{q+1}$ consist of all elements that have a power in $[G^r_q,G]$. We use Stallings' rational theorem: \emph{if a homomorphism $G\to H$ induces an isomorphism on $H_1(-;\Q)$ and an epimorphism on $H_2(-;\Q)$, then it induces monomorphisms $G/G^r_q\to H/H^r_q$ for all $q$}. This is \cite[Theorem~7.3]{Stallings}, quoted from Cochran and Harvey \cite[Theorem~1.2]{CochranHarvey}. We apply it to $F_\mu\to\Pi$, where the generators go to the meridians. For a free group, $(F_\mu)^r_q=\gamma_qF_\mu$, because the groups $F_\mu/\gamma_qF_\mu$ have no torsion. So $F_\mu/\gamma_qF_\mu\to\Pi/\Pi^r_q$ is injective. This map factors through $\pi_L/\gamma_q\pi_L$. So the map in \eqref{eq:M} is injective, and it is onto.
+\end{proof}
+
+So discs in a rational homology ball give the condition \eqref{eq:M} with integers. Corollary~\ref{cor:discs} follows from Lemma~\ref{lem:discs} and Theorem~\ref{thm:order}.
+
+\subsection{Sublinks and boundary links}
+\begin{lemma}\label{lem:sublinks}
+\begin{enumerate}
+\item[\textup{(a)}] If $L$ satisfies \eqref{eq:M}, then every sublink of $L$ satisfies \eqref{eq:M}.
+\item[\textup{(b)}] Every boundary link satisfies \eqref{eq:M}.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) If the component $j$ is removed, the group $\pi_L$ is divided by the normal subgroup that is generated by $m_j$. So by \eqref{eq:M} the group of the sublink modulo its $q$-th term is $F_\mu/\gamma_qF_\mu$ divided by $x_j$, and this is $F_{\mu-1}/\gamma_qF_{\mu-1}$.
+
+(b) Disjoint Seifert surfaces define a map from $S^3\setminus L$ to a wedge of $\mu$ circles, and the induced homomorphism $\pi_L\to F_\mu$ sends suitable meridians to the generators. (This goes back to Smythe \cite{Smythe}, as quoted in \cite[Problem~1.62]{BKR}.) So the maps in \eqref{eq:M} are injective.
+\end{proof}

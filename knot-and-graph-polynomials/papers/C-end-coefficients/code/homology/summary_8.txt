@@ -1,0 +1,2 @@
+64 logs, 8811 graphs repeated with matrices modulo 2, 3 and 2^31-1
+rank 8, F_9 = 34: {'graphs': 17687832, 'b>f': 4065094, 'several_degrees': 4171313, 'contractible_homology': 1285602, 'not_settled': 0, 'torsion': 0, 'wedge_not_shown': 0, 'wide': 191755} {'largest_f': 34, 'largest_b': 34, 'most_degrees': 3, 'largest_b_when_b>f': 25} ; largest b with smaller class at most 14: 26

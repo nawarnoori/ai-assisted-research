@@ -1,0 +1,3 @@
+T(2k,2km), k = 1..8, m = 1..6, |c_(k-1)| = m^k (2k)!/k!: True
+T(2h+1,2m(2h+1)), h = 1..8, m = 1..6, |c_h| = (4m)^h (2h+1)!!: True
+T(4,4) check against |c_1| = 12: [Fraction(0, 1), Fraction(12, 1)]  T(3,6) against 12: [Fraction(0, 1), Fraction(12, 1)]

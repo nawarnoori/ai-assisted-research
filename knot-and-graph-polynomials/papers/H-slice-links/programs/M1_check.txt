@@ -1,0 +1,12 @@
+trefoil from +++ {1: 1, 3: 1, 4: -1}
+string links, lk 0 6000
+mu(1122) != 0 2145
+checked d3=+-3mu 6000
+checked a3=+-mu 5422
+checked a5=+-s4 mod a3 5422
+checked a2(P) parity 6000
+checked s4=eps1+eps2 for 4|mu 3869
+  of these eps1+eps2 odd 24
+det 0 3830
+det 0, mu != 0 1
+non-trivial det 0 string links 3 stacking formula checked 9

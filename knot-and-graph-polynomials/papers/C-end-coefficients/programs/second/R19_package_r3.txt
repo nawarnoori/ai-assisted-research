@@ -1,0 +1,30 @@
+end program=homology rank=3 sizes=all parts=8 option=largest part=0 size=3 systems=1 nodes=4 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=2 size=3 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=3 size=3 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=1 size=3 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=4 size=3 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=5 size=3 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=6 size=3 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=7 size=3 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=9 size=4 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=10 size=4 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=13 size=4 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=14 size=4 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=15 size=4 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=12 size=4 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=11 size=4 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+T 4 4 1 1 1
+T 4 5 2 2 2
+G 4 4 1 1 wedge 2:1, 9 3 12 6
+G 4 5 2 2 wedge 2:2, 5 6 3 12 9
+end program=homology rank=3 sizes=all parts=8 option=largest part=8 size=4 systems=1 nodes=11 graphs=3 records=4 checksum=bd5980c398a2aaf6 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=17 size=5 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=18 size=5 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=21 size=5 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=20 size=5 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=19 size=5 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=22 size=5 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=3 sizes=all parts=8 option=largest part=23 size=5 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+T 5 5 2 3 3
+G 5 5 3 3 wedge 2:3, 3 24 13 14 21
+end program=homology rank=3 sizes=all parts=8 option=largest part=16 size=5 systems=1 nodes=10 graphs=2 records=2 checksum=ac3d2530f306a2b0 seconds=0.000

@@ -1,0 +1,30 @@
+PASS  Theorems A, A' (with the signature) and B (with the unit), exact values with sign, on 350 random closed braids  [120 s]
+        nullity 0: 20 links, coefficient not 0 for 20
+        nullity 1: 50 links, coefficient not 0 for 50, term with T not 0 for 0
+        nullity 2: 60 links, coefficient not 0 for 31
+        nullity 3: 60 links, coefficient not 0 for 41, term with T not 0 for 30
+        nullity 4: 60 links, coefficient not 0 for 27
+        nullity 5: 60 links, coefficient not 0 for 50, term with T not 0 for 19
+        nullity 6: 40 links, coefficient not 0 for 29
+PASS  Theorem C: Q = -12 R in the orientation of the program, that is Q = 12 R in the orientation of the paper, for all 163 entries that are not 0, on 23 links (nullity: number {2: 4, 3: 13, 4: 6}; 13 with torsion, 7 with half-integral linking numbers)  [212 s]
+PASS  Theorem C, sign: the program draws sigma_1 as a negative crossing (linking number -1 for the closure of sigma_1^2), so its orientation is the opposite one; (link, l(ab;ab) of the program, Q(a,b;a,b)): [('T(3,6)', '-1', '12'), ('T(4,4)', '-1/2', '6'), ('T(3,12)', '-2', '24')]  [216 s]
+PASS  Proposition 7.1: T(3,6) has nullity 2, |Tors| = 1, |c_1| = 12  [216 s]
+PASS  Proposition 7.1: a braid on 6 strands with nullity 4, |Tors| = 2, |c_2| = 24  [216 s]
+PASS  Proposition 7.1: a braid on 5 strands with nullity 4, |Tors| = 1, |c_2| = 48  [216 s]
+PASS  Proposition 7.1: divisibility on 4000 random links, common divisors {'nullity 4, |Tors| odd': 48, 'nullity 2': 12, 'nullity 4, |Tors| even': 48}  [232 s]
+PASS  Proposition 7.1: the coefficients of Top(Q^2/2) in the entries of 2l have the greatest common divisor 12  [232 s]
+PASS  Proposition 7.2(1): |c_(k-1)| = m^k (2k)!/k! for T(2k,2km), 8 cases with k at most 4  [233 s]
+PASS  Proposition 7.2(2): |c_h| = (4m)^h (2h+1)!! for T(2h+1,2m(2h+1)), 6 cases with h at most 3  [233 s]
+PASS  Lemma 8.2 on 600 ribbon links (components: number {2: 165, 3: 186, 4: 121, 5: 92, 6: 36}): nullity mu-1 and Q = 0; the order is exactly mu-1, as Eisermann proved  [233 s]
+PASS  Proposition 8.3 on 7000 links with Q = 0 that need not be slice: order at least 2 nu/3; nullity: [links, bound attained] {2: [2115, 2115], 3: [2235, 263], 4: [1998, 65], 5: [652, 0]}  [262 s]
+PASS  Lemma 2.2 on 200 random closed braids, crossing by crossing, exact  [263 s]
+PASS  Theorems A' and B with their signs (common bases) for links and their mirror images, nullity: number {1: 40, 2: 40, 3: 40, 4: 40}  [267 s]
+PASS  Theorem 7.8 and Lemma 7.7 on concordant pairs with coefficients that are not 0, nullity: number {2: 150, 4: 150}; the coefficients differ for 46 pairs  [289 s]
+PASS  Remark 7.12: concordant links of nullity 1 with the values 14 and 302  [289 s]
+PASS  Remark 7.12: two concordant pairs of nullity 1 with different orders at t=-1; (order, |Tors|, signature, |Tors|-6 Delta''(1), Delta''(1)): [(2, 12, -3, 0, 2), (1, 12, -3, -96, 18)] and [(2, 12, -2, 0, 2), (1, 12, -2, -96, 18)]  [289 s]
+PASS  Section 10.2: Sakuma's formula with its sign for the parallel links K(x,y) of the Hopf link, |x|, |y| at most 5  [289 s]
+PASS  Example 7.11: the value is 24 for L and -24 for the mirror image; after reversing two components of the mirror image the linking numbers and the signature are those of L  [289 s]
+PASS  Lemma 8.7: the link L_E has nullity 3, |Tors| = 1, Q = 0 on K, order 2 and |c_2| = 288  [289 s]
+PASS  Theorem 7.13(a) on random links, nullity: number {2: 500, 4: 500, 6: 72}  [294 s]
+PASS  Theorem 7.13(b): the greatest common divisors for nullity 4 and 6 from the values of Proposition 7.2  [294 s]
+ALL CHECKS PASSED, seed 20261226, 294 seconds

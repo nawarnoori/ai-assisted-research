@@ -1,0 +1,2 @@
+full twist acts on W_q by (-1)^q A^(q(q+2)) (-A^3)^(-n), n<=8, basis diagrams checked: 147
+trace formula for the closure: random braid words agreeing with the state sum: 150

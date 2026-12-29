@@ -1,0 +1,3 @@
+rank 3: 6 graphs H, 261 sets of cuts, 170 tests, 15 graphs that meet the conditions, 3 isomorphism classes; by |f|: 1:1 2:1 3:1
+rank 4: 20 graphs H, 12106 sets of cuts, 17780 tests, 276 graphs that meet the conditions, 15 isomorphism classes; by |f|: 0:2 1:4 2:3 3:3 4:2 5:1
+rank 5: 108 graphs H, 1281830 sets of cuts, 3663639 tests, 11227 graphs that meet the conditions, 145 isomorphism classes; by |f|: 0:31 1:39 2:31 3:19 4:13 5:8 6:2 7:1 8:1

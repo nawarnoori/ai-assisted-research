@@ -1,0 +1,63 @@
+\section{How good the bounds are, and matroids}\label{sec:sharpness}
+
+Let $p$ be a prime and $d=\dim K\otimes\F_p$. By Theorem~\ref{thm:planar} the number $p^{\,d-2(c+m)}$ divides $N[c,m]$ if $G$ is planar and $d\ge2(c+m)$.
+
+\subsection{Wheels}
+For $n\ge3$ let $\Wh_n$ be the wheel with $n$ spokes: a cycle of $n$ vertices, the \emph{rim}, and one more vertex, the \emph{hub}, that is joined to each vertex of the rim by one edge. Let $F_0=0$, $F_1=1$, $F_2=1,\dots$ be the Fibonacci numbers. We use the classical identities $F_{2n}=F_n(F_{n-1}+F_{n+1})$, $F_{2n-1}=F_{n-1}^2+F_n^2$ and $F_{n-1}F_{n+1}-F_n^2=(-1)^n$, and the fact that an odd prime $p\ne5$ divides $F_{p-1}$ or $F_{p+1}$. The groups $K(\Wh_n)$ are also known \cite[Theorem~9.2]{BiggsChip}; we need only the following.
+
+\begin{lemma}\label{lem:wheels}
+For all $n\ge3$ we have $N[1,0]=N[0,1]=n\,F_{2n-1}$ for $\Wh_n$. If $n$ is even and an odd prime $p$ divides $F_n$, then exactly two invariant factors of $K(\Wh_n)$ are divisible by $p$, and $F_{2n-1}\equiv1$ modulo $p$.
+\end{lemma}
+\begin{proof}
+\emph{The numbers.} The dual graph of $\Wh_n$ is $\Wh_n$ again. So $N[0,1]=N[1,0]$ by \eqref{eq:dualN}. Let the hub be the root. Then $L$ has the entries $3$ on the diagonal and $-1$ for neighbours on the rim. Let $D_q$ be the determinant of the matrix of size $q$ with $3$ on the diagonal, $-1$ next to the diagonal and $0$ elsewhere. Then $D_0=1$, $D_1=3$ and $D_{q+1}=3D_q-D_{q-1}$. The numbers $F_{2q+2}$ satisfy the same recursion, so $D_q=F_{2q+2}$. If we leave out one vertex of the rim, a path with $n-1$ vertices remains, and if we leave out two neighbours, a path with $n-2$ vertices remains. The rim has $n$ vertices and $n$ edges. So Lemma~\ref{lem:forests} for $c=1$ gives $N[1,0]=n\,D_{n-1}-n\,D_{n-2}=n(F_{2n}-F_{2n-2})=n\,F_{2n-1}$.
+
+\emph{The group.} A vector in the kernel of $L$ modulo $p$ is a sequence $(y_k)$ in $\F_p$ with $y_{k+1}=3y_k-y_{k-1}$ and period $n$. A solution of the recursion is determined by two consecutive values. So the kernel has dimension at most $2$, and it has dimension $2$ if every solution has the period $n$. The solutions are the combinations of the sequences $(F_{2k})$ and $(F_{2k+2})$. So we have to show that
+\[
+F_{2n}\equiv F_0=0\quad\text{and}\quad F_{2n+2}\equiv F_2=1\pmod p .
+\]
+Since $p$ divides $F_n$, it divides $F_{2n}$, and $F_{n+1}=F_n+F_{n-1}\equiv F_{n-1}$. For even $n$ we get $F_{n-1}^2\equiv F_{n-1}F_{n+1}=1+F_n^2\equiv1$. So $F_{2n-1}\equiv F_{n-1}^2\equiv1$, and then $F_{2n+1}\equiv1$ and $F_{2n+2}\equiv1$.
+\end{proof}
+
+For the prime $5$ we use another graph. Let $Q$ be the graph that arises from $K_4$ with the vertices $0,1,2,3$ if we double the three edges at $0$. It is planar and has $9$ edges. The reduced Laplacian for the root $0$ is $5I-J$, where $I$ is the unit matrix of size $3$ and all entries of $J$ are $1$. Its determinant is $50$, one of its entries is $-1$, and modulo $5$ it has rank $1$. So $K\cong\Z/5\oplus\Z/10$. The number $N[1,0]$ counts the sets of two edges that are not parallel, so $N[1,0]=\binom92-3=33$. The number $N[0,1]$ counts the connected sets of four edges. A set of four edges of $Q$ that is not connected leaves one of the vertices $1,2,3$ isolated, because without the vertex $0$ only three edges remain, and two components with two vertices each have at most three edges. For each of these three vertices there are five edges that do not touch it, so $N[0,1]=\binom94-3\cdot5=111$.
+
+\begin{proposition}\label{prop:oddprimes}
+For every prime $p$ there is a planar graph with weights $1$ for which exactly two invariant factors are divisible by $p$, and $p$ divides neither $N[1,0]$ nor $N[0,1]$. For odd $p$ it can be chosen such that $p$ does not divide $N[1,0]+N[0,1]$ either.
+\end{proposition}
+\begin{proof}
+For $p=2$ we take $K_4$, with $K\cong(\Z/4)^2$ and $N[1,0]=N[0,1]=15$. For $p=5$ we take $Q$; here $N[1,0]+N[0,1]=144$. For every other prime $p$ let $n$ be one of the numbers $p-1$ and $p+1$ for which $p$ divides $F_n$. Since $F_2=1$, we have $n\ge4$. The number $n$ is even and not divisible by $p$. We take $\Wh_n$. By Lemma~\ref{lem:wheels} exactly two invariant factors are divisible by $p$, and $N[1,0]=N[0,1]\equiv n$ modulo $p$. The sum is congruent to $2n$, which is not $0$.
+\end{proof}
+
+So the statement that corresponds to \eqref{eq:NR} is false for every odd prime, already for $k=1$: here $d=2$, and $p^{\,d-1}$ does not divide $N[1,0]+N[0,1]$.
+
+\subsection{The exponent in Theorem~\ref{thm:planar}}
+
+\begin{proposition}\label{prop:sharp}
+Let $p$ be a prime, let $c,m\ge0$, and suppose that $p$ does not divide $\binom{c+m}c$. Then for every $d\ge2(c+m)$ there is a planar graph with weights $1$ and $\dim K\otimes\F_p=d$ for which $p^{\,d-2(c+m)}$ is the exact power of $p$ in $N[c,m]$.
+\end{proposition}
+\begin{proof}
+Put $k=c+m$ and $q=d-2k$. Let $G_p$ be a graph as in Proposition~\ref{prop:oddprimes}, and let $C_p$ be the cycle of length $p$; for $p=2$ it consists of two parallel edges. We glue $k$ copies of $G_p$ and $q$ copies of $C_p$ at one vertex. By Section~\ref{sec:disconnected} the groups are added and the numbers are given by the product formula. We have $K(C_p)\cong\Z/p$, so $\dim K\otimes\F_p=2k+q=d$.
+
+The number $N[c,m]$ is the sum, over all ways to distribute the corank $c$ and the nullity $m$ to the blocks, of the products of the numbers of the blocks. We look at the power of $p$ in such a product. A copy of $G_p$ that gets $(0,0)$ contributes $N[0,0]$, which is divisible by $p^2$. The cycle $C_p$ has $N[0,1]=1$, $N[i,0]=\binom p{i+1}$ for $0\le i<p$, and no other non-zero numbers. So a copy of $C_p$ contributes a multiple of $p$, unless it gets a positive part of the corank or the nullity; for $(0,0)$ the contribution is exactly $p$.
+
+Suppose that exactly $n_1$ copies of $G_p$ get a positive part, and that exactly $n_2$ copies of $C_p$ contribute a number that is not divisible by $p$. Each of these $n_1+n_2$ blocks gets at least $1$ of the total $k$, so $n_2\le k-n_1$. The product is divisible by $p$ to the power
+\[
+2(k-n_1)+(q-n_2)\ \ge\ q+(k-n_1).
+\]
+So it is divisible by $p^{q+1}$ unless $n_1=k$. If $n_1=k$, then each copy of $G_p$ gets exactly $(1,0)$ or $(0,1)$, and each copy of $C_p$ gets $(0,0)$. There are $\binom kc$ such terms, and
+\[
+N[c,m]\equiv\binom kc\,N[1,0](G_p)^c\,N[0,1](G_p)^m\,p^{\,q}\pmod{p^{\,q+1}} .
+\]
+The factor of $p^q$ is not divisible by $p$.
+\end{proof}
+
+In particular, the exponent cannot be improved in the cases $(c,0)$ and $(0,m)$ for any prime. The condition on the binomial coefficient cannot be left out for $p=2$: for $(c,m)=(1,1)$ Corollary~\ref{cor:two}(4) gives the better exponent $b-3$. For odd primes we do not know what happens if $p$ divides $\binom{c+m}c$.
+
+\subsection{Regular matroids}\label{sec:matroids}
+The definitions make sense for a regular matroid $\mathcal M$. Let it be represented by a totally unimodular matrix $\mathbf B$ of rank $r$ with $r$ rows and with one column for each element. The numbers $N[c,m]$ are defined by the corank $r(E)-r(A)$ and the nullity, and $K(\mathcal M)$ is the cokernel of $\mathbf B\mathbf B^\T$. It does not depend on the choice of $\mathbf B$; see Merino's thesis \cite[Chapter~3]{MerinoThesis}. For a connected graph and its reduced incidence matrix this is the definition in Section~\ref{sec:intro}. Duality exchanges $N[c,m]$ and $N[m,c]$, and $K(\mathcal M)\cong K(\mathcal M^*)$ \cite[Theorem~3.6.3]{MerinoThesis}.
+
+So Theorem~\ref{thm:forests} gives $N[0,m]\in\Fitt_{2m}$ for \emph{cographic} matroids. But neither of the two pure cases holds for all regular matroids.
+\begin{itemize}
+\item For the dual of the cycle matroid of $K_5$ we have $\Fitt_2=5\Z$ and $N[1,0]=222$. So \eqref{eq:D} fails for $(1,0)$.
+\item The regular matroid $R_{10}$ of Seymour's theorem is neither graphic nor cographic. It has $K\cong(\Z/3)^4\oplus\Z/2$ (see also Ion and McDonough \cite{IonMcDonough}), so $\Fitt_2=9\Z$, and $N[1,0]=N[0,1]=195$. So \eqref{eq:D} fails for $(1,0)$ and for $(0,1)$. The coefficients $\gamma_j$ of its Tutte polynomial satisfy the statement of Corollary~\ref{cor:hyperbola}; for example $\gamma_1=0$.
+\end{itemize}
+We did not examine matroids that are not regular.

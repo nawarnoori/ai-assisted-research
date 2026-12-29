@@ -1,0 +1,6 @@
+done: band words g of length 0 tested so far 28
+done: band words g of length 1 tested so far 252
+done: band words g of length 2 tested so far 1988
+21 letters [1, 3, 2, 2, 1, 3, 2, 1, 1, -3, -3, -3, -3, 2, 4, -3, -3, 4, 3, 3, -4] order 1 limit (0, 96) H1 (1, [2, 6]) V = -3*q^3 +2*q^5 -5*q^7 +3*q^9 -3*q^11 -1*q^13 +1*q^15 -4*q^17 +4*q^19 -3*q^21 +2*q^23 -1*q^25
+21 letters [1, 3, 2, 2, 1, 3, 2, 1, 1, -3, -3, -3, -3, 2, 4, -3, -3, -4, 3, 3, -4] order 1 limit (0, 96) H1 (1, [2, 6]) V = +1*q^-3 -2*q^-1 +2*q^1 -5*q^3 +2*q^5 -3*q^7 +1*q^11 -4*q^13 +3*q^15 -4*q^17 +2*q^19 -1*q^21
+done: band words g of length 3 tested so far 14644

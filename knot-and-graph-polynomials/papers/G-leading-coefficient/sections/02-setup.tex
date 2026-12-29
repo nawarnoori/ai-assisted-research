@@ -1,0 +1,150 @@
+\section{Set-up}\label{sec:setup}
+
+Throughout, $L$ is the closure of a braid word $\beta=\beta_1\beta_2\cdots\beta_l$ on $n\ge2$ strands, where each $\beta_m$ is one of the letters $\sigma_1^{\pm1},\dots,\sigma_{n-1}^{\pm1}$. The number $n$ may be even or odd, unless we say otherwise. We orient $L$ as a closed braid, and $\wri(\beta)$ denotes the sum of the exponents of $\beta$.
+
+\subsection{The Burau matrix at \texorpdfstring{$t=-1$}{t=-1}}
+Let $M=\Z^n$ with the basis $e_1,\dots,e_n$, let $M^*$ be the dual module and $e_1^*,\dots,e_n^*$ the dual basis. Put $w_i=e_i+e_{i+1}$, and let
+\begin{equation}\label{eq:bi}
+\bu_i\colon M\to M,\qquad \bu_i(y)=y-(y_{i+1}-y_i)\,w_i .
+\end{equation}
+These maps are the rules for Fox colourings at a crossing: if $y$ is the list of the colours of the strands below the crossing $\sigma_i$, then $\bu_i(y)$ is the list above it, up to the choice of the type of the crossing. They define an action of the braid group $B_n$ on $M$. For a braid $\gamma$ we write $\bu(\gamma)$ for its action, and we put $B=\bu(\beta)$. A colouring of the closed braid is a vector $y\in M$ with $By=y$.
+
+Let $\alt\in M^*$ be the alternating sum $\alt(y)=y_1-y_2+y_3-\cdots$, let $W=\ker(\alt)$, and let $f_0=(1,\dots,1)$. For every $n$ we have $\alt\circ \bu_i=\alt$, $\bu_if_0=f_0$ and $\alt(e_1)=1$. So $M=W\oplus\Z e_1$. Let $M'$ be the span of $e_2,\dots,e_n$. Then $M=M'\oplus\Z f_0$. Let $\pr\colon M\to M'$ be the projection along $e_1$, let $\inc\colon M'\to M$ be the inclusion, and put
+\begin{equation}\label{eq:N}
+N=1-\pr B\inc,
+\end{equation}
+a square integer matrix of size $n-1$.
+
+\subsection{Statements that we quote}\label{sec:quoted}
+We use the following facts. They are proved in the companion paper \cite{PaperF}, and we give their numbers there, in the preprint of 29 December 2026. Appendix~\ref{app:facts} repeats the proofs.
+
+\smallskip
+(P1) \emph{Colourings and homology} \F{Lemma~2.3 and its proof}. Let $K$ be an abelian group. The colourings of a diagram of $L$ with values in $K$ for which one fixed arc has the colour $0$ form a group that is isomorphic to $\Hom(H_1(\Sigma;\Z),K)$. The covering involution $\tau$ of $\Sigma$ acts as $-1$ on $H_1(\Sigma;\Z)$. Moreover \F{Section~2.3}, a finitely generated abelian group $K'$ is determined up to isomorphism by the numbers $|\Hom(K',\Z/q)|$ for all $q\ge1$.
+
+\smallskip
+(P2) \emph{The operators} \F{Section~3 and Lemma~3.2}. Let $\Lambda$ be the exterior algebra of $M\otimes\Z[t,t^{-1}]$. For $\psi\in M^*$ let $\iota_\psi$ be the contraction, so $\iota_\psi(f\wedge v)=\psi(f)v-f\wedge\iota_\psi(v)$. Let $\bu_i^t(f)=f-(t\,e_i^*+e_{i+1}^*)(f)\,w_i$; at $t=-1$ this is $\bu_i$. Let $P_i(v)=e_i\wedge e_{i+1}\wedge\iota_{e_{i+1}^*}\iota_{e_i^*}(v)$. The operators
+\begin{equation}\label{eq:Si}
+S_i=\Lambda(\bu_i^t)\,(1-x\,t^{-1}P_i),\qquad S_i^{-1}=\Lambda\bigl((\bu_i^t)^{-1}\bigr)\,(1-x\,P_i)
+\end{equation}
+are inverse to each other and satisfy the relations of the braid group. Here $\Lambda(T)$ is the map of the exterior algebra that is induced by a linear map $T$. We write $S_\beta$ for the product of the operators of the letters of $\beta$.
+
+\smallskip
+(P3) \emph{The trace formula} \F{Lemma~4.1(a)}. For a set $I\subset\{1,\dots,n\}$ let $e_I$ be the product of the $e_i$ with $i\in I$ in increasing order, and for an operator $Y$ on $\Lambda$ let $\plat I{Y|I}$ be the coefficient of $e_I$ in $Y(e_I)$. Put
+\begin{equation}\label{eq:trace}
+\mathcal V(\beta)=\sum_{I\subset\{2,\dots,n\}}t^{|I|}\,\plat I{S_\beta|I} .
+\end{equation}
+In \cite{PaperF} it is shown that $\mathcal V(\beta)=\pm s^iV_L$ for some sign and some integer $i$. The proof also gives the unit. All crossings $\sigma_i$ of closed braids have the same sign, for all $i$, all $n$ and all braids, because all strands have the same direction. So the writhe is $\wri(\beta)$ for all closed braids, or it is $-\wri(\beta)$ for all of them. The closure of $\sigma_1$ on two strands is the trivial knot, and it has $\mathcal V=1$. This single example shows that the first case holds (Appendix~\ref{app:P3}). In other words, the letters $\sigma_i$ are positive crossings, and
+\begin{equation}\label{eq:unit}
+V_L=(-s)^{\wri(\beta)-n+1}\,\mathcal V(\beta).
+\end{equation}
+\emph{From now on the numbers $c_j$ are the coefficients in} $\mathcal V(\beta)=\sum_jc_jx^j$. This is an expansion of the form \eqref{eq:expansion}.
+
+\smallskip
+(P4) \emph{Pairs and symbols} \F{Section~10.1 and Lemma~10.1}. We expand operators in powers of $x$, with coefficients that are operators on the exterior algebra of $M$. Each operator that preserves the degree is a combination of operators
+\begin{equation}\label{eq:pairs}
+v\mapsto f_1\wedge\dots\wedge f_k\wedge\iota_{\psi_k}\cdots\iota_{\psi_1}(v),\qquad f_i\in M,\ \psi_i\in M^*,
+\end{equation}
+and we say that such an operator has $k$ \emph{pairs}. We have $S_\beta=F_\beta\,\Lambda(B)$ with $F_\beta=\sum_kx^kY_k$, where $Y_k$ has at most $2k$ pairs. In detail, $(\bu_i^t)^{\pm1}=(1+\Xi_\pm)\circ \bu_i^{\pm1}$ with
+\begin{equation}\label{eq:Npm}
+\Xi_+(f)=-x\,e_{i+1}^*(f)\,w_i,\qquad \Xi_-(f)=(x+x^2+\cdots)\,e_i^*(f)\,w_i .
+\end{equation}
+Taking the part $Y_k'$ of $Y_k$ with exactly $2k$ pairs, one gets the \emph{symbol} $\sum_kx^kY_k'$ of $F_\beta$, an element of the exterior algebra of $M\oplus M^*$ with coefficients in $\Z[[x]]$. The symbol of a product is the product of the symbols.
+
+\smallskip
+(P5) \emph{A determinant} \F{formula~(41)}. For $f_1,\dots,f_l\in M$, $\psi_1,\dots,\psi_l\in M^*$ and the operator $Z$ in \eqref{eq:pairs} with $k=l$, the number $\sum_It^{|I|}\plat I{Z\Lambda(B)|I}$, with $I\subset\{2,\dots,n\}$, is the coefficient of $\varsigma_1\cdots\varsigma_l$ in
+\[
+\det\Bigl(1+t\,\pr B\inc+t\sum_i\varsigma_i\,\pr f_i\otimes\psi_iB\inc\Bigr),\qquad t=-1+x .
+\]
+Here $u\otimes\psi$ is the map $y\mapsto\psi(y)u$.
+
+\smallskip
+(P6) \emph{The tensor of a braid} \F{Lemma~11.1}. An element $f_1f_2\,\psi_2\psi_1$ of $\Lambda^2M\otimes\Lambda^2M^*$ is regarded as the function
+\begin{equation}\label{eq:function}
+(\kappa,\kappa';y,y')\mapsto\det\begin{pmatrix}\kappa(f_1)&\kappa(f_2)\\\kappa'(f_1)&\kappa'(f_2)\end{pmatrix}\det\begin{pmatrix}\psi_1(y)&\psi_2(y)\\\psi_1(y')&\psi_2(y')\end{pmatrix}
+\end{equation}
+of two forms and two vectors. There is an element $Q_\beta$ of $\Lambda^2M\otimes\Lambda^2M^*$, which depends only on the braid $\beta$, such that the symbol of $F_\beta$ is $\exp(x\,Q_\beta)$. It satisfies $Q_{\sigma_i^{\pm1}}=\pm\,e_ie_{i+1}\,e_{i+1}^*e_i^*$ and
+\begin{equation}\label{eq:cocycle}
+Q_{\beta\beta'}=Q_\beta+\bu(\beta)\,Q_{\beta'},
+\end{equation}
+where an automorphism $T$ of $M$ acts on $M$ and by $\psi\mapsto\psi\circ T^{-1}$ on $M^*$. So $Q_\beta$ is a sum over the letters of $\beta$. For the letter $\beta_m=\sigma_i^{\pm1}$ let $T_m=\bu(\beta_1\cdots\beta_{m-1})$, let $\varepsilon_m=\pm1$ be its sign, and put
+\begin{equation}\label{eq:letters}
+f_1^m=T_me_i,\quad f_2^m=T_me_{i+1},\qquad\psi_1^m=e_i^*T_m^{-1},\quad\psi_2^m=e_{i+1}^*T_m^{-1}.
+\end{equation}
+Then
+\begin{equation}\label{eq:Qsum}
+Q=Q_\beta=\sum_m\varepsilon_m\;f_1^mf_2^m\,\psi_2^m\psi_1^m .
+\end{equation}
+
+In \cite{PaperF} the statements (P5) and (P6) are formulated for odd $n$. The proofs, which are repeated in Appendix~\ref{app:facts}, use neither the parity of $n$ nor the symplectic form, so they hold for every $n$.
+
+\smallskip
+(P7) \emph{The symplectic form and the symmetries} \F{Sections~4.2 and~11.1 and Lemma~11.2}. Let $n$ be odd. The rule $\bracket{w_i,y}=y_{i+1}-y_i$ extends linearly to $\bracket{v,\cdot}$ for $v\in W$. On $W$ this is a unimodular alternating form, it is preserved by the maps $\bu(\gamma)$, and $\bracket{v,f_0}=0$. We have $M=W\oplus\Z f_0$, and every form in $M^*$ is $\bracket{v,\cdot}+k\alt$ with $v\in W$ and $k\in\Z$. For $v,v'\in W$ we write $Q(v,v';y,y')$ for $Q(\bracket{v,\cdot},\bracket{v',\cdot};y,y')$. Let $v,v',y,y'\in W$ be fixed by $B$. Then
+\begin{enumerate}
+\item[(a)] $Q(v,v';y,y')=Q(y,y';v,v')$;
+\item[(b)] $Q(v,v';y,y')+Q(v',y;v,y')+Q(y,v;v',y')=0$;
+\item[(c)] $Q(\kappa,\kappa';z,z')=0$ if the forms $\kappa,\kappa'$ are invariant under $B$, the vectors $z,z'$ are fixed by $B$, and at least one of the two forms is $\alt$ or at least one of the two vectors is $f_0$.
+\end{enumerate}
+The properties (a) and (b), together with the fact that $Q$ is alternating in the first two and in the last two arguments, say that $Q$ is an \emph{algebraic curvature tensor} on the fixed vectors of $B$ in $W$; (b) is the first Bianchi identity. In \cite{PaperF} the property (c) is stated for forms $\bracket{v,\cdot}$ and vectors in $W$. We need it only in this case. But it holds in general and for every $n$, and the proof is short, so we give it in Lemma~\ref{lem:radical}.
+
+\subsection{The matrix \texorpdfstring{$N$}{N} and the homology of \texorpdfstring{$\Sigma$}{the cover}}
+\begin{lemma}\label{lem:N}
+Over $\Z$ the following statements hold.
+\begin{enumerate}
+\item[\textup{(a)}] The kernel of $N$ is the lattice of the colourings $y$ of $L$, that is, $By=y$, with $y_1=0$.
+\item[\textup{(b)}] The row vectors $\kappa$ with $\kappa N=0$ correspond, through $\kappa\mapsto\kappa\pr$, to the forms on $M$ that are invariant under $B$ and vanish on $e_1$.
+\item[\textup{(c)}] The cokernel of $N$ is isomorphic to $H_1(\Sigma;\Z)$.
+\end{enumerate}
+So the rank of the kernel of $N$ is $\nu$, and the product of the invariant factors of $N$ that are not $0$ is $|\Tors|$.
+\end{lemma}
+\begin{proof}
+(a) We have $(1-B)M\subset W$, because $\alt\circ B=\alt$, and $\pr$ is injective on $W$, because $M=W\oplus\Z e_1$ and $\Z e_1$ is the kernel of $\pr$. So for $y\in M'$ the equation $\pr(1-B)y=0$ implies $By=y$.
+
+(b) Suppose that $\kappa\pr(1-B)$ vanishes on $M'$. It also vanishes on $f_0$, because $Bf_0=f_0$. So it vanishes on $M=M'\oplus\Z f_0$, and $\kappa\pr$ is invariant under $B$. The converse is clear.
+
+(c) The proof of (a) works over $\Z/q$ for every $q\ge1$. So the kernel of $N$ on $M'\otimes\Z/q$ is the group of the colourings with values in $\Z/q$ and with $y_1=0$. By (P1) it is isomorphic to $\Hom(H_1(\Sigma;\Z),\Z/q)$. For a square matrix $N$ the groups $\ker(N\otimes\Z/q)$ and $\Hom(\coker N,\Z/q)$ have the same order, as one sees from the Smith normal form. By (P1) these orders for all $q$ determine the group.
+\end{proof}
+
+\subsection{The alternating form and the constant colouring}
+\begin{lemma}\label{lem:radical}
+Let $n\ge2$ be even or odd. Let $\kappa,\kappa'\in M^*$ be forms with $\kappa\circ B=\kappa$ and $\kappa'\circ B=\kappa'$, and let $y,y'\in M$ with $By=y$ and $By'=y'$. Then
+\[
+Q(\kappa,\kappa';y,f_0)=0\qquad\text{and}\qquad Q(\alt,\kappa;y,y')=0 .
+\]
+\end{lemma}
+\begin{proof}
+We follow the forms and the vectors along the braid. Before the letter $\beta_m$ they are $\kappa\circ T_m$ and $T_m^{-1}y$, with $T_m$ as in \eqref{eq:letters}. We write $\kappa_a$ and $y_a$ for their values at $e_a$ and their coordinates, and in the same way for $\kappa'$ and $y'$. The form $\alt$ and the vector $f_0$ do not change along the braid. By \eqref{eq:Qsum} and \eqref{eq:function} the letter $\beta_m=\sigma_i^{\pm1}$ contributes
+\[
+\varepsilon_m\,(\kappa_i\kappa'_{i+1}-\kappa_{i+1}\kappa'_i)\,(y_iy'_{i+1}-y_{i+1}y'_i)
+\]
+to $Q(\kappa,\kappa';y,y')$. The letter $\sigma_i$ changes the coordinates as follows:
+\[
+(y_i,y_{i+1})\mapsto(y_{i+1},\,2y_{i+1}-y_i),\qquad(\kappa_i,\kappa_{i+1})\mapsto(2\kappa_i+\kappa_{i+1},\,-\kappa_i),
+\]
+and $\sigma_i^{-1}$ changes them in the inverse way. One checks at once that a letter preserves the numbers
+\[
+y_i-y_{i+1},\quad\kappa_i+\kappa_{i+1},\quad\kappa_iy_i+\kappa_{i+1}y_{i+1},\quad\kappa_i\kappa'_{i+1}-\kappa_{i+1}\kappa'_i,\quad y_iy'_{i+1}-y_{i+1}y'_i .
+\]
+
+For the first equation put $\Theta_1=\sum_{a<b}(\kappa_a\kappa'_b-\kappa_b\kappa'_a)\,y_b$. The terms in which only one of $a,b$ is $i$ or $i+1$ depend only on the preserved numbers. The term with $a=i$, $b=i+1$ changes for $\sigma_i$ from $\delta_1\,y_{i+1}$ to $\delta_1\,(2y_{i+1}-y_i)$, where $\delta_1=\kappa_i\kappa'_{i+1}-\kappa_{i+1}\kappa'_i$. So the value of $\Theta_1$ before the letter minus the value after it is $\delta_1\,(y_i-y_{i+1})$. This is the contribution of the letter for $y'=f_0$. For $\sigma_i^{-1}$ the roles of before and after are exchanged, and the sign $\varepsilon_m=-1$ appears.
+
+For the second equation put $\Theta_2=\sum_{a<b}(-1)^{b-1}\kappa_a\,(y_ay'_b-y_by'_a)$. Again only the term with $a=i$, $b=i+1$ changes. With $\delta_2=y_iy'_{i+1}-y_{i+1}y'_i$ it changes for $\sigma_i$ from $(-1)^i\kappa_i\delta_2$ to $(-1)^i(2\kappa_i+\kappa_{i+1})\delta_2$. So the value before minus the value after is $(-1)^{i-1}(\kappa_i+\kappa_{i+1})\,\delta_2$, and this is the contribution of the letter to $Q(\alt,\kappa;y,y')$, because the values of $\alt$ at $e_i,e_{i+1}$ are $(-1)^{i-1},(-1)^i$. The inverse letter is treated as before.
+
+In both cases $Q$ is the sum over all letters, so it is the value of $\Theta_1$ or $\Theta_2$ at the beginning of the braid minus the value at the end. These two values are equal, because $\kappa,\kappa'$ are invariant and $y,y'$ are fixed.
+\end{proof}
+
+\subsection{The number \texorpdfstring{$D$}{D} and the top coefficient}
+Choose matrices $\mathsf U$ and $\mathsf V$, invertible over $\Z$, such that $\mathsf UN\mathsf V=\operatorname{diag}(C',0_\nu)$, where $C'$ is a square matrix with $\det C'\ne0$ and $0_\nu$ is the zero matrix of size $\nu$. Let $\kappa_1,\dots,\kappa_\nu$ be the last $\nu$ rows of $\mathsf U$ and $y_1,\dots,y_\nu$ the last $\nu$ columns of $\mathsf V$. They are bases, over $\Z$, of the left and of the right kernel of $N$. Put
+\begin{equation}\label{eq:D}
+D=\frac{\det C'}{\det\mathsf U\cdot\det\mathsf V}=\pm|\Tors|,\qquad G=\mathsf V\cdot\operatorname{diag}(C'^{-1},0_\nu)\cdot\mathsf U .
+\end{equation}
+Here $G$ is a rational matrix. It is used only for odd nullity.
+
+Let $k\ge0$, and let $Z$ be an element of $\Lambda^kM\otimes\Lambda^kM^*$. It is a sum of products
+\[
+f_1\cdots f_k\,\psi_k\cdots\psi_1=(f_1\psi_1)(f_2\psi_2)\cdots(f_k\psi_k)
+\]
+in the exterior algebra of $M\oplus M^*$, and such a product corresponds to the operator \eqref{eq:pairs}. We call $f_i\psi_i$ a pair. Products of pairs commute with each other. For $k=\nu$ we put
+\begin{equation}\label{eq:Top}
+\Top(f_1\cdots f_\nu\,\psi_\nu\cdots\psi_1)=\det\bigl(\kappa_i(\pr f_j)\bigr)_{i,j}\cdot\det\bigl(\psi_i(y_j)\bigr)_{i,j},
+\end{equation}
+extended linearly, and $\Top=0$ for $k\ne\nu$. If the bases are changed by matrices $\mathsf C_1$ and $\mathsf C_2$ in $\mathrm{GL}_\nu(\Z)$, then $\Top$ is multiplied by $\det(\mathsf C_1)\det(\mathsf C_2)=\pm1$, and $D$ is multiplied by the same sign. So $D\cdot\Top$ does not depend on the choices.

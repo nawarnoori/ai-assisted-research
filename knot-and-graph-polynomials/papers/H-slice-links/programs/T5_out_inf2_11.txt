@@ -1,0 +1,1 @@
+inf2 6000 seed 11 {'links': 5985, 'W odd': 5985, 'nontrivial': 836, 'distinct (W,prod)': 147, 'diff exactly 32 mod 64': 672, 'FAIL mod16': 0, 'FAIL mod32': 0, 'W=1 mod 8': 5560, 'repeated diagrams (skipped)': 15}

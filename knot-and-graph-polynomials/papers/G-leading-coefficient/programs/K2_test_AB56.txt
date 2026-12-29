@@ -1,0 +1,12 @@
+seed 77 nmax 8 failures 0
+  nu 5 T term not 0 263
+  nu 5 all 773
+  nu 5 lead 0 347
+  nu 5 lead not 0 426
+  nu 5 no torsion 115
+  nu 5 torsion 658
+  nu 6 all 159
+  nu 6 lead 0 119
+  nu 6 lead not 0 40
+  nu 6 no torsion 60
+  nu 6 torsion 99

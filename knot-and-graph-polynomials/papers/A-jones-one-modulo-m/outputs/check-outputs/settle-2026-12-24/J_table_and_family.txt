@@ -1,0 +1,19 @@
+20 rows of Table 2; 20 rows: rebuilt diagram, stored drawing, printed V and printed crossing count all agree
+knots found by the 18-crossing run that Table 2 does not contain:
+  from 18nh_15683979 20 crossings, V = 1 modulo 5: True , (V-1) divisible by f*g: True
+  from 18nh_20867608 20 crossings, V = 1 modulo 5: True , (V-1) divisible by f*g: True
+  from 18nh_36408895 20 crossings, V = 1 modulo 5: True , (V-1) divisible by f*g: True
+  from 18nh_26906360 21 crossings, V = 1 modulo 5: True , (V-1) divisible by f*g: True
+  from 18nh_34607252 21 crossings, V = 1 modulo 5: True , (V-1) divisible by f*g: True
+  from 18nh_08312501 23 crossings, V = 1 modulo 5: True , (V-1) divisible by f*g: True
+  from 18nh_08456536 23 crossings, V = 1 modulo 5: True , (V-1) divisible by f*g: True
+  from 18nh_09893293 28 crossings, V = 1 modulo 5: True , (V-1) divisible by f*g: True
+12n237 is ['12nh_296'] in the table; V = [(-12, 1), (-11, -2), (-10, 4), (-9, -8), (-8, 10), (-7, -12), (-6, 12), (-5, -10), (-4, 8), (-3, -4), (-2, 2)]
+K_0: crossings 12, components 1, writhe 8, V modulo 2 = {12: 1}, equals V(12n237) or mirror: True
+K_1: crossings 22, components 1, writhe 18, V modulo 2 = {24: 1}
+K_2: crossings 32, components 1, writhe 28, V modulo 2 = {36: 1}
+K_3: crossings 42, components 1, writhe 38, V modulo 2 = {48: 1}
+K_4: crossings 52, components 1, writhe 48, V modulo 2 = {60: 1}
+third tangle [0]: V = {0: 1}
+psi M = A^-18 psi modulo 2: True ; trace modulo 2: {22: 1, -18: 1} ; det: {4: 1}
+row vector of the outside modulo 2: {6: 1} {8: 1, 4: 1, -4: 1, -8: 1, -12: 1} ; proportional to psi: True

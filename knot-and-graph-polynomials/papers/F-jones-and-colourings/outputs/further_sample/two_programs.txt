@@ -1,0 +1,7 @@
+words: 13600 and 13600; words with equal components, d, level and k: 13600
+second program: d = 4, rho = -1: 1255 words
+second program: d = 4, rho = 0: 3330 words
+second program: d = 5, level 5: 5492 words
+second program: d = 6, level 6: 2627 words
+second program: d = 7, level 7: 896 words
+second program: words with d = 4 and rho = 1, or with d at least 5 and level below 5: 0

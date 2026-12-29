@@ -1,0 +1,10 @@
+r=9 n=9 mode=1 mindeg=2 Ysystems=175 nodes=215510 sets=11204 iso=0 max|f|=7 graphs_at_max=1 max|X|=13 by|X|(sets,max)=[(9, (416, 5)), (10, (2893, 5)), (11, (4668, 7)), (12, (2625, 6)), (13, (602, 4))] t=0.2s
+r=9 n=10 mode=1 mindeg=2 Ysystems=490 nodes=1751314 sets=702394 iso=0 max|f|=10 graphs_at_max=18 max|X|=17 by|X|(sets,max)=[(10, (38953, 8)), (11, (142333, 10)), (12, (203350, 9)), (13, (166670, 8)), (14, (96441, 8)), (15, (41920, 8)), (16, (11297, 6)), (17, (1430, 4))] t=13.0s
+r=9 n=11 mode=1 mindeg=2 Ysystems=1473 nodes=10048859 sets=5320075 iso=0 max|f|=14 graphs_at_max=6 max|X|=17 by|X|(sets,max)=[(11, (769949, 13)), (12, (1634555, 12)), (13, (1633084, 14)), (14, (910046, 14)), (15, (307841, 12)), (16, (58880, 9)), (17, (5720, 7))] t=57.1s
+r=9 n=12 mode=1 mindeg=2 Ysystems=4588 nodes=33535992 sets=17905198 iso=0 max|f|=18 graphs_at_max=8 max|X|=17 by|X|(sets,max)=[(12, (4669917, 16)), (13, (6504330, 18)), (14, (4575907, 18)), (15, (1757325, 16)), (16, (360539, 16)), (17, (37180, 12))] t=226.6s
+r=9 n=13 mode=1 mindeg=2 Ysystems=14782 nodes=70294381 sets=31047251 iso=0 max|f|=22 graphs_at_max=1 max|X|=17 by|X|(sets,max)=[(13, (12288345, 21)), (14, (11608903, 22)), (15, (5619953, 21)), (16, (1374180, 20)), (17, (155870, 19))] t=469.6s
+r=9 n=14 mode=1 mindeg=2 Ysystems=48678 nodes=101813540 sets=26679211 iso=0 max|f|=29 graphs_at_max=1 max|X|=17 by|X|(sets,max)=[(14, (14329657, 26)), (15, (9140048, 29)), (16, (2830556, 26)), (17, (378950, 25))] t=342.6s
+r=9 n=15 mode=1 mindeg=2 Ysystems=163414 nodes=159155530 sets=11570168 iso=0 max|f|=34 graphs_at_max=17 max|X|=17 by|X|(sets,max)=[(15, (7842824, 34)), (16, (3196814, 34)), (17, (530530, 29))] t=322.1s
+r=9 n=16 mode=1 mindeg=2 Ysystems=555885 nodes=342322315 sets=2094667 iso=0 max|f|=42 graphs_at_max=1 max|X|=17 by|X|(sets,max)=[(16, (1724297, 42)), (17, (370370, 34))] t=189.0s
+r=9 n=17 mode=1 mindeg=2 Ysystems=1913334 nodes=890954823 sets=117260 iso=0 max|f|=55 graphs_at_max=1 max|X|=17 by|X|(sets,max)=[(17, (117260, 55))] t=490.4s
+TOTAL r=9 different graphs=0 max|f|=55

@@ -1,0 +1,17 @@
+M1_t_st {'lk 0, V(-1)=0': 5938, 'W != v': 5938, 'mu computed': 5938, 'mu != 0': 4341, 'mu = 4 mod 8': 2960, 'repeated diagram': 1}
+   mu mod 16 = 0, W-v mod 128 = 0 395
+   mu mod 16 = 0, W-v mod 128 = 32 405
+   mu mod 16 = 0, W-v mod 128 = 64 537
+   mu mod 16 = 0, W-v mod 128 = 96 374
+   mu mod 16 = 12, W-v mod 128 = 112 388
+   mu mod 16 = 12, W-v mod 128 = 16 354
+   mu mod 16 = 12, W-v mod 128 = 48 384
+   mu mod 16 = 12, W-v mod 128 = 80 385
+   mu mod 16 = 4, W-v mod 128 = 112 374
+   mu mod 16 = 4, W-v mod 128 = 16 336
+   mu mod 16 = 4, W-v mod 128 = 48 360
+   mu mod 16 = 4, W-v mod 128 = 80 379
+   mu mod 16 = 8, W-v mod 128 = 0 316
+   mu mod 16 = 8, W-v mod 128 = 32 329
+   mu mod 16 = 8, W-v mod 128 = 64 326
+   mu mod 16 = 8, W-v mod 128 = 96 296

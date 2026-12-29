@@ -1,0 +1,12 @@
+not a knot for 5 (so not counted): row, 19nh_037518253:14:-2:0 | divisible by 6: True
+not a knot for 5 (so not counted): row, 19nh_035689157:3:-2:0 | divisible by 6: True
+lines read: 91
+different HOMFLY-PT polynomials up to mirror image: 81
+   different knots with the same HOMFLY-PT polynomial: ['several crossings of 19nh_161628030', 'tangle, 19nh_084497788:15:v-3h-1']
+   different knots with the same HOMFLY-PT polynomial: ['row, 19nh_057418615:1:-1:0', 'tangle, 19nh_006064609:14:h-2']
+   different knots with the same HOMFLY-PT polynomial: ['row, 19nh_176272521:12:-1:1', 'tangle, 19nh_056317369:14:v-3', 'row, 19nh_051346843:11:h-3', 'row, 19nh_051346842:8:v-3']
+   different knots with the same HOMFLY-PT polynomial: ['tangle, 19nh_025021060:7:h-4', 'tangle, 18nh_00720820:1:v-2h-2v-1h-1']
+   different knots with the same HOMFLY-PT polynomial: ['tangle, 19nh_102059533:12:v-2h-3v-1', 'tangle, 18nh_08312501:10:h2v4']
+   different knots with the same HOMFLY-PT polynomial: ['tangle, 18nh_09893293:7:h-11', 'tangle, 19nh_018500584:16:h9']
+by crossings of the smallest drawing found: [(20, 19), (21, 27), (22, 25), (23, 9), (24, 1), (25, 3), (26, 1), (27, 4)]
+different knots for 5 outside the tables: 89

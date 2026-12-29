@@ -1,0 +1,22 @@
+1 seeds, 856800 twisted knots, 0 seconds; g=0: 44858, g=2: 144
+2 seeds, 1713600 twisted knots, 0 seconds; g=0: 98506, g=2: 152
+4 seeds, 3916800 twisted knots, 0 seconds; g=0: 203559, g=2: 256, g=3: 60
+8 seeds, 9302400 twisted knots, 0 seconds; g=0: 448141, g=2: 590, g=3: 60
+16 seeds, 20746800 twisted knots, 1 seconds; g=0: 824816, g=2: 2316, g=3: 312
+32 seeds, 53060400 twisted knots, 1 seconds; g=0: 1810669, g=2: 15345, g=3: 3399
+64 seeds, 117687600 twisted knots, 3 seconds; g=0: 3641498, g=2: 50257, g=3: 11294
+128 seeds, 296310000 twisted knots, 9 seconds; g=0: 7346948, g=2: 154502, g=3: 18337
+256 seeds, 669711600 twisted knots, 22 seconds; g=0: 14308165, g=2: 306486, g=3: 34416
+512 seeds, 1536703440 twisted knots, 36 seconds; g=0: 28437537, g=2: 732795, g=3: 75705, g=4: 16
+1024 seeds, 3627752400 twisted knots, 70 seconds; g=0: 57600007, g=2: 1734351, g=3: 144135, g=4: 58
+2048 seeds, 8176674960 twisted knots, 144 seconds; g=0: 110876019, g=2: 3902036, g=3: 303916, g=4: 779
+4048 seeds, 19315074960 twisted knots, 333 seconds; g=0: 222194986, g=2: 9746611, g=3: 702160, g=4: 10973
+6048 seeds, 30453474960 twisted knots, 525 seconds; g=0: 318867697, g=2: 14702991, g=3: 1124634, g=4: 11777
+8048 seeds, 44641940160 twisted knots, 774 seconds; g=0: 425993569, g=2: 22884518, g=3: 1578637, g=4: 13943
+10048 seeds, 59493140160 twisted knots, 1036 seconds; g=0: 530971426, g=2: 31302278, g=3: 1992853, g=4: 14774
+12048 seeds, 74344340160 twisted knots, 1300 seconds; g=0: 628673283, g=2: 39262837, g=3: 2456809, g=4: 23163, g=5: 1
+14048 seeds, 89195540160 twisted knots, 1564 seconds; g=0: 723938674, g=2: 46386599, g=3: 2847227, g=4: 25543, g=5: 1
+16048 seeds, 104046740160 twisted knots, 1831 seconds; g=0: 818706351, g=2: 54087836, g=3: 3272354, g=4: 30289, g=5: 9
+18048 seeds, 118897940160 twisted knots, 2101 seconds; g=0: 905843817, g=2: 60942224, g=3: 3685696, g=4: 33075, g=5: 9
+18890 seeds, 125150295360 twisted knots, 2214 seconds; g=0: 938637559, g=2: 64450333, g=3: 3919616, g=4: 36391, g=5: 9
+done (g=0 means the polynomial is exactly 1)

@@ -1,0 +1,2 @@
+strands 9 links 60 of 71 {'Q alternating mod 3': 60, 'V in J_4': 60, 'alpha nonzero': 60, 'c4*(c2/3)=0 mod 3': 60, 'rho=-lambda^2': 60, 'rho=0': 50, 'alpha=D mod 3 (kappa_j from k_j)': 60, 'alpha=1': 31, 'H divisible by 9 at start': 14, 'd=2: c1=D*Q mod 3': 33, 'd=2: Q(ab;ab)=0 mod 3': 33, 'alpha=2': 29, 'rho=2': 10}
+failures {}

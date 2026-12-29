@@ -1,0 +1,28 @@
+\section{Independent confirmation by computation}\label{sec:confirmation}
+
+Two results of this paper were first proved with the help of a computer, before the proofs by hand were found:
+\begin{enumerate}
+\item[(i)] $V_L\in J_{\min(d,5)}$ for every link $L$ with $d=d_3(L)$, which is now a part of Theorem~\ref{thm:F};
+\item[(ii)] $\rho(L)\ne1$ for every link $L$ with $d_3(L)=4$, which is Theorem~\ref{thm:P}.
+\end{enumerate}
+The earlier proofs are written out in an unpublished draft \cite{PaperD}. This draft, its programs and its outputs are not in the public repository. The earlier proofs agree with the proofs by hand in every statement that both contain. Nothing in this paper depends on them. We describe them briefly.
+
+\emph{The framework.} Links are written as plat closures. Let $\mathsf N$ be the group of the braids that act trivially on $3$-colourings. It is the normal closure of $\sigma_1^3$ and $\mathsf c=(\sigma_1\sigma_2\sigma_3\sigma_4)^{10}$; this is a theorem of Banerjee and Huxford \cite[Corollary~B and Remark~1.2]{BanerjeeHuxford}, who say that such a list was first found by Assion \cite{Assion}. The effect on $V_L$ of the insertion of an element of $\mathsf N$, modulo the next ideal, is described by functions on a fourth exterior power of the space of colourings that are linear in each argument. With their help all links are reduced to links with at most nine bridges.
+
+\emph{The computations.} Five computations are used.
+\begin{enumerate}
+\item[(C1)] The expansion of $\mathsf c$ in the Temperley--Lieb algebra on five strands, by two programs.
+\item[(C2)] A coset enumeration with GAP \cite{GAP} for a quotient of the braid group on six strands.
+\item[(C3)] Linear algebra over $\F_3$ for all plat closures with six to nine bridges, for (i), by three programs that were written separately. The modules in question have the dimensions $235$, $686$, $2133$ and $6887$.
+\item[(C4)] Linear algebra over $\F_3$ for five to nine bridges, for (ii), again by three programs.
+\item[(C5)] The $15\,876$ values of a bilinear form for five bridges, for (ii), by two programs.
+\end{enumerate}
+The proof of (i) uses (C1) to (C3), and the proof of (ii) uses (C1), (C2), (C4) and (C5). Moreover (ii) implies $V_L\in J_5$ for all links with $d\ge5$, by an argument with the smoothings of a crossing. This is a second derivation of (i) that does not use (C3), but it is not an independent second proof. It uses the same module with the same generators, the same quoted results, the computations (C1) and (C2), and many of the same lemmas.
+
+\emph{The formula.} The earlier proof of (ii) also gives $\rho(L)=-\ell^2$, where $\ell$ is a determinant that belongs to a plat presentation of $L$ (Remark~\ref{rem:ell}). It was tested on $1362$ random products, for $784$ of which $\ell\ne0$.
+
+\emph{An earlier result for few strands.} For closed braids on at most seven strands, and later on eight and nine strands, the statement (i) was also proved by a direct computation with cosets of the normal closure of $\sigma_1^3$ and $\mathsf c$ that uses neither \cite{BanerjeeHuxford} nor the reduction to nine bridges.
+
+\emph{What the two kinds of proof have in common.} The proofs by hand use neither the generators of $\mathsf N$, nor plat closures with a bounded number of bridges, nor any of the computations. Both kinds of proof use the theorem of Lickorish and Millett; the proofs by hand need only its absolute value, which is proved in Section~\ref{sec:absolute}. The earlier proofs use the statement $3^{d-1}\mid c_1$, with the proof in Section~\ref{sec:casson}. So for $V_L\in J_{\min(d,5)}$ and for Theorem~\ref{thm:P} the two proofs are to a large extent independent.
+
+\emph{Tests of both.} In a search for a counterexample to (ii), $482\,803$ links with $d=4$ were computed: $103\,461$ closed braids and $379\,342$ plat closures and smoothed plat closures. None has $\rho=1$. The formula $\rho=-\lambda^2$ of the proof by hand was compared with these values for all the closed braids and for a small part of the plat closures (Section~\ref{sec:testsP}).

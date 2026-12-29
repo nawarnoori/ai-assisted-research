@@ -1,0 +1,30 @@
+# The 26 allowed polynomials modulo 3 of width at most 10, up to multiplication by t^18 and mirror image,
+# that are not realised by the tables of knots (prime knots up to 19 crossings, additional families, connected sums; Section 6).
+# code/missing_polynomials.py computes the same list from realised_polynomials_width_10.txt.
+# Columns: number, lowest power, coefficients modulo 3, width, order at t = -1.
+1 -21 1002001 6 6
+2 -25 20002012 7 4
+3 -26 221002111 8 4
+4 -29 210002122 8 5
+5 -28 2022201211 9 4
+6 -29 2202021121 9 4
+7 -14 1102022221 9 5
+8 -14 2122021201 9 4
+9 -25 2102201101 9 7
+10 -24 1021001011 9 4
+11 -28 20021012011 10 6
+12 -28 10220022112 10 5
+13 -29 11001222202 10 4
+14 -29 12021221212 10 5
+15 -30 12201011122 10 5
+16 -30 22101001222 10 4
+17 -15 12121011202 10 4
+18 -14 11221222012 10 4
+19 -27 10202010121 10 5
+20 -27 12212011111 10 4
+21 -27 22211001112 10 5
+22 -26 22001211202 10 5
+23 -25 11020021012 10 4
+24 -24 20212000111 10 5
+25 -23 12112221121 10 6
+26 -23 20101210102 10 4

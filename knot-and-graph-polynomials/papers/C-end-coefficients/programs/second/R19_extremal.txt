@@ -1,0 +1,10 @@
+components = 1 + nullity(Adj+I): 3000 random pictures, failures 0 ; hexagon: 3 components, 6 crossings, ends (4, 2, 1)
+P=2: c=2P: components 2; c=2P+1, one doubled edge: components 1; c=2P+1, two joined common neighbours: components (nullity) 3
+P=3: c=2P: components 3; c=2P+1, one doubled edge: components 2; c=2P+1, two joined common neighbours: components (nullity) 2
+P=4: c=2P: components 4; c=2P+1, one doubled edge: components 3; c=2P+1, two joined common neighbours: components (nullity) 3
+P=5: c=2P: components 5; c=2P+1, one doubled edge: components 4; c=2P+1, two joined common neighbours: components (nullity) 4
+P=6: c=2P: components 6; c=2P+1, one doubled edge: components 5; c=2P+1, two joined common neighbours: components (nullity) 5
+P=7: c=2P: components 7; c=2P+1, one doubled edge: components 6; c=2P+1, two joined common neighbours: components (nullity) 6
+P=8: c=2P: components 8; c=2P+1, one doubled edge: components 7; c=2P+1, two joined common neighbours: components (nullity) 7
+P=9: c=2P: components 9; c=2P+1, one doubled edge: components 8; c=2P+1, two joined common neighbours: components (nullity) 8
+P=10: c=2P: components 10; c=2P+1, one doubled edge: components 9; c=2P+1, two joined common neighbours: components (nullity) 9

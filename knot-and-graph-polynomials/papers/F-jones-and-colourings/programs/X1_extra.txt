@@ -1,0 +1,5 @@
+prime 2: links 1500 violations 0
+ minima of v_2(c_j) by (d_2,j): {(0, 0): 0, (0, 1): 0, (1, 0): 1, (1, 1): 0, (1, 2): 0, (2, 0): 2, (2, 1): 1, (2, 2): 0, (2, 3): 0, (3, 0): 3, (3, 1): 2, (3, 2): 1, (3, 3): 0, (3, 4): 0, (4, 0): 4, (4, 1): 3, (4, 2): 2, (4, 3): 1, (4, 4): 0, (4, 5): 0}
+orbit of w_1 modulo 9, j=1: 72; primitive vectors: 72
+orbit of w_1 modulo 9, j=2: 6480; primitive vectors: 6480
+orbit of w_1 modulo 9, j=3: 530712; primitive vectors: 530712

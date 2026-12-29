@@ -1,0 +1,2 @@
+seed 2: tried 316881; diagrams with c - span = 2: 59149, by components {1: 24106, 2: 23048, 3: 8522, 4: 2673, 5: 800}, by genus {1: 56434, 0: 1724, 2: 991}; different (c, mu, polynomial): 5584
+exceptions to the bound: 0 ; smaller end not 1: 0 ; bound attained with e >= 2: 99 at (mu, c): [(1, 8), (1, 9), (1, 10), (1, 12), (2, 7), (2, 8), (2, 9), (2, 10), (2, 12), (2, 15), (2, 16), (3, 6), (3, 8), (3, 9), (3, 10), (3, 13), (3, 15), (4, 8), (4, 10), (4, 11), (4, 15), (4, 16), (5, 16)]

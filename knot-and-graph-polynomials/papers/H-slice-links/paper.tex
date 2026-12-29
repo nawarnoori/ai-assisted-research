@@ -1,0 +1,86 @@
+% Paper H: the Jones polynomial of slice links at t=-1. Both halves of Eisermann's Question 7.1.
+% 27 December 2026, version m.
+% The sections are in the folder sections, one file for each.
+% The theorems are tested by verify.py.
+\documentclass[10pt,a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tors}{\operatorname{Tors}}
+\newcommand{\lk}{\operatorname{lk}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\TL}{\mathrm{TL}}
+\newcommand{\plat}[2]{\langle #1\,|\,#2\rangle}
+\newcommand{\pr}{\mathsf{p}}
+\newcommand{\inc}{\mathsf{i}}
+\hypersetup{pdftitle={The Jones polynomial of slice links},pdfauthor={Nawar Noori}}
+
+\title{The Jones polynomial of slice links}
+\author{Nawar Noori}
+\address{Independent researcher}
+\email{nawar.noori1@gmail.com}
+\date{Preprint, 29 December 2026}
+\subjclass[2020]{57K14 (primary), 57K10, 57K16, 57K31, 57M12, 57N70 (secondary)}
+\keywords{Jones polynomial, slice links, boundary links, Milnor invariants, double branched cover, Sato--Levine invariant, finite type invariants, supersphere}
+
+% The address of the public repository.
+\input{publication-details}
+
+\begin{document}
+
+\begin{abstract}
+Eisermann proved that the Jones polynomial $V_L$ of a ribbon link $L$ with $\mu$ components is divisible by that of the trivial link, that its order of vanishing at $t=-1$ is $\mu-1$, and that the quotient $W_L$ at $t=-1$ is congruent to the product of the determinants of the components modulo $32$ and to $1$ modulo $8$. We show that both theorems hold for slice links, smooth or locally flat, which answers a question of Eisermann. All statements except the last congruence hold for every link whose Milnor invariants all vanish, for instance for boundary links and for links that bound disjoint discs in a rational homology ball. This answers a question of Suzuki; the converse is false by known results. For general links the order is not an invariant of concordance. For the order we let $t$ tend to $-1$ in the braid operators behind $V_L$. The limit is an action of the braid group on tuples of points of a supersphere, and the order follows from a count of anticommuting variables. The algebraic part of this proof has been checked in the proof assistant Lean.
+
+For the congruences we use a method of Nikkuni, namely the classical values of $V_L$ at roots of unity of orders $3$ and $4$ together with a power of $t-1$, which we get from Milnor invariants. For links with vanishing Milnor invariants the failure of multiplicativity is a sum over pairs of components modulo $128$, and this modulus is optimal. For two components with any linking number and with $V_L(-1)=0$ we determine $W_L(-1)$ modulo $32$ by the determinants of the components, the linking number and the generalised Sato--Levine invariant. For linking number $0$ the failure of the congruence modulo $32$ is $16$ times the parity of $\bar\mu(1122)/4$. We also show that maximal Alexander nullity does not imply the order $\mu-1$, which refutes a part of a conjecture of du Preez, Silva, Yu and Gong.
+\end{abstract}
+
+\maketitle
+
+\begin{center}
+\fbox{\begin{minipage}{0.94\textwidth}\small
+\textbf{Status of this paper.} The results, proofs, programs and text were produced by AI models (Claude, by Anthropic), directed by the author, who chose the problems. The author is not able to check the proofs, and no human mathematician has read them yet. The computed results can be rerun with the programs in the public repository \repositoryaddress{}. Formula~\eqref{eq:quandle} of Lemma~\ref{lem:quandle} and, for closures of braid words, the algebraic parts of Theorem~\ref{thm:order} and Lemma~\ref{lem:colourings} were checked by the proof assistant Lean (Section~\ref{sec:lean}). All other proofs were checked only by further AI agents and should be treated as unrefereed. Corrections are welcome. The text of this paper is released under the Creative Commons Attribution 4.0 licence; the programs in the repository are released under the MIT licence.
+\end{minipage}}
+\end{center}
+
+\input{sections/01-introduction}
+\input{sections/02-operators}
+\input{sections/03-condition}
+\input{sections/04-limit}
+\input{sections/05-supersphere}
+\input{sections/06-proof-order}
+\input{sections/07-intermediate}
+\input{sections/08-counterexamples}
+\input{sections/09-pairs}
+\input{sections/10-congruences}
+\input{sections/11-two-components}
+\input{sections/12-alexander}
+\input{sections/13-examples}
+\input{sections/14-literature}
+\input{sections/15-tests}
+
+
+{\footnotesize
+\input{sections/16-references}
+}
+
+\end{document}

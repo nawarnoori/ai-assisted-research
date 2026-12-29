@@ -1,0 +1,4 @@
+pretzel links with even columns 45952 same bracket as the closed braid 45952 ; nullity 1: 7165 failures of i^(sigma+1)(|Tors|-6Delta''(1)) 0
+nu: links, c!=0, T-term!=0, odd n (sign tested), signed-B failures, failures
+1 [7165, 7165, 0, 7165, 0, 0]
+seconds 300

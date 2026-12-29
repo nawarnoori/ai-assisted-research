@@ -1,0 +1,4 @@
+pairs of sizes 32 32 ; pairs with any difference: 0
+D9  {'graphs': 17687832, 'largest_f': 34, 'largest_b': 34, 'b>f': 4065094, 'several_degrees': 4171313, 'most_degrees': 3, 'contractible_homology': 1285602, 'wide': 191755, 'bmore': 25, 'wedge_not_shown': 0, 'torsion_not_excluded': 0, 'not_settled': 0} largest b with smaller class <=14: 26
+D11 {'graphs': 17687832, 'largest_f': 34, 'largest_b': 34, 'b>f': 4065094, 'several_degrees': 4171313, 'most_degrees': 3, 'contractible_homology': 1285602, 'wide': 191755, 'bmore': 25, 'wedge_not_shown': 0, 'torsion_not_excluded': 0, 'not_settled': 0} largest b with smaller class <=14: 26
+graphs not certified by D11: 0

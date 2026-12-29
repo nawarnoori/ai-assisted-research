@@ -1,0 +1,6 @@
+r=5 n=5 mode=0 mindeg=2 Ysystems=6 nodes=1674 sets=2 iso=1 max|f|=2 graphs_at_max=1 max|X|=5 by|X|(sets,max)=[(5, (2, 2))] t=0.0s
+r=5 n=6 mode=0 mindeg=2 Ysystems=12 nodes=23149 sets=138 iso=22 max|f|=4 graphs_at_max=1 max|X|=9 by|X|(sets,max)=[(6, (19, 3)), (7, (56, 4)), (8, (49, 2)), (9, (14, 1))] t=0.0s
+r=5 n=7 mode=0 mindeg=2 Ysystems=27 nodes=339474 sets=260 iso=55 max|f|=5 graphs_at_max=2 max|X|=9 by|X|(sets,max)=[(7, (107, 5)), (8, (125, 4)), (9, (28, 3))] t=0.0s
+r=5 n=8 mode=0 mindeg=2 Ysystems=65 nodes=4653174 sets=163 iso=53 max|f|=6 graphs_at_max=1 max|X|=9 by|X|(sets,max)=[(8, (121, 6)), (9, (42, 5))] t=0.1s
+r=5 n=9 mode=0 mindeg=2 Ysystems=175 nodes=59981621 sets=42 iso=14 max|f|=8 graphs_at_max=1 max|X|=9 by|X|(sets,max)=[(9, (42, 8))] t=1.0s
+TOTAL r=5 different graphs=145 max|f|=8

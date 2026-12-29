@@ -1,0 +1,25 @@
+n 2 quandle action identity: True
+p 1 xi {4: 1} eta {1: 1}
+p 2 xi {8: 1, 13: -1} eta {1: 2, 2: 1, 7: -1, 11: 2}
+n 2 F invariant under all s_i: True linear parts [{'C2': 2, 'C1': -2}, {'A1': 2, 'A2': 2}]
+n 3 quandle action identity: True
+p 1 xi {8: 1} eta {1: 1}
+p 2 xi {16: 1, 25: -1} eta {1: 2, 2: 1, 11: -1, 19: 2}
+p 3 xi {32: 1, 50: -1, 41: -1, 59: -1} eta {1: 2, 2: 2, 4: 1, 22: -1, 38: 2, 11: -2, 13: -1, 31: -1, 47: 2, 35: 4, 37: 2}
+n 3 F invariant under all s_i: True linear parts [{'C3': 2, 'C2': -2, 'C1': 2}, {'A1': 2, 'A2': 2, 'A3': 2}]
+n 4 quandle action identity: True
+p 1 xi {16: 1} eta {1: 1}
+p 2 xi {32: 1, 49: -1} eta {1: 2, 2: 1, 19: -1, 35: 2}
+p 3 xi {64: 1, 98: -1, 81: -1, 115: -1} eta {1: 2, 2: 2, 4: 1, 38: -1, 70: 2, 19: -2, 21: -1, 55: -1, 87: 2, 67: 4, 69: 2}
+n 4 F invariant under all s_i: True linear parts [{'C4': 2, 'C3': -2, 'C2': 2, 'C1': -2}, {'A1': 2, 'A2': 2, 'A3': 2, 'A4': 2}]
+n 5 quandle action identity: True
+p 1 xi {32: 1} eta {1: 1}
+p 2 xi {64: 1, 97: -1} eta {1: 2, 2: 1, 35: -1, 67: 2}
+p 3 xi {128: 1, 194: -1, 161: -1, 227: -1} eta {1: 2, 2: 2, 4: 1, 70: -1, 134: 2, 35: -2, 37: -1, 103: -1, 167: 2, 131: 4, 133: 2}
+n 5 F invariant under all s_i: True linear parts [{'C5': 2, 'C4': -2, 'C3': 2, 'C2': -2, 'C1': 2}, {'A1': 2, 'A2': 2, 'A3': 2, 'A4': 2, 'A5': 2}]
+n 3 quandle action identity: True
+p 1 xi {8: 1} eta {1: 1}
+p 2 xi {16: 1, 25: -1} eta {1: 2, 2: 1, 11: -1, 19: 2}
+p 3 xi {32: 1, 50: -1, 41: -1, 59: -1} eta {1: 2, 2: 2, 4: 1, 22: -1, 38: 2, 11: -2, 13: -1, 31: -1, 47: 2, 35: 4, 37: 2}
+failures of F(A,C)=F(A,C) with primes, 40 random 3-braids: 0
+40 random 3-braids: G0 integral and regular; failures of the generating-function identities: 0

@@ -1,0 +1,4 @@
+strands 5 {'V_0/V_inf = 1+1/zeta': 400, '|V|^2=3^(d-|J|)': 400, 'V_4cuts(-1) = D mod 3': 100, 'phi divisible by 3, symmetric': 100, "change of phi = 3 eps <v,k><v,k'>": 267, 'lifted link has four invariant factors divisible by 9': 100, 'rho unchanged': 100}
+failures {}
+strands 7 {'V_0/V_inf = 1+1/zeta': 240, '|V|^2=3^(d-|J|)': 240, 'V_4cuts(-1) = D mod 3': 60, 'phi divisible by 3, symmetric': 60, 'lifted link has four invariant factors divisible by 9': 60, 'rho unchanged': 60, "change of phi = 3 eps <v,k><v,k'>": 250}
+failures {}

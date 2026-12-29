@@ -1,0 +1,5 @@
+78630 planar graphs; by b [29409, 32590, 13551, 2719, 339, 20, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]; by d_3 [45297, 27474, 5389, 456, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; failures: Theorem B 0, conjecture 0, p=3 0
+grids and cylinders: 88, largest b 6, any failure 0
+  6x6: 2-parts [2, 4, 4, 4, 4]
+  6x6 cylinder: 2-parts [2, 4, 4, 4, 4]
+  7x7: 2-parts [3, 3, 3, 3, 3, 3]

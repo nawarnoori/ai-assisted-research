@@ -1,0 +1,71 @@
+\section{A curvature tensor on \texorpdfstring{$H^1$}{H1} of a 3-manifold}\label{sec:R}
+
+\subsection{Definition}
+Let $X$ be a closed oriented $3$-manifold such that $a\cup b\cup c=0$ for all $a,b,c\in H^1(X;\R)$. By Poincar\'e duality $a\cup b=0$ in $H^2(X;\R)$ for all $a,b\in H^1(X;\R)$. Choose a linear map that assigns to each class in $H^1(X;\R)$ a closed $1$-form in this class. We denote the form by the same letter as the class. For classes $a,b$ choose a $1$-form $\eta_{ab}$ with $d\eta_{ab}=a\wedge b$, linear and alternating in $a,b$. Put
+\begin{equation}\label{eq:ell}
+\ell(ab;cd)=\int_X\eta_{ab}\wedge c\wedge d .
+\end{equation}
+If the forms are concentrated near dual surfaces $F_a,F_b,F_c,F_d$ in general position, then $\ell(ab;cd)$ is the linking number of the curves $F_a\cap F_b$ and $F_c\cap F_d$. These curves are $0$ in rational homology, so the linking number is defined, as a rational number. For $(c,d)=(a,b)$ one takes parallel copies of the surfaces. Here the curves are oriented by one rule, for example such that $\int_X\alpha\wedge a\wedge b=\int_{F_a\cap F_b}\alpha$ for closed $1$-forms $\alpha$; if the rule is reversed, then both curves change their orientation, and the linking number stays the same. The sign is the usual one: if a surface $S$, or a rational multiple of a surface, has the boundary $F_c\cap F_d$, then $\ell(ab;cd)=\int_{F_c\cap F_d}\eta_{ab}=\int_Sa\wedge b$ is the number of the intersection points of $F_a\cap F_b$ with $S$, counted with signs. For the positive Hopf link in $S^3$ this number is $+1$.
+
+\emph{The projection $\pi$.} Let $q(ab;cd)$ be a function of four vectors of a vector space that is linear in each argument, alternating in $a,b$ and alternating in $c,d$. Put $q^{\mathrm s}(ab;cd)=\frac12\bigl(q(ab;cd)+q(cd;ab)\bigr)$ and
+\begin{equation}\label{eq:projection}
+\pi(q)(a,b;c,d)=q^{\mathrm s}(ab;cd)-\tfrac13\bigl[q^{\mathrm s}(ab;cd)+q^{\mathrm s}(bc;ad)+q^{\mathrm s}(ca;bd)\bigr].
+\end{equation}
+So we first symmetrise under the exchange of the two pairs, and then we subtract the alternating part. The result satisfies the first Bianchi identity. So $\pi$ is a projection onto the space of algebraic curvature tensors. It is $0$ on alternating $4$-forms, and it commutes with linear changes of the arguments.
+
+\begin{lemma}\label{lem:ell}
+\begin{enumerate}
+\item[\textup{(a)}] The number $\ell(ab;cd)$ does not depend on the choice of $\eta$, and $\ell(ab;cd)=\ell(cd;ab)$.
+\item[\textup{(b)}] Another choice of the closed $1$-forms changes $\ell$ by a totally alternating $4$-form.
+\item[\textup{(c)}] So $R:=\pi\ell$ depends only on $X$. Moreover $R(a,b;a,b)=\ell(ab;ab)$, so this number is well defined too.
+\item[\textup{(d)}] Let the forms be concentrated near dual surfaces, let $F_a$ be connected, let $F_a^+$ be a parallel copy of $F_a$, and let $F_a,F_a^+,F_b,F_c$ be in general position. Then $\ell(ab;ac)$ is the linking number of $F_a\cap F_b$ and $F_a^+\cap F_c$. For $c=b$ one surface $F_b$ is enough.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) If $\eta_{ab}$ is changed by a closed form $z$, then $\ell(ab;cd)$ changes by $\int z\wedge c\wedge d=0$. The symmetry follows from $\int\eta_{ab}\wedge d\eta_{cd}=\int d\eta_{ab}\wedge\eta_{cd}$.
+
+(b) Replace the form $a$ by $a+df$ with a function $f$. Then $\eta_{ab}$ changes by $f\,b$. So $\ell(ab;cd)$ changes by $\lambda_a(b,c,d)=\int f\,b\wedge c\wedge d$, which is alternating in $b,c,d$. Now change the forms of all classes along a path of choices. By the symmetries of $\ell$ the change of $\ell(ab;cd)$ is, to first order along the path,
+\begin{equation}\label{eq:alternating}
+\lambda_a(b,c,d)-\lambda_b(a,c,d)+\lambda_c(a,b,d)-\lambda_d(a,b,c),
+\end{equation}
+where $\lambda_a,\dots,\lambda_d$ belong to the changes of the four forms. This expression is alternating in $a,b,c,d$.
+
+(c) The projection $\pi$ is $0$ on alternating $4$-forms. For the arguments $(a,b;a,b)$ the sum in the bracket of \eqref{eq:projection} is $\ell(ab;ab)+\ell(ba;ab)+\ell(aa;bb)=0$.
+
+(d) The two curves are disjoint, because $F_a$ and $F_a^+$ are disjoint. This is also true if $F_c=F_b$. The number $\ell(ab;ac)$ uses one form for $a$ in both places. The linking number uses two parallel copies of $F_a$, that is, the form $a$ in the first place and a form $a^+=a+df$ in the second place. By the computation in (b) the difference is $\pm\int f\,a\wedge b\wedge c$. Let $\mathcal C=F_a\times[-1,1]$ be a thin neighbourhood of $F_a$ that contains the support of $a$ and is disjoint from the support of $a^+$. On $\mathcal C$ we have $a=-df$, so
+\[
+f\,a\wedge b\wedge c=-d\bigl(\tfrac12f^2\,b\wedge c\bigr).
+\]
+Outside the two supports $f$ is locally constant. Since $F_a$ is connected, $f$ has one constant value on each of the two sides $F_a\times\{\pm1\}$ of $\mathcal C$. By the theorem of Stokes the integral is a constant times $\int_{F_a}b\wedge c=\pm\int_Xa\wedge b\wedge c=0$.
+\end{proof}
+
+The function $\ell$ itself is not an invariant of $X$. It is a linking number only for forms that are concentrated near surfaces, and even then it depends on the surfaces. Only $R$, and with it the numbers $\ell(ab;ab)$, belong to $X$. For $b_1=2$ the independence of $\ell(ab;ab)$ from the surfaces was proved by Lescop \cite[pp.~93--94]{Lescop}.
+
+\subsection{Comparison with the Bianchi--Massey tensor}\label{sec:BM}
+Crowley and Nordstr\"om \cite[Definition~1.1 and formula~(2)]{CrowleyNordstrom} define, for a commutative differential graded algebra over $\Q$ with cohomology $H^*$, a linear map $\mathcal F\colon\mathcal B^*\to H^{*-1}$, the \emph{Bianchi--Massey tensor}. We compare their definition with ours. (We write $\mathcal G^2$ for the graded symmetric square.)
+
+\emph{The domain.} Let $E\subset\mathcal G^2H^*$ be the kernel of the product. Then $\mathcal B^*$ is the subspace of $\mathcal G^2E$ on which the full graded symmetrisation $\mathcal G^2\mathcal G^2H^*\to\mathcal G^4H^*$ is $0$. For classes of degree $1$ we have $\mathcal G^2H^1=\Lambda^2H^1$. In our case all products of two classes in $H^1$ are $0$, so $\Lambda^2H^1\subset E$. The corresponding part of $\mathcal B^4$ is the kernel $\mathfrak K$ of the map $S^2(\Lambda^2H^1)\to\Lambda^4H^1$. This is the space of the tensors with the symmetries of the Riemann curvature tensor, as Crowley and Nordstr\"om remark before their Definition~1.1.
+
+\emph{The map.} They choose closed representatives $\alpha$ and a map $\gamma$ with $d\gamma(e)=\alpha^2(e)$ for $e\in E$, and $\mathcal F$ is the class of $\gamma\cdot\alpha^2$. With the factors in their formula~(7), $\alpha^2(ab)=\alpha(a)\wedge\alpha(b)$, so $\gamma(ab)$ is our $\eta_{ab}$, and
+\[
+(\gamma\cdot\alpha^2)\bigl((ab)(cd)\bigr)=\tfrac12\bigl(\eta_{ab}\wedge c\wedge d+\eta_{cd}\wedge a\wedge b\bigr).
+\]
+Its integral over $X$ is $\frac12(\ell(ab;cd)+\ell(cd;ab))=\ell(ab;cd)$. So $\mathcal F$ followed by the integration over $X$ is the restriction of $\ell$ to $\mathfrak K$.
+
+\emph{Comparison.} Over $\Q$ we have $S^2(\Lambda^2H^1)=\mathfrak K\oplus\Lambda^4H^1$, and the projection to $\mathfrak K$ maps $(ab)(cd)$ to $(ab)(cd)-\frac13[(ab)(cd)+(bc)(ad)+(ca)(bd)]$. So $R(a,b;c,d)$ is the value of $\mathcal F$ at this element. Each of $R$ and $\mathcal F$, on classes of degree $1$, determines the other one. The constant is $1$ with the factors of their formula~(7); it would be another one if one symmetrised without the factor $\frac12$.
+
+\emph{Coefficients and independence.} They work over $\Q$, with piecewise linear forms for a space. Smooth forms give the same construction over $\R$, and the proof of their Lemma~2.5 does not depend on the field. This lemma says that $\mathcal F$ does not depend on the choices. It contains our Lemma~\ref{lem:ell}(a) to~(c), so these parts are not new. Their Remark~1.4 says that the tensor is well defined without the assumption that the space is simply connected.
+
+If $b_1(X)=2$, then $R$ has only one component. It is the integral $\int\eta\wedge\omega_1\wedge\omega_2$ with $d\eta=\omega_1\wedge\omega_2$, which appears in the paper of Rozansky and Witten \cite[Section~4.3]{RozanskyWitten}.
+
+\subsection{Double branched covers}
+\begin{lemma}\label{lem:half}
+Let $\Sigma$ be the double cover of $S^3$ branched along a link. Then all triple cup products of classes in $H^1(\Sigma;\Z)$ are $0$, and $2(a\cup b)=0$ in $H^2(\Sigma;\Z)$ for $a,b\in H^1(\Sigma;\Z)$. For forms that are concentrated near dual surfaces, $\ell$ has values in $\frac12\Z$, and $\ell(ab;cd)$ modulo $1$ is the value of the linking form of $\Sigma$ at the classes that are dual to $a\cup b$ and $c\cup d$, up to a sign that depends only on the convention for the linking form.
+\end{lemma}
+\begin{proof}
+By (P1) the covering involution $\tau$ acts as $-1$ on $H_1(\Sigma;\Z)$. So it acts as $-1$ on $H^1$, and also on $H^2$, by Poincar\'e duality, since it preserves the orientation. It acts as $+1$ on $H^3$. Hence $a\cup b\cup c=\tau^*(a\cup b\cup c)=-a\cup b\cup c$, and $H^3(\Sigma;\Z)$ has no torsion. In the same way $\tau^*(a\cup b)$ is equal to $(-a)\cup(-b)=a\cup b$ and to $-(a\cup b)$. So twice the curve $F_a\cap F_b$ bounds a surface in $\Sigma$, and the remaining statements follow from the definition of the linking form.
+\end{proof}
+
+The first statement is also in the companion paper \F{Lemma~20.2}. The argument is short, and we do not claim that it is new.
+
+For other closed forms the values of $\ell$ can have larger denominators, as Lemma~\ref{lem:ell}(b) allows, and this does happen in computations. If a class occurs twice, as in $\ell(ab;ac)$, the statement on the values in $\frac12\Z$ uses Lemma~\ref{lem:ell}(d). The elements of a basis of $H^1(\Sigma;\Z)$ are primitive classes, and a primitive class has a connected dual surface.

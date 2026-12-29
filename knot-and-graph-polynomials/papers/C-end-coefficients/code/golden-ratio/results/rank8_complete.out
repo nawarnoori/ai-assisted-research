@@ -1,0 +1,290 @@
+== n10-p0.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 21269 largest_f 11 not_connected 185 phi^rank 46.979
+SUM reduced_connected 21084 no_step 0 phi_violations 0 local_X 21084 local_Y 21084 local_either 21084 deeper 0 with_P 21083 without_P 1 without_P_good_R_at_X 1 without_P_good_R_at_Y 1 all_raw_losses_1 2227 failures 0
+USE side_X P 21083 S2 18758 S 21084 alpha 18438 indicator 11887
+USE side_Y P 21083 S2 14735 S 21084 alpha 15034 indicator 9899
+CHECKS identity3 0 lemmaS 341279 lemmaS2 203666 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.234149 rows 3 384 224 13 6 517 56 320 520 560 208
+NODES 0 SECONDS 0.8
+== n10-p1.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 21704 largest_f 11 not_connected 151 phi^rank 46.979
+SUM reduced_connected 21553 no_step 0 phi_violations 0 local_X 21553 local_Y 21553 local_either 21553 deeper 0 with_P 21551 without_P 2 without_P_good_R_at_X 2 without_P_good_R_at_Y 2 all_raw_losses_1 2161 failures 0
+USE side_X P 21551 S2 20014 S 21553 alpha 19160 indicator 11806
+USE side_Y P 21551 S2 15814 S 21553 alpha 15150 indicator 10175
+CHECKS identity3 0 lemmaS 348456 lemmaS2 208496 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.234149 rows 3 96 768 56 13 6 392 80 645 648 176
+NODES 0 SECONDS 0.6
+== n10-p2.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 39215 largest_f 10 not_connected 163 phi^rank 46.979
+SUM reduced_connected 39052 no_step 0 phi_violations 0 local_X 39052 local_Y 39052 local_either 39052 deeper 0 with_P 39052 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 200 failures 0
+USE side_X P 39052 S2 38662 S 39052 alpha 36991 indicator 25954
+USE side_Y P 39052 S2 26236 S 39052 alpha 32828 indicator 17950
+CHECKS identity3 0 lemmaS 659174 lemmaS2 421887 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.212862 rows 96 768 3 5 6 57 432 80 648 60 392
+NODES 0 SECONDS 1.4
+== n10-p3.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 25792 largest_f 10 not_connected 182 phi^rank 46.979
+SUM reduced_connected 25610 no_step 0 phi_violations 0 local_X 25610 local_Y 25610 local_either 25610 deeper 0 with_P 25610 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 2274 failures 0
+USE side_X P 25610 S2 25135 S 25610 alpha 22341 indicator 14048
+USE side_Y P 25610 S2 17231 S 25610 alpha 18061 indicator 10578
+CHECKS identity3 0 lemmaS 436383 lemmaS2 276309 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.212862 rows 3 768 13 14 384 96 53 56 640 84 208
+NODES 0 SECONDS 1.2
+== n11-p0.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 100435 largest_f 13 not_connected 700 phi^rank 46.979
+SUM reduced_connected 99735 no_step 0 phi_violations 0 local_X 99735 local_Y 99735 local_either 99735 deeper 0 with_P 99698 without_P 37 without_P_good_R_at_X 37 without_P_good_R_at_Y 37 all_raw_losses_1 20054 failures 0
+USE side_X P 99698 S2 86153 S 99735 alpha 71389 indicator 31805
+USE side_Y P 99698 S2 62004 S 99735 alpha 56890 indicator 27343
+CHECKS identity3 0 lemmaS 1433462 lemmaS2 762364 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.276721 rows 3 768 13 6 448 1045 120 1120 704 672 1048
+NODES 0 SECONDS 2.8
+== n11-p1.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 92216 largest_f 14 not_connected 727 phi^rank 46.979
+SUM reduced_connected 91489 no_step 0 phi_violations 0 local_X 91489 local_Y 91489 local_either 91489 deeper 0 with_P 91457 without_P 32 without_P_good_R_at_X 32 without_P_good_R_at_Y 32 all_raw_losses_1 25705 failures 0
+USE side_X P 91457 S2 78954 S 91489 alpha 59905 indicator 24518
+USE side_Y P 91457 S2 58347 S 91489 alpha 38542 indicator 16850
+CHECKS identity3 0 lemmaS 1337423 lemmaS2 720767 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.255435 rows 24 1536 896 3 192 33 12 34 20 1344 356 1408
+NODES 0 SECONDS 2.7
+== n11-p2.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 74468 largest_f 14 not_connected 696 phi^rank 46.979
+SUM reduced_connected 73772 no_step 0 phi_violations 0 local_X 73772 local_Y 73772 local_either 73772 deeper 0 with_P 73746 without_P 26 without_P_good_R_at_X 26 without_P_good_R_at_Y 26 all_raw_losses_1 3260 failures 0
+USE side_X P 73746 S2 61459 S 73772 alpha 65707 indicator 31903
+USE side_Y P 73746 S2 46084 S 73772 alpha 51793 indicator 25806
+CHECKS identity3 0 lemmaS 1004504 lemmaS2 491012 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.276721 rows 3 1536 13 6 896 56 224 1376 85 88 1408
+NODES 0 SECONDS 2.0
+== n11-p3.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 56808 largest_f 14 not_connected 727 phi^rank 46.979
+SUM reduced_connected 56081 no_step 0 phi_violations 0 local_X 56081 local_Y 56081 local_either 56081 deeper 0 with_P 56066 without_P 15 without_P_good_R_at_X 15 without_P_good_R_at_Y 15 all_raw_losses_1 13147 failures 0
+USE side_X P 56066 S2 55424 S 56081 alpha 36153 indicator 15645
+USE side_Y P 56066 S2 34959 S 56081 alpha 29150 indicator 11628
+CHECKS identity3 0 lemmaS 853459 lemmaS2 473757 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.255435 rows 48 768 24 1408 1664 3 5 6 1088 40 204 448
+NODES 0 SECONDS 1.6
+== n12-p0.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 144656 largest_f 18 not_connected 1095 phi^rank 46.979
+SUM reduced_connected 143561 no_step 0 phi_violations 0 local_X 143561 local_Y 143561 local_either 143561 deeper 0 with_P 143123 without_P 438 without_P_good_R_at_X 438 without_P_good_R_at_Y 438 all_raw_losses_1 59073 failures 0
+USE side_X P 143123 S2 99518 S 143561 alpha 68331 indicator 20959
+USE side_Y P 143123 S2 74781 S 143561 alpha 51775 indicator 18231
+CHECKS identity3 0 lemmaS 1686261 lemmaS2 683946 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.383152 rows 3 768 1408 1664 13 6 2053 480 56 2056 1120 1104 2096
+NODES 0 SECONDS 3.9
+== n12-p1.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 117642 largest_f 18 not_connected 1095 phi^rank 46.979
+SUM reduced_connected 116547 no_step 0 phi_violations 0 local_X 116547 local_Y 116547 local_either 116547 deeper 0 with_P 116320 without_P 227 without_P_good_R_at_X 227 without_P_good_R_at_Y 227 all_raw_losses_1 53751 failures 0
+USE side_X P 116320 S2 85194 S 116547 alpha 51020 indicator 15284
+USE side_Y P 116320 S2 62697 S 116547 alpha 37155 indicator 12593
+CHECKS identity3 0 lemmaS 1415693 lemmaS2 609518 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.383152 rows 3 1536 896 13 6 2053 56 224 2056 1408 1360 2096 208
+NODES 0 SECONDS 3.4
+== n12-p2.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 92164 largest_f 16 not_connected 1095 phi^rank 46.979
+SUM reduced_connected 91069 no_step 0 phi_violations 0 local_X 91069 local_Y 91069 local_either 91069 deeper 0 with_P 90999 without_P 70 without_P_good_R_at_X 70 without_P_good_R_at_Y 70 all_raw_losses_1 47186 failures 0
+USE side_X P 90999 S2 72274 S 91069 alpha 33247 indicator 8243
+USE side_Y P 90999 S2 51777 S 91069 alpha 23658 indicator 5571
+CHECKS identity3 0 lemmaS 1175019 lemmaS2 558233 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.340580 rows 3 1536 13 14 768 192 2069 120 2144 1280 2208 2072 416
+NODES 0 SECONDS 4.0
+== n12-p3.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 126844 largest_f 17 not_connected 1095 phi^rank 46.979
+SUM reduced_connected 125749 no_step 0 phi_violations 0 local_X 125749 local_Y 125749 local_either 125749 deeper 0 with_P 125551 without_P 198 without_P_good_R_at_X 198 without_P_good_R_at_Y 198 all_raw_losses_1 53890 failures 0
+USE side_X P 125551 S2 88166 S 125749 alpha 60217 indicator 16831
+USE side_Y P 125551 S2 67864 S 125749 alpha 41187 indicator 15009
+CHECKS identity3 0 lemmaS 1518852 lemmaS2 655530 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.361866 rows 3 192 1536 13 6 2053 120 928 2056 1296 2160 176 784
+NODES 0 SECONDS 3.5
+== n13-p0.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 92583 largest_f 21 not_connected 666 phi^rank 46.979
+SUM reduced_connected 91917 no_step 0 phi_violations 0 local_X 91917 local_Y 91917 local_either 91917 deeper 0 with_P 91310 without_P 607 without_P_good_R_at_X 607 without_P_good_R_at_Y 607 all_raw_losses_1 73703 failures 0
+USE side_X P 91310 S2 54337 S 91917 alpha 13502 indicator 2308
+USE side_Y P 91310 S2 38705 S 91917 alpha 8921 indicator 1876
+CHECKS identity3 0 lemmaS 926046 lemmaS2 325236 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.447011 rows 3 1536 13 14 2816 3328 56 6272 4184 85 896 2272 4192
+NODES 0 SECONDS 2.8
+== n13-p1.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 84845 largest_f 21 not_connected 666 phi^rank 46.979
+SUM reduced_connected 84179 no_step 0 phi_violations 0 local_X 84179 local_Y 84179 local_either 84179 deeper 0 with_P 83347 without_P 832 without_P_good_R_at_X 832 without_P_good_R_at_Y 832 all_raw_losses_1 65169 failures 0
+USE side_X P 83347 S2 45307 S 84179 alpha 13829 indicator 2834
+USE side_Y P 83347 S2 34191 S 84179 alpha 10430 indicator 2477
+CHECKS identity3 0 lemmaS 839350 lemmaS2 281009 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.447011 rows 3 1536 13 6 896 4117 2240 1408 3392 6176 2104 240 4120
+NODES 0 SECONDS 2.7
+== n13-p2.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 74374 largest_f 21 not_connected 666 phi^rank 46.979
+SUM reduced_connected 73708 no_step 0 phi_violations 0 local_X 73708 local_Y 73708 local_either 73708 deeper 0 with_P 73233 without_P 475 without_P_good_R_at_X 475 without_P_good_R_at_Y 475 all_raw_losses_1 60097 failures 0
+USE side_X P 73233 S2 38667 S 73708 alpha 9690 indicator 795
+USE side_Y P 73233 S2 30863 S 73708 alpha 5983 indicator 1162
+CHECKS identity3 0 lemmaS 746334 lemmaS2 243848 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.447011 rows 3 3072 13 14 1792 53 56 4480 2816 6784 224 4176 213 464
+NODES 0 SECONDS 2.1
+== n13-p3.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 87842 largest_f 21 not_connected 666 phi^rank 46.979
+SUM reduced_connected 87176 no_step 0 phi_violations 0 local_X 87176 local_Y 87176 local_either 87176 deeper 0 with_P 86326 without_P 850 without_P_good_R_at_X 850 without_P_good_R_at_Y 850 all_raw_losses_1 71375 failures 0
+USE side_X P 86326 S2 44254 S 87176 alpha 11158 indicator 1530
+USE side_Y P 86326 S2 36245 S 87176 alpha 7647 indicator 1420
+CHECKS identity3 0 lemmaS 867583 lemmaS2 274453 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.447011 rows 3 1536 13 6 2816 3328 960 4117 120 4192 6304 4120 2240
+NODES 0 SECONDS 2.4
+== n14-p0.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 32942 largest_f 26 not_connected 96 phi^rank 46.979
+SUM reduced_connected 32846 no_step 0 phi_violations 0 local_X 32846 local_Y 32846 local_either 32846 deeper 0 with_P 31887 without_P 959 without_P_good_R_at_X 959 without_P_good_R_at_Y 959 all_raw_losses_1 32846 failures 0
+USE side_X P 31887 S2 4784 S 32846 alpha 0 indicator 0
+USE side_Y P 31887 S2 8035 S 32846 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 250171 lemmaS2 39278 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.447011 rows 3 3072 13 14 5632 6656 1920 56 8213 224 8224 8384 12608 8216 4480
+NODES 0 SECONDS 1.2
+== n14-p1.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 27462 largest_f 26 not_connected 96 phi^rank 46.979
+SUM reduced_connected 27366 no_step 0 phi_violations 0 local_X 27366 local_Y 27366 local_either 27366 deeper 0 with_P 26573 without_P 793 without_P_good_R_at_X 793 without_P_good_R_at_Y 793 all_raw_losses_1 27366 failures 0
+USE side_X P 26573 S2 8760 S 27366 alpha 0 indicator 0
+USE side_Y P 26573 S2 6322 S 27366 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 220357 lemmaS2 46164 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.447011 rows 3072 3 5 6 25 5632 6656 1920 8233 28 240 8384 12608 8240 4480
+NODES 0 SECONDS 0.9
+== n14-p2.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 30245 largest_f 26 not_connected 95 phi^rank 46.979
+SUM reduced_connected 30150 no_step 0 phi_violations 0 local_X 30150 local_Y 30150 local_either 30150 deeper 0 with_P 29268 without_P 882 without_P_good_R_at_X 882 without_P_good_R_at_Y 882 all_raw_losses_1 30150 failures 0
+USE side_X P 29268 S2 10785 S 30150 alpha 0 indicator 0
+USE side_Y P 29268 S2 6905 S 30150 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 237103 lemmaS2 53788 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.447011 rows 3 3072 1792 14 8197 56 4480 2816 6784 480 8200 8240 12368 8198 4192
+NODES 0 SECONDS 0.8
+== n14-p3.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 20948 largest_f 26 not_connected 96 phi^rank 46.979
+SUM reduced_connected 20852 no_step 0 phi_violations 0 local_X 20852 local_Y 20852 local_either 20852 deeper 0 with_P 20148 without_P 704 without_P_good_R_at_X 704 without_P_good_R_at_Y 704 all_raw_losses_1 20852 failures 0
+USE side_X P 20148 S2 6092 S 20852 alpha 0 indicator 0
+USE side_Y P 20148 S2 4790 S 20852 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 160380 lemmaS2 33540 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.425725 rows 3 1536 12288 896 224 13 14 56 6152 10245 1368 7504 216 10248 1408
+NODES 0 SECONDS 0.6
+== n15-p0.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 1031 largest_f 25 not_connected 0 phi^rank 46.979
+SUM reduced_connected 1031 no_step 0 phi_violations 0 local_X 1031 local_Y 1031 local_either 1031 deeper 0 with_P 941 without_P 90 without_P_good_R_at_X 90 without_P_good_R_at_Y 90 all_raw_losses_1 1031 failures 0
+USE side_X P 941 S2 0 S 1031 alpha 0 indicator 0
+USE side_Y P 941 S2 0 S 1031 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 6232 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.532156 rows 3 48 3072 24576 1920 197 30 232 12672 20805 2944 14848 198 216 20864
+NODES 0 SECONDS 0.0
+== n15-p1.out
+NO STEP (P) OR (R): rows 3 24576 14 14336 56 3584 896 213 224 21845 214 216 3456 13696 21888
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 3691 largest_f 34 not_connected 0 phi^rank 46.979
+SUM reduced_connected 3691 no_step 1 phi_violations 0 local_X 3690 local_Y 3690 local_either 3690 deeper 1 with_P 3392 without_P 299 without_P_good_R_at_X 298 without_P_good_R_at_Y 298 all_raw_losses_1 3691 failures 0
+USE side_X P 3392 S2 0 S 3690 alpha 0 indicator 0
+USE side_Y P 3392 S2 0 S 3690 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 21291 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.723732 rows 3 6144 13 14 3584 16405 120 8960 5632 13568 960 16480 24736 16408 8384
+DEEPSIZE points 16 chords 15 count 1
+NODES 0 SECONDS 0.2
+== n15-p2.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 1592 largest_f 31 not_connected 0 phi^rank 46.979
+SUM reduced_connected 1592 no_step 0 phi_violations 0 local_X 1592 local_Y 1592 local_either 1592 deeper 0 with_P 1486 without_P 106 without_P_good_R_at_X 106 without_P_good_R_at_Y 106 all_raw_losses_1 1592 failures 0
+USE side_X P 1486 S2 0 S 1592 alpha 0 indicator 0
+USE side_Y P 1486 S2 0 S 1592 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 9414 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.659873 rows 3 6144 13 14 11264 13312 3840 16405 448 120 16480 25248 16408 8896 8960
+NODES 0 SECONDS 0.1
+== n15-p3.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 2390 largest_f 31 not_connected 0 phi^rank 46.979
+SUM reduced_connected 2390 no_step 0 phi_violations 0 local_X 2390 local_Y 2390 local_either 2390 deeper 0 with_P 2259 without_P 131 without_P_good_R_at_X 131 without_P_good_R_at_Y 131 all_raw_losses_1 2390 failures 0
+USE side_X P 2259 S2 0 S 2390 alpha 0 indicator 0
+USE side_Y P 2259 S2 0 S 2390 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 14248 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.659873 rows 3 6144 13 14 11264 13312 56 3840 16768 8960 25216 480 16469 16472 16480
+NODES 0 SECONDS 0.1
+== n8-p0.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 40 largest_f 5 not_connected 0 phi^rank 46.979
+SUM reduced_connected 40 no_step 0 phi_violations 0 local_X 40 local_Y 40 local_either 40 deeper 0 with_P 40 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 40 S2 40 S 40 alpha 40 indicator 40
+USE side_Y P 40 S2 34 S 40 alpha 40 indicator 37
+CHECKS identity3 0 lemmaS 732 lemmaS2 484 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.106431 rows 3 96 24 12 136 133 134 176 80
+NODES 0 SECONDS 0.0
+== n8-p1.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 21 largest_f 2 not_connected 0 phi^rank 46.979
+SUM reduced_connected 21 no_step 0 phi_violations 0 local_X 21 local_Y 21 local_either 21 deeper 0 with_P 21 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 21 S2 21 S 21 alpha 21 indicator 21
+USE side_Y P 21 S2 21 S 21 alpha 21 indicator 21
+CHECKS identity3 0 lemmaS 430 lemmaS2 290 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.042572 rows 192 3 5 6 9 24 112 160 49
+NODES 0 SECONDS 0.0
+== n8-p2.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 165 largest_f 5 not_connected 0 phi^rank 46.979
+SUM reduced_connected 165 no_step 0 phi_violations 0 local_X 165 local_Y 165 local_either 165 deeper 0 with_P 165 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 165 S2 165 S 165 alpha 165 indicator 165
+USE side_Y P 165 S2 133 S 165 alpha 165 indicator 163
+CHECKS identity3 0 lemmaS 3420 lemmaS2 2702 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.106431 rows 192 3 5 6 176 96 24 41 172
+NODES 0 SECONDS 0.0
+== n8-p3.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 167 largest_f 5 not_connected 0 phi^rank 46.979
+SUM reduced_connected 167 no_step 0 phi_violations 0 local_X 167 local_Y 167 local_either 167 deeper 0 with_P 167 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 167 S2 167 S 167 alpha 167 indicator 167
+USE side_Y P 167 S2 117 S 167 alpha 167 indicator 140
+CHECKS identity3 0 lemmaS 3309 lemmaS2 2584 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.106431 rows 24 192 3 13 6 97 161 20 44
+NODES 0 SECONDS 0.0
+== n9-p0.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 5091 largest_f 8 not_connected 7 phi^rank 46.979
+SUM reduced_connected 5084 no_step 0 phi_violations 0 local_X 5084 local_Y 5084 local_either 5084 deeper 0 with_P 5084 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 5084 S2 5056 S 5084 alpha 5084 indicator 4435
+USE side_Y P 5084 S2 3571 S 5084 alpha 4799 indicator 3370
+CHECKS identity3 0 lemmaS 95415 lemmaS2 69168 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.170290 rows 3 192 13 6 352 416 56 280 21
+NODES 0 SECONDS 0.2
+== n9-p1.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 3107 largest_f 8 not_connected 7 phi^rank 46.979
+SUM reduced_connected 3100 no_step 0 phi_violations 0 local_X 3100 local_Y 3100 local_either 3100 deeper 0 with_P 3100 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 3100 S2 3065 S 3100 alpha 3100 indicator 2795
+USE side_Y P 3100 S2 2122 S 3100 alpha 2892 indicator 2104
+CHECKS identity3 0 lemmaS 59078 lemmaS2 42713 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.170290 rows 3 384 13 6 224 56 352 88 21
+NODES 0 SECONDS 0.1
+== n9-p2.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 2946 largest_f 7 not_connected 5 phi^rank 46.979
+SUM reduced_connected 2941 no_step 0 phi_violations 0 local_X 2941 local_Y 2941 local_either 2941 deeper 0 with_P 2941 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 262 failures 0
+USE side_X P 2941 S2 2924 S 2941 alpha 2679 indicator 2219
+USE side_Y P 2941 S2 2278 S 2941 alpha 2313 indicator 1740
+CHECKS identity3 0 lemmaS 59623 lemmaS2 45571 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.149004 rows 3 48 384 5 6 24 200 40 320 196
+NODES 0 SECONDS 0.1
+== n9-p3.out
+GRAPHS bad_lines 0 not_reduced 0
+RANK 8 graphs 3077 largest_f 8 not_connected 7 phi^rank 46.979
+SUM reduced_connected 3070 no_step 0 phi_violations 0 local_X 3070 local_Y 3070 local_either 3070 deeper 0 with_P 3070 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 3070 S2 3037 S 3070 alpha 3070 indicator 2634
+USE side_Y P 3070 S2 2527 S 3070 alpha 2990 indicator 2313
+CHECKS identity3 0 lemmaS 56587 lemmaS2 38875 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.170290 rows 48 384 3 5 6 25 192 40 320 28 88
+NODES 0 SECONDS 0.1

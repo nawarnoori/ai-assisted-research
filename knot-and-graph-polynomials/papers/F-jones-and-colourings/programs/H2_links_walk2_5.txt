@@ -1,0 +1,6 @@
+family walk2 strands 5: rho=0 0, rho=-1 0, rho=1 0; links with |H|>10^6: 0, largest |H| 10^0.0
+  d=2: 3 | c_1                                                    3000  failures 0
+  d=2: c_1 = D Q(12;12) mod 3 (Lemma 5a)                          3000  failures 0
+  d=2: c_1 = D Q(12;12) mod 9 (Lemma 5a)                           703  failures 0
+TOTAL FAILURES 0
+  3-parts of H (0 types):

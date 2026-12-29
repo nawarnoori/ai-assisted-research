@@ -1,0 +1,147 @@
+% Supplement to paper G, version q: the second proof of Theorem C, which was the proof in versions a to m.
+% The numbers of the paper are read from build/paper.aux, so compile.sh compiles the paper first.
+\documentclass[11pt,a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{xr-hyper}
+\usepackage{hyperref}
+\externaldocument[][nocite]{build/paper}[noori-2026-leading-coefficient.pdf]
+\makeatletter
+% The class stores four lengths as labels; those of the paper must not be read here.
+\@for\x:=-1,0,1,2,3\do{\expandafter\let\csname r@tocindent\x\endcsname\relax}
+\makeatother
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\K}{\mathcal K}
+\newcommand{\Curv}{\mathcal R}
+\newcommand{\BI}{\mathcal{BI}}
+\newcommand{\bracket}[1]{\langle #1\rangle}
+\newcommand{\bu}{\mathfrak b}
+\hypersetup{pdftitle={Supplement to: The first coefficient of the Jones polynomial at t=-1},pdfauthor={Nawar Noori}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S.\arabic{equation}}
+
+\title[Supplement: a second proof of Theorem C]{Supplement to ``The first coefficient of the Jones polynomial at $t=-1$ and the Bianchi--Massey tensor of the double branched cover'': a second proof of Theorem~C}
+\author{Nawar Noori}
+\address{Independent researcher}
+\email{nawar.noori1@gmail.com}
+\date{Preprint, 29 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Theorem~C of the paper says that the tensor $Q$, a sum over the crossings of a closed braid, is $12$ times the Bianchi--Massey tensor $R$ of the double branched cover. The paper proves this from theorems of Garoufalidis and Lescop. This supplement contains a second proof, which does not use them. It extends $R$ to a crossed homomorphism $r$ on the braid group and compares it with the one that $Q$ defines. It uses the generators of the hyperelliptic Torelli group found by Brendle, Margalit and Putman, the theorem of A'Campo on the image of the Burau representation at $t=-1$, and the theorem of Bass, Milnor and Serre on congruence subgroups. It also proves Lemma~\ref{lem:rzh} of the paper.
+\end{abstract}
+
+\maketitle
+
+Numbers with the letter S belong to this supplement, all others to the paper. The notation is that of the paper. The proof was the proof of Theorem~\ref{thm:C} in the earlier versions of the paper, and it is repeated here without changes in the argument.
+
+\section{Preparation}
+Let $n=2g+1$ be odd. We use the surface $F$, its involution $\tau$, the identification of $H^1(F)$ with $W$ and of $H^1(\Sigma;\Z)$ with $\K$ from Section~\ref{sec:openbook}, and the space $\Curv$ and the crossed homomorphism $\gamma\mapsto\pi Q_\gamma$ from Section~\ref{sec:crossed}.
+
+We may assume $g\ge2$: we can replace $\beta$ by $\beta\sigma_n\sigma_{n+1}$ on $n+2$ strands. The closure is the same link, so $R$ does not change. We have to see that $Q$ on $\K$ does not change. The colouring $k=(y_1,\dots,y_n)$ in $\K$ becomes $k'=(y_1,\dots,y_n,y_n,y_n)$. In this colouring the two strands at each of the new crossings have the same colour, so the second determinant in \eqref{eq:function} is $0$ for the new letters. The old letters involve only $e_1,\dots,e_n$ and $e_1^*,\dots,e_n^*$. On these vectors the forms $\bracket{k,\cdot}$ and $\bracket{k',\cdot}$ agree, because $k'=k+y_nw_{n+1}$ and $\bracket{w_{n+1},\cdot}=e_{n+2}^*-e_{n+1}^*$. So the terms of the old letters do not change either. The lifts of $w_1,\dots,w_{n-1}$ generate $H_1(\Sigma;\Z)$, and they do not change when the two strands are added. So the identifications of $H^1(\Sigma;\Z)$ with $\K$ for $n$ and for $n+2$ strands agree up to a common sign, which does not matter for a function of four arguments.
+
+\section{A crossed homomorphism from \texorpdfstring{$R$}{R}}\label{sup:r}
+We construct a crossed homomorphism $r\colon B_n\to\Curv$ such that $r(\beta)$ restricted to $\K$ is the tensor $R$ of $\Sigma$.
+
+\emph{Choices on the surface.} Choose a collar of $\partial F$ that is invariant under $\tau$. We consider the following diffeomorphisms of $F$. Let $f$ be a diffeomorphism of the disc $F/\tau$ that is the identity on the image of the collar, permutes the $n$ marked points, and is a rotation near each marked point, in fixed coordinates near these points. Then $f$ has exactly one lift $\varphi$ to $F$ that is the identity on the collar. It commutes with $\tau$. It is smooth also at the branch points, because the covering is $z\mapsto z^2$ in suitable coordinates, and the lift of a rotation is a rotation. We call these lifts \emph{admissible}. In the rest of the proof $\varphi,\varphi_1,\varphi_2$ are admissible. Products and inverses of admissible diffeomorphisms are admissible.
+
+Choose a linear map $a\mapsto\hat a$ from $H^1(F;\R)$ to the closed $1$-forms on $F$ such that $\hat a$ is in the class $a$, has compact support outside the collar, and satisfies $\tau^*\hat a=-\hat a$. Let $\rho$ be a $\tau$-invariant $2$-form with integral $1$ and with support in the interior of the collar. Then
+\[
+\hat a\wedge\hat b=\omega(a,b)\,\rho+d\hat\eta_{ab}
+\]
+with a $1$-form $\hat\eta_{ab}$ that is $\tau$-invariant, has compact support in the interior of $F$, and is linear and alternating in $a,b$.
+
+\emph{(i) Closed invariant forms.} A closed $\tau$-invariant $1$-form on $F$ with compact support in the interior is $d$ of a function with compact support, because $\tau$ acts as $-1$ on $H^1(F,\partial F)$. This is the place where the involution makes the construction local.
+
+\emph{(ii) The forms on $F\times[0,1]$.} Let $\varphi$ be admissible and $a=\varphi^*a'$, $b=\varphi^*b'$. Then $\varphi^*\hat a'=\hat a+d\xi_a$ with a function $\xi_a$ of compact support, which is linear in $a$. By (i),
+\[
+\varphi^*\hat\eta_{a'b'}=\hat\eta_{ab}+\xi_a\hat b-\xi_b\hat a+\tfrac12(\xi_ad\xi_b-\xi_bd\xi_a)+d\xi_{ab}
+\]
+with a function $\xi_{ab}$ of compact support. Indeed, both sides without the last term have the same differential, and they are $\tau$-invariant, because $\xi_a$ changes its sign under $\tau$. Let $\chi\colon[0,1]\to[0,1]$ be a smooth function that is $0$ near $0$ and $1$ near $1$; here and below the coordinate on $[0,1]$ is called $\theta$. On $F\times[0,1]$ put
+\begin{align*}
+\tilde a&=\hat a+d(\chi\xi_a),\\
+\eta_{ab}&=\hat\eta_{ab}+\chi\,(\xi_a\hat b-\xi_b\hat a)+\tfrac12\chi^2(\xi_ad\xi_b-\xi_bd\xi_a)+d(\chi\xi_{ab}).
+\end{align*}
+A computation gives $d\eta_{ab}=\tilde a\wedge\tilde b-\omega(a,b)\,\rho$. Put
+\[
+q_\varphi(ab;cd)=\int_{F\times[0,1]}\eta_{ab}\wedge\tilde c\wedge\tilde d .
+\]
+Here $a,b,c,d$ are the classes at the beginning $\theta=0$ of the interval. The classes at the end are $\varphi a,\varphi b,\varphi c,\varphi d$. We define $r$ with the classes at the end:
+\begin{equation}\label{eq:r}
+r(\varphi)(v)=\pi q_\varphi(\varphi^{-1}v).
+\end{equation}
+
+\emph{(iii) The value on fixed classes.} Let $a,b,c,d$ be fixed by $\varphi$. Then the forms at the two ends fit together and give forms on the mapping torus of $\varphi$. The manifold $\Sigma$ arises from the mapping torus by gluing in a solid torus $S^1\times D^2$ whose core is the binding. Let $\varrho$ be the radius in the disc $D^2$, extended over the collar, and let $\vartheta$ be the coordinate along $S^1$, that is, along the binding, with the period $1$. We may take $\rho=\chi_1'(\varrho)\,d\varrho\wedge d\vartheta$ with a function $\chi_1$ that is $0$ near $\varrho=0$ and $1$ at the inner end of the collar. So $\rho=d\zeta$ with $\zeta=(\chi_1-1)\,d\vartheta$, a smooth form with support in the solid torus and the collar. Hence $\eta_{ab}+\omega(a,b)\,\zeta$ is a primitive of $\tilde a\wedge\tilde b$ on $\Sigma$. The supports of $\zeta$ and of $\tilde c\wedge\tilde d$ are disjoint. So $\ell(ab;cd)=q_\varphi(ab;cd)$, and since $\varphi^{-1}v=v$, we get $r(\varphi)(v)=\pi\ell(v)=R(v)$.
+
+\emph{(iv) $\pi q_\varphi$ does not depend on the family of forms between the two ends.} We consider families $\tilde a,\eta_{ab}$ on $F\times[0,1]$ that are linear in the classes, for which $\tilde a$ is closed, vanishes near $\partial F\times[0,1]$ and has a support that misses the support of $\rho$, and for which $d\eta_{ab}=\tilde a\wedge\tilde b-\omega(a,b)\rho$ and $\eta_{ab}$ vanishes near $\partial F\times[0,1]$. Let $\tilde a_1$ and $\tilde a_2$ be two families that agree near the two ends. Their difference is $0$ near the boundary of $F\times[0,1]$, which is connected, and $H^1(F\times[0,1],\partial(F\times[0,1]))\cong H_2(F)=0$. So $\tilde a_2-\tilde a_1=df$ with a function $f$ that is $0$ near the whole boundary. For the same reason a change of $\eta_{ab}$ with fixed ends and fixed $d\eta_{ab}$ is $d$ of a function with compact support, and it does not change $q_\varphi$. Now we move along the path $\tilde a_1+\upsilon\,df$, $0\le\upsilon\le1$, and compute the change of $q_\varphi$ to first order.
+\begin{itemize}
+\item If $a$ changes by $df$, then $\eta_{ab}$ changes by $f\,\tilde b$, because $d(f\tilde b)=df\wedge\tilde b$. So $q_\varphi$ changes by $\int f\,\tilde b\wedge\tilde c\wedge\tilde d$.
+\item If $c$ changes by $df$, then $q_\varphi$ changes by $\int\eta_{ab}\wedge df\wedge\tilde d=\int f\,d\eta_{ab}\wedge\tilde d$. There is no boundary term, because $f$ is $0$ near the boundary. Moreover $d\eta_{ab}=\tilde a\wedge\tilde b-\omega(a,b)\rho$, and $\rho\wedge\tilde d=0$ because the supports are disjoint. So the change is $\int f\,\tilde a\wedge\tilde b\wedge\tilde d$.
+\end{itemize}
+The changes of $b$ and $d$ are similar. Together they give the expression \eqref{eq:alternating}. It is totally alternating, and $\pi$ is $0$ on it.
+
+\emph{(v) The rule for compositions.} For the product $\varphi_1\varphi_2$ we may use the family for $\varphi_2$, followed by the image under $\varphi_2^*$ of the family for $\varphi_1$. They fit together, because the family for $\varphi_2$ ends with $\varphi_2^*\hat a'$ for $a'=\varphi_2a$, and $\varphi_2^*\rho=\rho$. If $v$ are the classes at the beginning, then the second family begins with the classes $\varphi_2v$. By (iv),
+\[
+\pi q_{\varphi_1\varphi_2}(v)=\pi q_{\varphi_2}(v)+\pi q_{\varphi_1}(\varphi_2v).
+\]
+We put $v=\varphi_2^{-1}\varphi_1^{-1}v'$ and get
+\begin{equation}\label{eq:rule}
+r(\varphi_1\varphi_2)(v')=r(\varphi_1)(v')+r(\varphi_2)(\varphi_1^{-1}v'),\qquad\text{that is,}\quad r(\varphi_1\varphi_2)=r(\varphi_1)+\varphi_1\,r(\varphi_2).
+\end{equation}
+
+\emph{(vi) $r$ depends only on the braid.} So far $r(\varphi)$ is defined for an admissible diffeomorphism $\varphi$. The braid group $B_n$ is the group of the diffeomorphisms of the disc that are the identity near the boundary and permute the $n$ marked points, up to smooth isotopies through such diffeomorphisms. We may require in addition that all these maps are rotations near the marked points, during an isotopy on a fixed neighbourhood of each marked point. This gives the same group by the isotopy extension theorem, because the space of the germs of orientation-preserving diffeomorphisms at a fixed point contracts onto the group of rotations. An isotopy of this kind on the disc lifts to a smooth isotopy through admissible diffeomorphisms. So let $\varphi$ and $\varphi\iota$ be two admissible lifts of the same braid. Then $\iota$ is joined to the identity by a smooth isotopy $\iota_\theta$ through admissible diffeomorphisms, with $\iota_0=1$ and $\iota_1=\iota$, which we take constant near $\theta=0$ and near $\theta=1$. By \eqref{eq:rule}, $r(\varphi\iota)=r(\varphi)+\varphi\,r(\iota)$, and we have to show $r(\iota)=0$. Let $\mathcal I\colon F\times[0,1]\to F$, $\mathcal I(z,\theta)=\iota_\theta(z)$. Since $\iota$ acts trivially on the classes, the forms $\mathcal I^*\hat a$ and $\mathcal I^*\hat\eta_{ab}$ have the right values at the two ends. They are linear in the classes and vanish near $\partial F\times[0,1]$. The supports of the $\mathcal I^*\hat a$ miss the collar, and $\mathcal I^*\rho=\rho$. So
+\[
+d\bigl(\mathcal I^*\hat\eta_{ab}\bigr)=\mathcal I^*\hat a\wedge\mathcal I^*\hat b-\omega(a,b)\,\rho .
+\]
+By (iv) we may compute $\pi q_\iota$ with this family. It gives
+\[
+q_\iota(ab;cd)=\int_{F\times[0,1]}\mathcal I^*\bigl(\hat\eta_{ab}\wedge\hat c\wedge\hat d\,\bigr)=0,
+\]
+because $\hat\eta_{ab}\wedge\hat c\wedge\hat d$ is a $3$-form on a surface. So $r(\iota)=0$, and $r$ is a crossed homomorphism on $B_n$.
+
+Together with (iii) this proves \eqref{eq:rK} and \eqref{eq:rcross}.
+
+\section{The kernel of the Burau representation at \texorpdfstring{$t=-1$}{t=-1}}
+By Brendle, Margalit and Putman \cite[Theorem~C and the text after it]{BMP}, the kernel $\BI_n$ of $\bu$ on $B_n$ is generated by the squares of the Dehn twists about curves that surround $3$ or $5$ marked points. These are the conjugates of $z_1$ and $z_2$. On $\BI_n$ a crossed homomorphism $u$ is a homomorphism, and $u(\gamma z\gamma^{-1})=\gamma\,u(z)$ for $z\in\BI_n$.
+
+\begin{proof}[Proof of Lemma~\ref{lem:rzh}]
+The braid $z_h$ lifts to a Dehn twist $\operatorname{tw}_\delta$ about a separating curve $\delta$. This curve is the preimage of a circle around $2h+1$ marked points, so it is invariant under $\tau$. It cuts off a surface $F^{(h)}$ of genus $h$ with $H_1(F^{(h)})=W_h$. The twist acts trivially on the classes. Another choice of the forms $\hat a$ and $\hat\eta_{ab}$ can be joined to the first one by a family of forms on $F\times[0,1]$ as in (ii), with $\varphi=1$. By (iv) and the argument of (v) it changes $r(\varphi)$ by $\varphi Z-Z$ with a fixed tensor $Z$. So it does not change $r(z_h)$. We may therefore take $\hat a=0$ near $\delta$. Indeed, $\delta$ is null-homologous, so on a $\tau$-invariant annulus around $\delta$ the form $\hat a$ is $d$ of a function. Since $\hat a$ is odd under $\tau$, there is exactly one such function that is odd. We multiply it by a $\tau$-invariant function that has compact support in the annulus and is $1$ near $\delta$, and subtract the differential of the product from $\hat a$. The new form is odd, closed, in the same class, linear in $a$, and $0$ near $\delta$. Then $\xi_a=0$, and $\operatorname{tw}_\delta^*\hat\eta_{ab}-\hat\eta_{ab}=d\xi_{ab}$, where $\xi_{ab}$ is constant on $F^{(h)}$ away from $\delta$ and $0$ outside $F^{(h)}$. By the theorem of Stokes the constant is $\pm\int_\delta\hat\eta_{ab}=\pm\omega_h(a,b)$. The sign depends only on the direction of the twist and on the orientation of $F$. So
+\[
+q(ab;cd)=\pm\int_F\xi_{ab}\,\hat c\wedge\hat d=\pm\,\omega_h(a,b)\,\omega_h(c,d),
+\]
+and the claim follows by applying $\pi$.
+\end{proof}
+
+By Lemmas~\ref{lem:zh} and~\ref{lem:rzh} the crossed homomorphism
+\[
+u=\pi Q-12\,\varepsilon_R\,r\colon B_n\to\Curv
+\]
+is $0$ on $\BI_n$.
+
+\section{A vanishing theorem}
+Since $u$ is $0$ on $\BI_n$, it defines a crossed homomorphism of the group $\Gamma=\bu(B_n)\subset\Sp_{2g}(\Z)$. By A'Campo \cite[Th\'eor\`eme~1(2), p.~319]{ACampo}, $\Gamma$ contains the congruence subgroup of level $2$ of $\Sp_{2g}(\Z)$. So $\Gamma$ has finite index in $\Sp_{2g}(\Z)$. It is an arithmetic subgroup of $\Sp_{2g}(\Q)$, it is finitely generated, and $g\ge2$. By Bass, Milnor and Serre \cite[Corollary~16.4]{BMS}, $H^1(\Gamma;V)=0$ for every $\Q[\Gamma]$-module $V$ of finite dimension over $\Q$, provided that their hypothesis (16.1) holds. For $\Sp_{2g}$ over $\Q$ with $g\ge2$ this hypothesis is their solution of the congruence subgroup problem \cite[Theorem~14.1]{BMS}. The space $\Curv$ is defined over $\Q$, that is, $\Curv=\Curv_\Q\otimes\R$. Since $\Gamma$ is finitely generated, $H^1(\Gamma;\Curv)=H^1(\Gamma;\Curv_\Q)\otimes\R=0$. So there is a fixed $Z\in\Curv$ with
+\[
+u(\gamma)=\gamma Z-Z\qquad\text{for all }\gamma\in B_n .
+\]
+This is $0$ on vectors that are fixed by $\bu(\gamma)$. For $\gamma=\beta$ we get $u(\beta)=0$ on $\K$, and by \eqref{eq:rK} and because $\pi Q_\beta=Q_\beta$ on $\K$, this says $Q=12\,\varepsilon_R\,R$ on $\K=H^1(\Sigma;\Z)$.
+
+\section{The sign}
+In Section~\ref{sup:r} the orientation of $\Sigma$ comes from an orientation of $F\times[0,1]$. For all braids at once it is the orientation that is lifted from $S^3$, or for all braids it is the opposite one. The tensor $R$ changes its sign with the orientation. So there is also one sign, which we call $\varepsilon_R$ again, with $Q=12\,\varepsilon_R\,R$ for the lifted orientation and for all braids. It is enough to find it in one example with $R\ne0$. For $T(3,6)$ and the lifted orientation, Section~\ref{sec:sign} shows by a direct computation that $Q(a,b;a,b)=12$ and $R(a,b;a,b)=+1$ for a basis $a,b$. So $\varepsilon_R=+1$, and Theorem~\ref{thm:C} is proved again. \qed
+
+\begin{thebibliography}{9}
+
+\bibitem{ACampo} N. A'Campo, \emph{Tresses, monodromie et le groupe symplectique}, Comment. Math. Helv. \textbf{54} (1979), 318--327.
+
+\bibitem{BMS} H. Bass, J. Milnor, J.-P. Serre, \emph{Solution of the congruence subgroup problem for $\mathrm{SL}_n$ $(n\ge3)$ and $\mathrm{Sp}_{2n}$ $(n\ge2)$}, Inst. Hautes \'Etudes Sci. Publ. Math. \textbf{33} (1967), 59--137.
+
+\bibitem{BMP} T. Brendle, D. Margalit, A. Putman, \emph{Generators for the hyperelliptic Torelli group and the kernel of the Burau representation at $t=-1$}, Invent. Math. \textbf{200} (2015), 263--310. arXiv:1211.4018. Page, section and theorem numbers refer to version~4 of the preprint.
+
+\end{thebibliography}
+
+\end{document}

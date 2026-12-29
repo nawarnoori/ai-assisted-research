@@ -1,0 +1,18 @@
+further sample
+d = 4: lines 4585, different polynomials 2968, with q_2 not divisible by 3: 0
+   class (q_2/3, q_4) = (0, 1) up to sign: 2047 polynomials, for example w_7_N2_5_2163
+   class (q_2/3, q_4) = (1, 0) up to sign: 921 polynomials, for example w_6_N1_4_5
+d = 5: lines 5492, different polynomials 3222, with q_3 not divisible by 3: 0
+   class (q_3/3, q_5) = (0, 1) up to sign: 1620 polynomials, for example w_8_N2_8_1389
+   class (q_3/3, q_5) = (1, 0) up to sign: 997 polynomials, for example w_8_N2_8_1339
+   class (q_3/3, q_5) = (1, 2) up to sign: 605 polynomials, for example w_6_N_1_1
+further sample and all words of Section 7
+d = 4: lines 18829, different polynomials 12762, with q_2 not divisible by 3: 0
+   class (q_2/3, q_4) = (0, 1) up to sign: 11700 polynomials, for example kernel_n6_s1_382
+   class (q_2/3, q_4) = (1, 0) up to sign: 1062 polynomials, for example w_6_N1_4_5
+d = 5: lines 28486, different polynomials 11872, with q_3 not divisible by 3: 0
+   class (q_3/3, q_5) = (0, 1) up to sign: 9862 polynomials, for example cable8810_r2
+   class (q_3/3, q_5) = (1, 0) up to sign: 1156 polynomials, for example kernel_n6_s1_4145
+   class (q_3/3, q_5) = (1, 2) up to sign: 854 polynomials, for example w_6_N_1_1
+level < d for d = 6: lines 637, different polynomials 101
+level < d for d = 7: lines 381, different polynomials 31

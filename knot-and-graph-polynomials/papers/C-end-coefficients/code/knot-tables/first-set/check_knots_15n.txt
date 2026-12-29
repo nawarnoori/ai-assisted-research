@@ -1,0 +1,27 @@
+knots 168030  non-alternating 168030  with d<=3 141107  non-alternating with 1<=d<=3 141107
+own bracket compared with Regina on 0 knots
+failures: {} {}
+d 0 | c: knots, largest smaller end, largest larger end | 
+d 1 | c: knots, largest smaller end, largest larger end | 15: 15365, 1, 1
+d 2 | c: knots, largest smaller end, largest larger end | 15: 87129, 1, 4
+d 3 | c: knots, largest smaller end, largest larger end | 15: 38613, 1, 5
+d 4 | c: knots, largest smaller end, largest larger end | 15: 20661, 3, 6
+d 5 | c: knots, largest smaller end, largest larger end | 15: 5290, 3, 6
+(d, genus of table drawing, extreme states that contribute, ends): knots
+   (2, 1, 1, (1, '>=3')) 3401
+   (2, 1, 1, (1, 1)) 34281
+   (2, 1, 1, (1, 2)) 19754
+   (2, 2, 2, (1, 1)) 27052
+   (2, 2, 2, (1, 2)) 2641
+   (3, 1, 0, (1, '>=3')) 4
+   (3, 1, 0, (1, 1)) 177
+   (3, 1, 0, (1, 2)) 87
+   (3, 1, 1, (1, '>=3')) 2209
+   (3, 1, 1, (1, 1)) 7405
+   (3, 1, 1, (1, 2)) 5021
+   (3, 2, 1, (1, '>=3')) 1601
+   (3, 2, 1, (1, 1)) 11284
+   (3, 2, 1, (1, 2)) 6211
+   (3, 3, 2, (1, '>=3')) 56
+   (3, 3, 2, (1, 1)) 3911
+   (3, 3, 2, (1, 2)) 647

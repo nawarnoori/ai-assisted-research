@@ -1,0 +1,1 @@
+Lemma 5.1 and the braid relations hold exactly for n=4; linear parts of eta_4: {1: 2, 2: 2, 4: 2, 8: 1}

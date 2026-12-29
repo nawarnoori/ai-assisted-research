@@ -1,0 +1,200 @@
+% Supplement to paper C, version n: the rules by which two of the search programs give up a case.
+% The numbers of the paper are read from build/paper.aux, so compile.sh compiles the paper first.
+\documentclass[a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xr-hyper}
+\usepackage{hyperref}
+\externaldocument[][nocite]{build/paper}[noori-2026-end-coefficients.pdf]
+\makeatletter
+% The class stores four lengths as labels; those of the paper must not be read here.
+\@for\x:=-1,0,1,2,3\do{\expandafter\let\csname r@tocindent\x\endcsname\relax}
+\makeatother
+\newtheorem{sthm}{Theorem}[section]
+\newtheorem{slem}[sthm]{Lemma}
+\newtheorem{sprop}[sthm]{Proposition}
+\newcommand{\F}{\mathbb{F}_2}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\theequation}{S.\arabic{equation}}
+\hypersetup{pdftitle={Supplement: the rules of two search programs},pdfauthor={Nawar Noori}}
+
+\title[Supplement: the rules of two search programs]{Supplement to ``Extreme coefficients of the Jones polynomial of links whose crossing number is close to the span'': the rules of two search programs}
+\author{Nawar Noori}
+\address{Independent researcher}
+\email{nawar.noori1@gmail.com}
+\date{Preprint, 29 December 2026}
+
+% The address of the public repository.
+\input{publication-details}
+
+\begin{document}
+
+\begin{abstract}
+Two statements of the paper rest on exhaustive searches by programs which give up a case early under certain conditions. We state these conditions and prove that no graph is lost by them. The first program is the faster version of program E, on which Theorem~\ref{thm:betti}(2) of the paper depends for $r=12$. The second one is program W of Remark~\ref{rem:thirteen}.
+\end{abstract}
+
+\maketitle
+
+Numbers with the letter S belong to this supplement, all others to the paper. The word ``rule'' is used for a condition under which a program gives up a case.
+
+\section{The setting}\label{sup:setting}
+Let $r\ge2$. We look for the reduced bipartite circle graphs $\Gamma$ with $\rho(\Gamma)=r$ in which every vertex has at least two neighbours, that is, for the graphs in $\mathcal L(r)$. Let $Y$ be a class which is not larger than the other class $X$, and let $n=|Y|$. So
+\begin{equation}\label{sup:size}
+ |X|\ge n .
+\end{equation}
+
+As in the paper we draw the chords in $Y$ inside a circle and those in $X$ outside. The ends of the $n$ chords in $Y$ divide the circle into $2n$ arcs. The regions of the disc are the points of the tree $T=T_Y$, and its $n$ edges are the elements of $Y$. We call them \emph{tree edges}. Each arc belongs to one point of $T$.
+An element $x\in X$ is a pair of arcs, and it is an edge of the graph $H=H_Y$ on the points of $T$. By \eqref{eq:path}, $x$ is adjacent to $y\in Y$ if and only if $y$ lies on the path in $T$ between the ends of $x$. We call this path the path of $x$. For a tree edge $e$ let $N(e)\subseteq X$ be the set of its neighbours.
+
+The following facts are used.
+\begin{enumerate}
+\item The graph $H$ has no loops and no parallel edges, because $\Gamma$ has no isolated vertex and no two vertices in $X$ with the same neighbours. It is planar, because the elements of $X$ are disjoint chords outside the circle.
+\item By \eqref{eq:rank}, $H$ has $n+1-r$ components. Isolated points of $H$ are components.
+\item The path of every $x\in X$ has at least two edges, because $x$ has at least two neighbours.
+\item For two tree edges $e\ne g$ we have $N(e)\not\subseteq N(g)$.
+\item Two elements of $X$ do not cross, that is, the two pairs of arcs do not alternate on the circle. They may have an arc in common.
+\item For two elements $x\ne x'$ of $X$ we have $N(x)\not\subseteq N(x')$, where $N(x)\subseteq Y$ is the set of neighbours of $x$, because $\Gamma$ is reduced.
+\end{enumerate}
+
+\begin{slem}\label{sup:P}
+\textup{(P)} A point of $T$ at which at most two tree edges end lies in a component of $H$ with at least three points.
+\end{slem}
+
+\begin{proof}
+Let $p$ be a leaf with the tree edge $e$. The neighbours of $e$ are the elements of $X$ which end at $p$. There are at least two of them, and they have different other ends, because $H$ has no parallel edges.
+
+Let exactly two tree edges $e$ and $g$ end at $p$. By (4) there is an $x\in X$ whose path contains $e$ and not $g$, and an $x'\in X$ whose path contains $g$ and not $e$. Both paths end at $p$, since a path which passes through $p$ contains both $e$ and $g$. The other ends of $x$ and $x'$ lie on different sides of $p$, so they are different.
+\end{proof}
+
+We call a point \emph{narrow} if at most two tree edges end at it, and \emph{wide} otherwise. By Lemma~\ref{sup:P} all isolated points of $H$ and all points in components of $H$ with two points are wide.
+
+\section{The search}\label{sup:search}
+The faster version of program E goes through all systems $Y$ of $n$ disjoint chords, one from each class under rotations and reflections, and for each of them through sets $X$ of pairs of arcs. At each moment there are a set $X_0$ of chosen pairs and a set $R$ of candidates, and the aim is to find all sets $X$ with $X_0\subseteq X\subseteq X_0\cup R$ for which (1) to (6) and \eqref{sup:size} hold.
+The conditions (4), and also that every tree edge has at least two neighbours, are treated as conditions of the form ``$X$ contains an element of a given set''. Such a condition is \emph{open} if no chosen pair satisfies it.
+\begin{itemize}
+\item If there is an open condition, the program takes a candidate which satisfies it. If there is none, it gives up. If no condition is open, it takes any candidate. It first goes through all sets which contain this candidate, and then removes the candidate from $R$ and goes through the sets which do not contain it.
+\item When a pair is chosen, the candidates are removed which cross it or whose set of neighbours contains or is contained in that of the chosen pair, see (5) and (6).
+\item Let $\rho_0$ be the number of tree points minus the number of components of the graph with the edges $X_0$. When it has reached $r$, all candidates which join two components are removed. This is correct, because by (2) the final value is $r$ and $\rho_0$ does not decrease.
+\item The program gives up if $|X_0|+|R|<n$, and in the cases described in the next section.
+\end{itemize}
+Every set $X$ which satisfies all conditions is found, and it is found once for each $Y$: at each step it belongs to exactly one of the two cases, and a candidate is removed only if it cannot belong to $X$ together with $X_0$. The program does not test whether a graph is a circle graph, because it produces only circle graphs.
+
+\section{The rules of the faster version of program E}\label{sup:rules}
+The first two rules exclude trees $T$ before the search for $X$ begins.
+
+\begin{sprop}[Rule T1]\label{sup:T1}
+No leaf of $T$ is joined by a tree edge to a point at which exactly two tree edges end.
+\end{sprop}
+
+\begin{proof}
+Let $e$ be the tree edge at the leaf and $g$ the other tree edge at its neighbour. A path which contains $e$ and not $g$ consists of $e$ alone, against (3). So $N(e)\subseteq N(g)$, against (4).
+\end{proof}
+
+The program does not apply this rule at every place: it can miss a leaf at the region with which the description of the system of chords begins. Then a tree is searched without a result, and nothing is lost.
+
+\begin{sprop}[Rule T2]\label{sup:T2}
+Let $D$ be the number of wide points of $T$. Then $3r-3\max(1,\,n+1-r-D)\ge n$.
+\end{sprop}
+
+\begin{proof}
+Let $H$ have $z$ isolated points, $k_2$ components with two points, and $k_3$ components with at least three points. By Lemma~\ref{sup:P}, $z+2k_2\le D$, and $k_3\ge1$, because $T$ has a leaf. By (2), $z+k_2+k_3=n+1-r$, so $k_3\ge n+1-r-D$.
+
+A simple planar graph with $s\ge3$ points has at most $3s-6$ edges. The sum of (number of points) $-\,1$ over all components of $H$ is $r$. So the sum over the components with at least three points is $r-k_2$, and
+\begin{equation}\label{sup:count}
+ |X|\le k_2+3(r-k_2)-3k_3=3r-2k_2-3k_3 .
+\end{equation}
+Hence $|X|\le3r-3k_3\le3r-3\max(1,n+1-r-D)$. The search asks for $|X|\ge n$, see \eqref{sup:size}.
+\end{proof}
+
+The next two rules are used during the search. For rule A consider the components of the graph with the edges $X_0$ on the points of $T$, which we call the present components, and suppose that $\rho_0<r$.
+
+\begin{sprop}[Rule A, number of joins]\label{sup:A1}
+Let $a$ be the number of present components which consist of one narrow point, and let $c$ be the number of present components with two points of which at least one is narrow. If $X_0$ can be continued to a set $X$, then
+\[
+ r-\rho_0\ \ge\ \max\Bigl(\frac{a+c}2,\ \frac{2a+c}3\Bigr).
+\]
+\end{sprop}
+
+\begin{proof}
+Each component of $H$ arises from some number $q$ of present components, and $q-1$ is its contribution to $r-\rho_0$. Consider a component of $H$ which contains $a'$ of the components counted in $a$ and $c'$ of those counted in $c$, with $a'+c'\ge1$. It has at least three points by Lemma~\ref{sup:P}, so $q\ge2$. Moreover $q\ge a'+c'$. So $q-1\ge\frac q2\ge\frac{a'+c'}2$.
+
+If $q\ge3$, then $q-1\ge\frac{2q}3\ge\frac{2a'+2c'}3\ge\frac{2a'+c'}3$. If $q=2$, then not both parts are single points, because the component has at least three points. So $a'\le1$ and $2a'+c'\le3$, which is $3(q-1)$. The sum over the components of $H$ gives the statement.
+\end{proof}
+
+\begin{sprop}[Rule A, size of $X$]\label{sup:A2}
+Let $d$ be the number of present components which consist of one wide point, and let $p$ be the number of present components which consist of two wide points. If $X_0$ can be continued to a set $X$, then
+\[
+ n\le|X|\le3r-3(n+1-r-d)+p .
+\]
+\end{sprop}
+
+\begin{proof}
+Let $z$, $k_2$ and $k_3$ be as in the proof of Proposition~\ref{sup:T2}. Write $k_2=p'+q'$, where $p'$ is the number of components of $H$ with two points which are present components, and $q'$ the number of those which arise from two single points. All these points are wide by Lemma~\ref{sup:P}, and so are the isolated points of $H$. Hence $p'\le p$ and $z+2q'\le d$.
+With $k_3=n+1-r-z-k_2$ the bound \eqref{sup:count} becomes
+\begin{align*}
+ |X|&\le3r-2k_2-3k_3=3r-3(n+1-r)+3z+p'+q'\\
+ &\le3r-3(n+1-r)+3d+p ,
+\end{align*}
+because $3z+q'\le3(z+2q')\le3d$.
+\end{proof}
+
+\begin{sprop}[Rule B]\label{sup:B}
+Suppose that $\rho_0=r$, so that the present components have the same points as the components of $H$. Consider a component with $s\ge3$ points, and let $A$ be the number of arcs of the circle which belong to its points. Let $t$ be the number of pairs of arcs which follow each other in the cyclic order of these $A$ arcs and which have at least two neighbours, that is, whose path has at least two edges. Then $X$ has at most $\min(3s-6,\ A-3+t)$ elements in this component.
+\end{sprop}
+
+\begin{proof}
+Two elements of $X$ in this component have different pairs of points by (1), so $H$ restricted to the component is a simple planar graph and has at most $3s-6$ edges. The elements of $X$ are also different pairs of the $A$ arcs, no two of which cross. We regard the $A\ge3$ arcs as the corners of a convex polygon. Such a pair is a side of the polygon or a diagonal. If it is a side, it is one of the $t$ pairs by (3). At most $A-3$ diagonals of a polygon with $A$ corners are pairwise without a crossing.
+\end{proof}
+
+A component with two points has at most one element of $X$ by (1), and an isolated point has none. The program adds these bounds over all components and gives up if the sum is less than $n$.
+
+\begin{sprop}[Rule C]\label{sup:C}
+Let $n\ge2$. Suppose that every $x\in X$ has at least two neighbours and that $N(e)\not\subseteq N(g)$ for all pairs $e\ne g$ of tree edges with a common point. Then $N(e)\not\subseteq N(g)$ for all pairs $e\ne g$ of tree edges, and every tree edge has at least two neighbours.
+\end{sprop}
+
+\begin{proof}
+Suppose that $N(e)\subseteq N(g)$, and let $h$ be the tree edge next to $e$ on the way from $e$ to $g$; possibly $h=g$. A path which contains $e$ also contains $g$ and therefore $h$. So $N(e)\subseteq N(h)$, against the assumption.
+
+If a tree edge $e$ has no neighbour, then $N(e)=\emptyset\subseteq N(h)$ for every tree edge $h$ next to $e$. If $N(e)=\{x\}$, then the path of $x$ has a second edge, so it contains a tree edge $h$ next to $e$, and $N(e)\subseteq N(h)$. Both are against the assumption.
+\end{proof}
+
+So the program needs to treat only the pairs of tree edges with a common point as conditions of the form (4), and no separate condition for the number of neighbours of a tree edge.
+
+\section{The restrictions of program W}\label{sup:W}
+Program W goes through the plane trees $T$ with $n$ edges, one from each class under rotations and reflections, and first chooses the isolated points of $H$. We call these points \emph{empty}: no element of $X$ ends there. Let $q$ be the number of components of $H$ which have an edge.
+
+\begin{sprop}\label{sup:W1}
+\begin{enumerate}
+\item We have $1\le q\le2r-n$, and there are exactly $n+1-r-q$ empty points.
+\item At every empty point at least three tree edges end.
+\item No leaf of $T$ is joined by a tree edge to a point at which exactly two tree edges end.
+\item It is enough to ask $N(e)\not\subseteq N(g)$ for tree edges $e\ne g$ with a common point.
+\end{enumerate}
+\end{sprop}
+
+\begin{proof}
+(1) By \eqref{eq:blocks}, applied to $X$, we have $|X|\le2r-q$, because each component with an edge has at least one block. With \eqref{sup:size} this gives $q\le2r-n$. The other statement is (2) in Section~\ref{sup:setting}. (2) is contained in Lemma~\ref{sup:P}. (3) is Proposition~\ref{sup:T1}, and (4) is Proposition~\ref{sup:C}.
+\end{proof}
+
+Parts (3) and (4) are the two restrictions which Remark~\ref{rem:thirteen} mentions. After the empty points have been chosen, $X$ is a set of sides and diagonals, no two of which cross, of the polygon whose corners are the $k$ arcs at the other points. As in the proof of Proposition~\ref{sup:B}, $|X|$ is at most $k-3$ plus the number of sides which are still allowed, and the program gives up if this is less than $n$. By part (1) and its proof it also stops adding elements when $|X|=2r-q$, and by parts (1) and (2) it leaves out the trees with fewer than $n+1-r-(2r-n)=2n+1-3r$ wide points. Like the program of Section~\ref{sup:search} it picks a pair, goes through all sets with it and then through all sets without it.
+
+For the case $n=2r-1$ part (1) gives $q=1$ and $n+1-r-q=r-1$ empty points.
+
+\section{Tests}\label{sup:tests}
+The proofs above do not depend on the following tests.
+
+The search of Sections~\ref{sup:search} and~\ref{sup:rules} was written by the author of the package \texttt{circle-graphs}. A referee of the paper proved the rules again, compared them with the source line by line, and wrote a separate program, in the folder \texttt{R19\_rules} of \texttt{programs/second}, which tests all conditions on every graph which it finds. For each system $Y$ the sets $X$ found with one rule were compared with those found without any of the rules, by their number and by a sum of $64$-bit numbers computed from the sets. This was done for $r=2,\dots,7$ and class sizes $n=r,\dots,2r$, and for $r=8$ and $n=8,\dots,15$, for the rules T1, T2, A (joins), A (size), B and C one at a time and for all of them together.
+There was no difference for any $Y$. Without rules there are $1$, $5$, $52$, $605$, $9430$, $174{,}037$ and $3{,}840{,}246$ sets for $r=2,\dots,8$. As a control, T2, both parts of A, and B were each made too strong by one; the comparison then shows differences for $r=4$ or $r=5$. Rule C never changed the number of steps, so the test says little about it.
+
+Another referee wrote a search without any of these rules (\texttt{programs/R15\_enum}). It gives the same numbers of sets as program W for all pairs of class sizes for $r=5,\dots,9$; for $r\ge7$ it used a rule for giving up of its own, which was tested for $r\le6$ against the search without it.
+
+These tests do not repeat the run for $r=11$ and $n=20$, on which Theorem~\ref{thm:betti}(2) depends for $r=12$. That run was made once with the program of Section~\ref{sup:search}; the list was confirmed by the faster version of program C, whose test for planarity was tested but not proved.
+
+\section{Files}
+The files named in this supplement are in the folder \repositoryfolder{} of the public repository \repositoryaddress{}.
+\begin{itemize}
+\item \texttt{code/homology-rank-11/circle-graphs}: the program of Section~\ref{sup:search}. The file \texttt{chord\_systems.hpp} in its folder \texttt{include} makes the systems of chords and applies T1 and T2. The file \texttt{search.hpp} contains the search with A, B and C.
+\item \texttt{code/kappa-direct}: program W, in the file \texttt{W\_direct.cpp}.
+\end{itemize}
+The files \texttt{PRUNING-RULES.md} and \texttt{METHOD.md} in these folders describe the same rules in a shorter form.
+
+\end{document}

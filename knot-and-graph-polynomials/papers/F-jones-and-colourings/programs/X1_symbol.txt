@@ -1,0 +1,7 @@
+A: x^0 symbol is 1: True  degrees at x^1, x^2: 2 4
+A: degree 2 part at x^1 = Theta: True ;  degree 4 part at x^2 = Theta^2/2: True ; Theta^3=0: True
+B: links agreeing with the symbol formula modulo 3^10: {5: 10, 7: 60, 9: 6} of 10,60,6; non-zero values: {5: 9, 7: 24, 9: 2}
+C: j=3 top coefficient 22272, formula 22272, equal True, v_3=1
+C: j=4 top coefficient 583680, formula 583680, equal True, v_3=1
+C: j=5 top coefficient 15802368, formula 15802368, equal True, v_3=1
+C: j=6 top coefficient 432537600, formula 432537600, equal True, v_3=1

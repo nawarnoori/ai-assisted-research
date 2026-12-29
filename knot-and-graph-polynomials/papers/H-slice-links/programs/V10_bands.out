@@ -1,0 +1,13 @@
+removed letters (('-', 3), ('-', 1)) then (('n', 5), ('n', 4), ('n', 3), ('n', 2), ('n', 1), ('n', 0))
+f294 without the two crossings is literally u0..u5, 24 crossings, 6 clasps, n5..n0
+control: same plane diagram as BDbor before the slide: False
+step 1: the last clasp goes around the closing arcs: isomorphic plane diagrams
+local slide ('-', '-', False) in 12 moves
+local slide ('-', '+', False) in 12 moves
+local slide ('-', '+', True) in 12 moves
+local slide ('-', '-', True) in 12 moves
+step 2: the clasp passed all 24 crossings and is on the places 4,5 again; 130 moves, each checked
+step 3: the word now has the clasp before the clasps of the other places: True = same plane diagram as BDbor
+fuse3Bor46 without the three bands and the two cancelling pairs is literally BDbor: True
+fuse3Wh10 without n1 u1 is literally BDwhitehead: True
+components, removing one band after the other: fuse3Bor46 [3, 4, 5, 6] f294 [4, 5, 6] fuse3Wh10 [3, 4]

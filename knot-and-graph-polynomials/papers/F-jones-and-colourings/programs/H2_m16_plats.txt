@@ -1,0 +1,9 @@
+plat_plat_9 links 5 lambda=0 5 lambda=+-1 0 own V checked 0 failures 0 largest number of strands 42
+plat_plat_6 links 96 lambda=0 94 lambda=+-1 2 own V checked 6 failures 0 largest number of strands 55
+plat_plat_5 links 149 lambda=0 143 lambda=+-1 6 own V checked 5 failures 0 largest number of strands 47
+smooth_smooth_7 links 52 lambda=0 52 lambda=+-1 0 own V checked 3 failures 0 largest number of strands 50
+plat_plat_8 links 15 lambda=0 15 lambda=+-1 0 own V checked 0 failures 0 largest number of strands 45
+smooth_smooth_8 links 30 lambda=0 30 lambda=+-1 0 own V checked 0 failures 0 largest number of strands 53
+smooth_smooth_6 links 90 lambda=0 90 lambda=+-1 0 own V checked 3 failures 0 largest number of strands 42
+plat_plat_7 links 72 lambda=0 72 lambda=+-1 0 own V checked 2 failures 0 largest number of strands 50
+TOTAL FAILURES 0

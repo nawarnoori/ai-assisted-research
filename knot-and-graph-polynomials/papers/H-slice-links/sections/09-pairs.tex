@@ -1,0 +1,64 @@
+\section{Alternating sums over sublinks at \texorpdfstring{$t=1$}{t=1}}\label{sec:pairs}
+
+From here to Section~\ref{sec:alexander} we use the expansion at $t=1$ and put $u=t-1$.
+
+\subsection{String links}\label{sec:stringlinks}
+A \emph{string link} $\sigma$ with $\mu$ strands is an embedding of $\mu$ intervals in $D^2\times[0,1]$ such that the $i$-th strand runs upwards from $(d_i,0)$ to $(d_i,1)$, for fixed points $d_1,\dots,d_\mu$ of the disc $D^2$. Its closure $\hat\sigma$ is a link, and every link is the closure of a string link. We choose the framing $0$ on every component.
+
+\begin{lemma}\label{lem:closure}
+If the closure of $\sigma$ satisfies \eqref{eq:M}, then all Milnor invariants of $\sigma$ vanish.
+\end{lemma}
+This is a special case of a remark of Habegger and Masbaum \cite[beginning of Section~9]{HabeggerMasbaum}, who refer to Milnor's definition. For bottom tangles Suzuki states it after Problem~4.5 of \cite{Ohtsuki2012}.
+\begin{proof}
+Let $F$ be free on the meridians $x_i$ of the strands at the bottom. By Stallings' integral theorem \cite[Theorem~3.4]{Stallings}, quoted from \cite[Theorem~1.1]{CochranHarvey}, $F/\gamma_qF$ is isomorphic to the group of the complement of $\sigma$ modulo the $q$-th term of its lower central series. The meridian of the $i$-th strand at the top is $l_i^{-1}x_il_i$, where $l_i\in F/\gamma_qF$ is the longitude with framing $0$. The Milnor invariants of $\sigma$ are the coefficients of the Magnus expansions of the $l_i$. Closing $\sigma$ identifies the meridians at the top with those at the bottom. So the group $\pi$ of $\hat\sigma$ satisfies
+\[
+\pi/\gamma_q\pi=F/\langle\gamma_qF,\ [x_i,l_i],\ i=1,\dots,\mu\rangle ,
+\]
+and \eqref{eq:M} gives $[x_i,l_i]\in\gamma_qF$ for every $q$.
+
+We claim: if $w\in F$ and $[x_i,w]\in\gamma_qF$, then $w\in\langle x_i\rangle\gamma_{q-1}F$. Suppose that $w=x_i^ac$ with $c\in\gamma_kF$ and $k<q-1$. Then $[x_i,w]$ is conjugate to $[x_i,c]$. Its class in $\gamma_{k+1}F/\gamma_{k+2}F$ is the bracket $[X_i,C]$ in the free Lie ring, where $C$ and $X_i$ are the classes of $c$ and $x_i$, and this class is $0$. In the free associative ring the elements that commute with $X_i$ are the polynomials in $X_i$. So $C=0$ if $k\ge2$, and $C$ is a multiple of $X_i$ if $k=1$. In both cases $w\in\langle x_i\rangle\gamma_{k+1}F$. The claim follows by induction on $k$.
+
+So $l_i\in x_i^a\gamma_{q-1}F$ for some $a$. The exponent sum of $x_i$ in $l_i$ is the framing, which is $0$. For $q\ge3$ this gives $a=0$. Hence $l_i\in\gamma_{q-1}F$ for every $q$, and all Magnus coefficients vanish.
+\end{proof}
+
+\subsection{The order of the alternating sums}
+For a set $S$ of components of $L$ let $L_S$ be the sublink with these components. Since $1+t=2+u$ is invertible in $\Q[[u]]$, the quotient $W_{L_S}$ of \eqref{eq:W} is always defined as a power series in $u$, also if it is not a Laurent polynomial. Put $W_{L_\emptyset}=1$ and
+\begin{equation}\label{eq:Y}
+Y_S=\sum_{R\subset S}(-1)^{|S\setminus R|}\,W_{L_R},\qquad\text{so that}\qquad W_L=\sum_SY_S .
+\end{equation}
+
+\begin{lemma}\label{lem:YS}
+\begin{enumerate}
+\item[\textup{(a)}] If all linking numbers of $L$ are $0$, then $Y_S$ vanishes at $t=1$ at least to the order $4|S|/3$.
+\item[\textup{(b)}] If $L$ satisfies \eqref{eq:M}, then $Y_S$ vanishes at $t=1$ at least to the order $2|S|$. So $(t-1)^{2|S|}$ divides $Y_S$ in $\Z[t,t^{-1}]$.
+\end{enumerate}
+\end{lemma}
+
+\emph{Credit.} Habiro \cite[Remark~8.11]{Habiro} states (b) for boundary links: ``It is not difficult to prove using the theory of Goussarov-Vassiliev finite type link invariants that if $L$ is an $m$-component, boundary link, then $J_L(P_{k_1},\dots,P_{k_m})$ is divisible by $(q-1)^{2(k_1+\cdots+k_m)}$''. Here $J_L$ is the coloured Jones polynomial for framing $0$, linear in each colour, and $P_1=\mathsf V_1-[2]$, where $\mathsf V_1$ is the $2$-dimensional representation and $[2]=q^{1/2}+q^{-1/2}$. Since $J_{L_R}(\mathsf V_1,\dots,\mathsf V_1)=[2]^{|R|}W_{L_R}$ with $t=q^{\pm1}$, we have $J_L(P_1,\dots,P_1)=[2]^m\,Y_S$ for the set $S$ of all components. So (b) for boundary links is the case $k_1=\dots=k_m=1$ of the statement. Theorems of Suzuki contain this case, with a proof, for boundary links \cite[Theorem~1.6]{SuzukiBoundary} and for ribbon links \cite[Theorem~1.5]{SuzukiRibbon}; we use the common statement \cite[Theorem~2.2]{SuzukiColoured}. For $l_1=\dots=l_n=1$ it says that the value of $J_L$ at the colours $P_1/\{1\}$, where $\{1\}=q^{1/2}-q^{-1/2}$, is up to a power of $q^{1/2}$ divisible by $(q-1)^n(q+1)(q^2+q+1)$. We multiply by $\{1\}^n$ and get the factor $(q-1)^{2n}(q+1)(q^2+q+1)$ of $[2]^nY_S$. In the same way Habiro's theorem on links with linking numbers $0$ (\cite[Theorem~8.2]{Habiro}, as stated in \cite[Theorem~2.1]{SuzukiColoured}) gives the order $|S|+1$ for these links, which is enough for the applications of (a) below. For $|S|=2$ the order $3$ also follows from Lemma~\ref{lem:muskein}. We did not find (b) for all links with \eqref{eq:M}.
+
+\begin{proof}
+Let $L=\hat\sigma$ with framings $0$. Diagrams are Jacobi diagrams on $\mu$ oriented strands, with dashed edges and with univalent vertices, the \emph{legs}, on the strands. The degree is half the number of all vertices. We use the following statements.
+\begin{enumerate}
+\item[(HM1)] Habegger and Masbaum \cite[Proposition~9.2]{HabeggerMasbaum}; the statement was read, its proof rests on their Theorem~6.1. Let $n$ be a positive integer or $\infty$. If all Milnor invariants of $\sigma$ of degree at most $n$ vanish, then the Kontsevich integral $Z(\sigma)$ is a (possibly infinite) linear combination of diagrams that contain no dashed component which is a tree of degree at most $n$. The linking numbers and the framings are the Milnor invariants of degree~$1$.
+\item[(HM2)] The same paper, proof of Corollary~9.3, where it is taken from Le and Murakami \cite{LeMurakami}; we read it there and not in the original. $Z(\hat\sigma)$ is obtained from $Z(\sigma)$ by multiplying with an element $\Theta_\mu$ and closing the strands. Here $\Theta_\mu$ is the sum over all ways to lift the legs of a certain combination of diagrams on one interval to $\mu$ intervals, and no diagram in it contains a tree.
+\item[(HM3)] The same paper, Section~3.2, item~4. Removing a component means dropping all diagrams with a leg on it.
+\item[(LM)] The coloured Jones polynomial of a framed link is the weight system of $sl_2$ applied to $Z$. For the $2$-dimensional representation and a diagram of degree $d$ the weight is $\hbar^d$ times a number, namely the trace, over this representation on each strand, of the elements that the legs place there. This is due to Le and Murakami \cite[Section~10]{LeMurakami}, as cited in the introduction of \cite{MeilhanSuzuki}; we read it there and not in the original.
+\end{enumerate}
+
+\emph{Step 1: degrees and legs.} A connected dashed diagram with $k$ legs has the degree $k-1$ if it is a tree, and at least $k$ otherwise. In case (b), (HM1) with $n=\infty$ says that no component is a tree. So the degree of every diagram in $Z(\sigma)\cdot\Theta_\mu$ is at least its number of legs. In case (a), (HM1) with $n=1$ says that the trees have at least $3$ legs, and $k-1\ge2k/3$ for $k\ge3$. So the degree is at least $2/3$ of the number of legs.
+
+\emph{Step 2: the trace.} A strand without legs gives the trace of $1$, which is $2$. A strand with exactly one leg gives the trace of an element of $sl_2$, which is $0$. So only those diagrams contribute in which every strand with legs has at least two legs. If $P$ is the set of the strands with legs, there are at least $2|P|$ legs. Put $c=2$ in case (b) and $c=4/3$ in case (a). Let $J_L$ be the coloured Jones polynomial for the $2$-dimensional representation, in the normalisation in which the empty link has the value $1$. By (HM3), and because dropping a strand turns $\Theta_\mu$ into $\Theta_{\mu-1}$,
+\[
+J_{L_R}=\sum_{P\subset R}2^{|R|-|P|}z_P\qquad\text{with }z_P\in\hbar^{\lceil c|P|\rceil}\,\Q[[\hbar]]\qquad\text{for all }R .
+\]
+
+\emph{Step 3: normalising.} Put $a=[2]/2=1+O(\hbar^2)$. All framings and all linking numbers are $0$, so a diagram with these framings has the writhe $0$, and there is no framing factor. So $J_{L_R}=[2]^{|R|}W_{L_R}$ with $t=e^{\pm\hbar}$; the sign is $+$ by the value at $\hbar=0$. Hence $W_{L_R}=a^{-|R|}\sum_{P\subset R}2^{-|P|}z_P$, and
+\[
+Y_S=\sum_{P\subset S}2^{-|P|}z_P\sum_{P\subset R\subset S}(-1)^{|S\setminus R|}a^{-|R|}=\sum_{P\subset S}2^{-|P|}z_P\,a^{-|P|}\,(a^{-1}-1)^{|S|-|P|}.
+\]
+The term for $P$ vanishes at least to the order $c|P|+2(|S|-|P|)\ge c|S|$.
+
+In case (b), $Y_S$ is a Laurent polynomial with integer coefficients by Lemma~\ref{lem:sublinks}(a) and Theorem~\ref{thm:order}, and $t-1$ has the leading coefficient $1$. So the last statement follows.
+\end{proof}
+
+A second proof of (b), with a theorem of Meilhan and Suzuki on the universal $sl_2$ invariant \cite[Corollary~7.6]{MeilhanSuzuki}, is in the supplement.

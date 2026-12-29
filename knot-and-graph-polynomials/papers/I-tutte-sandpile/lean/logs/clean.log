@@ -1,0 +1,241 @@
+ok  TauCeti.LinearAlgebra.QuadraticForm.Basic 1s
+ok  TauCeti.LinearAlgebra.Multilinear.Span 1s
+ok  TauCeti.LinearAlgebra.Determinant.Prod 1s
+ok  TauCeti.LinearAlgebra.Matrix.Block 1s
+ok  TauCeti.LinearAlgebra.BilinearMap.Multilinear 1s
+ok  TauCeti.LinearAlgebra.Matrix.Diagonal 1s
+ok  TauCeti.LinearAlgebra.BilinearForm.Basic 2s
+ok  TauCeti.LinearAlgebra.Matrix.Determinant.Basic 1s
+ok  TauCeti.Algebra.BigOperators.Finset.Range 2s
+ok  TauCeti.LinearAlgebra.Determinant.Basic 2s
+ok  TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse 2s
+ok  TauCeti.LinearAlgebra.Matrix.Rank 2s
+ok  TauCeti.LinearAlgebra.Matrix.Determinant.SumElim 1s
+ok  TauCeti.LinearAlgebra.Matrix.Gram 1s
+ok  TauCeti.RingTheory.FittingIdeal.Basic 2s
+ok  TauCeti.LinearAlgebra.Submodule.Primitive 1s
+ok  TauCeti.RingTheory.FittingIdeal.Generators 1s
+ok  TauCeti.RingTheory.FittingIdeal.Matrix 1s
+ok  TauCeti.Data.Fin.Basic 3s
+ok  TauCeti.LinearAlgebra.ExteriorPower.Plucker 3s
+ok  TauCeti.RingTheory.FittingIdeal.SmithNormalForm 1s
+ok  TauCeti.Logic.Equiv.Fin.Basic 1s
+ok  TauCeti.Algebra.BigOperators.Finset.PartialSum 1s
+ok  TutteSandpile.Defs 3s
+ok  TauCeti.Algebra.BigOperators.Fin 1s
+ok  TutteSandpile.Linear 4s
+ok  TutteSandpile.Minor 4s
+ok  TutteSandpile.Forests 5s
+ok  TutteSandpile.Group 4s
+ok  TutteSandpile.Complete 4s
+ok  TutteSandpile.Examples 7s
+ok  TutteSandpile.Check 3s
+def TutteSandpile.conn.{u_1, u_2} : {V : Type u_1} → {E : Type u_2} → (E → Sym2 V) → Finset E → Setoid V :=
+fun {V} {E} ends A => Relation.EqvGen.setoid fun u v => ∃ e ∈ A, ends e = s(u, v)
+def TutteSandpile.comps.{u_1, u_2} : {V : Type u_1} → {E : Type u_2} → (E → Sym2 V) → Finset E → ℕ :=
+fun {V} {E} ends A => Nat.card (Quotient (TutteSandpile.conn ends A))
+def TutteSandpile.N.{u_1, u_2, u_3} : {V : Type u_1} →
+  {E : Type u_2} → {R : Type u_3} → [Fintype V] → [Fintype E] → [CommRing R] → (E → Sym2 V) → (E → R) → ℕ → ℕ → R :=
+fun {V} {E} {R} [Fintype V] [Fintype E] [CommRing R] ends w c m =>
+  ∑ A with
+    TutteSandpile.comps ends A = TutteSandpile.comps ends Finset.univ + c ∧
+      A.card + TutteSandpile.comps ends A = Fintype.card V + m,
+    ∏ e ∈ A, w e
+def TutteSandpile.lap.{u_1, u_2, u_3} : {V : Type u_1} →
+  {E : Type u_2} → {R : Type u_3} → [Fintype E] → [CommRing R] → (E → Sym2 V) → (E → R) → Matrix V V R :=
+fun {V} {E} {R} [Fintype E] [CommRing R] ends w =>
+  Matrix.of fun u v => if u = v then ∑ e with u ∈ ends e ∧ ¬(ends e).IsDiag, w e else -∑ e with ends e = s(u, v), w e
+def TutteSandpile.redLap.{u_1, u_2, u_3} : {V : Type u_1} →
+  {E : Type u_2} →
+    {R : Type u_3} →
+      [Fintype E] → [CommRing R] → (E → Sym2 V) → (E → R) → (Z : Finset V) → Matrix { v // v ∉ Z } { v // v ∉ Z } R :=
+fun {V} {E} {R} [Fintype E] [CommRing R] ends w Z => (TutteSandpile.lap ends w).submatrix Subtype.val Subtype.val
+def TutteSandpile.IsRootSet.{u_1, u_2} : {V : Type u_1} →
+  {E : Type u_2} → [Fintype E] → (E → Sym2 V) → Finset V → Prop :=
+fun {V} {E} [Fintype E] ends Z => ∀ (v : V), ∃! z, z ∈ Z ∧ (TutteSandpile.conn ends Finset.univ) v z
+@[reducible] def TutteSandpile.Sandpile.{u_1, u_2, u_3} : {V : Type u_1} →
+  {E : Type u_2} →
+    {R : Type u_3} →
+      [Fintype V] →
+        [DecidableEq V] → [Fintype E] → [CommRing R] → (E → Sym2 V) → (E → R) → Finset V → Type (max u_1 u_3) :=
+fun {V} {E} {R} [Fintype V] [DecidableEq V] [Fintype E] [CommRing R] ends w Z =>
+  ({ v // v ∉ Z } → R) ⧸ (TutteSandpile.redLap ends w Z).mulVecLin.range
+def TutteSandpile.Adm.{u_1, u_2} : {V : Type u_1} → {M : Type u_2} → (M → Finset V) → Finset V → Finset M → Prop :=
+fun {V} {M} sup Z J => (∀ μ ∈ J, Disjoint (sup μ) Z) ∧ (↑J).PairwiseDisjoint sup
+def TutteSandpile.markSum.{u_1, u_2, u_3} : {V : Type u_1} →
+  {M : Type u_2} →
+    {R : Type u_3} →
+      [DecidableEq V] → [Fintype M] → [CommRing R] → (M → Finset V) → (M → R) → (Finset V → R) → Finset V → ℕ → R :=
+fun {V} {M} {R} [DecidableEq V] [Fintype M] [CommRing R] sup coef D Z c =>
+  ∑ J with J.card = c ∧ TutteSandpile.Adm sup Z J, (∏ μ ∈ J, coef μ) * D (Z ∪ J.biUnion sup)
+def TutteSandpile.markSup.{u_1, u_2} : {V : Type u_1} →
+  {E : Type u_2} → [DecidableEq V] → (E → Sym2 V) → V ⊕ E → Finset V :=
+fun {V} {E} [DecidableEq V] ends x =>
+  match x with
+  | Sum.inl v => {v}
+  | Sum.inr e => (ends e).toFinset
+def TutteSandpile.markCoef.{u_1, u_2, u_3} : {V : Type u_1} →
+  {E : Type u_2} → {R : Type u_3} → [DecidableEq V] → [CommRing R] → (E → Sym2 V) → (E → R) → V ⊕ E → R :=
+fun {V} {E} {R} [DecidableEq V] [CommRing R] ends w x =>
+  match x with
+  | Sum.inl val => 1
+  | Sum.inr e => if (ends e).IsDiag then 0 else -w e
+@[reducible] def TutteSandpile.KEdge.{u_1} : (V : Type u_1) → Set (Sym2 V) :=
+fun V => ⊤.edgeSet
+@[reducible] def TutteSandpile.Kends.{u_1} : (V : Type u_1) → ↑(TutteSandpile.KEdge V) → Sym2 V :=
+fun V => TutteSandpile.simpleEnds ⊤
+def TutteSandpile.Yends : Fin 14 → Sym2 (Fin 7) :=
+fun e => s(TutteSandpile.ys e, TutteSandpile.yt e)
+def TutteSandpile.countAux : ℕ → List (ℕ × ℕ) → ℕ → ℕ → ℕ :=
+fun x x_1 x_2 x_3 => Nat.brecOn (motive := fun x => List (ℕ × ℕ) → ℕ → ℕ → ℕ) x TutteSandpile.countAux._f x_1 x_2 x_3
+def TutteSandpile.countConn : List (ℕ × ℕ) → ℕ → ℕ → ℕ :=
+fun l r k => TutteSandpile.countAux l.length l r k
+@TutteSandpile.N_eq_markSum : ∀ {V : Type u_1} {E : Type u_2} {R : Type u_3} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : Fintype E] [DecidableEq E] [inst_4 : CommRing R] {ends : E → Sym2 V} (w : E → R) {Z : Finset V},
+  TutteSandpile.IsRootSet ends Z →
+    ∀ (c : ℕ),
+      TutteSandpile.N ends w c 0 =
+        TutteSandpile.markSum (TutteSandpile.markSup ends) (TutteSandpile.markCoef ends w)
+          (fun Z => (TutteSandpile.redLap ends w Z).det) Z c
+'TutteSandpile.N_eq_markSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.matrix_tree : ∀ {V : Type u_1} {E : Type u_2} {R : Type u_3} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : Fintype E] [DecidableEq E] [inst_4 : CommRing R] {ends : E → Sym2 V} (w : E → R) {Z : Finset V},
+  TutteSandpile.IsRootSet ends Z → TutteSandpile.N ends w 0 0 = (TutteSandpile.redLap ends w Z).det
+'TutteSandpile.matrix_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.forest_theorem : ∀ {V : Type u_1} {E : Type u_2} {R : Type u_3} [inst : Fintype V]
+  [inst_1 : DecidableEq V] [inst_2 : Fintype E] [DecidableEq E] [inst_4 : CommRing R] {ends : E → Sym2 V} (w : E → R)
+  {Z : Finset V},
+  TutteSandpile.IsRootSet ends Z →
+    ∀ (c : ℕ), TutteSandpile.N ends w c 0 ∈ TauCeti.fittingIdeal R (TutteSandpile.Sandpile ends w Z) (2 * c)
+'TutteSandpile.forest_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.prod_dvd_N : ∀ {V : Type u_1} {E : Type u_2} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : Fintype E] [DecidableEq E] (ends : E → Sym2 V) (w : E → ℤ) {Z : Finset V},
+  TutteSandpile.IsRootSet ends Z →
+    ∀ {r : ℕ} (h : Fin r → ℕ),
+      (∀ (i j : Fin r), i ≤ j → h i ∣ h j) →
+        ∀ (e : TutteSandpile.Sandpile ends w Z ≃+ ((i : Fin r) → ZMod (h i))) (c : ℕ),
+          ↑(∏ i, h (Fin.castLE ⋯ i)) ∣ TutteSandpile.N ends w c 0
+'TutteSandpile.prod_dvd_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.pow_dvd_N : ∀ {V : Type u_1} {E : Type u_2} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : Fintype E] [DecidableEq E] (ends : E → Sym2 V) (w : E → ℤ) {Z : Finset V},
+  TutteSandpile.IsRootSet ends Z →
+    ∀ {p d : ℕ} (f : TutteSandpile.Sandpile ends w Z →+ Fin d → ZMod p),
+      Function.Surjective ⇑f → ∀ (c : ℕ), ↑p ^ (d - 2 * c) ∣ TutteSandpile.N ends w c 0
+'TutteSandpile.pow_dvd_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.exists_isRootSet : ∀ {V : Type u_1} {E : Type u_2} [Fintype V] [inst : Fintype E] (ends : E → Sym2 V),
+  ∃ Z, TutteSandpile.IsRootSet ends Z
+'TutteSandpile.exists_isRootSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.isRootSet_singleton : ∀ {V : Type u_1} {E : Type u_2} [inst : Fintype E] {ends : E → Sym2 V},
+  (∀ (u v : V), (TutteSandpile.conn ends Finset.univ) u v) → ∀ (z : V), TutteSandpile.IsRootSet ends {z}
+'TutteSandpile.isRootSet_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.lap_eq_lapMatrix : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V)
+  [inst_2 : DecidableRel G.Adj] (R : Type u_2) [inst_3 : CommRing R],
+  (TutteSandpile.lap (TutteSandpile.simpleEnds G) fun x => 1) = SimpleGraph.lapMatrix R G
+'TutteSandpile.lap_eq_lapMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.nullity_zero_iff_isAcyclic : ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] (G : SimpleGraph V)
+  [DecidableRel G.Adj] (A : Finset ↑G.edgeSet),
+  A.card + TutteSandpile.comps (TutteSandpile.simpleEnds G) A = Fintype.card V ↔
+    (SimpleGraph.fromEdgeSet (Subtype.val '' ↑A)).IsAcyclic
+'TutteSandpile.nullity_zero_iff_isAcyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.comps_eq_card : ∀ {V : Type u_1} (G : SimpleGraph V) (A : Finset ↑G.edgeSet),
+  TutteSandpile.comps (TutteSandpile.simpleEnds G) A =
+    Nat.card (SimpleGraph.fromEdgeSet (Subtype.val '' ↑A)).ConnectedComponent
+'TutteSandpile.comps_eq_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.forest_theorem_simple : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V)
+  [inst_2 : DecidableRel G.Adj],
+  G.Connected →
+    ∀ (z : V) (c : ℕ),
+      ↑{A |
+              (SimpleGraph.fromEdgeSet (Subtype.val '' ↑A)).IsAcyclic ∧
+                Nat.card (SimpleGraph.fromEdgeSet (Subtype.val '' ↑A)).ConnectedComponent = c + 1}.card ∈
+        TauCeti.fittingIdeal ℤ
+          (({ v // v ≠ z } → ℤ) ⧸ ((SimpleGraph.lapMatrix ℤ G).submatrix Subtype.val Subtype.val).mulVecLin.range)
+          (2 * c)
+'TutteSandpile.forest_theorem_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.fittingIdeal_zmod : ∀ {r : ℕ} (h : Fin r → ℕ),
+  (∀ (i j : Fin r), i ≤ j → h i ∣ h j) →
+    ∀ {M : Type u_1} [inst : AddCommGroup M] [inst_1 : Module.Finite ℤ M] (e : M ≃+ ((i : Fin r) → ZMod (h i))) (k : ℕ),
+      TauCeti.fittingIdeal ℤ M k = Ideal.span {↑(∏ i, h (Fin.castLE ⋯ i))}
+'TutteSandpile.fittingIdeal_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+TutteSandpile.sandpile_complete : ∀ (V : Type u_1) [inst : Fintype V] [inst_1 : DecidableEq V] (z : V) {r : ℕ},
+  Fintype.card V = r + 2 →
+    Nonempty (TutteSandpile.Sandpile (TutteSandpile.Kends V) (fun x => 1) {z} ≃+ (Fin r → ZMod (r + 2)))
+'TutteSandpile.sandpile_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.N_zero_one_modEq : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {p : ℕ}
+  [Fact (Nat.Prime p)] (lab : V ≃ ZMod p),
+  p ≠ 2 → TutteSandpile.N (TutteSandpile.Kends V) (fun x => 1) 0 1 ≡ ↑((p - 1) / 2) [ZMOD ↑p]
+'TutteSandpile.N_zero_one_modEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+TutteSandpile.complete_not_mem : ∀ (V : Type u_1) [inst : Fintype V] [inst_1 : DecidableEq V] {p : ℕ},
+  Nat.Prime p →
+    Fintype.card V = p →
+      ∀ (z : V) {k : ℕ},
+        k + 2 < p →
+          TutteSandpile.N (TutteSandpile.Kends V) (fun x => 1) 0 1 ∉
+            TauCeti.fittingIdeal ℤ (TutteSandpile.Sandpile (TutteSandpile.Kends V) (fun x => 1) {z}) k
+'TutteSandpile.complete_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+TutteSandpile.complete_c1 : ∀ (V : Type u_1) [inst : Fintype V] [inst_1 : DecidableEq V] {p : ℕ},
+  Nat.Prime p →
+    5 ≤ p →
+      Fintype.card V = p →
+        ∀ (z : V),
+          TutteSandpile.N (TutteSandpile.Kends V) (fun x => 1) 0 1 -
+                TutteSandpile.N (TutteSandpile.Kends V) (fun x => 1) 1 0 ≡
+              ↑((p - 1) / 2) [ZMOD ↑p] ∧
+            ∀ (k : ℕ),
+              k + 2 < p →
+                TutteSandpile.N (TutteSandpile.Kends V) (fun x => 1) 0 1 -
+                    TutteSandpile.N (TutteSandpile.Kends V) (fun x => 1) 1 0 ∉
+                  TauCeti.fittingIdeal ℤ (TutteSandpile.Sandpile (TutteSandpile.Kends V) (fun x => 1) {z}) k
+'TutteSandpile.complete_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.countConn_eq : ∀ {V : Type u_1} {E : Type u_2} [inst : Fintype V] [inst_1 : DecidableEq E] [Nonempty V]
+  (s t : E → V) (l : List E),
+  l.Nodup →
+    ∀ (lab : V → ℕ) (k : ℕ),
+      TutteSandpile.countConn (List.map (fun e => (lab (s e), lab (t e))) l) (Finset.image lab Finset.univ).card k =
+        {A ∈ Finset.powersetCard k l.toFinset | TutteSandpile.Tot s t lab A}.card
+'TutteSandpile.countConn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.N_eq_countConn : ∀ {n m : ℕ} [NeZero n] (s t : Fin m → Fin n),
+  (∀ (u v : Fin n), (TutteSandpile.conn (fun e => s(s e, t e)) Finset.univ) u v) →
+    ∀ (q : ℕ),
+      TutteSandpile.N (fun e => s(s e, t e)) (fun x => 1) 0 q =
+        ↑(TutteSandpile.countConn (List.map (fun e => (↑(s e), ↑(t e))) (List.finRange m)) n (n + q - 1))
+'TutteSandpile.N_eq_countConn' depends on axioms: [propext, Classical.choice, Quot.sound]
+TutteSandpile.N_K5 : TutteSandpile.N (TutteSandpile.Kends (Fin 5)) (fun x => 1) 0 1 = 222
+'TutteSandpile.N_K5' depends on axioms: [propext, Classical.choice, Quot.sound]
+TutteSandpile.sandpile_K5 : Nonempty
+  (TutteSandpile.Sandpile (TutteSandpile.Kends (Fin 5)) (fun x => 1) {0} ≃+ (Fin 3 → ZMod 5))
+'TutteSandpile.sandpile_K5' depends on axioms: [propext, Classical.choice, Quot.sound]
+TutteSandpile.K5_fails : TauCeti.fittingIdeal ℤ (TutteSandpile.Sandpile (TutteSandpile.Kends (Fin 5)) (fun x => 1) {0})
+      2 =
+    Ideal.span {5} ∧
+  TutteSandpile.N (TutteSandpile.Kends (Fin 5)) (fun x => 1) 0 1 ∉
+    TauCeti.fittingIdeal ℤ (TutteSandpile.Sandpile (TutteSandpile.Kends (Fin 5)) (fun x => 1) {0}) 2
+'TutteSandpile.K5_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+TutteSandpile.N_Y : TutteSandpile.N TutteSandpile.Yends (fun x => 1) 0 1 = 1576
+'TutteSandpile.N_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+TutteSandpile.sandpile_Y : Nonempty
+  (TutteSandpile.Sandpile TutteSandpile.Yends (fun x => 1) {0} ≃+ ((i : Fin 3) → ZMod (![5, 5, 25] i)))
+'TutteSandpile.sandpile_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+TutteSandpile.Y_fails : TauCeti.fittingIdeal ℤ (TutteSandpile.Sandpile TutteSandpile.Yends (fun x => 1) {0}) 2 =
+    Ideal.span {5} ∧
+  TutteSandpile.N TutteSandpile.Yends (fun x => 1) 0 1 ∉
+    TauCeti.fittingIdeal ℤ (TutteSandpile.Sandpile TutteSandpile.Yends (fun x => 1) {0}) 2
+'TutteSandpile.Y_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.fittingIdeal_eq_minors : ∀ {V : Type u_1} {E : Type u_2} {R : Type u_3} [inst : Fintype V]
+  [inst_1 : DecidableEq V] [inst_2 : Fintype E] [inst_3 : CommRing R] {ends : E → Sym2 V} [Nontrivial R] (w : E → R)
+  (Z : Finset V) (k : ℕ),
+  TauCeti.fittingIdeal R (TutteSandpile.Sandpile ends w Z) k =
+    Ideal.span (Set.range fun rc => ((TutteSandpile.redLap ends w Z).submatrix rc.1 rc.2).det)
+'TutteSandpile.fittingIdeal_eq_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+@TutteSandpile.dvd_N_of_dvd_minors : ∀ {V : Type u_1} {E : Type u_2} {R : Type u_3} [inst : Fintype V]
+  [inst_1 : DecidableEq V] [inst_2 : Fintype E] [DecidableEq E] [inst_4 : CommRing R] {ends : E → Sym2 V} [Nontrivial R]
+  (w : E → R) {Z : Finset V},
+  TutteSandpile.IsRootSet ends Z →
+    ∀ (c : ℕ) (a : R),
+      (∀ (r s : Fin (Fintype.card { v // v ∉ Z } - 2 * c) → { v // v ∉ Z }),
+          a ∣ ((TutteSandpile.redLap ends w Z).submatrix r s).det) →
+        a ∣ TutteSandpile.N ends w c 0
+'TutteSandpile.dvd_N_of_dvd_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ALL OK 32 of 32
+exit=0

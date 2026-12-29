@@ -1,0 +1,8 @@
+stored m_h(r,s): {(5, 8): 6, (6, 10): 10, (7, 12): 16, (7, 13): 21, (8, 11): 14, (8, 12): 18, (8, 13): 21, (8, 14): 26, (8, 15): 34}
+rho=10: F_11 = 89 needs m_h(9,16) <= 44 ; class pairs of rank 9 with a bound above 44 : [(16, 16, 47), (16, 17, 47)]
+  the bound for m_h(9,16) without a list of rank 9 is 47 so rho=10 would give b <= 94
+rho=10 with the list for smaller class 16: m_h(9,16) <= 42 , kappa_h(10) <= 89
+rho=11: F_12 = 144 needs m_h(10,18) <= 72 with rank 9 lists for [16] : pairs of rank 10 above: [(18, 18, 76), (18, 19, 76)] ; m_h(10,17) <= 63
+rho=11: F_12 = 144 needs m_h(10,18) <= 72 with rank 9 lists for [9, 10, 11, 12, 13, 14, 15, 16, 17] : pairs of rank 10 above: [(18, 18, 76), (18, 19, 76)] ; m_h(10,17) <= 60
+rho=11: m_h(10,18) = 68 , kappa_h(11) <= 144
+rho=12: F_13 = 233 needs m_h(11,20) <= 116 ; pairs of rank 11 above: [(20, 20, 123), (20, 21, 123)] ; m_h(11,19) <= 102 ; m_h(10,17) <= 60

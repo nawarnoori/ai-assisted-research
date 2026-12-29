@@ -1,0 +1,1 @@
+66 knots: V = t^18 or t^-18 modulo 3, V(i) = -1 (Arf invariant 1), and V is not a single power modulo 2

@@ -1,0 +1,2 @@
+(1) relations checked: 1724
+(2) random sweeps checked: 600 of 4104 drawn; {'edges>=5': 600, 'vertices>=4': 600}

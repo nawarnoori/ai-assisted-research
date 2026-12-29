@@ -1,0 +1,49 @@
+test on 17nh_1956596, whose Alexander polynomial is not 1; (sign,k): set()
+m 2 G1 42 crossings; Alexander polynomial +-t^k, (sign,k): {(1, 22)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 2 G2 70 crossings; Alexander polynomial +-t^k, (sign,k): {(1, 36)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 2 G3 98 crossings; Alexander polynomial +-t^k, (sign,k): {(1, 50)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 3 G1 45 crossings; Alexander polynomial +-t^k, (sign,k): {(-1, 24)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 3 G2 73 crossings; Alexander polynomial +-t^k, (sign,k): {(1, 38)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 3 G3 101 crossings; Alexander polynomial +-t^k, (sign,k): {(-1, 52)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 4 G1 52 crossings; Alexander polynomial +-t^k, (sign,k): {(1, 25)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 4 G2 80 crossings; Alexander polynomial +-t^k, (sign,k): {(1, 39)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 4 G3 108 crossings; Alexander polynomial +-t^k, (sign,k): {(1, 53)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 5 G1 397 crossings; Alexander polynomial +-t^k, (sign,k): {(1, 197)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 5 G2 425 crossings; Alexander polynomial +-t^k, (sign,k): {(-1, 211)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)
+m 5 G3 453 crossings; Alexander polynomial +-t^k, (sign,k): {(1, 225)}
+   change [24] unknot (0 crossings)
+   change [26] unknot (0 crossings)
+   change [24, 26] unknot (0 crossings)

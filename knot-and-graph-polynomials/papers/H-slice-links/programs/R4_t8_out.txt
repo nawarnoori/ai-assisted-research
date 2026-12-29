@@ -1,0 +1,2 @@
+3 parallels of the trefoil : knot -3 pair -23 triple 261  W-prod 288  pairs sum -96  difference of the sides 384
+3 parallels of the figure-eight : knot 5 pair 25 triple 509  W-prod 384  pairs sum 0  difference of the sides 384

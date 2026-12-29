@@ -1,0 +1,37 @@
+failures of the construction 0 | failures of the bound for c_j 0
+  c_j bound attained, p=3 256
+  c_j bound attained, p=5 27
+  c_j bound attained, p=7 16
+  c_j bound checked, p=3 1780
+  c_j bound checked, p=5 949
+  c_j bound checked, p=7 877
+  d>=4 1986
+  n=9 1022
+  p=2 K=2 196
+  p=2 K=3 171
+  p=2 K=4 187
+  p=2 K=5 189
+  p=2 K=6 186
+  p=2 K=7 180
+  p=2 K=8 202
+  p=3 K=2 193
+  p=3 K=3 180
+  p=3 K=4 146
+  p=3 K=5 199
+  p=3 K=6 195
+  p=3 K=7 163
+  p=3 K=8 175
+  p=5 K=2 92
+  p=5 K=3 50
+  p=5 K=4 107
+  p=5 K=5 115
+  p=5 K=6 94
+  p=5 K=7 102
+  p=5 K=8 102
+  p=7 K=2 89
+  p=7 K=3 94
+  p=7 K=4 85
+  p=7 K=5 80
+  p=7 K=6 106
+  p=7 K=7 74
+  p=7 K=8 81

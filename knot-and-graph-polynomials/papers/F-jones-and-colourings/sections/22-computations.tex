@@ -1,0 +1,122 @@
+\section{Computational checks}\label{sec:computations}
+
+The proofs of the theorems do not depend on a computer (Section~\ref{sec:standing}). The polynomials of $T(4,4)$, $T(3,6)$, $T(5,10)$ and $T(8,8)$ follow by hand from \eqref{eq:torus}. The computed inputs are the Jones polynomials of the other links in Tables~\ref{tab:named}, \ref{tab:level}, \ref{tab:knots} and~\ref{tab:later}, of the link with $42$ crossings in Proposition~\ref{prop:dfive} and of the knot $E$ in Lemma~\ref{lem:power18}, and the comparison with the tables of knots in Section~\ref{sec:missing}. We also tested the theorems by computer in order to find possible errors. This section describes the inputs and the tests.
+
+\subsection{The check program}
+The files and folders named in this section are in the folder \repositoryfolder{} of the public repository \repositoryaddress{}. The script \texttt{verify.py} runs in a few minutes. Its first part uses only the standard library of Python. It computes $V_L$ for plat closures and closed braids with the state sum of the Kauffman bracket, and $H$ from the colouring relations of the diagram. It checks the following statements.
+\begin{itemize}
+\item \emph{Sections~\ref{sec:exterior} to~\ref{sec:moves}.} The three relations of Lemma~\ref{lem:TL} for up to six strands; Lemma~\ref{lem:M0}, the formula in the proof of Lemma~\ref{lem:expansion} and Lemma~\ref{lem:minors} for random closed braids; the polynomials \eqref{eq:T44}; the group $H$, the order and the first non-zero coefficient for $T(2k,2k)$ with $k\le5$ by the state sum, and the last two for $k\le16$ by \eqref{eq:torus}; the numbers in the proof of Proposition~\ref{prop:C} for some small cases; Theorem~\ref{thm:A} and Corollary~\ref{cor:B} for $p=2,3,5,7$ for $6000$ random plat closures; the integral statement of Theorem~\ref{thm:D} for $3000$ random $p$-moves with $p=3,5,7$; Lemma~\ref{lem:squares} for $n\le11$, and the construction in the proof of Proposition~\ref{prop:E} for random braids and $p=3,5,7$.
+\item \emph{Sections~\ref{sec:three} to~\ref{sec:ring}.} Theorem~\ref{thm:F}, the lower bounds of Theorem~\ref{thm:X} and Remark~\ref{rem:two} for the same plat closures; the values for $T(8,8)$; the inequalities of Lemma~\ref{lem:PhiK} for $d\le40$; Proposition~\ref{prop:absolute} for the same plat closures, and Lemma~\ref{lem:potts}(b), (c) for random braids on at most five strands; Lemma~\ref{lem:trace} for random braids and for random products that contain operators $\Gamma_i$; the identity of Lemma~\ref{lem:block}; the coefficients of $T(3,6)$ and $T(5,10)$ in Proposition~\ref{prop:ring}; the formula \eqref{eq:ringformula} for $3\le j\le8$, by a direct expansion; a ring link with $7$ strands and $154$ crossings.
+\item \emph{Theorem~\ref{thm:P}.} The formula $\rho=-\lambda^2$ with \eqref{eq:explicit} for $306$ random closed braids with $d=4$ on $5$, $7$ and $9$ strands; Lemmas~\ref{lem:curvature}, \ref{lem:lift}, \ref{lem:lowest}, \ref{lem:alternating}, \ref{lem:c2} and~\ref{lem:alphaD} for smaller samples than in Section~\ref{sec:testsP}.
+\item \emph{Theorems~\ref{thm:three-given} and~\ref{thm:five-given}.} Theorem~\ref{thm:three-given}(1) for $400$ random closed braids with $d_3\ge4$; the constructions in the proofs of Proposition~\ref{prop:attained}, of Theorem~\ref{thm:three-given}(2) for $d_3\le7$, and of Theorem~\ref{thm:five-given} for $p=5$ and $7$, for samples of groups; Proposition~\ref{prop:toruslinks} for $15$ closed braids and, with \eqref{eq:torus}, for $k\le12$ and $m\le6$; the construction in the proof of Proposition~\ref{prop:E} for $p\le7$ and $K\le5$.
+\item \emph{Sections~\ref{sec:values} to~\ref{sec:missing}.} The Tables~\ref{tab:named} to~\ref{tab:later}, the printed polynomials and the numbers of links in this section; the list of missing polynomials and Corollary~\ref{cor:widths}; Corollary~\ref{cor:casson} for random links; Corollary~\ref{cor:threemoves} for $400$ random pairs with $d\le6$, and for $308$ pairs with $d=5,6,7$ in the weaker form modulo $J_6$. So for $d=7$ only the weaker form is tested.
+\end{itemize}
+
+\subsection{Larger tests of Theorems~\ref{thm:A}, \ref{thm:D} and~\ref{thm:F}}
+The following tests were made with other programs, which were written separately from the programs used while the proofs were found. These programs are not in the public repository.
+
+\emph{Validation.} For $74$ links, $39$ of them given by split diagrams, the polynomial and the group $H$ were computed in a second way, by the plain sum over all states and by the colouring matrix with one row for each crossing. All results agree. SageMath finished $64$ of these links within a time limit of six seconds each, and the $64$ polynomials agree. The groups $H$ agree for $63$ links. The exception is a diagram of $T(2,4)$ with two separate circles, where $H=\Z/4\oplus\Z^2$. There SageMath gives one infinite cyclic summand too few, because the Seifert surface that it uses is not connected.
+
+\emph{The lemmas.} The relations of Lemma~\ref{lem:TL} and the factorisations of Lemma~\ref{lem:factor} were checked on the whole exterior algebra for $n\le6$, for nine values of $t$, which decides these identities because of their degree in $t$. Lemmas~\ref{lem:M0}, \ref{lem:minors}, \ref{lem:squares}, \ref{lem:potts} and Proposition~\ref{prop:E} replace steps of an earlier version of the proof, which used plat closures and Seifert surfaces. They were tested only by \texttt{verify.py}.
+
+\emph{Random links.} The sample has $210\,000$ links, $30\,000$ from each of seven families: pretzel links, Montesinos links, $2$- and $3$-cables, connected and split sums, closed braids with $3$ to $5$ strands and large exponents, plat closures with $3$ to $5$ bridges, and random sequences of births, deaths and twists. Many of these links have several invariant factors that are composite or repeated, and many have infinite $H$. For each link we tested $|c_0|=|H|$, Theorem~\ref{thm:A} with all invariant factors together, Corollary~\ref{cor:B} for $p=2,3,5,7$, Theorem~\ref{thm:F}, and the statement $3^{d-1}\mid c_1$. There was no violation. For $20\,079$ further knots, with up to $15$ invariant factors different from $1$, we tested Theorem~\ref{thm:A} and Theorem~\ref{thm:F}, again without a violation.
+
+\emph{$p$-moves.} In each of the $210\,000$ links one exponent was changed by $\pm p$ with $p\in\{3,5,7\}$. The difference of the two polynomials was divided by $\Phi$ over $\Z$, and the quotient was compared with the ideal $I_{\max(d-1,0)}$. There was no violation of Theorem~\ref{thm:D}. For $p=5$ and $p=7$ the quotient had the order $\lceil(d-1)/2\rceil$ modulo $p$, the smallest value that the theorem allows, for some pairs for every $d\le8$.
+
+\emph{How strong these tests are.} Random links usually lie well above the bounds. For $p=3$ every link in the random sample had level at least $d$. The bound of Theorem~\ref{thm:A} for $j\ge1$ was attained almost only by connected sums that contain $T(4,4)$. So the random tests would find an error in the statement mainly through that family, and the proof has to carry the rest.
+
+\subsection{Tests of Theorem~\ref{thm:X}}\label{sec:testsX}
+The programs for this subsection are in the folder \texttt{programs}, with their output. Those whose names begin with \texttt{X1} were written while the proof was found. Those whose names begin with \texttt{X2} were written for an independent check. They use another method for $V_L$: they expand a braid in the diagram basis of the Temperley--Lieb algebra, as a power series in $x$ with coefficients modulo $3^{20}$, and they use no exterior algebra (\texttt{X2\_tl.h}).
+
+\emph{Lemma~\ref{lem:block}} has a proof by hand. It was found and first checked by computer, and the checks are now a confirmation: it is checked as an identity between integer matrices of size $32\times32$ by part A of \texttt{X1\_symbol.py} and by part A of \texttt{X2\_symbol.py}.
+
+\emph{Proposition~\ref{prop:top}.} The top coefficient was compared with a direct computation of $c_j$. The first program did this for $76$ random products of conjugates of $\mathsf c^{\pm1}$ on $5$, $7$ and $9$ strands, modulo $3^{10}$; $35$ of the values are not $0$. The second program did it for $126$ others, modulo $3^{20}$; $100$ of the values are not $0$. All values agree up to sign, and for the $126$ braids also $c_0=\dots=c_{j-1}=0$ modulo $3^{20}$ and $d_3=2j$ (part B of the two programs).
+
+\emph{The formula \eqref{eq:ringformula}.} For $j=3,4,5,6$ it gives $22272$, $583680$, $15802368$ and $432537600$, and a direct expansion in the exterior algebra gives the same numbers (part C of \texttt{X1\_symbol.py}). All four are divisible by $3$ and not by $9$.
+
+\emph{Lemma~\ref{lem:sp}.} The transitivity on primitive vectors was confirmed by enumeration for $j=1,2,3$, where there are $72$, $6480$ and $530712$ primitive vectors (\texttt{X1\_extra.py}).
+
+\emph{Explicit ring links.} The program \texttt{X2\_ring\_build.py} constructs for a given $j$ a braid with the property \eqref{eq:ringcondition} and checks this property. We ran it for $3\le j\le7$. The braids are in the files \texttt{X2\_ring9\_3.word} to \texttt{X2\_ring9\_7.word}, and Table~\ref{tab:rings} shows the results of \texttt{X2\_words.cpp}. In all five cases $c_0=\dots=c_{j-1}=0$ modulo $3^{20}$ (over $\Z$ this follows from Proposition~\ref{prop:top}), and $c_j\equiv\pm3\cdot8^j$ modulo $9$ as in the proof of Proposition~\ref{prop:ring}.
+
+\begin{table}[ht]
+\caption{Closures of braids that satisfy the condition \eqref{eq:ringcondition} modulo $9$. The valuations at indices larger than $j$ depend on the exponent $a$.}\label{tab:rings}
+\begin{tabular}{crrrcrr}
+\toprule
+link & strands & crossings & $d$ & $v_3(c_j),v_3(c_{j+1}),v_3(c_{j+2})$ & level & $f(d)$\\
+\midrule
+$M_3$ & 7 & 718 & 6 & 1, 1, 0 & 5 & 5\\
+$M_4$ & 9 & 2330 & 8 & 1, 2, 0 & 6 & 6\\
+$M_5$ & 11 & 5346 & 10 & 1, 1, 0 & 7 & 7\\
+$M_6$ & 13 & 10198 & 12 & 1, 2, 0 & 8 & 8\\
+$M_7$ & 15 & 17318 & 14 & 1, 2, 0 & 9 & 9\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+There are also shorter braids, with $7$, $9$ and $11$ strands and $154$, $228$ and $310$ crossings (\texttt{X1\_ring\_3.word} to \texttt{X1\_ring\_5.word}). They satisfy \eqref{eq:ringcondition} only modulo $3$. So \emph{their closures are not the links in the proof of Proposition~\ref{prop:ring}}, and the proof does not show that they have $v_3(c_j)=1$. For these three links this was computed directly: they have $d=6,8,10$, $v_3(c_{d/2})=1$ and the levels $5,6,7$. The first two have $c_3=-422779200$ and $c_4=-5219831009280$ (\texttt{X1\_check.py}).
+
+\emph{The values in Theorem~\ref{thm:X}.} We computed the least $v_3(c_j)$ for the connected sums of at most one link $M_i$, $1\le i\le7$, with copies of $T(2,3)$ and with split trivial components, for nine exponents $a$ (\texttt{X2\_table.py}). For $1\le d\le14$ and $j\le9$ all values of Theorem~\ref{thm:X} are attained by these links. For $d\ge15$ we did not compute examples, so there the statement that the bounds are attained rests on the proof alone.
+
+\emph{Search for a violation.} We tested the lower bounds for $717\,941$ closed braids on $2$ to $9$ strands, built from conjugates of $3$-moves, of full twists and of their powers (\texttt{X2\_random.cpp}). There was no violation. A quarter of these braids were also tested for the statement of Remark~\ref{rem:two}, again without a violation. The first program had tested $786\,727$ links, most of them connected sums, without a violation (\texttt{X1\_random.cpp}); this run was not repeated.
+
+\subsection{Tests of Theorem~\ref{thm:P} and of the steps of its proof}\label{sec:testsP}
+The programs for this subsection are in the folder \texttt{programs} too. The names of the first ones begin with \texttt{H1}. They were written while the proof was found. Those whose names begin with \texttt{H2} were written separately for an independent check. All links are closures of random braid words, built from conjugates of $\mathsf c$, of cubes of generators and of single generators, unless we say something else.
+
+\emph{First programs.} For $3060$ links with $d=4$ on $5$, $7$ and $9$ strands, $1137$ of them with $\rho=-1$, the statements $V_L\in J_4$, $\alpha\ne0$, $\rho=-\lambda^2$, Lemma~\ref{lem:alternating} and Lemma~\ref{lem:alphaD} hold. Lemma~\ref{lem:lowest}(a) was tested for $2592$ links with $d=2$. For $615$ links with four invariant factors divisible by $9$ we tested Lemma~\ref{lem:curvature} modulo $9$, Lemma~\ref{lem:lowest}(b) and Lemma~\ref{lem:c2}. The construction in Lemma~\ref{lem:lift} and the three steps in the proof of Lemma~\ref{lem:alphaD} were carried out for $160$ links. The identities for a single crossing in the proof of Lemma~\ref{lem:curvature} were checked with integers in $360$ random cases. There was no exception.
+
+\emph{Second programs.} They compute $V_L$ from Lemma~\ref{lem:trace} modulo $3^8$ and $x^6$, and $\lambda$ from \eqref{eq:explicit}. For $54\,700$ links with $d=4$ on $5$ to $11$ strands, $12\,654$ of them with $\rho=-1$, Theorem~\ref{thm:P} and Lemmas~\ref{lem:curvature}, \ref{lem:alternating} and~\ref{lem:alphaD} hold. Among these links, $8188$ that have four invariant factors divisible by $9$ were used to test Lemma~\ref{lem:lowest}(b) and Lemma~\ref{lem:c2}. Lemma~\ref{lem:lowest}(a) was tested for $8000$ links with $d=2$. Lemma~\ref{lem:vectors} was confirmed by enumeration for $n=5,7,9$. Lemma~\ref{lem:lift}, the first step of Lemma~\ref{lem:alternating} and all steps of Lemma~\ref{lem:alphaD} were carried out for $3200$ links. There was no exception. As a control, one crossing in the word for $\lambda$ was changed; then $52$ of $200$ links violated the formula.
+
+\emph{Comparison with the links of the computer-assisted proof.} The formula $\rho=-\lambda^2$ was compared with the values of $\rho$ for all $103\,461$ closed braids with $d=4$ on $6$ to $10$ strands in a list that had been made for the test of the earlier proof; $47\,935$ of them have $\rho=-1$. It was also compared for $629$ plat closures, which were changed into closed braids by Vogel's algorithm. All values agree.
+
+\emph{Remark~\ref{rem:nullity}} was tested only for nullity $2$: for $400$ closed braids on five strands $c_0=0$ and $|c_1|=|\mathrm{Tors}\,H|\cdot|Q_\beta(k_1,k_2;k_1,k_2)|$ for a basis $k_1,k_2$ of $\ker(B-1\,|\,W)$.
+
+\subsection{Named links}
+Table~\ref{tab:levels} compares the bound of Theorem~\ref{thm:F} with the level of some links. The Chen link is the closure of the braid $(\sigma_1^{-1}\sigma_2\sigma_3\sigma_4^{-1}\sigma_3)^4$ on five strands.
+
+\begin{table}[ht]
+\caption{The level for $p=3$ and the bound $f(d)$ of Theorem~\ref{thm:F}.}\label{tab:levels}
+\begin{tabular}{lrrr}
+\toprule
+link & $d$ & level & $f(d)$\\
+\midrule
+Chen link & 4 & 4 & 4\\
+Chen link and a split circle & 5 & 5 & 5\\
+$T(8,8)$ & 6 & 5 & 5\\
+$T(8,8)$ and a split circle & 7 & 6 & 6\\
+$T(8,8)\cs T(2,3)$ & 7 & 6 & 6\\
+$T(8,8)\cs T(2,3)\cs T(2,3)$ & 8 & 7 & 6\\
+$T(8,8)\cs T(4,4)$ & 8 & 7 & 6\\
+$T(10,10)$ & 8 & 8 & 6\\
+$T(8,8)\cs T(8,8)$ & 12 & 10 & 8\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{The links in Tables~\ref{tab:named} to~\ref{tab:later}.} Two programs were written separately. The first computes the bracket in the Temperley--Lieb algebra with exact integers. The second uses the state model on tensor powers of a two-dimensional space, modulo $3^{39}$ and modulo a power of $t+1$. The number $d$ is computed from the colouring equations of the diagram and again from \eqref{eq:LM}. SageMath \cite{Sage} computed the polynomials of all named links with its own braid code and once more from the HOMFLY polynomial, which it obtains from the library libhomfly. All results agree. The links $T(n,n)$ with $n=10,12,14$ were computed directly as well as from \eqref{eq:torus}. The polynomial of the link with $42$ crossings in Proposition~\ref{prop:dfive} was computed with SageMath and with the first program.
+
+\subsection{Tests for \texorpdfstring{$p=3$}{p=3} from the earlier work}
+\emph{Many words.} The second program was applied to two collections of words. The first has $22\,476$ closed braids: powers of full twists, parallels, iterated torus links, neighbours of the links in Table~\ref{tab:level}, and random braids. The second has $55\,922$ words: connected sums with changes, products of conjugated cubes, cables, pretzel links, plat closures and torus links. Many words give the same link. In the second collection $34\,371$ words have $d\ge4$, and $20\,878$ of these have determinant $0$. There was no exception to $3^{d-1}\mid c_1$ or to $V_L\in J_{\min(d,5)}$. The exponent of $3$ in $c_1$ was exactly $d-1$ in $20\,654$ of the $30\,133$ words of the second collection with $d\ge2$ and $c_1\ne0$. Among the $78\,398$ words of both collections there are $9856$ different polynomials of links with $d=4$ and $8703$ with $d=5$, where we count pairs of the number of components and the first twelve coefficients. None of the former has $\rho=1$. A further sample of $13\,600$ braid words, computed by two programs, has $2968$ different polynomials with $d=4$, none with $\rho=1$, and $3222$ with $d=5$, all in $J_5$. Together this makes $12\,762$ different polynomials with $d=4$ and $11\,872$ with $d=5$. In the two collections we also found $132$ different polynomials of links with level smaller than $d$, all with $d=6$ or $d=7$ and level $d-1$.
+
+\emph{$3$-moves.} The first program computed $3600$ random triples $L,L',L_\infty$ with $d\le6$ over the integers, $698$ of them with anti-parallel strands at the $3$-move. The identity of Lemma~\ref{lem:skein} and the congruence modulo $J_{\min(d+1,6)}$ held in all cases. The second program tested this congruence for $3200$ pairs with $d=5,6,7$, half of them with anti-parallel strands, and found no exception.
+
+\emph{Prime knots.} We computed $d$ for all $352\,152\,252$ prime knots with $3$ to $19$ crossings from tables of their Jones polynomials, with two independent programs. The numbers of knots with $d=0,1,2,3,4,5$ are
+\[
+224\,929\,651,\quad112\,503\,854,\quad14\,154\,212,\quad557\,526,\quad6979,\quad30,
+\]
+and no knot has $d\ge6$. All of them satisfy $3^{d-1}\mid c_1$ (for $d\ge1$) and $V_L\in J_d$, and all knots with $d=4$ have $\rho=0$. This tests the programs and the tables, but it is no test of Theorem~\ref{thm:P}: by \cite{Bakshi} all these knots are $3$-move equivalent to trivial links, and this implies $\rho=0$ if $d=4$.
+
+\emph{Two links of the link table.} The program \texttt{S\_link\_names.py} in the folder \texttt{programs} compares L12n1998 and L14n63006, as SnapPy \cite{SnapPy} contains them, with the links $K(1,4)$ and $K(2,-4)$ of Section~\ref{sec:known}, and it compares $K(1,4)$ with $T(3,6)$ and $K(2,2)$ with $T(4,4)$. With the program Regina, version 7.4, it applies Reidemeister moves until both links of a pair have the same diagram, up to a mirror image and the orientations of the components. This succeeded for all four pairs. The comparison is combinatorial and uses no rounded numbers.
+
+\emph{Normalisation.} We compared \eqref{eq:garoufalidis} with the Dedekind sums of the lens spaces that belong to seven $2$-bridge knots. For links with $\nu>0$ we compared it with Lescop's formulas for five examples, among them $T(4,4)$ and $T(3,6)$, whose covers are circle bundles over the torus and have $|12\cwl|=12$. All values agree up to the sign that depends on the orientation.
+
+\subsection{The missing polynomials}\label{sec:comp-missing}
+The file \texttt{data/realised\_polynomials\_width\_10.txt} contains the $5501$ different polynomials modulo $3$ of width at most $10$ that occur for the prime knots with at most $19$ crossings and in the additional families of Section~\ref{sec:missing}, each with a knot. Together with the torus knots $T(2,17)$ and $T(2,19)$, whose widths are larger, the tables that we read contain all $352\,152\,252$ prime knots with $3$ to $19$ crossings. Two separately written programs computed the $26$ missing polynomials from the tables. The second one is part of \texttt{verify.py}; it starts from the file and lists the allowed polynomials directly from the conditions in \cite{ABF}. The polynomials in the tables were not computed again.
+
+\subsection{Tests for a given group}
+These programs are in the folder \texttt{programs}. Those whose names begin with \texttt{R5} and \texttt{R8} were written separately from each other. The programs \texttt{R5} and \texttt{R10} have a common part.
+
+\emph{Theorem~\ref{thm:three-given}(1)} was tested for $30\,000$ random closed braids on $5$, $7$ and $9$ strands, $26\,443$ of them with $d_3\ge4$, and for $40\,000$ pretzel links and similar links, $9398$ of them with $d_3\ge4$ (\texttt{R8\_A.txt}, \texttt{R8\_tree.txt}). There was no exception. For $j=1,2,3$ the braids attain the bound where it is stronger than that of Theorem~\ref{thm:X} in $3714$, $897$ and $13$ cases.
+
+\emph{The links that attain the bounds.} The construction in the proof of Proposition~\ref{prop:attained} was carried out for $3000$ groups with $j\le2$, $150$ groups with $j=3$ and $40$ groups with $j=4$; the constructions for Theorem~\ref{thm:three-given}(2) for $3150$ groups with $d_3\le11$, by a further program (\texttt{R10\_E.rs}). In all cases the least value is the one in the theorem. The links for Theorem~\ref{thm:five-given} were computed for $p=5$ and $7$: $4469$ pairs of a group and a prime for part (1), and $23\,574$ pairs of a group and a number $j$ for part (2). In $12\,803$ of the latter the first exponent $a$ does not work and another one does.
+
+\emph{Proposition~\ref{prop:toruslinks}, formula \eqref{eq:torus} and Proposition~\ref{prop:E}.} The coefficient was computed for $29$ closed braids on up to $10$ strands. The two steps in the proof of \eqref{eq:torus} were checked with exact Laurent polynomials: the scalar of the full twist for $n\le8$, and the formula for the closure for $150$ random braid words on at most five strands (\texttt{R10\_17.py}). The construction in the proof of Proposition~\ref{prop:E} was carried out for $3833$ braids with $p\le7$ and $K\le8$ (\texttt{R8\_D.txt}).

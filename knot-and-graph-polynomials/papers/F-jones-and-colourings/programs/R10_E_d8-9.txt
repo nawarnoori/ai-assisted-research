@@ -1,0 +1,10 @@
+d=8 all j from f(d)=6 to 11 value 0: 62
+d=8 groups: 62
+d=8 j=5 value 1: 62
+d=9 all j from f(d)=7 to 11 value 0: 58
+d=9 groups: 58
+d=9 j=5 value 1: 58
+d=9 j=6 value 1: 58
+even d: second exponent a needed: 18
+whole link also computed as one closed braid: 28
+failures 0

@@ -1,0 +1,53 @@
+M | strands 3 | letters 24 | components 3 | nullity, torsion (1, [12]) | order 2 | leading value at q=i (35, 0) 
+    linking [[0, 4, -2], [4, 0, -2], [-2, -2, 0]] 
+    V = +1*q^-12 +1*q^-2 +1*q^2 +1*q^12
+M' | strands 4 | letters 31 | components 3 | nullity, torsion (1, [12]) | order 1 | leading value at q=i (96, 0) 
+    linking [[0, 4, -2], [4, 0, -2], [-2, -2, 0]] 
+    V = +1*q^-16 -2*q^-14 +4*q^-12 -4*q^-10 +3*q^-8 -2*q^-6 +3*q^-2 -3*q^0 +5*q^2 -3*q^4 +2*q^6 -1*q^8 +1*q^12
+signatures (-3, 1) (-3, 1)
+M' with the middle letter 3 removed | strands 4 | letters 30 | components 4 | nullity, torsion (2, [12]) | order 3 | leading value at q=i (0, 35) 
+    linking [[0, 4, -2, 0], [4, 0, -2, 0], [-2, -2, 0, 0], [0, 0, 0, 0]] 
+    V = -1*q^-13 -1*q^-11 -1*q^-3 -1*q^-1 -1*q^1 -1*q^3 -1*q^11 -1*q^13
+sublink (0,) (0, []) (0, []) orders 0 0 V equal: True
+sublink (1,) (0, []) (0, []) orders 0 0 V equal: True
+sublink (2,) (0, []) (0, []) orders 0 0 V equal: True
+sublink (0, 1) (0, [8]) (0, [8]) orders 0 0 V equal: True
+sublink (0, 2) (0, [4]) (0, [4]) orders 0 0 V equal: True
+sublink (1, 2) (0, [4]) (0, [3, 12]) orders 0 0 V equal: False
+K(1,-8) | strands 4 | letters 17 | components 3 | nullity, torsion (1, [12]) | order 2 | leading value at q=i (35, 0) 
+    linking [[0, 2, 2], [2, 0, -4], [2, -4, 0]] 
+    V = +1*q^-12 +1*q^-2 +1*q^2 +1*q^12
+V of K(1,-8) equals V of M or of its mirror image: True True
+family sigma_1^k (sigma_1 sigma_2)^(-6): k, H_1, limit of V/(t+1)
+   -4 (1, [4]) (16, 0)
+   -2 (1, [2]) (-14, 0)
+   0 (2, []) (12, 0)
+   2 (1, [2]) (-10, 0)
+   4 (1, [4]) (8, 0)
+   6 (1, [6]) (-6, 0)
+   8 (1, [8]) (4, 0)
+   10 (1, [10]) (-2, 0)
+   12 (1, [12]) ('order', 2)
+   14 (1, [14]) (2, 0)
+--- nullity 2 and 3
+M + circle | strands 4 | letters 24 | components 4 | nullity, torsion (2, [12]) | order 3 | leading value at q=i (0, 35) 
+    linking [[0, 4, -2, 0], [4, 0, -2, 0], [-2, -2, 0, 0], [0, 0, 0, 0]] 
+    V = -1*q^-13 -1*q^-11 -1*q^-3 -1*q^-1 -1*q^1 -1*q^3 -1*q^11 -1*q^13
+M' + circle | strands 5 | letters 31 | components 4 | nullity, torsion (2, [12]) | order 2 | leading value at q=i (0, 96) 
+    linking [[0, 4, -2, 0], [4, 0, -2, 0], [-2, -2, 0, 0], [0, 0, 0, 0]] 
+    V = -1*q^-17 +1*q^-15 -2*q^-13 +1*q^-9 -1*q^-7 +2*q^-5 -3*q^-3 -2*q^1 -2*q^3 +1*q^5 -1*q^7 +1*q^9 -1*q^11 -1*q^13
+Z | strands 3 | letters 5 | components 2 | nullity, torsion (1, [3]) | order 1 | leading value at q=i (0, -3) 
+    linking [[0, 0], [0, 0]] 
+    V = -1*q^1 -1*q^3 -1*q^5 +1*q^9
+Z # M | strands 5 | letters 29 | components 4 | nullity, torsion (2, [3, 12]) | order 3 | leading value at q=i (0, -105) 
+    linking [[0, 0, 0, 0], [0, 0, 4, -2], [0, 4, 0, -2], [0, -2, -2, 0]] 
+    V = -1*q^-11 -1*q^-9 -1*q^-7 +1*q^-3 -1*q^-1 -1*q^1 -2*q^3 -1*q^5 +1*q^11 -1*q^13 -1*q^15 -1*q^17 +1*q^21
+Z # M' | strands 6 | letters 36 | components 4 | nullity, torsion (2, [3, 12]) | order 2 | leading value at q=i (0, -288) 
+    linking [[0, 0, 0, 0], [0, 0, 4, -2], [0, 4, 0, -2], [0, -2, -2, 0]] 
+    V = -1*q^-15 +1*q^-13 -3*q^-11 +2*q^-9 -2*q^-7 +1*q^-5 +3*q^-3 -5*q^-1 +3*q^1 -7*q^3 +1*q^5 -1*q^7 -1*q^9 +4*q^11 -3*q^13 +1*q^15 -2*q^17 +1*q^21
+Z # Z # M | strands 7 | letters 34 | components 5 | nullity, torsion (3, [3, 3, 12]) | order 4 | leading value at q=i (-315, 0) 
+    linking [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 4, -2], [0, 0, 4, 0, -2], [0, 0, -2, -2, 0]] 
+    V = +1*q^-10 +2*q^-8 +3*q^-6 +2*q^-4 -1*q^-2 -1*q^0 +4*q^4 +5*q^6 +2*q^8 -3*q^12 -1*q^14 +1*q^16 +3*q^18 +3*q^20 -1*q^22 -2*q^24 -2*q^26 +1*q^30
+Z # Z # M' | strands 8 | letters 41 | components 5 | nullity, torsion (3, [3, 3, 12]) | order 3 | leading value at q=i (-864, 0) 
+    linking [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 4, -2], [0, 0, 4, 0, -2], [0, 0, -2, -2, 0]] 
+    V = +1*q^-14 +3*q^-10 +2*q^-6 -5*q^-2 +3*q^0 -3*q^2 +10*q^4 +6*q^6 +2*q^8 +4*q^10 -9*q^12 +1*q^14 -3*q^16 +3*q^18 +5*q^20 -2*q^22 -3*q^26 +1*q^30

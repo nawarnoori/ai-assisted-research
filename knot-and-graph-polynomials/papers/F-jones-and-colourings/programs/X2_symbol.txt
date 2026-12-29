@@ -1,0 +1,8 @@
+A: colours fixed; largest number of pairs at x^0,x^1,x^2: [0, 2, 4]
+A: part with 2 pairs at x^1 equals Theta: True ; part with 4 pairs at x^2 equals Theta^2/2: True ; Theta^3=0: True ; x^0 is the identity: True
+B: braids 126; c_j equals the predicted top coefficient up to sign modulo 3^20: 126; not zero: 100; c_0..c_(j-1)=0: 126; d_3=2j: 126
+   number of braids by (strands, v_3(c_j)): {(5, 1): 8, (5, 99): 12, (7, 1): 26, (7, 2): 43, (7, 3): 18, (7, 4): 1, (7, 5): 1, (7, 6): 1, (7, 99): 10, (9, 2): 1, (9, 5): 1, (9, 99): 4}
+
+real	0m2.382s
+user	0m2.371s
+sys	0m0.014s

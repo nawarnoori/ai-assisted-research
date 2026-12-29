@@ -1,0 +1,1330 @@
+% Paper 2, version of 24 December 2026, after the corrections of referee report I.
+% Open points before submission are listed in README.md in this folder.
+% The text between "BEGIN GENERATED" and "END GENERATED" is written by verify.py --write.
+% Do not edit those parts by hand.
+\documentclass[11pt,a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{theoremA}{Theorem A}
+\newtheorem*{theoremB}{Theorem B}
+\newtheorem*{theoremC}{Theorem C}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Hk}{\mathcal{H}}
+\newcommand{\lk}{\operatorname{lk}}
+
+%BEGIN GENERATED macros
+\newcommand{\aHigh}{6}
+\newcommand{\aLow}{0}
+\newcommand{\crossingEll}{3}
+\newcommand{\crossingsBig}{171}
+\newcommand{\crossingsCommutator}{347}
+\newcommand{\crossingsM}{30}
+\newcommand{\crossingsMsimplified}{29}
+\newcommand{\crossingsSix}{23}
+\newcommand{\crossingsSixMax}{24}
+\newcommand{\expsumBig}{3}
+\newcommand{\homflyFiveCount}{0}
+\newcommand{\lettersATwo}{72}
+\newcommand{\lettersBefore}{659}
+\newcommand{\lettersKappa}{324}
+\newcommand{\lettersMQTwo}{78}
+\newcommand{\spanBig}{104}
+%END GENERATED macros
+
+\title[Trivial HOMFLY-PT polynomial modulo 5 and a gluing rule]{Knots with trivial HOMFLY-PT
+polynomial modulo $5$, and a gluing rule for trivial Jones polynomial modulo composite numbers}
+\author{Nawar Noori}
+% PLACEHOLDER: affiliation and address of the author, to be supplied.
+\address{[address to be supplied]}
+\date{Draft, 24 December 2026}
+\subjclass[2020]{57K14 (primary), 20F36, 20C08 (secondary)}
+\keywords{HOMFLY-PT polynomial, Jones polynomial, Burau representation, Hecke algebra, unknotting
+number}
+
+\begin{document}
+
+\begin{abstract}
+We give an explicit knot, the closure of a $4$-braid with $\crossingsBig$ crossings, whose HOMFLY-PT
+polynomial is congruent to $1$ modulo $5$ but is not $1$. This answers Baader's question for the
+prime $5$ and is proved by direct computation. The knot was found by computer, starting
+from a commutator construction of Bigelow. We show that this construction works modulo every
+integer; applied to a braid of Gibson, Williamson and Yacobi, it gives a second knot with
+$\crossingsCommutator$ crossings. We give small knots for $2$, $3$ and $4$. We
+prove a gluing rule: two knots with unknotting number one, one of them mirrored if necessary, glue
+to a knot whose HOMFLY-PT polynomial minus $1$ is, up to a fixed factor, the product of the two
+polynomials minus $1$. So the moduli realised by such knots are
+closed under multiplication. We give explicit knots for $6$, $10$, $12$ and other moduli.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Whether the Jones polynomial $V_K(t)$ detects the unknot is open \cite[Problem~1.24]{K3}; it
+does for all knots with at most $24$ crossings \cite{TuzunSikora}. The same question for the
+HOMFLY-PT polynomial $P_K(a,z)$ is also open. Eliahou and Fromentin \cite{EliahouFromentin},
+Pagel \cite{Pagel}, Aiello, Baader and Ferretti \cite{ABF} and Baader \cite{Baader} studied the
+weaker question with coefficients reduced modulo an integer.
+
+\begin{definition}\label{def:trivial}
+Let $m\ge2$. A knot $K$ is \emph{$m$-trivial} if $V_K\ne1$ and $m$ divides every coefficient of
+$V_K-1$. It is \emph{HOMFLY $m$-trivial} if $P_K\ne1$ and $m$ divides every coefficient of
+$P_K-1\in\Z[a^{\pm1},z^{\pm1}]$.
+\end{definition}
+
+Pagel \cite{Pagel} asks in place of $V_K\ne1$ that $K$ is not the unknot; his Problem~2 asks
+whether $m$-trivial knots exist for every $m\ge2$. Eliahou and Fromentin gave $2^r$-trivial
+knots for all $r$ \cite{EliahouFromentin}, Pagel proved that an $m$-trivial knot gives
+$m^r$-trivial knots for all $r$ \cite[Theorem~3]{Pagel}, and the companion paper \cite{Paper1}
+gives the smallest $5$-trivial knots. Since $V_K(t)=P_K(t,t^{1/2}-t^{-1/2})$, a HOMFLY
+$m$-trivial knot with $V_K\neq 1$ is $m$-trivial. Baader \cite[Question~2]{Baader} asks: for a
+prime $p$, is there a knot $K$ with $P_K(a,z)\equiv1$ modulo $p$? (A non-trivial knot is meant.)
+Cooper and Long report $13$-crossing knots, furnished by V.~Jones, whose Jones polynomial is $1$
+modulo $2$ \cite[p.~537]{CooperLong97}.
+
+This paper has two parts. The first concerns the HOMFLY-PT polynomial modulo $5$; the second
+concerns a way of combining knots that multiplies moduli. To our knowledge the following are
+new: the explicit knot of Theorem~A and its verification, the small knots of
+Table~\ref{tab:small-homfly}, the gluing rule in the product form of Theorems~B and
+\ref{thm:gluingP}, Theorem~C, and the explicit knots of Section~\ref{sec:explicit}. The proof of
+Theorem~C uses, for the moduli $2$, $3$ and $4$, braids printed by Maria and Queff\'elec
+\cite[Appendix~C]{MariaQueffelec}. What follows from printed results is said where it is used.
+
+\begin{theoremA}
+Let $\beta$ be the $4$-braid with $\crossingsBig$ letters given in \eqref{eq:beta}. Its closure
+$K$ is a knot with $P_K\equiv1\pmod 5$, $P_K\not\equiv1\pmod{25}$ and $V_K\ne1$. In particular
+$K$ is non-trivial, HOMFLY $5$-trivial and $5$-trivial, and its crossing number lies between
+$\spanBig$ and $\crossingsBig$.
+\end{theoremA}
+
+The proof is a direct computation of $P_K$. The computer search that found $\beta$ started from
+braids given by a construction of Bigelow \cite{Bigelow}: if $\kappa$ lies in the kernel of
+the Burau representation of $B_4$, the commutator of $\kappa$ with the full twist on three
+strands acts trivially in the Hecke algebra, and so does not change the HOMFLY-PT polynomial of
+a closure. Gibson, Williamson and Yacobi \cite{GWY} found elements of the kernel of the Burau
+representation modulo $5$, after Cooper and Long had done so modulo $2$ and $3$
+\cite{CooperLong97,CooperLong98}. Cooper and Long also gave a $4$-braid whose closure has, modulo
+$2$, the Jones polynomial of the unlink with four components \cite[Corollary~1.6]{CooperLong97}.
+Bigelow's argument works over $\Z/m$ for every $m$. We write
+it out in Section~\ref{sec:braids} (Theorem~\ref{thm:commutator}), with the details that are
+needed to make it a proof for every $m\ge2$, and apply it to a braid of \cite{GWY}, which gives a knot
+with a diagram of $\crossingsCommutator$ crossings. The knot of Theorem~A is a different knot;
+Section~\ref{sec:explicit-five} says what is known about its origin. Over $\Z$, a recent preprint of
+Bharathram, Birman and Brendle \cite{BBB} states that the Burau representation of $B_4$ is faithful. If
+so, the construction gives nothing over $\Z$ on four strands, and only its versions modulo $m$ are
+of use. We have not checked that proof and do not use it.
+
+That there is a non-trivial knot $K$ with $P_K\equiv1$ modulo $5$ already
+follows from printed results: Maria and Queff\'elec \cite[Section~5.1]{MariaQueffelec} note
+that the Hecke algebra representation of $B_4$ is not faithful modulo $2$, $3$ and $5$, and a
+theorem of Ito \cite[Theorem~1]{Ito} then gives infinitely many hyperbolic knots
+(Corollary~\ref{cor:existence}). We did not find this consequence stated in print. These
+results do not show that $P_K\neq1$, and they give no explicit knot.
+We also give the smallest HOMFLY $m$-trivial knots for $m=2,3,4$ in the census of
+knots with at most $19$ crossings, which answer Baader's question for the primes $2$ and $3$, and
+record that there is none for $m=5$ (Table~\ref{tab:small-homfly}).
+
+The second part starts from the following rule.
+
+\begin{theoremB}
+Let $D_1$, $D_2$ be diagrams of knots $K_1$, $K_2$, and let $c_i$ be a crossing of $D_i$ of sign
+$\varepsilon_i$ such that smoothing $c_i$ against the orientation gives a diagram of the
+unknot. (This means replacing $c_i$ by the two arcs without a crossing that do not respect the
+orientation of the knot; the result is again a knot.) Let $\ell_i$ be the linking number of the two-component link obtained by smoothing
+$c_i$ along the orientation, and put $W_i=t^{-3\ell_i}V_{K_i}$. Then the knot $G$ glued from
+$D_1$ and $D_2$ as in Section~\ref{sec:gluingV} satisfies
+\[
+(1+t+t^2)\,\bigl(V_G-1\bigr)\;=\;-\,t^{\,1-(\varepsilon_1+\varepsilon_2)/2}\,(W_1-1)(W_2-1).
+\]
+Consequently, if $W_1\equiv1\pmod{m_1}$ and $W_2\equiv1\pmod{m_2}$, then
+$V_G\equiv1\pmod{m_1m_2}$, and $V_G\ne1$ unless $W_1=1$ or $W_2=1$.
+\end{theoremB}
+
+Theorem~\ref{thm:gluingP} is the same kind of rule for the HOMFLY-PT polynomial, for knots
+with a crossing whose change gives the unknot. Both rules rest on the classical fact that
+tangles with four ends span a module of rank two in the relevant skein theory
+\cite[Proposition~12]{LickorishMillett87}, \cite[Proposition~2.2]{EKT}. What is new is the
+product form and its use modulo $m$. Applying the HOMFLY-PT rule twice, inside a knot with
+three crossings any of which, alone or together, can be changed to give the unknot, we obtain:
+
+\begin{theoremC}
+Let $\mathcal M_V$ be the set of integers $m\ge2$ for which there is an $m$-trivial knot with
+unknotting number one, and define $\mathcal M_P$ in the same way with HOMFLY $m$-trivial knots.
+Both sets are closed under multiplication. Both contain $2$, $3$, $4$ and $5$, and so every
+number $2^a3^b5^c>1$.
+\end{theoremC}
+
+The proof uses one explicit knot $M$ with three such crossings, and some of its properties are
+checked by computer (Section~\ref{sec:unknotting}). It also uses one knot $Q_m$ for each of $m=2,3,4,5$,
+built from a braid that is trivial in the Hecke algebra modulo $m$. For $m=2,3,4$ these braids are
+due to Maria and Queff\'elec \cite[Appendix~C, Examples~28, 29 and 30]{MariaQueffelec}; the braid for
+$5$, the knots $Q_m$ and the check that their polynomials are not $1$ are ours. That there are
+$m$-trivial knots in Pagel's sense, that is, non-trivial knots with $V_K\equiv1$ modulo $m$, for every
+$m=2^a3^b5^c>1$ also follows from printed results (Corollary~\ref{cor:existence}). What Theorem~C adds
+is that $V_K\neq1$ and $P_K\ne1$, the
+unknotting number and the possibility of writing the knots down. Section~\ref{sec:explicit}
+gives explicit knots for many composite moduli, among them knots for $6$ with
+$\crossingsSix$ crossings, and compares them with connected sums. Pagel asked whether
+$m$-triviality is multiplicative in $m$ and suggested a $6$-trivial knot as a test case
+\cite[Section~5]{Pagel}; for the moduli $2^a3^b5^c$ and knots with unknotting number one,
+Theorem~C answers this.
+
+\emph{Relation to earlier work.} Kalfagianni \cite[Theorem~1.2]{Kalfagianni07} constructs, for
+given integers $r_1,\dots,r_n>2$, non-trivial knots whose coloured Jones polynomials agree with
+those of the unknot at the roots of unity $e^{2\pi\sqrt{-1}/r_i}$. Her knots are obtained from
+the unknot by twisting along discs, in the spirit of the knots adjacent to the unknot of
+Askitas and Kalfagianni \cite{AskitasKalfagianni}. Agreement at roots of unity is a different
+condition from congruence of coefficients, and no product formula is involved. Stoimenow
+\cite[Theorem~4.2 and equation~(10)]{Stoimenow04} expands the HOMFLY-PT polynomial of a diagram
+with two crossings that can be changed, alone or together, to give the unknot. This is the closest
+earlier formula that we found. He does not glue knots or consider coefficients modulo $m$.
+
+\emph{Organisation.} Section~\ref{sec:conventions} fixes conventions.
+Section~\ref{sec:braids} proves the theorem on braids and Theorem~A.
+Sections~\ref{sec:gluingV} and \ref{sec:gluingP} prove the two gluing rules,
+Section~\ref{sec:unknotting} proves Theorem~C, and Section~\ref{sec:explicit} lists explicit
+knots. Section~\ref{sec:computations} says how the computations were done and checked, and
+Section~\ref{sec:questions} lists open questions.
+
+\section{Conventions}\label{sec:conventions}
+
+The HOMFLY-PT polynomial \cite{HOMFLY,PrzytyckiTraczyk} of an oriented link $L$ is
+$P_L(a,z)\in\Lambda=\Z[a^{\pm1},z^{\pm1}]$, determined by $P_{\mathrm{unknot}}=1$ and
+\[
+a^{-1}P_{L_+}-a\,P_{L_-}=z\,P_{L_0},
+\]
+the convention of Baader \cite{Baader}. The two-component unlink has
+$P=\delta_P=(a^{-1}-a)z^{-1}$, and adding a split unknotted component multiplies $P$ by
+$\delta_P$. For a knot, $P_K\in\Z[a^{\pm2},z^2]$ \cite{LickorishMillett87}. The positive
+(right-handed) trefoil $T_+$, the closure of $\sigma_1^3\in B_2$, has
+$P_{T_+}=2a^2-a^4+a^2z^2$, and the mirror image $K^*$ of a knot has $P_{K^*}(a,z)=P_K(a^{-1},z)$.
+
+The Jones polynomial is $V_L(t)=P_L(t,t^{1/2}-t^{-1/2})$. Equivalently \cite{Kauffman},
+$V_L=(-A^3)^{-w(D)}\langle D\rangle$ at $t=A^{-4}$, where $D$ is a diagram of $L$ with writhe
+$w(D)$ and $\langle D\rangle$ is the Kauffman bracket with $\langle\bigcirc\rangle=1$ and
+$\delta=-A^2-A^{-2}$. For a knot, $V_K(1)=1$ and $V_K'(1)=0$ \cite[(12.1), (12.2)]{Jones}.
+
+A crossing is \emph{positive} if, with both strands pointing up the page, the strand from
+bottom left to top right is the upper one. In $B_n$ the generator $\sigma_i$ is a positive
+crossing of strands $i$ and $i+1$, and the exponent sum of a braid $\beta$ is $e(\beta)$. A
+polynomial $f$ with integer coefficients is \emph{$1$ modulo $m$} if $m$ divides every
+coefficient of $f-1$. Since $P_K-1$ has coefficients in $\Z$, this does not depend on whether
+$f$ is regarded in $\Lambda$ or in $\Z[a^{\pm1},z]$. The \emph{span} of a Laurent polynomial in one variable is the difference
+between its highest and its lowest exponent.
+
+Knots from Burton's census \cite{Burton} of prime knots with at most $19$ crossings are named as
+in the companion paper \cite{Paper1}, for example \texttt{13nh\_0546}; the name gives the
+crossing number. Explicit diagrams are given by Regina knot signatures \cite{Regina}, which
+encode a diagram as a short string.
+
+\section{Braids that are trivial in the Hecke algebra modulo $m$}\label{sec:braids}
+
+\subsection{The Hecke algebra in skein form}
+Let $\Hk$ be the quotient of the group ring $\Z[z][B_4]$ by the two-sided ideal generated by
+$\sigma_i-\sigma_i^{-1}-z$ for $i=1,2,3$, and write $g_i$ for the image of $\sigma_i$. Then
+$g_i^2=zg_i+1$ and $g_i^{-1}=g_i-z$. For a permutation $w\in S_4$ with reduced word
+$s_{i_1}\cdots s_{i_k}$ put $g_w=g_{i_1}\cdots g_{i_k}$. By Matsumoto's theorem two reduced words of the same permutation
+are related by braid relations, so $g_w$ does not depend on the reduced word. Using
+\begin{equation}\label{eq:mult}
+g_wg_i=\begin{cases} g_{ws_i} & \text{if } \ell(ws_i)>\ell(w),\\ g_{ws_i}+z\,g_w & \text{if }
+\ell(ws_i)<\ell(w),\end{cases}
+\end{equation}
+where $\ell$ is the length, every element of $\Hk$ is a $\Z[z]$-linear combination of the $24$
+elements $g_w$. (They form a basis \cite{Jones}, but only the spanning is used below.) For $m\ge2$
+let $\Hk/m=\Hk\otimes\Z/m$ and
+\[
+N_m=\{\beta\in B_4:\ \beta\mapsto 1 \text{ in } \Hk/m\}.
+\]
+This is the kernel of the homomorphism $B_4\to(\Hk/m)^\times$, so it is a normal subgroup.
+
+\begin{lemma}\label{lem:Phi}
+For $\beta\in B_4$ let $\Phi(\beta)=a^{-e(\beta)}P_{\hat\beta}(a,z)$, where $\hat\beta$ is the
+closure. Extended linearly, $\Phi$ defines a $\Z[a^{\pm1},z]$-linear map
+$\Hk\otimes\Z[a^{\pm1}]\to\Lambda$.
+\end{lemma}
+
+\begin{proof}
+For braids $x,y$ the closures of $x\sigma_iy$, $x\sigma_i^{-1}y$ and $xy$ differ at one crossing
+and form a skein triple $L_+,L_-,L_0$. With $e=e(xy)$,
+\[
+\Phi(x\sigma_iy)-\Phi(x\sigma_i^{-1}y)-z\Phi(xy)=a^{-e}\bigl(a^{-1}P_{L_+}-aP_{L_-}-zP_{L_0}\bigr)=0.
+\]
+So the linear extension of $\Phi$ to $\Z[a^{\pm1},z][B_4]$ vanishes on the ideal.
+\end{proof}
+
+No trace on the Hecke algebra in the sense of Ocneanu is needed; the skein relation is used
+directly. The braid $\sigma_1\sigma_2\sigma_3$ has closure the unknot, so
+$\Phi(g_{s_1s_2s_3})=a^{-3}$.
+
+\begin{proposition}\label{prop:closure}
+Let $\kappa\in N_m$ and $\tau\in B_4$. Then $e(\kappa)=0$ and
+$P_{\widehat{\kappa\tau}}\equiv P_{\hat\tau}\pmod m$. If $\kappa$ is a pure braid and $\tau$
+is a product of $\sigma_1^{\pm1}$, $\sigma_2^{\pm1}$, $\sigma_3^{\pm1}$ in some order, then
+$\widehat{\kappa\tau}$ is a knot and $P_{\widehat{\kappa\tau}}\equiv1\pmod m$.
+\end{proposition}
+
+\begin{proof}
+The assignment $g_i\mapsto s$, with $z\mapsto s-s^{-1}$, defines a ring homomorphism
+$\Hk\to\Z[s^{\pm1}]$ that sends $\beta$ to $s^{e(\beta)}$. If $\kappa\in N_m$ then
+$s^{e(\kappa)}=1$ in $\Z/m[s^{\pm1}]$, so $e(\kappa)=0$. Write $\kappa=1+m\,y$ in $\Hk$. Then
+$\kappa\tau=\tau+m\,y\tau$, and Lemma~\ref{lem:Phi} gives
+$\Phi(\kappa\tau)\equiv\Phi(\tau)$ modulo $m$; as $e(\kappa\tau)=e(\tau)$, the first claim
+follows. In the second case the permutation of $\kappa\tau$ is that of $\tau$, a $4$-cycle, so
+the closure is a knot, and $\hat\tau$ is the unknot.
+\end{proof}
+
+The hypothesis that $\kappa$ is pure holds for every $\kappa\in N_m$, by Theorem~\ref{thm:detect} and
+Lemma~\ref{lem:pure} below.
+
+\subsection{Detecting $N_m$}
+Let $B(\beta)$ be the reduced Burau matrix of $\beta\in B_4$ over $\Z[s^{\pm1}]$, given on
+generators by
+{\small\setlength{\arraycolsep}{3pt}\[
+B(\sigma_1)=\begin{pmatrix}-s^2&-s&0\\0&1&0\\0&0&1\end{pmatrix},\ 
+B(\sigma_2)=\begin{pmatrix}1&0&0\\-s&-s^2&-s\\0&0&1\end{pmatrix},\ 
+B(\sigma_3)=\begin{pmatrix}1&0&0\\0&1&0\\0&-s&-s^2\end{pmatrix},
+\]}
+as in the computer files of \cite{GWY} (with their $v$ written $s$; the Burau parameter is
+$s^2$). Let $\varphi\colon B_4\to B_3$ send $\sigma_1,\sigma_3\mapsto\sigma_1$ and
+$\sigma_2\mapsto\sigma_2$, and let $C$ be the reduced Burau representation of $B_3$, with
+$C(\sigma_1)=\begin{pmatrix}-s^2&-s\\0&1\end{pmatrix}$ and
+$C(\sigma_2)=\begin{pmatrix}1&0\\-s&-s^2\end{pmatrix}$. Write $\bar f$ for $f$ with $s$ replaced
+by $s^{-1}$; one checks $B(\sigma_i)^{-1}=\overline{B(\sigma_i)}$.
+
+\begin{theorem}\label{thm:detect}
+Let $m\ge2$. A braid $\beta\in B_4$ lies in $N_m$ if and only if $e(\beta)=0$,
+$B(\beta)\equiv I$ and $C(\varphi(\beta))\equiv I$ modulo $m$, as matrices over
+$\Z/m[s^{\pm1}]$.
+\end{theorem}
+
+The condition $e(\beta)=0$ follows from $B(\beta)\equiv I$, because
+$\det B(\beta)=(-s^2)^{e(\beta)}$; we keep it to make the statement easier to use.
+
+\begin{proof}
+Consider the five assignments
+\begin{gather*}
+\rho_1(g_i)=s,\quad \rho_2(g_i)=-s^{-1},\quad \rho_3(g_i)=-s^{-1}B(\sigma_i),\\
+\rho_4(g_i)=s\,\overline{B(\sigma_i)},\quad \rho_5(g_i)=-s^{-1}C(\varphi(\sigma_i)),
+\end{gather*}
+with $z\mapsto s-s^{-1}$. Each satisfies the braid relations and $\rho(g_i)^2=z\rho(g_i)+1$:
+for $\rho_3$, for instance, $B(\sigma_i)-I$ has only one non-zero row, whose diagonal entry is
+$-s^2-1$, so $(B(\sigma_i)-I)(B(\sigma_i)+s^2I)=0$. Hence $-s^{-1}B(\sigma_i)$ is a root of
+$(x+s^{-1})(x-s)=x^2-zx-1$. The other cases are similar, and all of them are also checked by computer. Hence each $\rho_k$ is a ring
+homomorphism from $\Hk$ to matrices over $\Z[s^{\pm1}]$, and on $\beta\in B_4$
+\begin{gather*}
+\rho_1(\beta)=s^{e},\quad \rho_2(\beta)=(-s^{-1})^{e},\quad \rho_3(\beta)=(-s^{-1})^{e}B(\beta),\\
+\rho_4(\beta)=s^{e}\,\overline{B(\beta)},\quad \rho_5(\beta)=(-s^{-1})^{e}C(\varphi(\beta)),
+\end{gather*}
+with $e=e(\beta)$. If $\beta\in N_m$, then $\rho_k(\beta)\equiv I$ for all $k$, and so
+$e(\beta)=0$ (from $\rho_1$), $B(\beta)\equiv I$ and $C(\varphi(\beta))\equiv I$.
+
+Conversely, assume the three conditions. Then $\rho_k(\beta)\equiv I$ for $k=1,\dots,5$. Write
+$\beta-1=\sum_wc_wg_w$ in $\Hk$ with $c_w\in\Z[z]$. Let $\Omega$ be the $24\times24$ matrix whose row
+$w$ lists the entries of $\rho_1(g_w),\dots,\rho_5(g_w)$ (sizes $1+1+9+9+4=24$). Then the row
+vector $(c_w(s-s^{-1}))_w$ times $\Omega$ is $0$ modulo $m$. By computation,
+\begin{equation}\label{eq:det}
+%BEGIN GENERATED determinant
+\det \Omega \;=\; s^{-50}(s^{2} - s + 1)^{3}(s^{2} + s + 1)^{3}(s^{2} + 1)^{24}(s^{4} + 1)^{10}
+%END GENERATED determinant
+\end{equation}
+Up to a unit this polynomial has leading coefficient $1$, so it is not a zero divisor in
+$\Z/m[s^{\pm1}]$ for any $m$. Multiplying by the
+adjugate of $\Omega$, the matrix $\Omega'$ with $\Omega\Omega'=\det(\Omega)I$, shows
+$c_w(s-s^{-1})\equiv0$ for every $w$. If $c_w\not\equiv0$ modulo $m$ has degree $d$ in $z$ with
+leading coefficient $c\not\equiv0$, then $c_w(s-s^{-1})$ has the term $cs^d$, which is not $0$
+modulo $m$. Hence every $c_w\equiv0$ and $\beta\equiv1$ in $\Hk/m$.
+\end{proof}
+
+\begin{remark}
+The five representations are the summands of the Hecke algebra for the Young diagrams with
+four boxes; Bigelow uses this decomposition over $\Z$ \cite[proof of Proposition~1.5]{Bigelow}.
+The point of \eqref{eq:det} is that the five representations together are still faithful on $\Hk/m$
+for every $m$, including $m=2$ and $m=3$, where the group algebra of $S_4$ is not semisimple.
+\end{remark}
+
+\begin{lemma}\label{lem:pure}
+If $B(\kappa)\equiv I$ modulo $m$ for some $m\ge2$, then $\kappa$ is a pure braid.
+\end{lemma}
+
+\begin{proof}
+At $s=1$ the matrices $B(\sigma_i)$ become integer matrices that depend only on the permutation
+$\pi$ of the braid; this gives a representation of $S_4$ by integer matrices $R(\pi)$. For each
+of the $23$ permutations $\pi\ne1$ the matrix $R(\pi)-I$ has an entry $\pm1$ (checked by
+computer over all $24$ permutations; it can also be seen from the action of $S_4$ on the root
+lattice of type $A_3$). So $R(\pi)\not\equiv I$ modulo any $m\ge2$ unless $\pi=1$.
+\end{proof}
+
+\begin{theorem}\label{thm:commutator}
+Let $m\ge2$ and let $\kappa\in B_4$ with $B(\kappa)\equiv I$ modulo $m$. Let $T\in B_4$ be a braid
+for which $\varphi(T)$ is central in $B_3$, for example $T=(\sigma_1\sigma_2)^3$ or
+$T=\sigma_1\sigma_3^{-1}$, and let $\tau$ be a product of $\sigma_1^{\pm1}$,
+$\sigma_2^{\pm1}$, $\sigma_3^{\pm1}$ in some order. Then $[T,\kappa]=T\kappa T^{-1}\kappa^{-1}$
+lies in $N_m$, the closure $K$ of $[T,\kappa]\tau$ is a knot, and $P_K\equiv1\pmod m$.
+\end{theorem}
+
+\begin{proof}
+The exponent sum of a commutator is $0$. $B([T,\kappa])=[B(T),B(\kappa)]\equiv I$, and
+$C(\varphi([T,\kappa]))=[C(\varphi(T)),C(\varphi(\kappa))]=I$ because $\varphi(T)$ is central. By
+Theorem~\ref{thm:detect}, $[T,\kappa]\in N_m$. By Lemma~\ref{lem:pure} $\kappa$ is pure, hence so
+is $[T,\kappa]$, and Proposition~\ref{prop:closure} applies.
+\end{proof}
+
+This is Bigelow's construction \cite{Bigelow} reduced modulo $m$, with $T=(\sigma_1\sigma_2)^3$.
+Theorem~\ref{thm:commutator} does not say that $K$ is non-trivial; for the knots below this is
+checked by computing $P_K$. Gibson, Williamson and Yacobi note that the Burau representation of
+$B_4$ also has a non-trivial kernel modulo $6$ \cite[Section~6.1]{GWY}, so the theorem can be applied
+there too.
+
+\begin{corollary}\label{cor:existence}
+Let $m>1$ be a number whose prime factors lie in $\{2,3,5\}$. There are infinitely many
+hyperbolic knots $K$ with $P_K\equiv1\pmod m$, and hence infinitely many knots that are
+$m$-trivial in the sense of Pagel.
+\end{corollary}
+
+\begin{proof}
+This follows from printed results. For $p\in\{2,3,5\}$ the kernel of $B$ modulo $p$ is non-trivial
+\cite{CooperLong97,CooperLong98,GWY}. It meets the centre of $B_4$, generated by $\Delta^2$ with
+$B(\Delta^{2k})=s^{8k}I$, only in $1$, so it is not central. The kernel of $\varphi$ is normal and
+contains the non-central braid $\sigma_1\sigma_3^{-1}$. By Long's lemma
+\cite[Lemma~2.1]{Long}, as quoted in \cite{Ito}, the intersection of two non-central non-trivial
+normal subgroups of $B_4$ is non-trivial; an element of it satisfies the conditions of
+Theorem~\ref{thm:detect} (its exponent sum is $0$ because $\det B(\sigma_i)=-s^2$), so
+$N_p\ne1$. Maria and Queff\'elec state that the Hecke algebra representation is not faithful
+modulo $p$ for these primes \cite[Section~5.1]{MariaQueffelec}. If $x\in N_{p^k}$ then
+$x^p\in N_{p^{k+1}}$, since $(1+p^ky)^p\equiv1$ modulo $p^{k+1}$, and $x^p\ne1$ because $B_4$
+has no torsion. For coprime $m_1,m_2$ we have $N_{m_1}\cap N_{m_2}\subseteq N_{m_1m_2}$, which is
+non-trivial by Long's lemma again. Each $N_m$ meets the centre trivially, since $e(\Delta^{2k})=12k$.
+So $N_m$ is a non-trivial, non-central normal subgroup, and Ito's theorem
+\cite[Theorem~1]{Ito}, with $\alpha=\sigma_1\sigma_2\sigma_3$, gives $\beta\in N_m$ for which the
+closure of $\alpha\beta$ is a hyperbolic knot of arbitrarily large genus. By
+Proposition~\ref{prop:closure} its HOMFLY-PT polynomial is $1$ modulo $m$.
+\end{proof}
+
+Corollary~\ref{cor:existence} does not say that $P_K\ne1$ or $V_K\ne1$ for these knots, and it
+gives no explicit knot. In the companion paper's definition of $m$-triviality, which asks for
+$V_K\ne1$, the explicit knots below and in Section~\ref{sec:explicit} are needed.
+
+\subsection{The explicit knot}\label{sec:explicit-five}
+Let $\kappa$ be the first of the three braids of \cite{GWY}, a word of $\lettersKappa$ letters.
+The computation in Section~\ref{sec:computations} confirms $B(\kappa)\equiv I$ modulo $5$. By
+Theorem~\ref{thm:commutator} with $T=(\sigma_1\sigma_2)^3$ and $\tau=\sigma_1\sigma_2\sigma_3$,
+the closure of $[T,\kappa]\tau$, a word of $\lettersBefore$ letters that shortens to a braid word
+of $\crossingsCommutator$ letters, is a knot with HOMFLY-PT polynomial $1$ modulo $5$. A direct
+computation in $\Hk$ confirms that this braid equals $g_{s_1s_2s_3}$ in $\Hk/5$, and the Jones
+polynomial of its closure is not $1$.
+
+A computer search then produced shorter closed braids. It started from braids of the form of
+Theorem~\ref{thm:commutator}, with $\kappa$ ranging over braids with $B(\kappa)\equiv I$ modulo
+$5$ (those of \cite{GWY}, further ones found by a computer search of ours, and shortened words
+for them), $T\in\{(\sigma_1\sigma_2)^3,\sigma_1\sigma_3^{-1}\}$ and all $48$
+choices of $\tau$, and it changed the word only by conjugation, braid relations, and inserting
+or cancelling a letter next to its inverse. These moves do not change the closure. The
+shortest word found is
+\begin{equation}\label{eq:beta}
+\text{$\beta=$ the word below, where $i$ stands for $\sigma_i$ and $-i$ for $\sigma_i^{-1}$:}
+\end{equation}
+{\footnotesize
+%BEGIN GENERATED braid171
+\begin{verbatim}
+3 -2 1 2 2 -3 -3 2 -1 2 -1 -3 -3 -1 -2 1 -2 3 3 -2 1 -2 3 1 2 -1 2 -3 -3 2
+-1 2 1 3 -2 1 -2 3 3 -2 -2 3 -1 -1 -2 1 3 2 -3 2 -1 2 2 3 1 3 -2 1 1 -2 3
+-2 -1 -3 2 -3 2 -1 -1 2 -3 -1 2 -3 -2 1 -2 1 -2 3 3 -2 1 -2 -3 -3 -1 -1 -1
+-3 2 -1 2 -3 -3 2 2 1 -2 3 -2 1 -2 3 3 -2 -2 -1 -1 2 -3 -3 2 -1 -1 2 -3 2
+-3 -3 -1 -1 -2 3 -2 3 3 -2 1 -2 1 2 2 -3 -3 -1 -2 3 1 -2 1 -2 3 3 -2 1 1 -2
+3 3 2 2 -1 -1 2 -3 2 2 1 3 1 -2 3 3 -2 1 -2 3 3 1 1
+\end{verbatim}
+%END GENERATED braid171
+}
+The starting braid of the search that produced $\beta$ was not recorded. The closure of $\beta$
+is not the knot obtained from $\kappa$ above (the Jones polynomials differ), so $\beta$ comes
+from another starting braid. For this reason Theorem~A rests on a direct computation of
+$P_{\hat\beta}$ and does not use Theorem~\ref{thm:commutator}.
+
+\begin{proof}[Proof of Theorem~A]
+The permutation of $\beta$ is a $4$-cycle, so $K=\hat\beta$ is a knot. Its HOMFLY-PT polynomial,
+computed by Regina \cite{Regina} from a diagram and a second time by our own implementation of
+$\Phi$ on $\Hk$, which takes only the values $\Phi(g_w)$ from Regina
+(Section~\ref{sec:computations}), is $1$ modulo $5$, is not $1$ modulo $25$, and
+is not $1$. The Jones polynomial, obtained from $P_K$ and computed by Regina directly, is not $1$
+and has span $\spanBig$. The span of the Jones polynomial is a lower bound for the crossing
+number \cite{Kauffman,Thistlethwaite87}, and the closed braid is a diagram with $\crossingsBig$
+crossings.
+\end{proof}
+
+The powers of $a$ in $P_K$ run from $\aLow$ to $\aHigh$. By the inequality of Morton \cite{Morton} and
+Franks and Williams \cite{FranksWilliams}, this difference is at most $2b-2$, where $b$ is the smallest
+number of strands of a braid with closure $K$. So $b=4$.
+
+There is a consistency check on the origin of $\beta$. The exponent sum of $\beta$ is $\expsumBig$. If
+$\beta$ is conjugate to a braid $[T,\kappa]\tau$ of Theorem~\ref{thm:commutator}, then $\tau$ also has
+exponent sum $\expsumBig$, so $\tau$ is a product of $\sigma_1,\sigma_2,\sigma_3$ in some order. All such
+products are conjugate in $B_4$. So the matrices $B(\beta)$ and $C(\varphi(\beta))$ modulo $5$ must
+have the same characteristic polynomials as those of $\sigma_1\sigma_2\sigma_3$, and they do.
+
+\subsection{Small knots}
+In Burton's census of prime knots with at most $19$ crossings, the knots whose Jones polynomial
+is $1$ modulo some $m\geq2$ are listed in the companion paper \cite{Paper1}. No non-trivial knot in
+the census has Jones polynomial $1$ \cite{TuzunSikora}, and
+$P_K\equiv1$ implies $V_K\equiv1$ modulo $m$. So computing $P_K$ for the listed knots finds all HOMFLY
+$m$-trivial knots in the census. Table~\ref{tab:small-homfly} lists the smallest ones and
+Table~\ref{tab:census} the counts. The knots for $2$ and $3$ answer Baader's question
+for these two primes. No knot in the census is HOMFLY $5$-trivial.
+
+\begin{table}[ht]
+\caption{The smallest HOMFLY $m$-trivial knots in the census. The last column is the largest
+$m$ for which $P_K\equiv1\pmod m$. Signatures are listed below the table.}\label{tab:small-homfly}
+\begin{tabular}{cccc}
+\toprule
+$m$ & knot & crossings & largest modulus\\
+\midrule
+%BEGIN GENERATED table_small_homfly
+2 & \texttt{13nh\_0546} & 13 & 2 \\
+2 & \texttt{13nh\_0714} & 13 & 2 \\
+2 & \texttt{13nh\_2375} & 13 & 2 \\
+3 & \texttt{16nh\_0037902} & 16 & 3 \\
+3 & \texttt{16nh\_0199857} & 16 & 3 \\
+4 & \texttt{18nh\_02734553} & 18 & 4 \\
+4 & \texttt{18nh\_03297906} & 18 & 4 \\
+4 & \texttt{18nh\_03393565} & 18 & 4 \\
+%END GENERATED table_small_homfly
+\bottomrule
+\end{tabular}
+{\footnotesize
+%BEGIN GENERATED sigs_small_homfly
+\begin{verbatim}
+13nh_0546  nabcdbefghijaefgkljimkcdlmhRoQQaFKayc
+13nh_0714  nabcdbefghijaefgklcdjmhklimRwYubFW4Za
+13nh_2375  nabcdeafghcbfiedjklghmkjmlilltwb-5NKd
+16nh_0037902  qabcdefghiejkfglmbcdnopmihlpanjkoBvPmtb-jZpCc
+16nh_0199857  qabcdbefaghijkcdlmihnlkopefpojmnglTQALaHhaWpc
+18nh_02734553  sabcdeafghcbfijklmednomjpqonhgrpklqrillNmnv--TbyM
+18nh_03297906  sabcdeafghijcbkglmnopqjionrledqpmrhkflZY0mn-Nhay4
+18nh_03393565  sabcdeafghijklcbmghnokpqlonmfredqpjirllJv1m-F2a45
+\end{verbatim}
+%END GENERATED sigs_small_homfly
+}
+\end{table}
+
+\begin{table}[ht]
+\caption{Number of HOMFLY $m$-trivial knots in the census, by crossing number. A knot is
+counted for every $m$ in the first column that divides its largest modulus, so the knots for
+$4$ are also counted for $2$.}\label{tab:census}
+\begin{tabular}{c|ccccccc}
+\toprule
+$m$ & 13 & 14 & 15 & 16 & 17 & 18 & 19\\
+\midrule
+%BEGIN GENERATED table_census
+2 & 3 & 6 & 32 & 73 & 360 & 957 & 3091 \\
+3 & 0 & 0 & 0 & 2 & 4 & 8 & 34 \\
+4 & 0 & 0 & 0 & 0 & 0 & 3 & 4 \\
+%END GENERATED table_census
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{A gluing rule for the Jones polynomial}\label{sec:gluingV}
+
+Let $D$ be an oriented knot diagram and $c$ a crossing of sign $\varepsilon$. Remove a small disc
+around $c$; what is left is a tangle $X$ in a disc with four ends on its boundary. Of the two
+ways of joining the four ends by two disjoint arcs inside the small disc, let $R$ be the one
+along the orientation (it gives a link of two components) and $S$ the one against it (it gives a
+knot). We say that $c$ satisfies \emph{condition (U)} if $X$ filled with $S$ is a diagram of the
+unknot. The two arcs of $X$ join the four ends in the same pairs as $R$ does, because each arc
+of $X$ runs from one passage through $c$ to the other.
+
+\emph{The gluing.} Let $D_1,D_2$, $c_1,c_2$ satisfy condition (U), with tangles $X_1,X_2$ and
+smoothings $R_i,S_i$. Glue the two discs carrying $X_1$ and $X_2$ along their boundary circles,
+matching the four ends, without turning either disc over, and so that the pairing $R_2$ of the
+ends of $X_2$ is identified with the pairing $S_1$ and $S_2$ with $R_1$. A quarter turn
+exchanges the two pairings and a half turn keeps them, so there are exactly two such gluings;
+they differ by a half turn of one disc and give knots that are mutants of each other,
+which means that one is obtained from the other by a half turn of a tangle. Call
+either of them $G$. Since the arcs of $X_2$ join the ends of $X_1$ in the same way as $S_1$, and
+$X_1$ filled with $S_1$ is a knot, $G$ is a knot, and $G$ has two crossings fewer than $D_1$ and
+$D_2$ together.
+
+\begin{theorem}\label{thm:gluingV}
+In this situation let $\ell_i$ be the linking number of $X_i$ filled with $R_i$ and
+$W_i=t^{-3\ell_i}V_{K_i}$. Then
+\[
+(1+t+t^2)\,(V_G-1)=-\,t^{\,1-(\varepsilon_1+\varepsilon_2)/2}\,(W_1-1)(W_2-1).
+\]
+\end{theorem}
+
+\begin{proof}
+For the Kauffman bracket, a tangle in a disc with four ends is a linear combination of $R$ and
+$S$ with coefficients in $\Z[A^{\pm1}]$, and gluing two discs gives a bilinear pairing with
+$\langle R,R\rangle=\langle S,S\rangle=\delta$ and $\langle R,S\rangle=1$ \cite{Kauffman}; see
+\cite[Proposition~2.2]{EKT} for the bracket of a sum of tangles. Write $X=X_1=pR+qS$ and
+$u=\langle X,S\rangle$, the bracket of the unknot diagram $U_1$ of condition (U); so
+$u=(-A^3)^{w(U_1)}$ and $p+q\delta=u$. Hence
+\[
+X=uR+q\,(S-\delta R),\qquad \langle S-\delta R,S\rangle=0,\qquad \langle S-\delta R,R\rangle=1-\delta^2.
+\]
+The crossing is $c_1=A^{\varepsilon_1}R+A^{-\varepsilon_1}S$ in the skein of the small disc (for a
+positive crossing the smoothing $R$ is the $A$-smoothing, as one sees on a positive kink).
+Since $A^{\varepsilon_1}\delta+A^{-\varepsilon_1}=-A^{3\varepsilon_1}$,
+\begin{equation}\label{eq:bracketD}
+\langle D_1\rangle=-A^{3\varepsilon_1}u+A^{\varepsilon_1}q\,(1-\delta^2).
+\end{equation}
+Smoothing $c_1$ against the orientation reverses one of the two arcs of $X_1$. Crossings of an
+arc with itself keep their sign, and the crossings between the two arcs change sign; their signs
+add up to $2\ell_1$. So $w(U_1)=w(D_1)-\varepsilon_1-4\ell_1$. Multiplying \eqref{eq:bracketD} by
+$(-A^3)^{-w(D_1)}$, using $(-A^3)^{-4\ell}=A^{-12\ell}=t^{3\ell}$ and that $\varepsilon_1$ is odd,
+gives
+\begin{equation}\label{eq:W}
+W_1-1=-A^{-2\varepsilon_1}u^{-1}q\,(1-\delta^2).
+\end{equation}
+The same holds for $X_2=u'R_2+q'(S_2-\delta R_2)$. In the gluing $R_2$ becomes $S_1$ and $S_2$
+becomes $R_1$, so
+\[
+\langle G\rangle=\bigl\langle uR+q(S-\delta R),\ u'S+q'(R-\delta S)\bigr\rangle=uu'+qq'(1-\delta^2).
+\]
+In $G$ the two arcs of $X_1$ are joined as in $U_1$ and travelled in the same directions, and
+the same holds for $X_2$ and $U_2$; there are no crossings between $X_1$ and $X_2$. So
+$w(G)=w(U_1)+w(U_2)$ and $V_G=\langle G\rangle/(uu')$, that is,
+$V_G-1=(uu')^{-1}qq'(1-\delta^2)$. Together with \eqref{eq:W} for $i=1,2$,
+\[
+(W_1-1)(W_2-1)=A^{-2(\varepsilon_1+\varepsilon_2)}(1-\delta^2)(V_G-1).
+\]
+Finally $1-\delta^2=-(A^4+1+A^{-4})=-t^{-1}(1+t+t^2)$ and
+$A^{-2(\varepsilon_1+\varepsilon_2)}=t^{(\varepsilon_1+\varepsilon_2)/2}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~B]
+The formula is Theorem~\ref{thm:gluingV}. If $m_i$ divides every coefficient of $W_i-1$, the
+right-hand side is $0$ modulo $m_1m_2$. The polynomial $1+t+t^2$ has leading coefficient $1$, so
+it is not a zero divisor in $\Z/m_1m_2[t^{\pm1}]$, and $V_G\equiv1$. Since $\Z[t^{\pm1}]$ has no
+zero divisors, $V_G=1$ only if $W_1=1$ or $W_2=1$.
+\end{proof}
+
+\begin{remark}\label{rem:ell}
+If $\ell_i\ne0$, then $W_i\ne1$ automatically: $V_{K_i}=t^{3\ell_i}$ is impossible because
+$V_K'(1)=0$ for a knot \cite[(12.2)]{Jones}. If $\ell_i=0$, then $W_i=V_{K_i}$, so $W_i\equiv1$ and
+$W_i\ne1$ together say that $K_i$ is $m_i$-trivial. In the census, crossings satisfying condition (U)
+and giving $W_i\equiv1$ modulo $2$ occur both with $\ell_i=0$ and with $\ell_i\ne0$, for example crossing
+$\crossingEll$ of \texttt{15nh\_010865}, where $\ell_i=\pm4$ depending on the mirror image
+(Table~\ref{tab:ruleJ}). For such a knot $V_K$ is congruent modulo $2$ to the single power
+$t^{3\ell_i}\neq1$, and the gluing still gives $V_G\equiv1$.
+\end{remark}
+
+\begin{remark}\label{rem:single-power}
+The rule does not produce knots whose Jones polynomial is a single power $t^k\ne1$ modulo
+$m_1$. If $W_1\equiv1$ modulo $m_1$, the right-hand side of the formula is $0$ modulo $m_1$, whatever
+$K_2$ is, and so $V_G\equiv1$ modulo $m_1$.
+\end{remark}
+
+Table~\ref{tab:ruleJ} lists glued knots on which the exact formula of
+Theorem~\ref{thm:gluingV}, with its sign and power of $t$, was checked by computer, together with
+the signs, the linking numbers, and an unknot test for condition (U).
+
+\begin{table}[ht]
+\caption{The exact formula of Theorem~\ref{thm:gluingV} checked on glued knots. Crossings are
+numbered from $0$ as in Regina~7.4 after it reads the knot signature printed below the table. The number in
+square brackets is the position, also from $0$, of the same crossing in the PD code that Regina then writes,
+where the order is different. The column $c(G)$ gives the crossings of the diagram $G$. The last column is the largest $m$ with
+$V_G\equiv1\pmod m$.}\label{tab:ruleJ}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccc}
+\toprule
+$K_1$, $c_1$ & $K_2$, $c_2$ & $\varepsilon_1,\varepsilon_2$ & $\ell_1,\ell_2$ & $c(G)$ & modulus\\
+\midrule
+%BEGIN GENERATED table_rule_j
+\texttt{16nh\_0267000}, 4 [2] & \texttt{15nh\_010865}, 3 [11] & $1$, $1$ & $0$, $4$ & 29 & 6 \\
+\texttt{16nh\_0267000}, 4 [2] & \texttt{15nh\_010865}, 3 [11] (mirror) & $1$, $-1$ & $0$, $-4$ & 29 & 6 \\
+\texttt{16nh\_0267000}, 4 [2] & \texttt{16nh\_0007662}, 12 [11] (mirror) & $1$, $1$ & $0$, $0$ & 30 & 6 \\
+\texttt{16nh\_0267000}, 4 [2] & \texttt{16nh\_0007662}, 12 [11] & $1$, $-1$ & $0$, $0$ & 30 & 6 \\
+%END GENERATED table_rule_j
+\bottomrule
+\end{tabular}
+{\footnotesize
+%BEGIN GENERATED sigs_rule_j
+\begin{verbatim}
+16nh_0267000  qabcdbefghijaeklcdmingoklphnjmpoflBlQYa-Pzbac
+15nh_010865  pabcdefghijbcklminahmokdefglojnRKvLw-379V
+16nh_0007662  qabcdefdcghijkalimnopbghljmnofepkxvvtvapJhMbd
+\end{verbatim}
+%END GENERATED sigs_rule_j
+}
+\end{table}
+
+\section{A gluing rule for the HOMFLY-PT polynomial}\label{sec:gluingP}
+
+Around a crossing of an oriented diagram the four ends read in, in, out, out in cyclic order. So
+the tangle $X$ left by removing a crossing can be drawn in a box with both in-ends at the bottom
+and both out-ends at the top, as a tangle with two strands running upwards (and possibly closed
+components). Such tangles are stacked like braids. Let $\sigma$ be the positive crossing in the
+box and let $\mathrm{tr}(Y)=P$ of the closure of $Y$, joining top to bottom on each side.
+
+\begin{lemma}\label{lem:span}
+Every such tangle $Y$ equals, in the HOMFLY-PT skein of the box, $\alpha+\beta\sigma$ with
+$\alpha,\beta\in\Lambda$. In particular these tangles commute, and $\mathrm{tr}$ is
+$\Lambda$-linear on their span.
+\end{lemma}
+
+\begin{proof}
+This is the method of \cite{LickorishMillett87}. Number the components of $Y$, starting with
+the two strands, and choose a base point on each, at the in-end for the strands. Call a diagram
+descending if, travelling the components in order from their base points, every crossing is
+first met on the upper strand. The skein relation writes a diagram as a unit times the diagram
+with one crossing changed plus a unit times $z$ times a diagram with fewer crossings. By
+induction on the number of crossings and on the number of crossings that are not descending,
+$Y$ is a $\Lambda$-combination of descending diagrams. A descending diagram is isotopic, with its
+ends fixed, to a diagram in which the first strand lies above the second, both lie above every
+closed component, and each closed component is an unknot lying above the later ones. It is
+therefore $\delta_P^{\,k}$ times one of $1$ (two vertical strands), $\sigma$ or $\sigma^{-1}$, and
+$\sigma^{-1}=a^{-2}\sigma-a^{-1}z$ by the skein relation.
+\end{proof}
+
+\begin{theorem}\label{thm:gluingP}
+Let $K_1$, $K_2$ be knots with diagrams $D_1$, $D_2$, and let $c_i$ be a crossing of $D_i$ such
+that changing $c_i$ gives the unknot. Assume $c_1$ and $c_2$ have the same sign $\varepsilon$
+(replace $K_2$ by its mirror image if necessary). Let $X_i$ be the tangle left when $c_i$ is
+removed, and let $G$ be the closure of $X_1X_2\sigma^{-\varepsilon}$. Then $G$ is a knot with one
+crossing fewer than $D_1$ and $D_2$ together, and
+\[
+(P_{T_\varepsilon}-1)(P_G-1)=(P_{K_1}-1)(P_{K_2}-1),
+\]
+where $T_\varepsilon$ is the closure of $\sigma^{3\varepsilon}$, that is, the trefoil $T_+$ if
+$\varepsilon=1$ and its mirror image $T_-$ if $\varepsilon=-1$.
+\end{theorem}
+
+\begin{proof}
+The closure of $X_i\sigma^{\varepsilon}$ is a single loop, so each strand of $X_i$ runs from an
+in-end to the out-end above it. Hence $X_1X_2$ keeps the two sides, $\sigma^{-\varepsilon}$ exchanges
+them, and $G$ is a knot. Put $\rho=\sigma^{2\varepsilon}-1$. By the skein relation
+$\sigma^2=a^2+az\sigma$ and $\sigma^{-2}=a^{-2}-a^{-1}z\sigma^{-1}$, so, as $z$ is invertible in
+$\Lambda$, the elements $1$ and $\rho$ span the module of Lemma~\ref{lem:span}. Moreover
+$\mathrm{tr}(\sigma^{-\varepsilon}\rho)=\mathrm{tr}(\sigma^{\varepsilon})-\mathrm{tr}(\sigma^{-\varepsilon})=1-1=0$.
+Write $X_i=x_i+q_i\rho$. The closure of $\sigma^{-\varepsilon}X_i$ is $D_i$ with $c_i$ changed,
+the unknot, so $x_i=\mathrm{tr}(\sigma^{-\varepsilon}X_i)=1$. Hence
+\begin{align*}
+P_{K_i}&=\mathrm{tr}(\sigma^{\varepsilon}X_i)=1+q_i\bigl(\mathrm{tr}(\sigma^{3\varepsilon})-\mathrm{tr}(\sigma^{\varepsilon})\bigr)=1+q_i(P_{T_\varepsilon}-1),\\
+P_G&=\mathrm{tr}\bigl(\sigma^{-\varepsilon}(1+q_1\rho)(1+q_2\rho)\bigr)=1+q_1q_2\,\mathrm{tr}(\sigma^{-\varepsilon}\rho^2)\\
+&=1+q_1q_2\bigl(P_{T_\varepsilon}-2+1\bigr),
+\end{align*}
+using commutativity and $\mathrm{tr}(\sigma^{\pm1})=1$. Multiplying the three equations gives the
+claim.
+\end{proof}
+
+\begin{corollary}\label{cor:gluingP}
+In Theorem~\ref{thm:gluingP}, $q_i=(P_{K_i}-1)/(P_{T_\varepsilon}-1)$ lies in $\Z[a^{\pm2},z^2]$. If
+$P_{K_i}\equiv1\pmod{m_i}$ for $i=1,2$, then $m_i$ divides $q_i$ and $P_G\equiv1\pmod{m_1m_2}$;
+and $P_G\ne1$ unless $P_{K_1}=1$ or $P_{K_2}=1$. The same holds with $V$ in place of $P$.
+\end{corollary}
+
+\begin{proof}
+We have $P_{T_+}-1=a^2\bigl(z^2-(a-a^{-1})^2\bigr)$ and $P_{T_-}-1=a^{-4}(P_{T_+}-1)$. Up to a
+unit, $P_{T_\varepsilon}-1$ is a polynomial in $z$ over $\Z[a^{\pm1}]$ with leading coefficient $1$ and
+non-zero constant term. Since $P_{K_i}-1\in\Z[a^{\pm2},z^2]$, division with remainder shows that
+$q_i$ has the same form; and a polynomial with leading coefficient $1$ is not a zero divisor
+over $\Z/m_i[a^{\pm1}]$, so $m_i\mid P_{K_i}-1$ implies $m_i\mid q_i$. The rest follows from
+Theorem~\ref{thm:gluingP}, since $\Lambda$ has no zero divisors. For $V$, substitute $a=t$,
+$z=t^{1/2}-t^{-1/2}$: $q_i$ becomes an element of $\Z[t^{\pm1}]$ and
+$V_{T_+}-1=-(1-t)(1-t^3)$, whose end coefficients are $\pm1$.
+\end{proof}
+
+That $P_{T_\varepsilon}-1$ divides $P_K-1$ for every knot $K$ is known: the difference of the HOMFLY-PT
+polynomials of two knots is a multiple of $a^4-2a^2+1-a^2z^2$
+\cite[Theorem~1]{GanzellEtAl20}. The point of Theorem~\ref{thm:gluingP} is that for knots with
+an unknotting crossing the quotients multiply under gluing. Formulas for the HOMFLY-PT
+polynomial of a sum of two tangles are classical \cite[Proposition~12]{LickorishMillett87}.
+Table~\ref{tab:ruleH} lists computer checks of the formula.
+
+\begin{table}[ht]
+\caption{The formula of Theorem~\ref{thm:gluingP} checked on glued knots, for the first
+unknotting crossing of each diagram in the PD code that Regina~7.4 writes. The last two columns are the largest $m$ with
+$P_G\equiv1$ and $V_G\equiv1$ modulo $m$.}\label{tab:ruleH}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccc}
+\toprule
+$K_1$ & $K_2$ & $\varepsilon$ & crossings of $G$ & $P$ modulus & $V$ modulus\\
+\midrule
+%BEGIN GENERATED table_rule_h
+\texttt{15nh\_019788} & \texttt{15nh\_107268} (mirror) & $-1$ & 29 & 4 & 4 \\
+\texttt{15nh\_019788} & \texttt{15nh\_019788} & $-1$ & 29 & 4 & 4 \\
+\texttt{17nh\_2646527} & \texttt{14nh\_08463} & $1$ & 30 & 1 & 6 \\
+\texttt{15nh\_107268} & \texttt{15nh\_107268} & $1$ & 29 & 4 & 4 \\
+%END GENERATED table_rule_h
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Unknotting number one}\label{sec:unknotting}
+
+\begin{definition}
+Crossings $c_1,\dots,c_n$ of a knot diagram are \emph{jointly unknotting} if changing the
+crossings of any non-empty subset of them gives a diagram of the unknot. A knot with such a
+diagram and $n$ such crossings is called $n$-adjacent to the unknot by Askitas and Kalfagianni
+\cite{AskitasKalfagianni}, and strongly $(n-1)$-trivial by Howards and Luecke
+\cite{HowardsLuecke}.
+\end{definition}
+
+Howards and Luecke show that non-trivial knots $n$-adjacent to the unknot exist for every $n$
+\cite[Section~6]{HowardsLuecke}.
+
+\begin{lemma}\label{lem:nugatory}
+Let $c$ be a crossing of a diagram of the unknot $K$ such that changing $c$ gives the unknot. Let
+$F$ be a small disc meeting $K$ in two points of opposite sign, near $c$, such that a
+full twist along $F$ changes $c$. Then $\partial F$ bounds a disc $F'$ disjoint from $K$, and $F'$ can be
+chosen such that $F\cup F'$ is an embedded sphere, which meets $K$ in two points.
+\end{lemma}
+
+\begin{proof}
+A crossing for which such a disc $F'$ exists is called \emph{nugatory}. The unknot is fibred, so the
+existence of $F'$ is the case of the unknot of Kalfagianni's theorem
+\cite[Theorem~1.1]{KalfagianniCosmetic}: a crossing change on a fibred knot that gives back the
+same knot is nugatory. For the unknot the statement goes back to
+Gabai \cite{Gabai} and to Scharlemann and Thompson \cite{ScharlemannThompson}; see the
+introduction of \cite{BFKP}. It also has the following short proof from a theorem of Gabai
+\cite[Corollary~2.4]{Gabai}, which we use as quoted in \cite[Theorem~1.6]{HowardsLuecke}.
+
+Let $L=\partial F$; it is an unknotted circle with linking number $0$ with $K$. If the complement of
+$K\cup L$ is reducible, then $L$ lies in a ball disjoint from $K$, and since $L$ is unknotted it bounds
+a disc in this ball. Otherwise choose, among the oriented surfaces with boundary $K$ that are disjoint
+from $L$, one of least genus. By Gabai's theorem it still has least genus after every filling of the
+boundary torus of $L$, with at most one exception. Two different fillings turn $K$ into the unknot in
+the $3$-sphere: the one that gives back $K$, and the one that performs the crossing change. So the
+surface is a disc. Shrinking $K$ along this disc into a small ball, by an isotopy that does not move
+$L$, we see that $L$ bounds a disc disjoint from $K$.
+
+It remains to make the interiors of $F$ and $F'$ disjoint. The two discs give $\partial F$ the same
+framing, so they can be made disjoint near $\partial F$, and after a small move their interiors meet in
+finitely many circles. Each of these circles bounds a disc in $F'$, which is disjoint from $K$, so its linking
+number with $K$ is $0$. Hence it surrounds, in $F$, either none or both of the two points of $F\cap K$. If some
+circle surrounds none, take an innermost one, and replace the disc that it bounds in $F'$ by a parallel
+copy of the disc that it bounds in $F$. If all circles surround both points, take the one nearest to
+$\partial F$, and replace the part of $F'$ between this circle and $\partial F'$ by a parallel copy of
+the ring in $F$ between the circle and $\partial F$. In both cases $F'$ is still an embedded disc disjoint
+from $K$ and at least one circle has disappeared. After finitely many steps no circle is left.
+\end{proof}
+
+\begin{lemma}\label{lem:trivial-tangle}
+In the situation of Lemma~\ref{lem:nugatory}, remove $c$ as in Section~\ref{sec:gluingP}. The
+tangle $Y$ that is left is the tangle $1$, by an isotopy fixing its four ends.
+\end{lemma}
+
+\begin{proof}
+Draw $c$ with both strands pointing up the page. The disc $F$ is the upright one, on the line
+separating the left half from the right half, because the two strands cross it in opposite directions.
+(A full twist along the horizontal disc also changes the crossing, but both strands cross that disc in the
+same direction.) Let $U$ be the small ball around $c$, thickened from $F$, with $\partial F$ on its boundary,
+and let $E$ be the ball outside $U$. Since the interiors of $F$ and $F'$ are disjoint, we may take $F'$
+to meet $U$ only in $\partial F$. The sphere $F\cup F'$ cuts the unknot into two arcs, each unknotted
+in its side of the sphere, because a connected summand of the unknot is trivial. So $F'$ cuts $E$ into two
+balls, a left and a right one, and each contains one unknotted arc of $Y$, from the in-end to the out-end
+on that side.
+
+The tangle $1$ has the same description: it has a disc in $E$ with the same boundary $\partial F$, which
+separates its two strands, and each strand is an unknotted arc in its half. Two discs in a ball with the
+same boundary are isotopic by an isotopy that fixes the boundary of the ball. So we may assume that the
+two discs are equal. An unknotted arc in a ball with given ends is unique up to an isotopy that fixes the
+boundary of the ball. Applying this in both halves gives $Y=1$.
+\end{proof}
+
+\begin{proposition}\label{prop:free}
+Let $A$ be a knot diagram with jointly unknotting crossings $a,a_1,\dots,a_r$, and $A'$ one with
+jointly unknotting crossings $b,b_1,\dots,b_s$ ($r,s\ge0$), where $a$ and $b$ have the same sign
+$\varepsilon$. Let $G$ be the knot glued from $A$ and $A'$ at $a$ and $b$ as in
+Theorem~\ref{thm:gluingP}. Then $a_1,\dots,a_r,b_1,\dots,b_s$ are jointly unknotting in $G$.
+\end{proposition}
+
+\begin{proof}
+Let $\mathcal S$ be a non-empty set of these crossings, $\mathcal S_1$ its part in $A$ and $\mathcal S_2$
+its part in $A'$. Suppose $\mathcal S_1$ is not
+empty. Then $A$ with $\mathcal S_1$ changed is a diagram of the unknot, and changing $a$ as well gives the
+unknot again. By Lemma~\ref{lem:trivial-tangle} the tangle left when $a$ is removed from $A$ with
+$\mathcal S_1$ changed is the tangle $1$. So $G$ with $\mathcal S$ changed is the closure of
+$X\sigma^{-\varepsilon}$, where $X$ is the tangle left when $b$ is removed from $A'$ with $\mathcal S_2$
+changed. This is $A'$ with $b$ and $\mathcal S_2$ changed, the unknot. If $\mathcal S_1$ is empty the
+same argument with the roles exchanged applies.
+\end{proof}
+
+\begin{theorem}\label{thm:three}
+Let $M$ be a knot diagram with three jointly unknotting crossings $c_1,c_2,c_3$, and let $K_1,K_2$
+be knots with diagrams having a crossing whose change gives the unknot. Glue $K_1$ into $M$ at
+$c_1$ and then $K_2$ at $c_2$, as in Theorem~\ref{thm:gluingP}, using mirror images where the
+signs require it. The resulting knot $G$ satisfies
+\[
+P_G-1=(P_M-1)\,q_1q_2,\qquad q_i=(P_{K_i}-1)/(P_{T_{\varepsilon_i}}-1),
+\]
+where $\varepsilon_i$ is the sign of $c_i$ and $K_i$ stands for the mirror image if that was used,
+and changing $c_3$ in $G$ gives the unknot.
+\end{theorem}
+
+\begin{proof}
+Let $G_1$ be the first glued knot, and write $P_M-1=q_M(P_{T_{\varepsilon_1}}-1)$. By
+Theorem~\ref{thm:gluingP}, $P_{G_1}-1=q_Mq_1(P_{T_{\varepsilon_1}}-1)$, which equals $q_1(P_M-1)$. By
+Proposition~\ref{prop:free} (with $r=2$, $s=0$), $c_2$ and $c_3$ are jointly unknotting in
+$G_1$, so $c_2$ is a crossing of $G_1$ whose change gives the unknot, and
+in the same way $P_G-1=q_2(P_{G_1}-1)$. By Proposition~\ref{prop:free} again (with $r=1$), changing $c_3$
+in $G$ gives the unknot. If both $K_i$ and the trefoil are replaced by their mirror images, $q_i(a,z)$
+becomes $q_i(a^{-1},z)$, which does not affect divisibility.
+\end{proof}
+
+\subsection{The knot $M$}
+We use the following diagram $M$ with $\crossingsM$ crossings, built from the Borromean rings
+as the closure of $(\sigma_1\sigma_2^{-1})^3$: each ring is replaced by two parallel copies,
+the two copies are cut and joined by a clasp, and the three resulting curves are joined by two
+bands. One crossing of each clasp is marked. Its PD code, in the convention of Regina, is
+{\scriptsize
+%BEGIN GENERATED pd_M
+\begin{verbatim}
+(60,59,1,60) (17,59,18,58) (1,43,2,42) (16,43,17,44) (41,3,42,2) (40,15,41,16)
+(24,3,25,4) (25,15,26,14) (44,39,45,40) (57,39,58,38) (45,27,46,26) (56,27,57,28)
+(13,47,14,46) (12,55,13,56) (4,47,5,48) (5,55,6,54) (28,11,29,12) (37,11,38,10)
+(29,7,30,6) (36,7,37,8) (53,31,54,30) (52,35,53,36) (48,31,49,32) (49,35,50,34)
+(9,19,10,18) (19,9,20,8) (51,21,52,20) (21,51,22,50) (33,23,34,22) (23,33,24,32)
+marked crossings (counted from 0): [24, 26, 28]
+\end{verbatim}
+%END GENERATED pd_M
+}
+The following properties are checked by computer (Section~\ref{sec:computations}): changing any
+of the seven non-empty sets of marked crossings gives the unknot (Regina simplifies the
+diagram and, where crossings remain, recognises the complement as a solid torus); $P_M\ne1$ and
+$V_M\ne1$; the three marked crossings have the same sign. Regina's simplification by
+Reidemeister moves that do not increase the number of crossings reduces $M$ to
+$\crossingsMsimplified$ crossings. The informal description above is not used in the proofs.
+
+\begin{proof}[Proof of Theorem~C]
+Let $m_1,m_2\in\mathcal M_V$, realised by knots $K_1,K_2$ with unknotting number one. A knot
+with unknotting number one has a diagram with a crossing whose change gives the unknot. Let
+$G$ be as in Theorem~\ref{thm:three} with the knot $M$ above. By Corollary~\ref{cor:gluingP} for
+$V$, $V_G-1=(V_M-1)q_1q_2$ with $m_i\mid q_i$ and $q_i\neq0$, so $V_G\equiv1\pmod{m_1m_2}$ and
+$V_G\ne1$ since $V_M\ne1$. Changing $c_3$ unknots $G$, and $G$ is not the unknot, so $G$ has
+unknotting number one. Hence $m_1m_2\in\mathcal M_V$. The proof for $\mathcal M_P$ is the same
+with $P_M\ne1$.
+
+For $m=2,3,4,5$ let $a_m\in N_m$ be the braid printed in Appendix~\ref{sec:appendix}, and let $Q_m$ be
+the closure of
+$\gamma_m=a_m\sigma_1^{-2}a_m^{-1}\sigma_1\sigma_2\sigma_3$. The braids $a_2$, $a_3$ and $a_4$ are those of
+Maria and Queff\'elec \cite[Appendix~C, Examples~28, 29 and 30]{MariaQueffelec}, who found them by computer
+and state that they are trivial in the Hecke algebra modulo $2$, $3$ and $4$. The braid
+$a_m\sigma_1^{-2}a_m^{-1}$ is
+pure, so $Q_m$ is a knot. Since $N_m$ is normal, $\gamma_m\equiv\sigma_1^{-1}\sigma_2\sigma_3$ in
+$\Hk/m$, and the exponent sums agree, so by Lemma~\ref{lem:Phi} $P_{Q_m}$ is congruent modulo
+$m$ to $P$ of the closure of $\sigma_1^{-1}\sigma_2\sigma_3$, which is $1$. Changing one
+crossing of $\sigma_1^{-2}$ gives $a_m\sigma_1\sigma_1^{-1}a_m^{-1}\sigma_1\sigma_2\sigma_3$,
+whose closure is the unknot. By computation $V_{Q_m}\ne1$ (Table~\ref{tab:pieces}), so $Q_m$ has
+unknotting number one and $m\in\mathcal M_P\cap\mathcal M_V$.
+\end{proof}
+
+\begin{table}[ht]
+\caption{The knots $Q_m$ used in the proof of Theorem~C, given as closed braids. The last column is the
+largest $m'$ with $V_{Q_m}\equiv1\pmod{m'}$.}\label{tab:pieces}
+\begin{tabular}{cccc}
+\toprule
+$m$ & letters of $a_m$ & crossings of $Q_m$ & $V$ modulus\\
+\midrule
+%BEGIN GENERATED table_pieces
+2 & 72 & 149 & 2 \\
+3 & 172 & 349 & 3 \\
+4 & 184 & 373 & 4 \\
+5 & 182 & 369 & 5 \\
+%END GENERATED table_pieces
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{remark}\label{rem:alexander}
+The computation also gives $P_M(1,z)=1$, that is, $M$ has Alexander--Conway polynomial $1$. Then
+every knot $G$ of Theorem~\ref{thm:three} has $P_G(1,z)-1=(P_M(1,z)-1)q_1q_2(1,z)=0$, so its
+Alexander polynomial is $1$ as well.
+\end{remark}
+
+\begin{remark}
+By Scharlemann's theorem \cite{Scharlemann} knots with unknotting number one are prime. So the
+knots of Theorem~C are prime, unlike the connected sums used by Pagel \cite{Pagel}.
+\end{remark}
+
+\section{Explicit knots}\label{sec:explicit}
+
+\subsection{The modulus $6$}
+Of the knots in Burton's census, none is $6$-trivial \cite{Paper1}. A computer search that
+replaces a few crossings of census knots with $19$ crossings by rows of twists found four
+$6$-trivial knots; after simplification by Regina their diagrams have between $\crossingsSix$
+and $\crossingsSixMax$ crossings (Table~\ref{tab:six}). The search is not part of any proof. Their HOMFLY-PT polynomials are pairwise different, also up to mirror
+image, so they are four different knots. The crossing numbers of the drawn diagrams are upper
+bounds for the crossing numbers. The smallest $6$-trivial knot that we found with the gluing rule
+of Theorem~\ref{thm:gluingV} has more crossings (Table~\ref{tab:compare}).
+
+\begin{table}[ht]
+\caption{Four $6$-trivial knots, obtained by twisting the census knot in the second column.
+Signatures are listed below the table.}\label{tab:six}
+\begin{tabular}{cccc}
+\toprule
+ & from & crossings drawn & largest modulus\\
+\midrule
+%BEGIN GENERATED table_six
+1 & \texttt{19nh\_098441015} & 23 & 6 \\
+2 & \texttt{19nh\_172105015} & 24 & 6 \\
+3 & \texttt{19nh\_037518253} & 23 & 6 \\
+4 & \texttt{19nh\_035689157} & 23 & 6 \\
+%END GENERATED table_six
+\bottomrule
+\end{tabular}
+{\footnotesize
+%BEGIN GENERATED sigs_six
+\begin{verbatim}
+(1)  xabcdefgedchijklamnkofgpqbrstijnlqpohuvtswuvwrmxvZKAAzb--9o-Zmm
+(2)  yabcdefghijklmnopbqdirsjktuvopawvuxheqclmntsrxgfwxxjzmn1sBC8Z4HbG
+(3)  xabcdefghijkgfedclmhinobpqkjrstuavswnmloutwrqpvxnLjlTYedaWC4--j
+(4)  xabcdefghijklmnoplcqgharstuvkpmdqbvwifenojwutsrxMktPzzf7mp4Z1-p
+\end{verbatim}
+%END GENERATED sigs_six
+}
+\end{table}
+
+\subsection{Other composite moduli}
+Table~\ref{tab:compare} lists, for each modulus reached, the smallest glued knot we
+constructed. Chains glue knots one after another with the gluing of Theorem~\ref{thm:gluingP};
+a knot in the middle of a chain needs a second crossing that can be changed together with the
+first. Trees glue pieces into $M$ as in Theorem~\ref{thm:three}. The moduli in the table are
+computed from the recomputed Jones polynomials; they do not depend on the theorems. The only
+piece for $5$ is the knot $Q_5$ of Table~\ref{tab:pieces}, which is why moduli divisible by $5$ need several hundred crossings.
+Two pieces for $4$, obtained by the same twisting search from census knots, give the knots for
+$12$ and $16$.
+
+For comparison, the last-but-one column gives the fewest crossings of a connected sum of copies
+of one knot, taken from the smallest census knots with Jones polynomial $1$ modulo a given
+number and from the $\crossingsSix$-crossing knot for $6$, whose Jones polynomial (the product of the
+factors) is $1$ modulo the modulus. If $V\equiv1\pmod m$ and $p\mid m$ then $V^p\equiv1\pmod{mp}$,
+which is the mechanism of Pagel's theorem \cite[Theorem~3]{Pagel}. Connected sums of two different
+knots do not help in his construction: he shows that for $m_1\ne m_2$ his sums of copies of an
+$m_1$-trivial and an $m_2$-trivial knot are not $m_1m_2$-trivial \cite[Proposition~13]{Pagel}.
+%BEGIN GENERATED compare_summary
+The column with one copy, for $6$, is the knot of Table~\ref{tab:six}. The connected sum (or that knot) has fewer crossings for the moduli $6$, $8$, $25$ and $125$; the glued knot has fewer for $9$, $12$, $16$, $18$, $24$, $27$, $36$ and $81$; and for $10$, $15$, $20$, $30$, $45$, $60$ and $75$ sums of copies of one knot give nothing.
+%END GENERATED compare_summary
+For prime powers only the
+explicit knots in the table are ours. The existence of knots for $9$, $27$ and $81$ is Pagel's theorem, for
+$8$ and $16$ it is due to Eliahou and Fromentin \cite{EliahouFromentin} (and follows from Pagel's theorem as well), and for
+$25$ and $125$ it follows from Pagel's theorem and any $5$-trivial knot. Knots built exactly as in
+Theorem~\ref{thm:three}, with two pieces glued into $M$ and the third marked crossing left free,
+have unknotting number one, which connected sums never have; the knots in the table use all
+marked crossings, and we do not claim unknotting number one for them.
+
+\begin{table}[ht]
+\caption{The smallest glued knot that we found for each modulus: crossings of the drawn diagram and
+after Regina's simplification by moves that do not increase the number of crossings, the smallest
+connected sum of copies of one knot, and the pieces
+in order of gluing. ``$M$;'' marks knots glued into $M$ (Section~\ref{sec:unknotting}); $Q_5$ is
+the knot of Table~\ref{tab:pieces}. The letters and the $4$-trivial knots $Q_4'$ and $Q_4''$, which were
+obtained by twisting census knots, are explained below the table.}\label{tab:compare}
+\small
+\begin{tabular}{rrrll}
+\toprule
+modulus & drawn & simplified & connected sum & pieces\\
+\midrule
+%BEGIN GENERATED table_compare
+6 & 29 & 29 & 23 (1 copy) & \textsf{c}, \textsf{b} (Thm.~\ref{thm:gluingV}) \\
+8 & 42 & 42 & 30 (2 copies) & \textsf{a}, \textsf{d}, \textsf{a} \\
+9 & 30 & 30 & 36 (3 copies) & \textsf{c}, \textsf{c} (Thm.~\ref{thm:gluingV}) \\
+10 & 382 & 380 & none & $Q_5$, \textsf{a} \\
+12 & 40 & 38 & 46 (2 copies) & $Q_4'$, \textsf{e} \\
+15 & 385 & 383 & none & $Q_5$, \textsf{e} \\
+16 & 48 & 46 & 60 (4 copies) & $Q_4'$, $Q_4''$ \\
+18 & 48 & 48 & 69 (3 copies) & \textsf{e}, \textsf{d}, \textsf{f} \\
+20 & 397 & 395 & none & $Q_5$, \textsf{d}, \textsf{a} \\
+24 & 61 & 61 & 92 (4 copies) & \textsf{e}, \textsf{d}, \textsf{g}, \textsf{a} \\
+25 & 737 & 735 & 85 (5 copies) & $Q_5$, $Q_5$ \\
+27 & 78 & 77 & 108 (9 copies) & $M$; \textsf{e}, \textsf{e}, \textsf{e} \\
+30 & 400 & 398 & none & $Q_5$, \textsf{d}, \textsf{e} \\
+36 & 64 & 64 & 138 (6 copies) & \textsf{e}, \textsf{d}, \textsf{g}, \textsf{f} \\
+45 & 430 & 429 & none & $M$; \textsf{e}, \textsf{e}, $Q_5$ \\
+60 & 416 & 414 & none & $Q_5$, \textsf{d}, \textsf{g}, \textsf{e} \\
+75 & 782 & 781 & none & $M$; \textsf{e}, $Q_5$, $Q_5$ \\
+81 & 123 & 121 & 324 (27 copies) & $M$; $M$, \textsf{e}, \textsf{e}, \textsf{e}, \textsf{e} \\
+125 & 1134 & 1133 & 425 (25 copies) & $M$; $Q_5$, $Q_5$, $Q_5$ \\
+%END GENERATED table_compare
+\bottomrule
+\end{tabular}
+{\footnotesize
+%BEGIN GENERATED compare_key
+\begin{verbatim}
+a  14nh_08463  oabcdefghijfkledcjmhangmiblknx1uvcdmW2j
+b  15nh_010865  pabcdefghijbcklminahmokdefglojnRKvLw-379V
+c  16nh_0267000  qabcdbefghijaeklcdmingoklphnjmpoflBlQYa-Pzbac
+d  16nh_0910128  qabcdefghiajklmbnopfjkepghodlmcniRwQSQa9mdj8c
+e  17nh_2646527  rabcdecfghijaklmhgndeloipbkqjpfnmoqxtkzwddV681n
+f  17nh_2887784  rabcdbefghijklhmngopjicdmnaqfolkpeqlZQTKeFGHy2j
+g  17nh_4082646  rabcdefgchibjklmnoalpfeqhionqdgjkpmBknLQfpFMX5i
+Q_4'  from 18nh_14071042
+   yabcdefghijklbmjihnopqrfstedcrongstmuvkpqlawxuvxw3AkRelzvJaJXH9H-
+Q_4'' from 19nh_050679993
+   zabcdefghijklmnopqrsmlkhedctuvwpxyqwvutbijaryxofgns3wBfPKsTaD8XVdo4hc
+\end{verbatim}
+%END GENERATED compare_key
+}
+\end{table}
+
+The general statement is Theorem~C: for every $2^a3^b5^c>1$ there is an explicit
+$2^a3^b5^c$-trivial knot with unknotting number one, obtained by repeating the construction of
+Theorem~\ref{thm:three} with the knot $M$ and the pieces $Q_2,Q_3,Q_5$; each step produces a
+knot with an unknotting crossing, which can serve as a piece in the next step.
+
+\section{How the computations were done and checked}\label{sec:computations}
+
+All claims about explicit knots and braids in this paper are recomputed by the script
+\texttt{verify.py}, which accompanies the paper together with the data files that it reads. It runs in
+the SageMath Docker image \cite{Sage} in less than half an hour on two processor cores. It also writes every table, the
+braid word \eqref{eq:beta}, the determinant \eqref{eq:det} and the numbers that the text takes
+from the data, so that none of them is typed by hand.
+
+\emph{Programs.} Jones and HOMFLY-PT polynomials of diagrams are computed with Regina
+\cite{Regina}, version 7.4. For the knots of Table~\ref{tab:small-homfly} the HOMFLY-PT polynomial is
+computed again with SageMath's own routine, and for the knots of Table~\ref{tab:six} the Jones
+polynomial is computed again with an independent Kauffman bracket program and, where it finishes
+within two minutes, with SageMath. For the glued knots the Jones polynomial computed by Regina is
+compared with the value recorded when the knot was found; for the knots of
+Tables~\ref{tab:ruleJ} and \ref{tab:ruleH} the exact gluing formula, computed from the
+polynomials of the pieces, gives a further independent check. For the braid $\beta$ of Theorem~A
+the HOMFLY-PT polynomial is computed a second time by our own implementation of
+Lemma~\ref{lem:Phi}: the braid is reduced in $\Hk$ by \eqref{eq:mult}, and the values
+$\Phi(g_w)$ of the $24$ basis elements are computed by Regina from the closures of positive
+permutation braids. The representations of Theorem~\ref{thm:detect}, their relations, the
+determinant \eqref{eq:det}, Lemma~\ref{lem:pure} and the Burau matrices of the braids of
+\cite{GWY} modulo $5$ are computed in SageMath. For the explicit braids $\gamma_m$ of
+Table~\ref{tab:pieces} the script checks that the word has the form
+$a_m\sigma_1^{-2}a_m^{-1}\sigma_1\sigma_2\sigma_3$ and that $\gamma_m\equiv\sigma_1^{-1}\sigma_2\sigma_3$
+in $\Hk/m$, which is what the proof of Theorem~C uses. It also checks that $a_m\in N_m$, that $a_3$ and
+$a_4$ are letter by letter the braids printed in \cite{MariaQueffelec}, and that $a_2$ equals the printed
+braid as an element of $B_4$. Unknotting claims (condition (U), the unknotting crossings
+of the pieces, the seven reductions of $M$) are checked with Regina's simplification and, if
+crossings remain, its recognition of the solid torus, which is a complete test for the unknot.
+
+\emph{What is not recomputed.} The counts of Table~\ref{tab:census} and the statement that no
+census knot is HOMFLY $5$-trivial come from a computation of the HOMFLY-PT polynomial of all
+census knots with Jones polynomial $1$ modulo some $m\geq2$; the list of those knots comes from
+the companion paper's computation over Burton's census \cite{Paper1}. The script reads these
+results from the project files but does not repeat the census computation. The search that
+produced the braid $\beta$, the twisting that produced the knots for $6$ and the pieces for $4$,
+and the searches for gluing crossings are not part of any proof and are not repeated.
+
+\emph{What the computations do not prove.} Different knots are told apart only by their
+HOMFLY-PT polynomials, up to mirror image. Crossing numbers outside the census are upper bounds
+given by diagrams, except for the lower bound of Theorem~A. We do not know whether the knot of
+Theorem~A or the knots of Section~\ref{sec:explicit} are hyperbolic. None of the results of this
+paper has been checked in a proof assistant. (A Lean proof that the Burau representation of $B_4$ is not faithful modulo $5$ is in the
+repository \emph{Formal Papers} \cite{FormalPapers}, and the library \emph{Quantum topology in
+Lean} \cite{QTLean} formalises related material; neither is used here.)
+
+\section{Questions}\label{sec:questions}
+
+\begin{question}
+Is there a $7$-trivial knot, or a HOMFLY $7$-trivial knot? Eliahou and Fromentin ask about the
+moduli $5$, $6$ and $7$ \cite{EliahouFromentin}. By Theorem~\ref{thm:commutator}, an element
+of the kernel of the Burau representation of $B_4$ modulo $7$ would give a knot with HOMFLY-PT
+polynomial $1$ modulo $7$.
+\end{question}
+
+\begin{question}
+Is there a $6$-trivial knot with fewer than $\crossingsSix$ crossings? No prime knot with at most $19$ crossings is $6$-trivial
+\cite{Paper1}.
+\end{question}
+
+\begin{question}
+What is the crossing number of the knot of Theorem~A, and what is the smallest HOMFLY $5$-trivial
+knot? Is there one with at most $24$ crossings?
+\end{question}
+
+\begin{question}
+If there is an $m$-trivial knot, is there also an $m$-trivial knot with unknotting number one? For
+such $m$, Theorem~C would then allow multiplication with every other modulus of this kind.
+\end{question}
+
+By Remark~\ref{rem:single-power}, the gluing rule gives no knots whose
+Jones polynomial is a single power $t^k\neq1$ modulo a composite number.
+
+\appendix
+\section{The braids $a_2$, $a_3$, $a_4$ and $a_5$}\label{sec:appendix}
+
+The number $i$ stands for $\sigma_i$ and $-i$ for $\sigma_i^{-1}$, and words are read from left to right.
+In the notation of \cite[Appendix~C]{MariaQueffelec}, where $\Delta=\sigma_1\sigma_2\sigma_3\sigma_1\sigma_2\sigma_1$
+is the half twist and $b$ is a positive word, $a_3$ and $a_4$ are the braids of Examples~29 and~30 written
+out,
+\[
+a_3=\sigma_2^{-1}\sigma_1^{-1}\Delta^{-14}b,\qquad a_4=\sigma_1^{-1}\sigma_3^{-1}\Delta^{-15}b,
+\]
+and $a_2$ is a word with $\lettersATwo$ letters for the braid
+$\sigma_1^{-1}\sigma_3^{-1}\sigma_2^{-1}\Delta^{-6}b$ of Example~28, which has $\lettersMQTwo$ letters as
+printed. The braid $a_5$ is ours. It was found by shortening conjugates of commutators $[T,\kappa]$ as in
+Theorem~\ref{thm:commutator}, with $\kappa$ from the braids of \cite{GWY}. Its origin is not needed:
+the script checks directly that $a_5\in N_5$.
+
+{\footnotesize
+%BEGIN GENERATED braids_a
+\begin{verbatim}
+a_2 (72 letters):
+-1 -3 -2 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3
+-2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 3 2 3 2 3 1 3 1 2 2 3 1 2 2 3 1 3 1 2 2 1
+2 1 2 3 3 1 2 2 3 1 3 1 3 1 2
+a_3 (172 letters):
+-2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2
+-1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1
+-1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1
+-2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 2 1 3 2 1 2 3 3 1 2 2 3 3 1 2 2 1 1 2 3 3
+2 3 3 2 3 1 3 1 2 2 1 2 3 3 1 2 2 2 1 3 1 2 2 2 3 1 3 1 2 2 1 2 3 3 1 2 2 3
+3 2 3 1 3 1 2 2 3 3 1 2 2 3 1 3 2 1 2 3 3 1 2 2 3 1 2
+a_4 (184 letters):
+-1 -3 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2
+-1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1
+-1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1
+-2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 -1 -2 -1 -3 -2 -1 2 3 1 3 1 2 2 3 3 2 1 2
+1 2 2 1 2 3 3 1 2 2 3 1 3 1 3 1 2 2 3 1 3 1 2 2 2 3 1 3 1 2 2 3 1 3 1 3 1 2
+2 3 3 2 1 2 1 2 2 1 2 3 3 1 2 2 3 1 2 2 3 1 3 1 2 2 3 1 3 2 1 2 3 3 1 2 2 3
+1 3 1 2
+a_5 (182 letters):
+-1 2 -3 -3 2 2 1 -2 1 1 3 3 3 -2 -2 -1 3 2 -1 -2 3 2 -1 -3 -1 -3 2 -1 -2 -2
+3 3 -2 1 -2 1 -2 -3 2 -3 -1 2 -1 -1 2 -3 2 -1 -3 -2 3 -2 1 1 -2 3 -2 -1 -3
+2 -3 2 -1 -1 2 -3 2 3 1 1 3 1 3 -2 3 -2 1 1 -2 -2 -3 2 -3 -1 -1 2 -3 2 -1
+-1 2 -3 -3 -1 -2 -2 1 -2 3 3 -2 1 -2 1 -2 -1 3 -2 -1 3 2 2 -3 2 -1 2 -3 -3
+2 -1 2 2 3 3 1 -2 1 1 -2 3 -2 1 3 1 3 2 -3 2 -1 -1 2 -3 2 -1 -3 -3 -1 -3 -1
+-2 3 -2 1 1 -2 3 -2 1 3 2 -3 2 -1 -1 2 2 3 -2 1 -2 3 -2 1 1 -2 3 3 1 2 -3
+-1 2
+\end{verbatim}
+%END GENERATED braids_a
+}
+
+% ACKNOWLEDGEMENT OF AI ASSISTANCE: wording to be decided by the author
+
+\begin{thebibliography}{99}
+
+\bibitem{ABF} V. Aiello, S. Baader, L. Ferretti, \emph{On the Jones polynomial modulo primes},
+Glasgow Math. J. \textbf{65} (2023), no.~3, 730--734. arXiv:2204.12259.
+
+\bibitem{AskitasKalfagianni} N. Askitas, E. Kalfagianni, \emph{On knot adjacency}, Topology
+Appl. \textbf{126} (2002), 63--81.
+
+\bibitem{Baader} S. Baader, \emph{Monomial reduction of knot polynomials}, preprint, 2022.
+arXiv:2205.06476.
+
+\bibitem{BFKP} C. Balm, S. Friedl, E. Kalfagianni, M. Powell, \emph{Cosmetic crossings and
+Seifert matrices}, Comm. Anal. Geom. \textbf{20} (2012), no.~2, 235--253. arXiv:1108.3102.
+
+\bibitem{K3} R. \.{I}. Baykur, R. Kirby, D. Ruberman, \emph{K3: A New Problem List in
+Low-Dimensional Topology}, Mathematical Surveys and Monographs \textbf{295}, American Mathematical Society, 2026.
+
+\bibitem{BBB} V. Bharathram, J. Birman, T. Brendle, \emph{The Burau representation of the braid group
+is faithful for $n=4$}, preprint, version 2, 14 September 2026. arXiv:2607.05283.
+
+\bibitem{Bigelow} S. Bigelow, \emph{Does the Jones polynomial detect the unknot?}, J. Knot Theory
+Ramifications \textbf{11} (2002), no.~4, 493--505. arXiv:math/0012086.
+
+\bibitem{Burton} B. A. Burton, \emph{The next 350 million knots}, 36th International Symposium on
+Computational Geometry (SoCG 2020), LIPIcs \textbf{164}, 25:1--25:17.
+
+\bibitem{Regina} B. A. Burton, R. Budney, W. Pettersson, et al., \emph{Regina: software for
+low-dimensional topology}, \url{http://regina-normal.github.io}.
+
+\bibitem{CooperLong97} D. Cooper, D. D. Long, \emph{A presentation for the image of
+$\mathrm{Burau}(4)\otimes Z_2$}, Invent. Math. \textbf{127} (1997), 535--570.
+
+\bibitem{CooperLong98} D. Cooper, D. D. Long, \emph{On the Burau representation modulo a small
+prime}, Geom. Topol. Monogr. \textbf{1} (1998), 127--138.
+
+\bibitem{EliahouFromentin} S. Eliahou, J. Fromentin, \emph{A remarkable $20$-crossing tangle},
+J. Knot Theory Ramifications \textbf{26} (2017), no.~14, 1750091. arXiv:1610.05560.
+
+\bibitem{EKT} S. Eliahou, L. H. Kauffman, M. B. Thistlethwaite, \emph{Infinite families of links
+with trivial Jones polynomial}, Topology \textbf{42} (2003), 155--169.
+
+\bibitem{HOMFLY} P. Freyd, D. Yetter, J. Hoste, W. B. R. Lickorish, K. Millett, A. Ocneanu,
+\emph{A new polynomial invariant of knots and links}, Bull. Amer. Math. Soc. \textbf{12} (1985),
+239--246.
+
+% Bibliographic data confirmed; the content was not read. Corollary 2.4 is used as quoted by
+% Howards and Luecke, Theorem 1.6.
+\bibitem{Gabai} D. Gabai, \emph{Foliations and the topology of $3$-manifolds II}, J. Differential
+Geom. \textbf{26} (1987), no.~3, 461--478.
+
+\bibitem{FormalPapers} The Formal Papers Authors, \emph{Formal Papers: A Shared Lean 4 Library and
+Formalized Paper Corpus}, 2026, \url{https://github.com/google-deepmind/formal-papers}. The package
+\texttt{arxiv/2310.02403} is in \url{https://github.com/google-deepmind/formal-papers-2023}, commit
+09f408b0, 8 December 2026.
+
+\bibitem{FranksWilliams} J. Franks, R. F. Williams, \emph{Braids and the Jones polynomial}, Trans. Amer.
+Math. Soc. \textbf{303} (1987), no.~1, 97--108.
+
+\bibitem{GanzellEtAl20} S. Ganzell, M. Gonzalez, C. Marcum, N. Ryalls, M. Santos,
+\emph{Restrictions on Homflypt and Kauffman polynomials arising from local moves}, J. Knot Theory
+Ramifications \textbf{29} (2020), no.~6, 2050036.
+
+\bibitem{GWY} J. Gibson, G. Williamson, O. Yacobi, \emph{$4$-strand Burau is unfaithful modulo
+$5$}, J. Exp. Math. \textbf{1} (2025), no.~1, 36--50. arXiv:2310.02403.
+
+\bibitem{HowardsLuecke} H. Howards, J. Luecke, \emph{Strongly $n$-trivial knots}, Bull. London
+Math. Soc. \textbf{34} (2002), 431--437.
+
+\bibitem{Ito} T. Ito, \emph{A kernel of a braid group representation yields a knot with trivial
+knot polynomials}, Math. Z. \textbf{280} (2015), 347--353. arXiv:1402.2028.
+
+\bibitem{Jones} V. F. R. Jones, \emph{Hecke algebra representations of braid groups and link
+polynomials}, Ann. of Math. \textbf{126} (1987), 335--388.
+
+\bibitem{QTLean} D. Jordan, S. Longpre (maintainers), \emph{Quantum topology in Lean},
+\url{https://github.com/formal-math-library/quantum-topology}, commit 4934c65b, 23 December 2026.
+
+\bibitem{Kalfagianni07} E. Kalfagianni, \emph{A note on quantum $3$-manifold invariants and
+hyperbolic volume}, J. Knot Theory Ramifications \textbf{18} (2009), no.~1, 33--39. arXiv:0710.0076.
+
+\bibitem{KalfagianniCosmetic} E. Kalfagianni, \emph{Cosmetic crossing changes of fibered knots},
+J. Reine Angew. Math. \textbf{669} (2012), 151--164. arXiv:math/0610440.
+
+\bibitem{Kauffman} L. H. Kauffman, \emph{State models and the Jones polynomial}, Topology
+\textbf{26} (1987), 395--407.
+
+\bibitem{LickorishMillett87} W. B. R. Lickorish, K. C. Millett, \emph{A polynomial invariant of
+oriented links}, Topology \textbf{26} (1987), 107--141.
+
+% UNVERIFIED: the original was not read; the lemma is used as quoted by Ito, Math. Z. 280 (2015).
+\bibitem{Long} D. D. Long, \emph{A note on the normal subgroups of mapping class groups}, Math.
+Proc. Cambridge Philos. Soc. \textbf{99} (1986), 79--87.
+
+\bibitem{MariaQueffelec} C. Maria, H. Queff\'elec, \emph{A fast algorithm for the Hecke
+representation of the braid group, and applications to the computation of the HOMFLY-PT polynomial and
+the search for interesting braids}, SoCG 2026, LIPIcs \textbf{367}, 76:1--76:18. arXiv:2512.06142.
+
+\bibitem{Morton} H. R. Morton, \emph{Seifert circles and knot polynomials}, Math. Proc. Cambridge
+Philos. Soc. \textbf{99} (1986), 107--109.
+
+\bibitem{Paper1} N. Noori, \emph{The smallest knots with trivial Jones polynomial modulo $5$},
+in preparation.
+
+\bibitem{Pagel} G. Pagel, \emph{On the modular Jones polynomial}, C. R. Math. Acad. Sci. Paris
+\textbf{358} (2020), no.~8, 901--908. arXiv:2008.00716.
+
+\bibitem{PrzytyckiTraczyk} J. H. Przytycki, P. Traczyk, \emph{Invariants of links of Conway
+type}, Kobe J. Math. \textbf{4} (1987), 115--139.
+
+\bibitem{Sage} The Sage Developers, \emph{SageMath, the Sage Mathematics Software System (Version 10.10)}, 2026,
+\url{https://www.sagemath.org}.
+
+\bibitem{Scharlemann} M. Scharlemann, \emph{Unknotting number one knots are prime}, Invent. Math.
+\textbf{82} (1985), 37--55.
+
+\bibitem{ScharlemannThompson} M. Scharlemann, A. Thompson, \emph{Link genus and the Conway
+moves}, Comment. Math. Helv. \textbf{64} (1989), 527--535.
+
+\bibitem{Stoimenow04} A. Stoimenow, \emph{On unknotting numbers and knot trivadjacency}, Math.
+Scand. \textbf{94} (2004), 227--248.
+
+\bibitem{Thistlethwaite87} M. B. Thistlethwaite, \emph{A spanning tree expansion of the Jones
+polynomial}, Topology \textbf{26} (1987), 297--309.
+
+\bibitem{TuzunSikora} R. E. Tuzun, A. S. Sikora, \emph{Verification of the Jones unknot
+conjecture up to $24$ crossings}, J. Knot Theory Ramifications \textbf{30} (2021), no.~3,
+2150020.
+
+\end{thebibliography}
+
+\end{document}

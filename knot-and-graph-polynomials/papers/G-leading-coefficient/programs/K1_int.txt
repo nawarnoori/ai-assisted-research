@@ -1,0 +1,6 @@
+gcd of Top over all integral S (S=2 lk): 12 ; over S even (a cup b=0, |Tors| arbitrary): 48
+rank of S mod 2 at most 0 : gcd of 2^rho*Top over 6000 random S: 48
+rank of S mod 2 at most 1 : gcd of 2^rho*Top over 6000 random S: 24
+rank of S mod 2 at most 2 : gcd of 2^rho*Top over 6000 random S: 48
+rank of S mod 2 at most 3 : gcd of 2^rho*Top over 6000 random S: 96
+rank of S mod 2 at most 4 : gcd of 2^rho*Top over 6000 random S: 192

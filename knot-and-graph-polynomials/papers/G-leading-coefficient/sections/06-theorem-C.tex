@@ -1,0 +1,168 @@
+\section{Proof of Theorem \ref{thm:C}}\label{sec:C}
+
+The plan is as follows. For $\nu=2$ the theorem follows from Theorem~A$'$ and two printed theorems, one of Garoufalidis and one of Lescop (Section~\ref{sec:nu2}). For $\nu>2$ we cut the lattice $\K$ down to a plane by inserting letters into the braid. This changes neither $Q$ nor $R$ on the plane (Section~\ref{sec:insertion}). The planes that one gets in this way are dense, and an algebraic curvature tensor is determined by its values on planes (Section~\ref{sec:planes}). Section~\ref{sec:crossed} is not needed for this proof. It contains the tensor $Q$ of a full twist, which is used in Section~\ref{sec:consequences}, and what we need to describe a second proof.
+
+\subsection{The open book}\label{sec:openbook}
+Let $n=2g+1\ge3$ be odd. Let $F$ be the double cover of the disc branched at $n$ points. It is a surface of genus $g$ with one boundary circle. Let $\tau$ be its covering involution. A braid $\beta$ lifts to a diffeomorphism $\varphi$ of $F$ that commutes with $\tau$ and is the identity near $\partial F$, and $\Sigma$ is the open book with the page $F$ and the monodromy $\varphi$. We identify $H_1(F;\Z)$ with $W$ such that $w_i$ is the lift of the arc from the $i$-th to the $(i+1)$-st point. Then $\varphi$ acts as $\bu(\beta)$, and $\omega:=\bracket{\cdot,\cdot}$ is the intersection form, for a suitable orientation. By duality we also identify $H^1(F)=H^1(F,\partial F)$ with $W$. In this identification the equation $\varphi^*a'=a$ means $a'=\varphi a$. Since the binding is connected, $H^1(\Sigma;\Z)$ is the group of the invariant classes in $H^1(F;\Z)$. So $H^1(\Sigma;\Z)=\K$. In this identification the value of a class $k\in\K$ on the lift of the arc $w_i$ is $\bracket{w_i,k}=k_{i+1}-k_i$, up to a sign that is the same for all $i$. The lifts of $w_1,\dots,w_{n-1}$ generate $H_1(\Sigma;\Z)$, so these values determine the class. The common sign does not matter for a function of four arguments.
+
+\subsection{Crossed homomorphisms, and a second proof}\label{sec:crossed}
+Let $\Curv$ be the space of the real algebraic curvature tensors on $W$. A braid $\gamma$ acts on functions of four arguments by $(\gamma u)(v)=u(\bu(\gamma)^{-1}v)$, where $v$ stands for all four arguments. A map $u\colon B_n\to\Curv$ is a \emph{crossed homomorphism} if $u(\gamma\gamma')=u(\gamma)+\gamma\,u(\gamma')$.
+
+Regard $Q_\gamma$ as a function on $W$ as in (P7), and let $\pi$ be the projection \eqref{eq:projection}. The map $\gamma\mapsto\pi Q_\gamma$ is a crossed homomorphism $B_n\to\Curv$, by \eqref{eq:cocycle} and because $\pi$ commutes with the action. Away from the fixed vectors $Q_\gamma$ need not be symmetric under the exchange of the pairs. This is why $\pi$ begins with the symmetrisation. On $\K$ we have $\pi Q_\beta=Q_\beta$ by (P7)(a) and~(b).
+
+There is a second crossed homomorphism $r\colon B_n\to\Curv$, which comes from the tensor $R$. It is constructed from differential forms on $F\times[0,1]$ in the supplement to this paper, the file \texttt{supplement-second-proof.pdf}. It has the properties
+\begin{gather}
+r(\beta)(v)=R(v)\qquad\text{if all four arguments $v$ are in }\K,\label{eq:rK}\\
+r(\gamma\gamma')=r(\gamma)+\gamma\,r(\gamma')\qquad\text{for all }\gamma,\gamma'\in B_n .\label{eq:rcross}
+\end{gather}
+
+Let $\BI_n$ be the kernel of $\bu$ on $B_n$, and let
+\[
+z_h=(\sigma_1\sigma_2\cdots\sigma_{2h})^{2(2h+1)},\qquad h\ge1 .
+\]
+Let $W_h$ be the span of $w_1,\dots,w_{2h}$, and let $\omega_h$ be the restriction of $\omega$ to $W_h$, extended by $0$ on the orthogonal complement of $W_h$ in $W$. For two alternating forms we write $(\omega_h\otimes\omega_h)(ab;cd)=\omega_h(a,b)\,\omega_h(c,d)$.
+
+\begin{lemma}\label{lem:zh}
+For every $h\ge1$ we have $Q_{z_h}=12\,\pi(\omega_h\otimes\omega_h)$ on $W$, that is,
+\begin{equation}\label{eq:zh}
+Q_{z_h}(v,v';y,y')=4\bigl(\omega_h(v,y)\omega_h(v',y')-\omega_h(v,y')\omega_h(v',y)\bigr)+8\,\omega_h(v,v')\,\omega_h(y,y').
+\end{equation}
+\end{lemma}
+\begin{proof}
+For $h=2$ this is \F{Lemma~12.1}. We repeat the argument, which works for all $h$. The word $z_h$ involves only the first $2h+1$ strands, so we first take $n=2h+1$ and $W=W_h$. There $z_h$ is the square of the full twist. It is central, and $\bu(z_h)=1$. So \eqref{eq:cocycle} gives $Q_{z_h}+Q_\gamma=Q_\gamma+\bu(\gamma)Q_{z_h}$ for every braid $\gamma$, and $Q_{z_h}$ is invariant. By (P7)(c) it is determined by its values on $W_h$. It is invariant under the maps $y\mapsto y-k\bracket{w_i,y}w_i$ for all integers $k$, and this condition is polynomial in $k$. So, over $\Q$, it is annihilated by the nilpotent maps $y\mapsto\bracket{w_i,y}w_i$. These maps generate the Lie algebra $\mathfrak{sp}_{2h}$: we identify this algebra with the symmetric square of $W_h\otimes\Q$, such that the bracket is, up to a constant factor,
+\[
+\{ab,a'b'\}=\bracket{a,a'}bb'+\bracket{a,b'}ba'+\bracket{b,a'}ab'+\bracket{b,b'}aa' ,
+\]
+and the maps are multiples of the elements $w_i^2$. Then $\{w_i^2,w_{i+1}^2\}$ is a non-zero multiple of $w_iw_{i+1}$, and $\{w_iw_k,w_{k+1}^2\}$ is a non-zero multiple of $w_iw_{k+1}$ for $i<k$. So all products $w_iw_k$ are generated. Hence $Q_{z_h}$ is invariant under $\mathfrak{sp}_{2h}$. For $h\ge2$ the representation $\Lambda^2W_h$ is the sum of the trivial one and an irreducible one. So $Q_{z_h}$ is a combination $\lambda_1T_1+\lambda_2T_2$ of the two functions
+\[
+T_1=\omega_h(v,y)\omega_h(v',y')-\omega_h(v,y')\omega_h(v',y),\qquad T_2=\omega_h(v,v')\,\omega_h(y,y').
+\]
+The Bianchi identity (P7)(b) gives $\lambda_2=2\lambda_1$. As an operator on $\Lambda^2M$, $T_1$ is the identity of $\Lambda^2W_h$ and has the trace $h(2h-1)$, and $T_2$ has the trace $h$. The trace of $Q_{z_h}$ is the number of letters $4h(2h+1)$, because each positive letter contributes $1$. So $\lambda_1h(2h-1)+2\lambda_1h=4h(2h+1)$, and $\lambda_1=4$. For $h=1$ the space $\Lambda^2W_1$ has dimension $1$ and $T_1=T_2$. The trace gives $Q_{z_1}=12\,T_2$, which is the same formula. The right side of \eqref{eq:zh} is $12\,\pi(\omega_h\otimes\omega_h)$ by \eqref{eq:projection}.
+
+For $n>2h+1$ the element $Q_{z_h}$ is the same element of $\Lambda^2M\otimes\Lambda^2M^*$, and it involves only the first $2h+1$ coordinates. By (P7)(c) on $2h+1$ strands only the components of $v,v',y,y'$ in $W_h$ matter, that is, their orthogonal projections to $W_h$.
+\end{proof}
+
+\begin{lemma}\label{lem:rzh}
+There is a sign $\varepsilon_R$, the same for all $h$ and all $n$, with $r(z_h)=\varepsilon_R\,\pi(\omega_h\otimes\omega_h)$.
+\end{lemma}
+\begin{proof}
+This is proved in the supplement. No proof in this paper uses it; only Remark~\ref{rem:johnson} does.
+\end{proof}
+
+\begin{remark}[a second proof of Theorem~\ref{thm:C}]\label{rem:second}
+The supplement contains a second proof of Theorem~\ref{thm:C}, which is independent of the one below and does not use the Casson--Walker--Lescop invariant. By Lemmas~\ref{lem:zh} and~\ref{lem:rzh} the crossed homomorphism $\pi Q-12\,\varepsilon_R\,r$ is $0$ on $\BI_n$, because this group is generated by the conjugates of $z_1$ and $z_2$, by Brendle, Margalit and Putman \cite{BMP}. By theorems of A'Campo \cite{ACampo} and of Bass, Milnor and Serre \cite{BMS} it is then of the form $\gamma\mapsto\gamma Z-Z$, which is $0$ on the fixed vectors.
+\end{remark}
+
+\begin{remark}[the second Johnson homomorphism]\label{rem:johnson}
+Let $\mathsf J_2$ be the second Johnson homomorphism, which is often called $\tau_2$. By Morita \cite[Proposition~1.1]{Morita89}, where it is called $\tau_3$, its value on the right-handed twist about a separating curve that cuts off a surface of genus $h$ is the class of $-\omega_h\otimes\omega_h$ in the quotient of the symmetric tensors in $\Lambda^2W\otimes\Lambda^2W$ by $\Lambda^4W$. Over $\Q$ the projection $\pi$ identifies this quotient with the algebraic curvature tensors. Since $\BI_n$ is generated by the conjugates of $z_1$ and $z_2$, and $\mathsf J_2$ and $r$ both commute with the action of the braids, Lemma~\ref{lem:rzh} gives $r=\pm\mathsf J_2$ and Lemma~\ref{lem:zh} gives $\pi Q=\pm12\,\mathsf J_2$ on $\BI_n$, with one sign for all $n$ in each equation. So $\pi Q$ is, up to the factor $\pm12$, an extension of $\mathsf J_2$ from $\BI_n$ to the braid group as a crossed homomorphism. Section~\ref{sec:known} says which parts of this were known.
+\end{remark}
+
+\subsection{Nullity \texorpdfstring{$2$}{2}: the theorems of Garoufalidis and Lescop}\label{sec:nu2}
+Let $L$ be an oriented link with $\mu$ components. Garoufalidis \cite[Theorem~1]{Garoufalidis} proves for every such link, without a condition on $\nu$ or $|\Tors|$, that
+\[
+i^{\sign(L)+\nu}\,\lambda(\Sigma)=\tfrac16\,J_L'(-1)+\tfrac14\,J_L(-1)\,\sign(L),\qquad J_L(t)=(-1)^{\mu-1}\,V_L(t^{-1}),
+\]
+where $J_L$ is evaluated at $t^{1/2}=i$ \cite[Remark~2.2]{Garoufalidis}, and $\lambda$ is the Casson--Walker--Lescop invariant in the normalisation of that paper. We denote by $\lambda_{\mathrm{Le}}$ the same invariant in the normalisation of Lescop's book \cite[Section~1.5]{Lescop}. We compare the conventions.
+
+\emph{The polynomial.} Replacing $s$ by $-s$ multiplies $V_L$ by $(-1)^{\mu-1}$. So $J_L$ is $V_L$ with $-s^{-1}$ in the place of $s$. This substitution fixes $s=i$, and the derivative of $t^{-1}$ at $t=-1$ is $-1$.
+
+\emph{The signature and the orientation.} Formula~(13) in \cite{Garoufalidis} says $J_L(-1)=i^{\sign(L)}\,|H_1(\Sigma;\Z)|$ for $\nu=0$. This is the formula that we use in Step~4 of Section~\ref{sec:proofAprime}. For the positive Hopf link it gives the signature $-1$, as with our convention. The manifold $\Sigma$ has there the orientation of the boundary of the double cover of the $4$-ball that is branched along a Seifert surface pushed into the ball, and this is the lifted orientation.
+
+\emph{The factor $2$.} We show that Garoufalidis' theorem holds for $\lambda=2\lambda_{\mathrm{Le}}$. Let a $3$-manifold be given by surgery on a link in $S^3$ with integral framings, whose components are indexed by a finite set, and let $E$ be its linking matrix. For a subset $I$ of the index set let $E_{\bar I}$ be the part of $E$ that belongs to the complement of $I$. Garoufalidis defines $\lambda$ \cite[Section~4.1]{Garoufalidis} as the sign of $E$ (the sign of the product of the eigenvalues that are not $0$) times
+\[
+\sum_{I\ne\emptyset}\det(E_{\bar I})\,\zeta(I)+\tfrac14\det(E)\,\sign(E)-\tfrac16\sum_{x}\det(E_{\overline{\{x\}}})+\tfrac1{12}\sum_{I\ne\emptyset}(-1)^{|I|}\det(E_{\bar I})\,\mathrm L_8(I) ,
+\]
+where $\mathrm L_8(I)$ is a polynomial in the entries of $E$, and $\zeta(I)$ comes from the Alexander polynomial of the sublink $I$. Lescop's formula \cite[1.4.1, 1.4.7, 1.4.8 and T1]{Lescop} for $\lambda_{\mathrm{Le}}$ has the coefficients $\frac18$ and $\frac1{24}$ in place of $\frac14$ and $\frac1{12}$. In place of $-\frac16$ it has $-\frac1{24}$, and for a knot her number $\zeta_{\mathrm{Le}}$ is $\frac12\Delta''(1)-\frac1{24}$ with the Alexander polynomial $\Delta$ of the knot. So $2\lambda_{\mathrm{Le}}$ is given by the formula above, if we put $\zeta(I)=\Delta''(1)$ for one component and $\zeta(I)=2\zeta_{\mathrm{Le}}(I)$ for more components; note that $2\cdot(-\frac1{24}-\frac1{24})=-\frac16$. Garoufalidis does not write out the numbers $\zeta(I)$. But the proof uses them only in equation~(9) of \cite{Garoufalidis}. This equation is linear in the numbers $\zeta(I)$, and it holds for every function $\zeta$ of links that does not depend on the framings. So the theorem holds for $\lambda=2\lambda_{\mathrm{Le}}$.
+
+Two examples confirm the factor. For the torus knot $T(3,5)$ we have $V(-1)=1$, $V'(-1)=0$ and the signature $-8$, so Garoufalidis' formula gives $\lambda=-2$. Here $\Sigma$ is the homology sphere of Poincar\'e, oriented as the boundary of the negative definite $E_8$ manifold, and its Casson invariant is $\lambda_{\mathrm{Le}}=-1$. For $T(3,6)$ see Section~\ref{sec:sign}.
+
+\emph{Result.} If $\nu\ge1$, then $V_L$ is $0$ at $s=i$, and the limit of $V_L/(t+1)$ is the derivative $-J_L'(-1)$. So
+\begin{equation}\tag{C1}\label{eq:garlimit}
+\lim_{s\to i}\frac{V_L}{t+1}=-12\;i^{\sign(L)+\nu}\,\lambda_{\mathrm{Le}}(\Sigma)\qquad(\nu\ge1).
+\end{equation}
+
+\begin{lemma}\label{lem:nu2}
+Let $\nu=2$, and let $a,b$ be a basis of $\K$. Then $Q(a,b;a,b)=12\,\ell(ab;ab)=12\,R(a,b;a,b)$.
+\end{lemma}
+\begin{proof}
+By Lescop \cite[T5.2, pp.~13--14]{Lescop}, $\lambda_{\mathrm{Le}}(\Sigma)=-|\Tors|\cdot\lk(\gamma,\gamma^+)$, where $\gamma$ is the oriented intersection of two surfaces in general position whose classes generate $H_2(\Sigma;\Z)$, and $\gamma^+$ is the parallel curve that is given by the surfaces. We take the surfaces $F_a$ and $F_b$. Then $\gamma^+$ is the intersection of parallel copies $F_a^+$ and $F_b^+$ of them. We take $F_a$ connected, which is possible because $a$ is primitive. The curve $F_a^+\cap F_b^+$ can be moved to $F_a^+\cap F_b$ inside $F_a^+$, which does not meet $F_a$. So $\lk(\gamma,\gamma^+)=\ell(ab;ab)$ by Lemma~\ref{lem:ell}(d). So \eqref{eq:garlimit} with $i^{\nu}=-1$ says that the limit of $V_L/(t+1)$ is $-12\,i^{\sign(L)}\,|\Tors|\,\ell(ab;ab)$. By Theorem~A$'$ with $j=1$ it is $-i^{\sign(L)}\,|\Tors|\,Q(a,b;a,b)$. The last equation is Lemma~\ref{lem:ell}(c).
+\end{proof}
+
+The proof of Theorem~A$'$ does not use Theorem~\ref{thm:C}, so there is no circle.
+
+\subsection{Insertion of a letter}\label{sec:insertion}
+Let $\nu\ge3$, let $h$ be a braid and $\sigma_i$ a letter, and put
+\[
+\gamma=h\sigma_ih^{-1},\qquad v=\bu(h)w_i,\qquad\beta'=\gamma\beta .
+\]
+Suppose that $\bracket{v,\cdot}$ is not $0$ on $\K$. Let $\Sigma'$ be the double branched cover for the closure $L'$ of $\beta'$, let $\K'$ be the lattice $\K$ for $\beta'$, and put $\mathcal P=\{k\in\K:\bracket{v,k}=0\}$.
+
+\begin{lemma}\label{lem:insertion}
+\begin{enumerate}
+\item[\textup{(a)}] We have $\K'=\mathcal P$, and its rank is $\nu-1$.
+\item[\textup{(b)}] The tensors $Q_{\beta'}$ and $Q_\beta$ agree on $\mathcal P$.
+\item[\textup{(c)}] The tensors $R$ of $\Sigma'$ and of $\Sigma$ agree on $\mathcal P$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) By Step~1 in Section~\ref{sec:proofAprime} the space of the vectors in $W\otimes\Q$ that are fixed by $\bu(\beta')$ is the kernel of $\bracket{v,\cdot}$ on $\K\otimes\Q$. We take the intersection with $W$.
+
+(b) By \eqref{eq:cocycle}, $Q_{\beta'}=Q_\gamma+\bu(\gamma)Q_\beta$. The map $\bu(\gamma)$ is $y\mapsto y-\bracket{v,y}v$, so it fixes the vectors of $\mathcal P$, and $\bu(\gamma)Q_\beta=Q_\beta$ on $\mathcal P$. Moreover $Q_{h^{-1}}=-\bu(h)^{-1}Q_h$, so
+\[
+Q_\gamma=Q_h+\bu(h)Q_{\sigma_i}-\bu(\gamma)Q_h .
+\]
+On $\mathcal P$ the first and the last term cancel. The value of the middle term at $(k,k';y,y')$ contains the factor $z_iz'_{i+1}-z_{i+1}z'_i$ with $z=\bu(h)^{-1}y$ and $z'=\bu(h)^{-1}y'$. Here $z_{i+1}-z_i=\bracket{w_i,\bu(h)^{-1}y}=\bracket{v,y}=0$, and in the same way $z'_{i+1}=z'_i$. So the factor is $0$.
+
+(c) The link $L$ is also the closure of $hh^{-1}\beta$, and $L'$ arises from it by inserting $\sigma_i$ between $h$ and $h^{-1}$. This changes the link only in a ball that it meets in two parallel strands. The double cover of the ball is a solid torus, before and after the change. So $\Sigma=E\cup U$ and $\Sigma'=E\cup U'$ with solid tori $U,U'$ and the same oriented manifold $E$. The core $c$ of $U$ is the lift of an arc that joins the two strands. The value of the class $k\in\K$ on $c$ is, up to sign, the difference of the colours of the two strands (Section~\ref{sec:openbook}), which is $\bracket{w_i,\bu(h)^{-1}k}=\bracket{v,k}$.
+
+\emph{Forms on $\Sigma$.} The class of $k\in\mathcal P$ is $0$ on $c$, so it is $0$ on $U$, and it contains a closed form that is $0$ near $U$. We choose such forms, linear in $k$. For $a,b\in\mathcal P$ choose $\eta_{ab}$ with $d\eta_{ab}=a\wedge b$, linear and alternating in $a,b$. Near $U$ this form is closed. Since $\bracket{v,\cdot}$ is not $0$ on $\K$, there is a closed form $\alpha$ on $\Sigma$ with $\int_c\alpha=1$. We replace $\eta_{ab}$ by $\eta_{ab}-\bigl(\int_c\eta_{ab}\bigr)\alpha$. Now $\eta_{ab}$ is $d$ of a function near $U$, and we subtract $d$ of an extension of this function, so that $\eta_{ab}$ becomes $0$ near $U$. These changes do not change $d\eta_{ab}$, and by Lemma~\ref{lem:ell}(a) they do not change $\ell$.
+
+\emph{Transfer to $\Sigma'$.} All these forms are $0$ near the boundary of $E$, so we can extend them by $0$ to $U'$. We get closed forms $a'$ and forms $\eta'_{ab}$ on $\Sigma'$ with $d\eta'_{ab}=a'\wedge b'$, and
+\[
+\ell'(ab;cd)=\int_E\eta_{ab}\wedge c\wedge d=\ell(ab;cd).
+\]
+So the tensors $R$ agree on the classes of these forms.
+
+\emph{The identification.} It remains to see that the class of $a'$ belongs to the same element $k$ of $\K'=\mathcal P$ as the class of $a$. By Section~\ref{sec:openbook} a class is determined by its values on the lifts of $w_1,\dots,w_{n-1}$ in the page at the beginning of the braid, that is, before the subword $hh^{-1}$ or $h\sigma_ih^{-1}$. On this page the colour vector is $k$ for both links, and the page lies in $E$. So $a$ and $a'$ have the same values on these curves.
+\end{proof}
+
+\subsection{Planes}\label{sec:planes}
+Let $\Gamma=\bu(B_n)$, a group of automorphisms of $W$ that preserve $\omega$.
+
+\begin{lemma}\label{lem:dense}
+The orbit $\Gamma w_1$ is dense in $W\otimes\mathbb C$ in the topology of Zariski: every polynomial function on $W\otimes\mathbb C$ that is $0$ on $\Gamma w_1$ is $0$.
+\end{lemma}
+\begin{proof}
+Let $\bar\Gamma$ be the Zariski closure of $\Gamma$ in $\Sp(W\otimes\mathbb C)$. It contains the maps $y\mapsto y-k\bracket{w_i,y}w_i$ for all integers $k$, hence for all complex $k$. So its Lie algebra contains the maps $y\mapsto\bracket{w_i,y}w_i$ for $i=1,\dots,n-1$. They generate $\mathfrak{sp}(W\otimes\mathbb C)$, as we saw in the proof of Lemma~\ref{lem:zh}. So $\bar\Gamma=\Sp(W\otimes\mathbb C)$. The closure of the orbit is invariant under $\bar\Gamma$ and contains $w_1\ne0$, and the symplectic group is transitive on the vectors that are not $0$.
+\end{proof}
+
+\begin{lemma}\label{lem:planes}
+Let $S(a,b;c,d)$ be an algebraic curvature tensor on a real vector space, that is, a function that is linear in each argument, alternating in $a,b$ and in $c,d$, symmetric under the exchange of the two pairs, and satisfies the first Bianchi identity. If $S(a,b;a,b)=0$ for all $a,b$, then $S=0$.
+\end{lemma}
+\begin{proof}
+This is well known; we recall the proof. We replace $b$ by $b+d$ and get $S(a,b;a,d)+S(a,d;a,b)=0$, so $S(a,b;a,d)=0$ by the symmetry. We replace $a$ by $a+c$ and get $S(a,b;c,d)=-S(c,b;a,d)$. So $S$ changes its sign when the first and the third argument are exchanged, and also when the first and the second are exchanged. These two exchanges generate all permutations of the first three arguments. So the three terms of the Bianchi identity are equal, and $3S=0$.
+\end{proof}
+
+The Bianchi identity is needed here: an alternating $4$-form is $0$ on all $(a,b;a,b)$.
+
+\subsection{Proof of Theorem \ref{thm:C}}
+For $\nu\le1$ both sides are $0$. Let $\nu\ge2$, and put $S=Q-12R$ on $\K_\R=\K\otimes\R$. By (P7)(a),~(b) and the construction of $R$ this is an algebraic curvature tensor.
+
+\emph{Planes from insertions.} Let $v_1,\dots,v_{\nu-2}\in\Gamma w_1$ be vectors for which the forms $\bracket{v_m,\cdot}$ are linearly independent on $\K$, and let $\mathcal P\subset\K$ be the lattice of rank $2$ on which they are all $0$. Choose braids $h_m$ with $\bu(h_m)w_1=v_m$. We insert the letters $h_m\sigma_1h_m^{-1}$ one after the other. By Lemma~\ref{lem:insertion} we get a closed braid of nullity $2$ with the lattice $\mathcal P$ in the place of $\K$, and with the same $Q$ and $R$ on $\mathcal P$. By Lemma~\ref{lem:nu2}, $S(a,b;a,b)=0$ for a basis $a,b$ of $\mathcal P$. For two other vectors of $\mathcal P\otimes\R$ the value is multiplied by the square of a determinant, so it is $0$ too.
+
+\emph{All planes.} The value $S(a,b;a,b)$ is $\mathsf q(a\wedge b)$ for a quadratic form $\mathsf q$ on $\Lambda^2\K_\R$. Fix a volume form on $\K_\R$. For $v=(v_1,\dots,v_{\nu-2})$ in $(W\otimes\R)^{\nu-2}$ let $p(v)\in\Lambda^2\K_\R$ be the element that corresponds to the form $\bracket{v_1,\cdot}\wedge\dots\wedge\bracket{v_{\nu-2},\cdot}$ of degree $\nu-2$ on $\K_\R$. It is polynomial in $v$. If the $\nu-2$ forms are linearly dependent on $\K_\R$, then $p(v)=0$. If they are independent, then $p(v)$ is a multiple, not $0$, of $a\wedge b$ for a basis $a,b$ of the plane on which they are all $0$. So $\mathsf q(p(v))$ is a polynomial in $v$ that is $0$ on the product of $\nu-2$ copies of $\Gamma w_1$. By Lemma~\ref{lem:dense}, applied to one variable after the other, it is $0$ for all $v$. Since the form on $W$ is not degenerate, every linear form on $\K_\R$ is $\bracket{v,\cdot}$ for some $v\in W\otimes\R$. So every plane in $\K_\R$ occurs. Hence $S(a,b;a,b)=0$ for all $a,b\in\K_\R$, and $S=0$ by Lemma~\ref{lem:planes}. \qed
+
+\begin{proof}[Proof of Corollary~\ref{cor:C1}]
+Present $L$ as the closure of a braid with an odd number of strands. In Theorem~A$'$ we replace $Q$ by $12R$. Since $\Topc$ is linear, this gives the factor $12^j$. The number $\Topc(R^j/j!)$ does not depend on the basis, and the common sign in the identification of $\K$ with $H^1(\Sigma;\Z)$ does not matter, because there are $4j$ arguments. So the right side without the factor $i^{\sign(L)}$ is defined by the oriented manifold $\Sigma$.
+\end{proof}
+
+\emph{Orientation.} If the orientation of $\Sigma$ is reversed, then $R$ changes its sign, and $\Topc(R^j/j!)$ is multiplied by $(-1)^j$. This agrees with the behaviour of $V_L$ for the mirror image $L^*$ of $L$. The double branched cover of $L^*$ is $\Sigma$ with the opposite orientation, $\sign(L^*)=-\sign(L)$, and $V_{L^*}$ is $V_L$ with $s^{-1}$ in the place of $s$. So the limit for $L^*$ is $(-1)^j$ times the complex conjugate of the limit for $L$, for even and for odd nullity.
+
+\subsection{The example \texorpdfstring{$T(3,6)$}{T(3,6)}}\label{sec:sign}
+This example confirms the constant $12$ with its sign, and the factor $2$ in Section~\ref{sec:nu2}, by a separate computation. The supplement uses it to find the sign $\varepsilon_R$.
+
+We take $\beta=z_1=(\sigma_1\sigma_2)^6$ on $3$ strands. By (P3) the letters $\sigma_i$ are positive crossings, so $L$ is the positive torus link $T(3,6)$. Here $\bu(\beta)=1$ and $\K=W$. For $a=w_1$, $b=w_2$ we have $\omega(a,b)=\pm1$, and Lemma~\ref{lem:zh} gives
+\[
+Q(a,b;a,b)=12\,\omega(a,b)^2=12 .
+\]
+Now we compute $R(a,b;a,b)=\ell(ab;ab)$. The components of $L$ are three regular fibres of the Seifert fibration of $S^3\subset\mathbb C^2$ whose fibres are the orbits of $\lambda(z_1,z_2)=(\lambda z_1,\lambda^2z_2)$, $|\lambda|=1$, and any two regular fibres have the linking number $+2$. The fibre $z_1=0$ is exceptional of order $2$. A regular fibre $f$ that is not in $L$ has the linking number $6$ with $L$, so its preimage in $\Sigma$ consists of two curves $f_1,f_2$. The exceptional fibre has the linking number $3$ with $L$, so its preimage is connected, and it is a regular fibre of the lifted fibration. So $\Sigma$ is a circle bundle. Its base is the double cover of the sphere branched at four points, which is a torus. Let $f'$ be another regular fibre in $S^3$ with the preimages $f_1',f_2'$, and let $S$ be a surface with the boundary $f$. The preimage of $S$ has the boundary $f_1+f_2$. It meets $f_1'$ in one point over each point of $S\cap f'$, with the same sign, because the orientation is lifted. So the linking numbers of $f_1$ and of $f_2$ with $f_1'$ have the sum $2$. They are equal, because $f_1$ can be moved to $f_2$ through fibres that are different from $f_1'$. So each of them is $+1$. The classes $a$ and $b$ come from a basis of $H^1$ of the torus. As dual surfaces we take the preimages of two curves on the torus that meet in one point. So $F_a\cap F_b$ is one fibre, with some orientation, and its parallel copy is another fibre with the same orientation. Hence $R(a,b;a,b)=\ell(ab;ab)=+1$ and $Q=12R$, in agreement with Theorem~\ref{thm:C}. Moreover $|\Tors|=1$. So Lescop's formula gives $\lambda_{\mathrm{Le}}(\Sigma)=-1$. By Theorem~A$'$ the limit of $V_L/(t+1)$ is $-12\,i^{\sign(L)}$, so Garoufalidis' theorem gives $\lambda(\Sigma)=-2$, which is again twice $\lambda_{\mathrm{Le}}(\Sigma)$.

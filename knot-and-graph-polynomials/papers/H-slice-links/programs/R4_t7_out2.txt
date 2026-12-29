@@ -1,0 +1,1 @@
+3 2 {'links': 22358, 'distinct W': 19, 'W!=prod': 19367, 'W-prod=32 mod 64': 12234}

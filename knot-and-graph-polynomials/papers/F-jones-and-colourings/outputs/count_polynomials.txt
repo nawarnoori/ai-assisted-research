@@ -1,0 +1,28 @@
+first family
+d = 4: lines 3754, different polynomials 2208, with q_2 not divisible by 3: 0
+   class (q_2/3, q_4) = (0, 1) up to sign: 2068 polynomials, for example kernel_n6_s1_1
+   class (q_2/3, q_4) = (1, 0) up to sign: 140 polynomials, for example kernel_n6_s1_1025
+d = 5: lines 13785, different polynomials 2234, with q_3 not divisible by 3: 0
+   class (q_3/3, q_5) = (0, 1) up to sign: 1823 polynomials, for example kernel_n6_s1_2887
+   class (q_3/3, q_5) = (1, 0) up to sign: 161 polynomials, for example iter_T3_6_par3_105704
+   class (q_3/3, q_5) = (1, 2) up to sign: 250 polynomials, for example blocks_n6_C0_C1
+level < d for d = 6: lines 628, different polynomials 99
+level < d for d = 7: lines 381, different polynomials 31
+second family
+d = 4: lines 10490, different polynomials 7777, with q_2 not divisible by 3: 0
+   class (q_2/3, q_4) = (0, 1) up to sign: 7760 polynomials, for example sum11_2_x0
+   class (q_2/3, q_4) = (1, 0) up to sign: 17 polynomials, for example cable10047_r3
+d = 5: lines 9209, different polynomials 6597, with q_3 not divisible by 3: 0
+   class (q_3/3, q_5) = (0, 1) up to sign: 6591 polynomials, for example sum11_27_x1
+   class (q_3/3, q_5) = (1, 0) up to sign: 6 polynomials, for example cable2392_r3
+level < d for d = 6: lines 9, different polynomials 9
+both families
+d = 4: lines 14244, different polynomials 9856, with q_2 not divisible by 3: 0
+   class (q_2/3, q_4) = (0, 1) up to sign: 9707 polynomials, for example kernel_n6_s1_1
+   class (q_2/3, q_4) = (1, 0) up to sign: 149 polynomials, for example kernel_n6_s1_1025
+d = 5: lines 22994, different polynomials 8703, with q_3 not divisible by 3: 0
+   class (q_3/3, q_5) = (0, 1) up to sign: 8286 polynomials, for example kernel_n6_s1_2887
+   class (q_3/3, q_5) = (1, 0) up to sign: 167 polynomials, for example iter_T3_6_par3_105704
+   class (q_3/3, q_5) = (1, 2) up to sign: 250 polynomials, for example blocks_n6_C0_C1
+level < d for d = 6: lines 637, different polynomials 101
+level < d for d = 7: lines 381, different polynomials 31

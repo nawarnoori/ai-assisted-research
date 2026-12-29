@@ -1,0 +1,102 @@
+% Paper F: the Jones polynomial near t=-1, the double branched cover and Fox colourings. 27 December 2026, version n.
+% It merges Paper D (version h) and Paper E (version c); CONTENT-MAP.md says where each statement of the two papers is.
+% The sections are in the folder sections, one file for each.
+% The explicit numbers are checked by verify.py.
+\documentclass[11pt,a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\cs}{\mathbin{\#}}
+\newcommand{\Fitt}{\operatorname{Fitt}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\coker}{\operatorname{coker}}
+\newcommand{\plat}[2]{\langle #1\,|\,#2\rangle}
+\newcommand{\T}{\mathsf{T}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\alt}{\operatorname{alt}}
+\newcommand{\pr}{\mathsf{p}}
+\newcommand{\inc}{\mathsf{i}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\lev}{\operatorname{lev}}
+\newcommand{\symb}{\operatorname{smb}}
+\newcommand{\bracket}[1]{\langle #1\rangle}
+\newcommand{\cwl}{\lambda_{\mathrm{CWL}}}
+\hypersetup{pdftitle={The Jones polynomial near t=-1, the double branched cover and Fox colourings},pdfauthor={Nawar Noori}}
+
+\title[The Jones polynomial and the double branched cover]{The Jones polynomial near $t=-1$, the double branched cover and Fox colourings}
+\author{Nawar Noori}
+\address{Independent researcher}
+\email{nawar.noori1@gmail.com}
+\date{Preprint, 29 December 2026}
+\subjclass[2020]{57K14 (primary), 57K10, 57K31, 57M12 (secondary)}
+\keywords{Jones polynomial, double branched cover, invariant factors, Fox colourings, Burau representation, $p$-moves, $3$-moves, Casson--Walker--Lescop invariant}
+
+% The address of the public repository.
+\input{publication-details}
+
+\begin{document}
+
+\begin{abstract}
+Write the Jones polynomial of a link as a power of $t^{1/2}$ times $c_0+c_1(t+1)+c_2(t+1)^2+\cdots$ with integers $c_j$, and let $H$ be the first homology group of the double branched cover of the link. It is classical that $|c_0|$ is the order of $H$. We prove that $c_j$ is divisible by the product of all invariant factors of $H$ except the $2j$ largest. So $p^{d-2j}$ divides $c_j$ for every prime $p$, where $p^{d+1}$ is the number of Fox $p$-colourings, and over the integers the polynomial is divisible by $(t+1)^{\lceil\nu/2\rceil}$, where $\nu$ is the first Betti number of the cover. For $p\ge5$ the exponent of $p$ in this product cannot be improved, for any group $H$ and any $j$. For $p=3$ we determine the least exponent of $3$ in $c_j$ over all links with a given group $H$, for every $H$ and every $j$; for $1\le j\le d/2$ it is larger by $1$ than the exponent in the product. (For $2j>d$ these minima are also over the choice of the power of $t^{1/2}$.) If $p=3$ and $d=4$, then exactly one of the two conditions $9\mid c_2$ and $3\mid c_4$ holds. This follows from a formula $\rho=-\lambda^2$ for a $3$-move invariant $\rho$ with values in $\F_3$, where $\lambda$ is an explicit sum over the crossings of a closed braid.
+
+As applications we refine the known congruences for the Jones polynomials of links that differ by a $p$-move. The Jones polynomial alone shows that the Chen link and the $2$-parallel of the Borromean rings are not $3$-move equivalent to trivial links, and that the second is not $3$-move equivalent to the Chen link with an additional trivial component. We also relate $c_1$ to the Casson--Walker--Lescop invariant.
+\end{abstract}
+
+\maketitle
+
+\begin{center}
+\fbox{\begin{minipage}{0.94\textwidth}\small
+\textbf{Status of this paper.} The results, proofs, programs and text were produced by AI models (Claude, by Anthropic), directed by the author, who chose the problems. The author is not able to check the proofs, and no human mathematician has read them yet. The computed results can be rerun with the programs in the public repository \repositoryaddress{} and the public knot tables that they read, with the exceptions that the file \texttt{README.md} lists. For closures of braid words, and with the homology group of the double branched cover replaced by the group that the Burau matrix of the braid gives, Theorem~\ref{thm:A}, Corollary~\ref{cor:B} and Theorem~\ref{thm:P}, and in part Theorems~\ref{thm:F} and~\ref{thm:X}, were checked by the proof assistant Lean (Section~\ref{sec:lean}). All other proofs were checked only by further AI agents and should be treated as unrefereed. Corrections are welcome. The text of this paper is released under the Creative Commons Attribution 4.0 licence; the programs in the repository are released under the MIT licence.
+\end{minipage}}
+\end{center}
+
+\input{sections/01-introduction}
+\input{sections/02-preliminaries}
+\input{sections/03-exterior-algebra}
+\input{sections/04-matrix-elements}
+\input{sections/05-divisibility}
+\input{sections/06-sharpness}
+\input{sections/07-moves}
+\input{sections/08-prime-three}
+\input{sections/09-lower-bound}
+\input{sections/10-symbols}
+\input{sections/11-tensor}
+\input{sections/12-trivial-braids}
+\input{sections/13-ring-links}
+\input{sections/14-rho}
+\input{sections/15-lowest-coefficients}
+\input{sections/16-theorem-P}
+\input{sections/17-values}
+\input{sections/18-three-moves}
+\input{sections/19-level}
+\input{sections/20-casson}
+\input{sections/21-missing}
+\input{sections/22-computations}
+\input{sections/23-confirmation}
+\input{sections/26-machine-checked}
+\input{sections/24-questions}
+
+\appendix
+\input{sections/27-given-group}
+
+
+\input{sections/25-references}
+
+\end{document}

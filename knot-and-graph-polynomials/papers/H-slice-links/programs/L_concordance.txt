@@ -1,0 +1,19 @@
+closure of sigma_1^3 | strands 2 | letters 3 | components 1 | nullity 0 | order 0 | V/(t+1)^order at s = i: (-3, 0) | trace formula agrees True
+   exponents of s and coefficients of V: 2:1 6:1 8:-1
+M | strands 3 | letters 24 | components 3 | nullity 1 | order 2 | V/(t+1)^order at s = i: (35, 0) | trace formula agrees True
+   exponents of s and coefficients of V: -12:1 -2:1 2:1 12:1
+V_M = t^-6 (1+t^5)(1+t^7): True
+M' | strands 4 | letters 31 | components 3 | nullity 1 | order 1 | V/(t+1)^order at s = i: (96, 0) | trace formula agrees True
+   exponents of s and coefficients of V: -16:1 -14:-2 -12:4 -10:-4 -8:3 -6:-2 -2:3 0:-3 2:5 4:-3 6:2 8:-1 12:1
+without the letter s_3 the added part is trivial in the free group: True
+strands at the places after beta and gamma: 1 2 4 3
+M and a split circle | strands 4 | letters 24 | components 4 | nullity 2 | order 3 | V/(t+1)^order at s = i: (0, 35) | trace formula agrees True
+   exponents of s and coefficients of V: -13:-1 -11:-1 -3:-1 -1:-1 1:-1 3:-1 11:-1 13:-1
+M' and a split circle | strands 5 | letters 31 | components 4 | nullity 2 | order 2 | V/(t+1)^order at s = i: (0, 96) | trace formula agrees True
+   exponents of s and coefficients of V: -17:-1 -15:1 -13:-2 -9:1 -7:-1 -5:2 -3:-3 1:-2 3:-2 5:1 7:-1 9:1 11:-1 13:-1
+K(1,-8) | strands 4 | letters 17 | components 3 | nullity 1 | order 2 | V/(t+1)^order at s = i: (35, 0) | trace formula agrees True
+   exponents of s and coefficients of V: -12:1 -2:1 2:1 12:1
+V of the mirror image of K(1,-8) is V_M: True
+linking numbers of M 4 -2 -2
+linking numbers of M' 4 -2 -2
+linking numbers of K(1,-8) 2 2 -4

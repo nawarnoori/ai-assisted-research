@@ -1,0 +1,58 @@
+\section{The bounds between \texorpdfstring{$\nu/2$}{nu/2} and \texorpdfstring{$\nu$}{nu}}\label{sec:intermediate}
+
+The proofs of Theorems~\ref{thm:order} to~\ref{thm:many} do not use this section. Let $L$ be any link, the closure of the braid word $\beta$ on $n$ strands. A \emph{rational Fox colouring} of the closed braid assigns a rational number to each arc such that at each crossing the sum of the two values of the lower strand is twice the value of the upper strand. The \emph{nullity} $\nu$ of $L$ is the dimension of the space of these colourings minus $1$. It is classical that $\nu$ is the first Betti number of the double cover $\Sigma$ of $S^3$ branched along $L$; the proof below does not use this. In the companion paper \cite[Corollary~1.2(3)]{PaperF} it is shown that the order of $V_L$ at $t=-1$ is at least $\nu/2$. Here we give bounds between $\nu/2$ and $\nu$, with the notation of Section~\ref{sec:prooforder}.
+
+\emph{The quadratic part.} Let $B_i$ be the endomorphism of $\Z^n$ with $e_i\mapsto2e_i+e_{i+1}$, $e_{i+1}\mapsto-e_i$ and $e_j\mapsto e_j$ for all other $j$, and let $B$ be the product of the $B_i^{\pm1}$ of the letters of $\beta$. This is the Burau matrix of $\beta$ at $t=-1$. By \eqref{eq:theta} the linear part of $\vartheta_i(A_j)$ is obtained from $B_i(e_j)$ by writing $A_k$ for $e_k$. So the linear part of $\vartheta_\beta(A_j)$ is obtained in the same way from $Be_j$. By Lemma~\ref{lem:critical}(a) for $f=A_j$ we have $\vartheta_\beta(A_j)(A,C')=A_j+\partial\Omega_0/\partial C_j$. So the part of $\Omega_0$ of degree $2$ is $\sum_{i,j}(B-1)_{ij}A_iC_j$. Let $B'$ be the matrix $1-B$ without its first row and its first column. The part of $\Omega_0'$ of degree $2$ is the quadratic form of the matrix $-B'$.
+
+The kernel of $B'$ over $\Q$ consists of the rational Fox colourings of the closed braid with the value $0$ on the first strand: if $y$ has the first coordinate $0$ and all coordinates of $(1-B)y$ except the first one are $0$, then the first one is $0$ too, because $B$ preserves the alternating sum $y_1-y_2+y_3-\cdots$. Subtracting a constant from a colouring gives a colouring, so the space of the colourings with the value $0$ on the first strand has the dimension $\nu$. So the kernel of the quadratic part, in the $2(n-1)$ odd variables, has the dimension $2\nu$. We choose linear coordinates $(y,v)$ over $\Q$, with $2\nu$ coordinates $y$ on this kernel, such that the quadratic part is a non-degenerate form in $v$. All elements of positive degree are nilpotent. So the equation $\partial\Omega_0'/\partial v=0$ has exactly one solution $v=v_{\mathrm c}(y)$. Put
+\begin{equation}\label{eq:trees}
+\mathcal T(y)=\Omega_0'(y,v_{\mathrm c}(y))=\mathcal T_1+\mathcal T_2+\cdots,\qquad\text{where }\mathcal T_k\text{ has the degree }2k+2 .
+\end{equation}
+There is no part of degree $2$, by the choice of the coordinates.
+
+\begin{proposition}\label{prop:intermediate}
+\begin{enumerate}
+\item[\textup{(a)}] If $\mathcal T_1=\dots=\mathcal T_m=0$ for some $m\ge0$, then the order of $V_L$ at $t=-1$ is at least $\lceil\nu(m+1)/(m+2)\rceil$.
+\item[\textup{(b)}] If $\mathcal T=0$, then the order is at least $\nu$.
+\item[\textup{(c)}] We have $\mathcal T=0$ if and only if every linear colouring extends to a colouring by the supersphere, that is: there is a point $z$ with values in the Grassmann algebra over $\Q$ on $2\nu$ generators, with $z\circ\vartheta_\beta=z$ and $z(A_1)=z(C_1)=0$, whose linear part has the rank $2\nu$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a), (b) After the substitution $v=v'+v_{\mathrm c}(y)$ the element $\Omega_0'$ is $\mathcal T(y)$ plus terms with at least two variables $v'$, because the derivatives in the direction of $v'$ vanish at $v'=0$. There are $2(n-1-\nu)$ variables $v'$ and $2\nu$ variables $y$. A factor $x^{-1}$ in \eqref{eq:integral} uses two variables $v'$ or, if it comes from $\mathcal T$, at least $2(m+2)$ variables $y$. So the pole is at most $n-1-\nu+\lfloor\nu/(m+2)\rfloor$, and the order is at least $\nu-\lfloor\nu/(m+2)\rfloor=\lceil\nu(m+1)/(m+2)\rceil$. If $\mathcal T=0$, the pole is at most $n-1-\nu$.
+
+(c) \emph{If.} Let $z$ be such a point. The derivatives of $\Omega_0'$ vanish at $z$ by Lemma~\ref{lem:critical}(b). The linear part of $z$ lies in the kernel of the quadratic part and has the rank $2\nu$, so we may use $y(z)$ as generators. Then $z=(y,v_{\mathrm c}(y))$ by uniqueness, and the derivatives of $\mathcal T$ are $0$ by the chain rule. So $\mathcal T$ is constant, and it is $0$.
+
+\emph{Only if.} Let $\mathcal T=0$. By definition $\partial\Omega_0'/\partial v=0$ at the point $z=(y,v_{\mathrm c}(y))$, and then $\partial\mathcal T/\partial y=0$ gives $\partial\Omega_0'/\partial y=0$. So all derivatives of $\Omega_0$ with respect to $A_i,C_i$ with $i\ge2$ vanish at $z$, where $A_1=C_1=0$. It remains to show that the derivatives with respect to $A_1$ and $C_1$ vanish.
+
+Let $(\,\cdot\,,f_1,f_2)=\rho_{p_n}\cdots\rho_{p_1}(1,0,0)$. This is an element of $\mathbb S(\mathcal O)$ with odd $f_1,f_2$. It is fixed by every $\vartheta_i$, because by \eqref{eq:quandle} $\vartheta_i$ replaces $\rho_{p_{i+1}}\rho_{p_i}$ by
+\[
+\rho_{\rho_{p_{i+1}}(p_i)}\,\rho_{p_{i+1}}=\rho_{p_{i+1}}\rho_{p_i}\rho_{p_{i+1}}\,\rho_{p_{i+1}}=\rho_{p_{i+1}}\rho_{p_i}.
+\]
+So $\vartheta_\beta(f_j)=f_j$, and Lemma~\ref{lem:critical}(a) gives $f_j(A,C')=f_j(A',C)$. In degree one $\rho_p(v)$ is $2p-v$ on the odd coordinates. So the linear parts are $2\sum_i(-1)^{n-i}\xi_i$ and $2\sum_i(-1)^{n-i}\eta_i$, with the linear parts of $\xi_i,\eta_i$ from \eqref{eq:linear}. These are
+\[
+f_1=2\sum_i(-1)^{n-i}C_i+\cdots,\qquad f_2=2\sum_iA_i+\cdots .
+\]
+For the second one, the coefficient of $A_j$ is $2(-1)^{n-j}+4\sum_{i>j}(-1)^{n-i}$, and the last sum is $1$ if $n-j$ is odd and $0$ otherwise.
+
+At $z$ we have $A_i'=A_i$ and $C_i'=C_i$ for $i\ge2$. Let $\alpha=A_1'(z)$ and $\gamma=C_1'(z)$. These are odd elements of the Grassmann algebra. All arguments of $f_j(A,C')$ and of $f_j(A',C)$ agree at $z$, except that the first has $A_1=0$, $C_1=\gamma$ and the second has $A_1=\alpha$, $C_1=0$. The degree of $f_j$ in each of $A_1$ and $C_1$ is at most one. So the two equations say
+\[
+\gamma\cdot\frac{\partial f_j}{\partial C_1}-\alpha\cdot\frac{\partial f_j}{\partial A_1}=0\qquad(j=1,2),
+\]
+with left derivatives taken at $A_1=C_1=0$ and at the values of the other variables. The coefficients of $\gamma$ and $\alpha$ in these equations are even, and their constant terms form the matrix with the rows $(\pm2,0)$ and $(0,-2)$. This matrix is invertible over $\Q$. So the matrix of the coefficients is invertible, and $\alpha=\gamma=0$. Hence all derivatives of $\Omega_0$ vanish at $z$, and $z\circ\vartheta_\beta=z$ by Lemma~\ref{lem:critical}(b). Its linear part has the rank $2\nu$.
+\end{proof}
+
+\begin{remark}\label{rem:cases}
+For $m=0$ the bound in (a) is $\lceil\nu/2\rceil$, as in \cite{PaperF}. For $m=1$ it is $\lceil2\nu/3\rceil$. In \cite[Proposition~8.3]{PaperG} this bound is proved in another way for all links for which the Bianchi--Massey tensor of $\Sigma$ is $0$. We expect that $\mathcal T_1$ corresponds to this tensor. We have not proved this.
+\end{remark}
+
+\begin{remark}
+Cochran and Melvin \cite[Theorem~2.5]{CochranMelvin} prove a bound of the same form at $t=1$: for a link with $\ell$ components and Milnor degree $d$ the order of their Ohtsuki polynomial is at least $2\ell d/(d+1)$, and it is at least $2\ell$ for infinite Milnor degree. With $d=m+1$ this is the factor in (a). The way of counting is the same.
+\end{remark}
+
+\begin{remark}\label{rem:T0}
+For every link $\nu\le\mu-1$. Indeed, $\nu+1$ is the rank of the lattice of the integral Fox colourings. This lattice is a direct summand of the group of all integral labellings of the arcs, so it injects modulo $2$ into the Fox colourings modulo $2$, and these are constant on each component. If $L$ satisfies \eqref{eq:M}, then Lemma~\ref{lem:colourings} gives $\nu\ge\mu-1$, so $\nu=\mu-1$. Then $\mathcal T=0$ by the proof of the first half of (c), with $\Q_2$ in place of $\Q$. So $\mathcal T$ vanishes for links with vanishing Milnor invariants, and in particular for slice links.
+\end{remark}
+
+\begin{remark}\label{rem:obstruction}
+If the order of $V_L$ at $t=-1$ is smaller than $\mu-1$, then some Milnor invariant of $L$ is not $0$, and $L$ is not slice, by Theorem~\ref{thm:order}. This applies to the links of \cite[Remark~8.4]{PaperG} for which the order is $\lceil2\nu/3\rceil<\nu$.
+\end{remark}

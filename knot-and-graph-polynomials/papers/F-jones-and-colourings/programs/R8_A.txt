@@ -1,0 +1,21 @@
+failures 0
+j=1 attained 5826
+j=1 bound at cap 1658
+j=1 bound stronger than Theorem 1.7 22174
+j=1 pairs 29515
+j=1 stronger bound attained 3714
+j=2 attained 2471
+j=2 bound at cap 23
+j=2 bound stronger than Theorem 1.7 11869
+j=2 pairs 26443
+j=2 stronger bound attained 897
+j=3 attained 425
+j=3 bound at cap 1
+j=3 bound stronger than Theorem 1.7 2493
+j=3 pairs 16295
+j=3 stronger bound attained 13
+j=4 pairs 4513
+links d3 odd 6395
+links d3>=4 26443
+links d3>=4, three or more factors divisible by 9 23292
+links infinite H 15742

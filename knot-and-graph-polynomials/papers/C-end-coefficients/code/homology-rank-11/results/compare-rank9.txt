@@ -1,0 +1,2 @@
+size 16: first 71 files, 1236103 entries, 628271 different, checksum 2f206561d928655b; second 64 files, 1271176 entries, 628271 different, checksum 2f206561d928655b; only first 0, only second 0
+size 17: first 32 files, 358015 entries, 358015 different, checksum 9a5186860518be06; second 64 files, 358015 entries, 358015 different, checksum 9a5186860518be06; only first 0, only second 0

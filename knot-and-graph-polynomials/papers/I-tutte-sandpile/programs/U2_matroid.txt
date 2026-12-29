@@ -1,0 +1,12 @@
+$ python3 U2_matroid.py
+R_10 unimodular True factors [1, 3, 3, 3, 6] Fitt_2 9 N00,N10,N01 162 195 195 in Fitt_2: False False
+M(K_5) unimodular True factors [1, 5, 5, 5] Fitt_2 5 N00,N10,N01 125 110 222 in Fitt_2: True False
+M*(K_5) unimodular True factors [1, 1, 1, 5, 5, 5] Fitt_2 5 N00,N10,N01 125 222 110 in Fitt_2: False True
+K_5 N[0,1]=222 mod p 2 claimed 2
+K_7 N[0,1]=68295 mod p 3 claimed 3
+K_11 N[0,1]=25201854045 mod p 5 claimed 5
+K_13 N[0,1]=26667815195274 mod p 6 claimed 6
+K_17 N[0,1]=70964911709203684440 mod p 8 claimed 8
+K_19 N[0,1]=166855112441313024389625 mod p 9 claimed 9
+K_23 N[0,1]=1698290885721959150222444964351 mod p 11 claimed 11
+exit 0

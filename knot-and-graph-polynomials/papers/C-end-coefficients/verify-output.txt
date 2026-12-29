@@ -1,0 +1,389 @@
+--- 1. Finite claims about bipartite graphs
+   rank 2 | pairs 1 | {|f|: (pairs, fewest vertices)} = {1: (1, 2)}
+ok      rank 2: 1 pairs of spanning sets
+ok      rank 2: |f| = 1
+   rank 4 | pairs 16 | {|f|: (pairs, fewest vertices)} = {0: (6, 4), 1: (9, 4), 2: (1, 6)}
+ok      rank 4: 16 pairs of spanning sets
+ok      rank 4: |f| <= 2, and 2 only for the hexagon
+   rank 6 | pairs 8464 | {|f|: (pairs, fewest vertices)} = {0: (3493, 6), 1: (3563, 6), 2: (980, 7), 3: (280, 10), 4: (112, 11), 5: (21, 12), 6: (14, 13), 8: (1, 14)}
+ok      rank 6: 8464 pairs of spanning sets
+ok      rank 6: |f| >= 2 needs at least seven vertices
+   two hexagons joined by a partial matching, {rank: number} = {8: 337, 10: 7692, 12: 5298}
+ok      two hexagons: 13,327 matchings, smallest rank 8
+--- 2. Tangle identities
+ok      (s^r + zeta) * eta = -A^3 (eta + s) on both basis tangles, hence for every s
+ok      eta + zeta = [0]
+--- 3. Two round circles, one above the other, and their parallels
+   n = 1: crossings 2, s_A = 1, extreme degree 2, largest degree 2, coefficient -1
+ok      n = 1: 2n^2 crossings, s_A = n, bracket (-A^2-A^-2)^(2n-1), extreme coefficient -1
+   n = 2: crossings 8, s_A = 2, extreme degree 10, largest degree 6, coefficient 0
+ok      n = 2: 2n^2 crossings, s_A = n, bracket (-A^2-A^-2)^(2n-1), extreme coefficient 0
+   n = 3: crossings 18, s_A = 3, extreme degree 22, largest degree 10, coefficient 0
+ok      n = 3: 2n^2 crossings, s_A = n, bracket (-A^2-A^-2)^(2n-1), extreme coefficient 0
+--- 4. Prime knots with at most 12 crossings
+   knots: 2977 | d: number of knots {0: 1851, 1: 96, 2: 788, 3: 180, 4: 47, 5: 10, 6: 2, 7: 3}
+ok      2,977 prime knots read
+ok      no failure: 2-parallel: +-1 without loops, 0 with loops
+ok      no failure: Bae-Morton formula
+ok      no failure: Conjecture C
+ok      no failure: Theorem A
+ok      no failure: Theorem B
+ok      no failure: crossing number differs from the name
+ok      no failure: d >= g + number of zeros
+ok      no failure: genus three lemma
+ok      no failure: genus two lemma
+ok      no failure: own bracket differs from Regina
+ok      no failure: potential ends <= kappa(g)
+ok      no failure: rank <= 2g
+   larger end, d = 2: {8: 2, 9: 2, 10: 2, 11: 3, 12: 3}  d = 3: {9: 2, 10: 2, 11: 3, 12: 4}
+ok      d = 2: the maximum equals floor((c-2)/3) for c = 8..12
+ok      d = 3: the maximum equals floor(c/4)+floor((c+1)/4)-2 for c = 9..12
+   smallest reduced table diagram with a loop and a potential end not 0 on that side (c, name, side, D, double by bracket, double by loops): (9, '9nh_6', 'b', 2, 0, 0)
+ok      9nh_6: the potential end is +-2 for the diagram and 0 for its 2-parallel
+   d = 4 without an end +-1: {11: 1, 12: 11} [('11nh_068', '11n_95'), ('12nh_298', '12n_0280'), ('12nh_321', '12n_0323'), ('12nh_326', '12n_0706'), ('12nh_349', '12n_0452'), ('12nh_387', '12n_0375'), ('12nh_391', '12n_0253'), ('12nh_441', '12n_0356'), ('12nh_498', '12n_0254'), ('12nh_536', '12n_0811'), ('12nh_638', '12n_0729'), ('12nh_746', '12n_0873')]
+ok      the twelve exceptions are 11n95 and the eleven knots of Table 1 of Dasbach and Lowrance
+--- 5. Rings of rational tangles
+ok      (-1/k, 2/3, ..., 2/3), k = 2, 3, 4, n = 2..13: span c-2, ends 1 and n, determinant 3^(n-1)(2nk-3)
+ok      (-1/k, 1/2, ..., 1/2), k = 2, 3, n = 2..13: span c-2, ends 1 and n, determinant 2^(n-1)(nk-2)
+   n = 2, k = 2: prime table knots with 8 crossings and the same |coefficients|: ['8nh_2']
+ok      such a table knot exists for n = 2, k = 2
+   n = 2, k = 3: prime table knots with 9 crossings and the same |coefficients|: ['9nh_7']
+ok      such a table knot exists for n = 2, k = 3
+   n = 2, k = 4: prime table knots with 10 crossings and the same |coefficients|: ['10nh_32']
+ok      such a table knot exists for n = 2, k = 4
+   n = 3, k = 2: prime table knots with 11 crossings and the same |coefficients|: ['11nh_164']
+ok      such a table knot exists for n = 3, k = 2
+   n = 3, k = 3: prime table knots with 12 crossings and the same |coefficients|: ['12nh_770']
+ok      such a table knot exists for n = 3, k = 3
+ok      K # mirror K for k = 2, n = 2..13: span 2c-4 and both ends of size n
+ok      Manchon, Theorem 5: 12(r+s)+2 crossings minus span 9(r+s)+3 is 3(r+s)-1
+   Manchon K(2,2;2,2): crossings 21, components 1, span 16, ends 2 -2
+ok      K(2,2;2,2): a knot, 3(r+s)+9 crossings, span 3(r+s)+4, difference 5, ends r and s
+ok      K(2,2;2,2): the displayed exponents 35 and -37 are the potential extreme ones with coefficient 0, the true degrees are 31 and -33
+   Manchon K(2,3;2,2): crossings 24, components 1, span 19, ends 2 3
+ok      K(2,3;2,2): a knot, 3(r+s)+9 crossings, span 3(r+s)+4, difference 5, ends r and s
+ok      K(2,3;2,2): the displayed exponents 40 and -44 are the potential extreme ones with coefficient 0, the true degrees are 36 and -40
+   Manchon K(3,2;2,2): crossings 24, components 1, span 19, ends -3 -2
+ok      K(3,2;2,2): a knot, 3(r+s)+9 crossings, span 3(r+s)+4, difference 5, ends r and s
+ok      K(3,2;2,2): the displayed exponents 42 and -42 are the potential extreme ones with coefficient 0, the true degrees are 38 and -38
+   Manchon K(3,3;2,2): crossings 27, components 1, span 22, ends -3 3
+ok      K(3,3;2,2): a knot, 3(r+s)+9 crossings, span 3(r+s)+4, difference 5, ends r and s
+ok      K(3,3;2,2): the displayed exponents 47 and -49 are the potential extreme ones with coefficient 0, the true degrees are 43 and -45
+--- 5b. Theorem B with the number of components, and the kernel of the Laplacian matrix
+ok      12n_814: d = 3 and ends 4 and 1; with an unknot added c - span V = 2 and the end 4 exceeds the bound 3
+   1424 links, 425 of them with d = 2; the bound is attained for (mu, c) in [(2, 7), (2, 8), (2, 9), (2, 10), (2, 11), (3, 6), (3, 8), (3, 9), (3, 10), (3, 11), (4, 8), (4, 10), (4, 11), (5, 10)]
+   non-alternating links with at most 7 crossings and more than one component (c, mu, d, larger end): {'L6n1': (6, 3, 2, 2), 'L7n1': (7, 2, 2, 1), 'L7n2': (7, 2, 2, 2)}
+ok      Theorem B with the number of components holds for all links of the table with at most 11 crossings
+ok      the bound is attained for every pair (mu, c) for which the table has a link with d = 2, and all these pairs are among those of the paper
+ok      non-alternating links with at most 7 crossings: L6n1 (3 components), L7n1 and L7n2 (2 components)
+   random closed braids: 9370 diagrams, 1500 with c(D) - span V = 2 and determinant not 0, by components {1: 543, 2: 689, 3: 231, 4: 36, 5: 1}, 331 different (components, crossings, bracket)
+ok      the bound holds for all of them
+ok      both Laplacian matrices have a kernel of dimension mu, and |bracket at A = 1| is 2^(mu-1), for all links of the table and every fifth random diagram
+ok      the 41 Montesinos links with mu >= 2 components and at most 16 crossings: d = 2, larger end n = the bound, number of components, determinant
+ok      they give all pairs (mu, c) with 2 <= mu, c <= 16 for which the paper says that the bound is attained
+ok      for mu >= 3 and all other c >= 8 the minimum is floor((c-2)/2), and neither mu = c/2 nor mu = (c-3)/2
+--- 6. Numbers read from recorded output files (these runs are not repeated here)
+   d = 2 (94102265, [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5])
+   d = 3 (75029605, [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [1, 2, 2, 3, 4, 4, 4, 5, 6, 6, 6, 7])
+   d = 4 (67988944, [10, 11, 12, 13, 14, 15, 16, 17, 18, 19], [1, 2, 3, 3, 3, 3, 3, 3, 3, 3], [1, 2, 3, 5, 5, 6, 7, 7, 8, 10])
+ok      census, d = 2, c = 8..19: maximum floor((c-2)/3), smaller end 1
+ok      census, d = 3, c = 9..19: maximum as in Conjecture C, smaller end 1
+   first program: 59937 + 168030 = 227967 knots, of which d <= 3: 197390
+   second program: diagrams with 12 crossings 129282048 | c(D)-span <= 3: 4235982 | 10 crossings, difference 4, no end +-1: 128
+   links, difference 2, maxima: [('2', '0'), ('3', '0'), ('4', '1'), ('5', '0'), ('6', '2'), ('7', '2'), ('8', '3'), ('9', '3'), ('10', '4'), ('11', '4'), ('12', '5')]
+ok      no failure in any recorded output
+ok      links, c = 6..12: maximum floor((c-2)/2)
+ok      no exception with difference 4 below 10 crossings
+--- 7. The constants kappa(r)
+   exhaustive search, r = 1: 2 sets of cuts, largest |f| = 1
+ok      kappa(1) = 1 by a search written for this script
+   exhaustive search, r = 2: 13 sets of cuts, largest |f| = 2
+ok      kappa(2) = 2 by a search written for this script
+   exhaustive search, r = 3: 261 sets of cuts, largest |f| = 3
+ok      kappa(3) = 3 by a search written for this script
+   exhaustive search, r = 4: 12253 sets of cuts, largest |f| = 5
+ok      kappa(4) = 5 by a search written for this script
+ok      the hexagon diagram with 6 crossings has 3 components, and its matrix M+I has a kernel of dimension 2
+ok      zigzag graphs, g = 1..13: 4g-2 vertices, rank 2g, f = (-1)^g F_(g+1)
+ok      the two steps of the recursion, g = 3..13
+ok      their diagrams and the doubled ones: all-A state one circle, genus g, all crossings loops, f as before
+ok      the doubled diagrams are knot diagrams with 8g-4 crossings, g = 1..13
+ok      the doubled diagrams for g = 1..10: no B-loop, lowest coefficient of V is (-1)^g F_(g+1), highest is 1, span V = c - g
+ok      alpha read off the bracket itself for g = 1..6 (12 diagrams)
+ok      all 1^2 pairs of triangulations of two 3-gons: largest |f| is F_3 = 2
+ok      all 2^2 pairs of triangulations of two 4-gons: largest |f| is F_4 = 3
+ok      all 5^2 pairs of triangulations of two 5-gons: largest |f| is F_5 = 5
+ok      all 14^2 pairs of triangulations of two 6-gons: largest |f| is F_6 = 8
+ok      all 42^2 pairs of triangulations of two 7-gons: largest |f| is F_7 = 13
+ok      all 132^2 pairs of triangulations of two 8-gons: largest |f| is F_8 = 21
+   random reduced graphs by rank: {2: 13, 3: 442, 4: 445, 5: 419, 6: 422, 7: 446, 8: 374, 9: 336, 10: 253}
+   how often each statement was tested: {'classes with 2r-1 vertices': 6497, 'first step': 83454, 'trees that are stars': 2922, 'components': 12017, 'places of case (b)': 43346, 'second step': 7732, 'places of the corollary': 4027, 'graphs with |Y| = r': 456}
+ok      the lemmas and bounds behind the upper bounds on 9184 listed and 3150 random reduced graphs
+ok      |f| <= F_(r+1) on all of them
+ok      the zigzag graphs are reduced and have 2r-1 vertices in each class, r = 1..13
+ok      the zigzag graphs Gamma_m are reduced with 2m-3 vertices in each class, m = 2..41
+   the graph with delta = -1: 42 vertices, rank 15 | smallest delta and sum for the two trees: [(0, 0), (-1, 2)]
+ok      a reduced graph with 42 vertices for which delta = -1 occurs; the sum of delta is not negative
+   places of the corollary: 540, of which in graphs that are not reduced: 516; graphs with |Y| = r and two parts: 999
+ok      the corollary on the Fibonacci step, without the hypotheses 'reduced' in (1) and 'connected' in (1) and (2)
+ok      theta = 1.6956208: digits in the text, factors of the two steps are 1, 89*2^(r-10) is better for r = 11, 12, 13 only
+ok      formula for f of a graph with a split, 2000 random cases
+ok      maximum at the corners of the hexagons is F_(s+t) for 2 <= s, t <= 25
+ok      every graph with five vertices is a circle graph (34 graphs, all chord diagrams with five chords)
+ok      first program, r = 2: largest |f| 2, 1 entries reach it, all isomorphic to the zigzag graph
+ok      second program, r = 2: largest |f| 2, 1 entries reach it, all isomorphic to the zigzag graph
+ok      first program, r = 3: largest |f| 3, 3 entries reach it, all isomorphic to the zigzag graph
+ok      second program, r = 3: largest |f| 3, 3 entries reach it, all isomorphic to the zigzag graph
+ok      first program, r = 4: largest |f| 5, 4 entries reach it, all isomorphic to the zigzag graph
+ok      second program, r = 4: largest |f| 5, 4 entries reach it, all isomorphic to the zigzag graph
+ok      first program, r = 5: largest |f| 8, 7 entries reach it, all isomorphic to the zigzag graph
+ok      second program, r = 5: largest |f| 8, 7 entries reach it, all isomorphic to the zigzag graph
+ok      first program, r = 6: largest |f| 13, 11 entries reach it, all isomorphic to the zigzag graph
+ok      second program, r = 6: largest |f| 13, 11 entries reach it, all isomorphic to the zigzag graph
+   sets of cuts examined: {(2, 'first'): 7, (2, 'second'): 6, (3, 'first'): 153, (3, 'second'): 80, (4, 'first'): 7345, (4, 'second'): 2670, (5, 'first'): 833919, (5, 'second'): 231585, (6, 'first'): 153269049, (6, 'second'): 34789508}
+ok      program A, r = 7: the merge file ends with COMPLETE and has 9,041 of 9,041 parts
+ok      every part number from 0 to 9,040 occurs once in both runs, and both print the same graphs in each part
+ok      corrected program A, r = 7: all 9,041 parts, the same graphs in each part as the first run, the same number of sets in each part as the version with Naji's equations
+ok      the graph with |f| = 21, from its chord word: 13 + 13 vertices, rank 7, reduced, f = -21, isomorphic to the zigzag graph Gamma_8
+   classes by |f|: {14: 8, 15: 9, 16: 6, 17: 2, 18: 1, 19: 1, 21: 1}
+ok      programs A and B, r = 7: the same 28 classes, numbers as in the text, only Gamma_8 with |f| = 21
+ok      program B, r = 7: 951,401 different tasks, largest |f| 21 (read from its log)
+ok      rules tested for r = 4, 5, 6: 15, 145, 2145 classes and no difference (read from the log)
+ok      program B, r = 3: 22 different tasks, largest |f| 3 (read from the output of referee O)
+ok      the program without the rules (i) to (vii) finds 15 and 145 classes for r = 4 and 5 (read from its output)
+   sets of cuts examined for r = 7: [52267791, 50468528] 228982948
+ok      connected simple graphs with 8 points: 11,117 in all, 10,283 with at most 18 edges
+   programs C, D and E
+ok      program E in its second mode, r = 2, smaller class 2 to 4: the same 1 graphs
+ok      programs C, D and E, r = 2: complete runs, the same 1 graphs, the same largest |f| for each pair of sizes, largest 2
+ok      program E in its second mode, r = 3, smaller class 3 to 6: the same 3 graphs
+ok      programs C, D and E, r = 3: complete runs, the same 3 graphs, the same largest |f| for each pair of sizes, largest 3
+ok      program E in its second mode, r = 4, smaller class 4 to 8: the same 15 graphs
+ok      programs C, D and E, r = 4: complete runs, the same 15 graphs, the same largest |f| for each pair of sizes, largest 5
+ok      programs C, D and E, r = 5: complete runs, the same 145 graphs, the same largest |f| for each pair of sizes, largest 8
+   r = 6, graphs which occur with two pairs of class sizes: [[('8', '10'), ('9', '9')]]
+ok      programs C, D and E, r = 6: complete runs, the same 2145 graphs, the same largest |f| for each pair of sizes, largest 13
+ok      programs C, D and E, r = 7: complete runs, the same 43032 graphs, the same largest |f| for each pair of sizes, largest 21
+ok      the numbers of graphs for r = 2..7 are 1, 3, 15, 145, 2145 and 43,032
+ok      program C, stored logs: every part once, for r = 8 with 8 to 15 edges and for r = 9 with 16 edges
+ok      program D, stored log: every part once, for r = 8 with 8 to 15 chords and for r = 9 with 9 to 17 chords
+ok      all stored graphs for r = 8 and 9: sizes, rank, f, reduced, two neighbours at each vertex (a wrong entry stops the script)
+ok      r = 8: C and D have the same 64 graphs with |f| >= 22, largest 34, only Gamma_9 reaches it
+   r = 9, |f|: number of graphs {35: 43, 36: 35, 37: 7, 38: 9, 39: 20, 40: 15, 41: 9, 42: 4, 43: 2, 44: 3, 45: 2, 46: 2, 47: 1, 49: 1, 50: 1, 55: 1} | smaller class 16: [35, 36, 36, 38, 39, 40, 42]
+ok      r = 9, smaller class 16: C and D have the same 7 graphs with |f| >= 35, largest 42
+ok      r = 9, program D: 155 graphs with |f| >= 35, 148 of them with sizes 17, 17; largest 55, then 50; only Gamma_10 reaches 55
+ok      largest |f| for each pair of sizes, r = 8 (all) and r = 9 (smaller class 16): the same in the logs of C and D
+ok      r = 9, smaller class at most 15: largest 34 in the log of D
+ok      the table Q_largest_by_sizes.txt: the largest |f| for each pair of class sizes, r = 3..8, as in the complete runs
+ok      program E, stored logs: every part once, for r = 8 with 8 to 15 chords and for r = 9 with 9 to 17 chords (144 parts)
+ok      r = 8 and 9: program E has the same 64 and 155 graphs as D
+ok      r = 8 and 9: the same largest |f| and the same number of sets X for each pair of sizes in the logs of D and E
+ok      r = 9, smaller class at most 15: largest 34 in the log of E
+ok      m(7, 12) = 16 also from the graphs of programs A and B
+ok      r = 7: the graphs with |f| >= 14 in the list of C are the 28 graphs of programs A and B
+   m(r-1, 2r-4): {6: 6, 7: 10, 8: 16, 9: 26, 10: 42}
+ok      hexagon and Gamma_(r-2), r = 4..10: rank r-1, both classes 2r-4, |f| = 2F_(r-2)
+ok      m(r-1, 2r-4) = 2F_(r-2) for r = 4..10, not for r = 3; 4F_(r-2) <= F_(r+1) for r = 4..55
+ok      an edge, a hexagon and two hexagons attain m(2, 2) = 1, m(3, 4) = 2 and m(4, 6) = 4
+ok      the bound max(kappa(r-1) + kappa(r-2), 2m(r-1, 2r-4)) is F_(r+1) for r = 3..10
+   largest |f| found for |X| = 1..7 on 20,000 random graphs: [1, 1, 2, 2, 2, 2, 2] bounds: [1, 1, 2, 2, 3, 4, 5]
+   the same in the lists for r = 2..9: [0, 0, 2, 2, 3, 4, 5]
+ok      the inequalities for the bounds 1,1,1,2,2,3,4,5; no random graph and no listed graph above them; the listed graphs reach them for |X| = 5, 6, 7
+   ranks 9 to 13: direct searches with programs C and E, extension with programs F and G
+ok      program C, rank 9: every part once for 9 to 17 edges (64 parts each); the same largest |f| for each pair of sizes as D and E
+ok      program C, rank 10: every part once for 17 and 18 edges (512 parts) and for 19 edges
+ok      program E, rank 10: every part once for 10 to 18 chords
+ok      rank 10, smaller class 17 and 18: the same largest |f| for each pair of sizes in the logs of C and E
+ok      rank 10, classes 19, 19: largest |f| 89 in the log of C
+   m(10, s): {10: 11, 11: 14, 12: 18, 13: 25, 14: 29, 15: 36, 16: 47, 17: 55, 18: 68, 19: 89} | m(9, s): {9: 8, 10: 11, 11: 14, 12: 18, 13: 22, 14: 29, 15: 34, 16: 42, 17: 55}
+ok      m(10, s) = 25, 29, 36, 47, 55, 68 for s = 13..18, and m(9, 15), m(9, 16), m(9; 17, 18) = 34, 42, 55
+ok      rank 10 without a direct search: graphs in L(10) with a class of at most 17 vertices have |f| <= 60, and 2m(9, 15) = 68
+ok      kappa(11): max(89 + 55, 2m(10, 18)) = 144
+   bounds for m(11, s) from the corollary: {4: 2, 5: 3, 6: 4, 7: 5, 8: 7, 9: 9, 10: 12, 11: 15, 12: 19, 13: 25, 14: 32, 15: 43, 16: 51, 17: 65, 18: 81, 19: 97}
+ok      m(11, 19) <= 97 by the corollary; the terms are 89, 55 + 42 = 97 and 2 * 47 = 94
+ok      m(11, 20) <= 116: graphs without adjacent vertices of degree 2 have |f| <= 110; so kappa(12) <= max(144 + 89, 232) = 233
+ok      m(11, 20) >= 110: the hexagon and Gamma_10
+ok      m(10, 16) <= 47 also without the direct search: at most 15 vertices give 40, no two adjacent vertices of degree 2 give 44, and program G finds nothing with |f| >= 48
+ok      the bound m(10, 16) <= 50 from the corollary is enough for kappa(12)
+ok      kappa(13): m(11, 19) <= 94, m(12, 21) <= 188 and 2m(11, 19) <= 188, so kappa(13) <= max(233 + 144, 376) = 377
+   bounds behind kappa(13): m(11, 18) <= 81  m(12, 21) <= 162
+ok      rank 9: the list of C has the same 155 graphs with |f| >= 35 as D and E
+ok      rank 10, smaller class 17 and 18: C and E have the same 141 and 97 graphs with |f| >= 50
+ok      rank 10, smaller class 18: only the hexagon with Gamma_9 has |f| = 68, the next value is 65
+ok      rank 10, classes 19, 19: 760 graphs with |f| >= 50 in the list of C; largest 89, only Gamma_11 reaches it
+ok      program E, rank 10, 19 chords: every one of 80 parts once; only classes 19, 19, largest |f| 89
+ok      rank 10, classes 19, 19: C and E have the same 760 graphs with |f| >= 50
+ok      rank 10: 11 graphs with |f| >= 73, all with two adjacent vertices of degree 2; values as in the text
+ok      program F: all 17 runs ended, with bounds that are at least the proved ones
+ok      program G, corrected: all parts of 15 runs ended, with bounds that are at least the proved ones
+ok      F and G find the 11 graphs of the direct search for r = 10, classes 19, 19, |f| >= 73, and no graph in any other run
+ok      program F, run again for r = 11 and 12 (7 runs): no graph
+   rank 6, classes 9, 9, |f| >= 8: 5 graphs in the list, F finds 5, G finds 5
+   rank 6, classes 9, 10, |f| >= 8: 1 graphs in the list, F finds 1, G finds 1
+   rank 6, classes 10, 10, |f| >= 8: 3 graphs in the list, F finds 3, G finds 3
+ok      F and G against the complete list for rank 6, classes 9, 9 to 10, 10, |f| >= 8
+ok      program G uses the graph with two components and classes 8, 10 or 9, 9 (the error that was corrected)
+ok      m(11, 20) = 110 = 2 * F_10 from the lists for rank 11 with a smaller class of 20 vertices; smaller classes give at most 97
+ok      program W, stored results: 780 parts, each once, and their trees add up to all trees; 9.6 core-hours
+ok      program W: the table of all sizes holds these sums
+ok      programs W and E: the same numbers of sets and the same largest |f| for all 32, 41 and 51 pairs of class sizes for r = 8, 9, 10, and for both pairs for r = 11 with 20 vertices
+ok      program W, run again for r = 2..8 with all sizes, and for r = 9 (16, 17), r = 10 (19) and r = 11 (21): the stored numbers
+ok      second argument, from the lists of W alone: kappa(r) <= F_(r+1) for r = 2..13, with m(11, 19) <= 89, m(12, 21) <= 162 and m(12, 22) <= 178
+ok      the referee's script for these bounds gives its stored output
+ok      the stored graph for r = 12 with |f| = 178, computed again: 22 + 22 vertices, reduced, every vertex with two neighbours, rank 12
+ok      stored comparisons of the graphs of W with the lists of C and E for large |f|: no difference
+ok      program F on the graphs of W, thresholds 95 and 189: no graph
+ok      377 * 2^(g-13) is the better bound for 13 <= g <= 16, and the bound with 1.677 from g = 17 on
+--- 7b. Homology of the independence complexes
+   graphs with b > |f| for r = 2..6: {2: 0, 3: 0, 4: 1, 5: 39, 6: 592}
+ok      r = 2..6, integer matrix reduction: homology free for all 1, 3, 15, 145, 2145 graphs, Euler characteristic +-f, largest b = F_(r+1)
+ok      largest b with a class of at most 2r-2 vertices: 4, 6, 10 for r = 4, 5, 6
+ok      b = |f| for r = 2, 3; the only graph of L(4) with b > |f| is two hexagons with a common vertex, with ranks 1, 1 in degrees 2, 3
+ok      the independence complex of Gamma_m, m = 2..8, has homology of rank F_m in degree m-2 only
+ok      r = 2..5, every vertex v: b(G) <= b(G-v) + b(G-N[v]); the largest b(G) + b(G-v) + b(G-N[v]) is 2F_(r+1)
+ok      chains of r = 1..4 hexagons: F_(r+2) in degree 2r-1 only, and rank at least r+2 for r >= 2
+ok      the numbers (1, 2, 1) for both sides give 10 > F_6 = 8
+ok      stored output for r = 2..8: nothing uncertified, no torsion, largest b = F_(r+1); 16 and 26 if a class has at most 12 and 14 vertices (r = 7, 8)
+ok      stored comparison for r = 7: 43,032 graphs, no difference
+ok      20,000 random trees with a graph: |f| <= 2^(eta rho + gamma |X|) and |f| <= 2^(rho-1); 2146 of them exceed F_(rho+1)
+ok      complete graph on the r+1 leaves of a cubic tree, r = 2..7: rank r and |f| = 2^(r-1)
+--- 7c. The bound with the constant 1.677
+ok      lambda = 4716275733/4426816000, and lambda, xi, zeta >= 1
+ok      the 13 inequalities hold with exact fractions, and (S1) is an equality
+ok      lambda xi^2 zeta^2 = 1.677 and 1/(xi zeta) = 1677/2104 < 0.798
+ok      the bound is above F_(r+1) and below theta^(r+1)/2 for r = 1..40
+ok      it is below 233 * 2^(r-12) for r = 15..40 and above it for r = 13 and 14
+ok      at the weights of the limit the sums above 1 are those of I4.b, I4.c, T.a3 and N.c
+   smallest rate for the 13 inequalities: 1.67636
+ok      20,000 random pictures: |f| <= Phi; f is not 0 for 15829 of them, 547 exceed F_(rho+1)
+   largest |f|/Phi: 0.892229 | hexagon: 0.892229
+ok      the hexagon gives |f|/Phi = 0.8922..., and no random picture gives more
+ok      stored totals of the second test program: 12,469,919 pictures
+   the exception in the remark on the golden ratio
+ok      it is the stored graph, and it is a circle graph (Naji's equations)
+ok      15 + 15 vertices, reduced, rho = 8, |f| = 17, four vertices with two neighbours, no two of them adjacent
+ok      all eight pairs of terms: |f| = 5 and 12, and rank 7 before and after the reduction
+ok      stored runs of the second program: no exception for rank 7, one for rank 8
+ok      stored counts of the first program: 107,320 planar pictures with 4 to 8 points
+ok      F_(r+1) <= phi^r for r = 1..12
+   the fans
+ok      the exception for rank 8 is the fan with a = b = 4
+ok      117 fans with a + b = 4..16: rank a + b and the formula for f, with its sign
+ok      neither (P) nor (R) holds exactly when a, b >= 4
+--- 7d. Homology for ranks 9 and 10 (stored tables)
+ok      rank9: the 2304 parts, added up again, give the stored table, which is complete
+ok      rank10-size18: the 256 parts, added up again, give the stored table, which is complete
+ok      rank 9, smaller class 16: largest b 42; all 41 pairs of class sizes: largest b 55, all homology groups with a finished computation free
+ok      rank 10, smaller class 18: largest b 68
+ok      largest |f| for each pair of class sizes as in the logs of program E
+ok      the six undecided graphs of rank 9, computed again over the integers: free, in two neighbouring degrees
+ok      the stored graph of rank 10 with b = 68, computed again: rank 10, |f| = 68, homology free of rank 68 in one degree
+ok      the bounds b <= 37 and b <= 63 from the corollary on class sizes: the referee's script gives its stored output
+ok      2 * 44 <= 89, 2 * 72 <= 144 and 2 * 116 <= 233
+ok      stored comparison of programs C and E: the same 986,286 graphs, no torsion
+ok      stored comparison of programs C and E: the same 12,905,638 graphs, no torsion
+--- 7e. Homology for rank 11 with a smaller class of 20 vertices (stored logs)
+ok      rank 11: every one of the 13,580 trees of program C and of the 4,096 parts of program E once
+ok      rank 11: the numbers of graphs found and of the parts agree inside both logs
+ok      rank 11: the output of the faster version of E, added up and checked again, gives the stored table, which is complete
+ok      rank 11: the search of E, run a second time for the comparison, finds the same number of graphs in each part
+ok      rank 11: C and E have the same graphs, with equal check sums and none on only one list
+ok      rank 11: the comparison read as many entries as the parts wrote
+ok      rank 11: the upper bound for b, computed for the list of C, is not larger than the largest b which E found, for both class sizes
+ok      rank 11: the bounds from the corollary on class sizes, computed again, give the stored output
+ok      genus 12: b <= 63 + 42 = 105 for smaller classes, b <= 110 for 20 vertices, and max(144 + 89, 2 * 110) = 233
+ok      rank 11: the unchanged program C has the same number of steps and of graphs for every finished sample tree (15,865,572 and 1,913,326 together)
+ok      stored comparison of the two tests for planarity: no different answer
+ok      rank 9, smaller class 16: the two faster versions give the same 986,286 graphs
+ok      rank 11: integral homology of the printed graphs, by two other programs: the Betti numbers of E, and no torsion
+ok      rank 11: the graph with b = 110, computed again: rank 11, |f| = 110, components with 3 + 3 and 17 + 17 vertices, homology of rank 110 in one degree
+ok      rank 11: four trees with program C and four parts with program E, run again, give the stored lines
+--- 7f. The stored files
+ok      all 448 files in the folder code have the stored check sums
+   files without a check sum: []
+--- 8. The text of paper.tex
+ok      block 'exceptions' in paper.tex
+ok      block 'double example' in paper.tex
+ok      block 'maxima' in paper.tex
+ok      block 'kappa' in paper.tex
+ok      block 'rankten' in paper.tex
+ok      block 'runs' in paper.tex
+ok      block 'refined' in paper.tex
+ok      block 'cases' in paper.tex
+ok      paper.tex says the diagram has $21$ crossings, $M=35$ and $m=-37$; the extreme degrees are $31$ and $-33$, and the span is $64$, while the displayed formula gives $72$ (1 times)
+ok      paper.tex says on the $1424$ links with at most $11$ crossings (1 times)
+ok      paper.tex says the same $28$ reduced graphs with $\rho\le7$ and $|f|>13$, namely $8,9,6,2,1,1,1$ graphs with $|f|=14,15,16,17,18,19,21$ (1 times)
+ok      paper.tex says the $2{,}910$ planar graphs $H$ with $8$ points (1 times)
+ok      paper.tex says all $10{,}283$ connected simple graphs $H$ with $8$ points and at most $18$ edges (1 times)
+ok      paper.tex says They found the same $155$ graphs with $|f|\ge35$ (1 times)
+ok      paper.tex says both programs find the same $760$ graphs with $|f|\ge50$ (1 times)
+ok      paper.tex says the same $11$ graphs with $|f|\ge73$, namely $2,2,2,1,1,1,1,1$ graphs with $|f|=73,74,75,76,79,80,81,89$ (1 times)
+ok      paper.tex says gives $|f(G_1)|\ge49$ and $|f(G_2)|\ge62$ (1 times)
+ok      paper.tex says \kappa(13)\le\max\{233+144,\,2\,m(12,22)\} (1 times)
+ok      paper.tex says \}=81 . (1 times)
+ok      paper.tex says show directly that $m(11,20)=110$: the largest $|f|$ in them is $110$, and $m(11,19)\le97$. This confirms $\kappa(12)=233$ (1 times)
+ok      paper.tex says uses only that $m(11,20)\le116$; the value $110$ comes from lists (1 times)
+ok      paper.tex says For $r=11$ the largest $|f|$ is $89$, $110$, $144$ for $n=19,20,21$, and for $r=12$ it is $178$ and $233$ for $n=22$ and $n=23$. (1 times)
+ok      paper.tex says So $m(11,19)=89$ and, since $m(12,21)\le162$, also $m(12,22)=178$. Hence $\kappa(13)\le\max\{233+144,\,2\cdot178\}=377$. (1 times)
+ok      paper.tex says it follows that $m(11,19)\le94$ (1 times)
+ok      paper.tex says for $r=12$ gives $m(12,21)\le162$ (1 times)
+ok      paper.tex says it follows that $m(12,22)\le188$. So $\kappa(13)\le\max\{377,376\}=377$. (1 times)
+ok      paper.tex says uses only that $m(12,22)\le188$; the value $178$ comes from a further program, W, alone (1 times)
+ok      paper.tex says $\kappa(11)=144$, $\kappa(12)=233$ and $\kappa(13)=377$. (1 times)
+ok      paper.tex says The values $m(10,15)=36$ and $m(10,16)=47$ come from (1 times)
+ok      paper.tex says $\kappa(g)=F_{g+1}$ for $g\le13$ (by computer for $g\ge6$) (1 times)
+ok      paper.tex says which is the better bound for $g\le16$. From $g=17$ on (1 times)
+ok      paper.tex says Let $\xi=\frac{2000}{1677}$, $\zeta=\frac{263}{250}$ and $\lambda=\frac{1677}{1000\,\xi^2\zeta^2}=\frac{4716275733}{4426816000}=1.0653\ldots$ (1 times)
+ok      paper.tex says \kappa(r)\le\tfrac{1677}{2104}\,(1.677)^r<0.798\cdot1.677^{\,r} (1 times)
+ok      paper.tex says F_{g+1}\le\kappa(g)\le0.798\cdot1.677^{\,g} (1 times)
+ok      paper.tex says \kappa(g)\le\frac{1677}{2104}\,(1.677)^g (2 times)
+ok      paper.tex says $\lambda=1.0653\ldots$, $\xi=1.1926\ldots$ and $\zeta=1.052$ (1 times)
+ok      paper.tex says Then $\tau^{-1}\ge1.667742$. (1 times)
+ok      paper.tex says whether the number $1.667742$ can be reached (1 times)
+ok      paper.tex says can be satisfied is about $1.6764$ (1 times)
+ok      paper.tex says there are $45$ with $\operatorname{dec}=\rho$ (1 times)
+ok      paper.tex says and $20$ with $\operatorname{dec}=\rho-5$ (1 times)
+ok      paper.tex says For $r=12$ we need $\mb(11,20)\le116$. (1 times)
+ok      paper.tex says and $\mb(9,16)=42$, every graph in $\mathcal L(11)$ whose smaller class has at most $19$ vertices has $b\le63+42=105$ (1 times)
+ok      paper.tex says give the same $171{,}988{,}880$ graphs (1 times)
+ok      paper.tex says There are $119{,}092{,}460$ graphs with classes of $20$ and $20$ vertices, where the largest $b$ is $110$, and $52{,}896{,}420$ with classes of $20$ and $21$ vertices, where it is $89$. (1 times)
+ok      paper.tex says it is never larger than $110$. Hence $\kb(12)=F_{13}=233$. (1 times)
+ok      paper.tex says for all $2{,}129{,}920$ labelled graphs with $6$ or $7$ points and for $2{,}431{,}529$ random graphs (1 times)
+ok      paper.tex says on $200$ sample trees with a time limit. It finished $196$ of them (1 times)
+ok      paper.tex says of the graph with $b=110$ again (1 times)
+ok      paper.tex says $F_{g+1}$ for $g\le12$ (by computer for $g\ge6$) (2 times)
+ok      paper.tex says for $6\le r\le12$. (1 times)
+ok      paper.tex says at most $F_{g+1}$ if $g\le12$ (1 times)
+ok      paper.tex says If $g\le9$, then, by computation, the potential extreme groups over the integers are free. (1 times)
+ok      paper.tex prints 59,937
+ok      paper.tex prints 168,030
+ok      paper.tex prints 227,967
+ok      paper.tex prints 197,390
+ok      paper.tex prints 129,282,048
+ok      paper.tex prints 4,235,982
+ok      paper.tex prints 94,102,265
+ok      paper.tex prints 75,029,605
+ok      paper.tex prints 67,988,944
+ok      paper.tex prints 52,267,791
+ok      paper.tex prints 50,468,528
+ok      paper.tex prints 228,982,948
+ok      paper.tex prints 9,041
+ok      paper.tex prints 833,919
+ok      paper.tex prints 231,585
+ok      paper.tex prints 153,269,049
+ok      paper.tex prints 34,789,508
+ok      paper.tex prints 43,032
+ok      paper.tex prints 48,629
+ok      paper.tex prints 141
+ok      paper.tex prints 97
+ok      paper.tex prints 377
+ok      paper.tex prints 17,687,832
+ok      paper.tex prints 3,940
+ok      paper.tex prints 12,469,919
+ok      paper.tex prints 107,320
+ok      paper.tex prints 986,286
+ok      paper.tex prints 12,905,638
+ok      paper.tex prints 211,490
+ok      paper.tex prints 258,102
+
+ALL CHECKS PASSED

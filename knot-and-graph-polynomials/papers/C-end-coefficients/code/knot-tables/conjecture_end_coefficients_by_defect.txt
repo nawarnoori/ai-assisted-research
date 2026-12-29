@@ -1,0 +1,60 @@
+d = 1, knots in all: 15484408
+   crossings n            10  11  12  13  14  15  16  17  18  19
+   largest smaller end     1   1   1   1   1   1   1   1   1   1
+   largest larger end      1   1   1   1   1   1   1   1   1   1
+   examples at n = 19: 19nh_000003330 (smaller), 19nh_000003330 (larger)
+d = 2, knots in all: 94102265
+   crossings n             8   9  10  11  12  13  14  15  16  17  18  19
+   largest smaller end     1   1   1   1   1   1   1   1   1   1   1   1
+   largest larger end      2   2   2   3   3   3   4   4   4   5   5   5
+   examples at n = 19: 19nh_120358050 (smaller), 19nh_120358050 (larger)
+d = 3, knots in all: 75029605
+   crossings n             8   9  10  11  12  13  14  15  16  17  18  19
+   largest smaller end     1   1   1   1   1   1   1   1   1   1   1   1
+   largest larger end      1   2   2   3   4   4   4   5   6   6   6   7
+   examples at n = 19: 19nh_252465666 (smaller), 19nh_252465666 (larger)
+d = 4, knots in all: 67988944
+   crossings n            10  11  12  13  14  15  16  17  18  19
+   largest smaller end     1   2   3   3   3   3   3   3   3   3
+   largest larger end      1   2   3   5   5   6   7   7   8  10
+   examples at n = 19: 19nh_010704674 (smaller), 19nh_234711858 (larger)
+d = 5, knots in all: 33863410
+   crossings n            10  12  13  14  15  16  17  18  19
+   largest smaller end     1   1   2   3   3   4   4   4   4
+   largest larger end      1   3   3   5   6   7   8  10  12
+   examples at n = 19: 19nh_244812493 (smaller), 19nh_251051411 (larger)
+d = 6, knots in all: 11408469
+   crossings n            11  12  13  14  15  16  17  18  19
+   largest smaller end     1   1   1   3   3   4   4   5   5
+   largest larger end      1   1   2   4   5   7   8  10  13
+   examples at n = 19: 19nh_236925467 (smaller), 19nh_245153040 (larger)
+d = 7, knots in all: 2578114
+   crossings n            11  12  13  14  15  16  17  18  19
+   largest smaller end     1   1   1   2   2   4   4   5   6
+   largest larger end      1   2   1   2   4   5   8   9  11
+   examples at n = 19: 19nh_213099558 (smaller), 19nh_216332546 (larger)
+d = 8, knots in all: 372083
+   crossings n            13  14  15  16  17  18  19
+   largest smaller end     1   1   2   3   3   5   7
+   largest larger end      1   2   3   4   5   8  11
+   examples at n = 19: 19nh_167459267 (smaller), 19nh_114767121 (larger)
+d = 9, knots in all: 40216
+   crossings n            15  16  17  18  19
+   largest smaller end     1   2   3   4   6
+   largest larger end      1   3   4   6   9
+   examples at n = 19: 19nh_032432346 (smaller), 19nh_037237896 (larger)
+d = 10, knots in all: 3188
+   crossings n            16  17  18  19
+   largest smaller end     1   2   4   4
+   largest larger end      1   3   4   6
+   examples at n = 19: 19nh_004321276 (smaller), 19nh_006084752 (larger)
+d = 11, knots in all: 223
+   crossings n            18  19
+   largest smaller end     2   3
+   largest larger end      2   5
+   examples at n = 19: 19nh_001563600 (smaller), 19nh_001563600 (larger)
+d = 12, knots in all: 20
+   crossings n            17  18  19
+   largest smaller end     1   1   2
+   largest larger end      1   1   3
+   examples at n = 19: 19nh_000029780 (smaller), 19nh_000007776 (larger)

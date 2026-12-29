@@ -1,0 +1,18 @@
+T(2,2): first coefficient 2 = +-m^k(2k)!/k! and earlier ones 0: true
+T(2,4): first coefficient 4 = +-m^k(2k)!/k! and earlier ones 0: true
+T(2,6): first coefficient 6 = +-m^k(2k)!/k! and earlier ones 0: true
+T(2,8): first coefficient 8 = +-m^k(2k)!/k! and earlier ones 0: true
+T(2,10): first coefficient 10 = +-m^k(2k)!/k! and earlier ones 0: true
+T(4,4): first coefficient 12 = +-m^k(2k)!/k! and earlier ones 0: true
+T(4,8): first coefficient 48 = +-m^k(2k)!/k! and earlier ones 0: true
+T(4,12): first coefficient 108 = +-m^k(2k)!/k! and earlier ones 0: true
+T(4,16): first coefficient 192 = +-m^k(2k)!/k! and earlier ones 0: true
+T(4,20): first coefficient 300 = +-m^k(2k)!/k! and earlier ones 0: true
+T(4,24): first coefficient 432 = +-m^k(2k)!/k! and earlier ones 0: true
+T(6,6): first coefficient 120 = +-m^k(2k)!/k! and earlier ones 0: true
+T(6,12): first coefficient 960 = +-m^k(2k)!/k! and earlier ones 0: true
+T(6,18): first coefficient 3240 = +-m^k(2k)!/k! and earlier ones 0: true
+T(6,24): first coefficient 7680 = +-m^k(2k)!/k! and earlier ones 0: true
+T(8,8): first coefficient 1680 = +-m^k(2k)!/k! and earlier ones 0: true
+T(8,16): first coefficient 26880 = +-m^k(2k)!/k! and earlier ones 0: true
+failures 0

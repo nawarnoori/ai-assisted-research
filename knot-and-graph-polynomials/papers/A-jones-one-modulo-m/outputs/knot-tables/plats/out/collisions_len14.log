@@ -1,0 +1,14 @@
+length 1: 4 new vectors, 5 in all, hits so far: 0 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 2: 14 new vectors, 19 in all, hits so far: 0 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 3: 44 new vectors, 63 in all, hits so far: 0 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 4: 145 new vectors, 208 in all, hits so far: 0 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 5: 476 new vectors, 684 in all, hits so far: 0 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 6: 1615 new vectors, 2299 in all, hits so far: 0 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 7: 5646 new vectors, 7945 in all, hits so far: 0 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 8: 20384 new vectors, 28329 in all, hits so far: 0 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 9: 75764 new vectors, 104093 in all, hits so far: 0 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 10: 288668 new vectors, 392761 in all, hits so far: 28 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 11: 1120850 new vectors, 1513611 in all, hits so far: 1204 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 12: 4412072 new vectors, 5925683 in all, hits so far: 13026 modulo 2, 0 modulo 3, 0 modulo 5, 0 modulo 7
+length 13: 17534794 new vectors, 23460477 in all, hits so far: 99228 modulo 2, 24 modulo 3, 0 modulo 5, 0 modulo 7
+length 14: 70149728 new vectors, 93610205 in all, hits so far: 625528 modulo 2, 708 modulo 3, 0 modulo 5, 0 modulo 7

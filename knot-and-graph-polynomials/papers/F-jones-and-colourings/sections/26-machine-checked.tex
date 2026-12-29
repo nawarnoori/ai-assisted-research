@@ -1,0 +1,80 @@
+\section{Machine-checked parts}\label{sec:lean}
+
+Theorem~\ref{thm:A}, Corollary~\ref{cor:B}, the first statement of Theorem~\ref{thm:F}, the lower bounds of Theorem~\ref{thm:X} and Theorem~\ref{thm:P} have been formalised, for closures of braid words, in the proof assistant Lean~4 \cite{Lean}. We used the version 4.36.0 with the library Mathlib \cite{Mathlib} and with the library TauCeti \cite{TauCeti}. TauCeti contains braid words, the closure of a braid word as an oriented planar diagram, its Jones polynomial as a state sum, the Temperley--Lieb algebra and the Burau representation. The formal proofs contain no gaps (no \texttt{sorry}), and they use only the three standard axioms of Lean and Mathlib. The proofs in this paper are complete without them.
+
+\subsection{The formal setting}
+Let $w$ be a braid word on $n+1\ge1$ strands. The formal statements are about the following objects.
+\begin{itemize}
+\item \emph{The polynomial} is the state sum of the diagram of the closure of $w$, a Laurent polynomial in $s=t^{1/2}$. The numbers $c_j$ are the coefficients of any polynomial $c$ with $V=s^a\,c(s^2+1)$ for an integer $a$. For the lower bounds for $p=3$ and for Theorem~\ref{thm:P} all exponents $a$ that are allowed in \eqref{eq:expansion} are covered as well, where $c$ is a power series.
+\item \emph{The group $H$} is any finitely generated abelian group for which $H\oplus\Z$ is isomorphic to the cokernel of $B-1$, where $B$ is the Burau matrix of $w$ at $t=-1$. One such group is constructed for each $w$. It is called \texttt{homologyModel w}.
+\item \emph{The elements $\rho$ and $\lambda$.} For $d=4$ the quotient $\rho$ is defined by the numbers $c_2$ and $c_4$ as in Proposition~\ref{prop:rho}. The element $\lambda$ is the sum \eqref{eq:explicit} over the crossings, for any four independent $3$-colourings of the closed braid whose alternating sum at the bottom is $0$.
+\end{itemize}
+
+\subsection{What is proved}
+Table~\ref{tab:lean} lists the main statements.
+
+\begin{table}[ht]
+\caption{Statements that are proved in Lean for closures of braid words. All names belong to the name space \texttt{JonesFitting}.}\label{tab:lean}
+\begin{tabular}{p{0.47\textwidth}p{0.45\textwidth}}
+\toprule
+statement & name\\
+\midrule
+$c_j\in\Fitt_{2j}(H)$ & \texttt{coeff\_mem\_fittingIdeal}\\
+Theorem~\ref{thm:A}, with invariant factors & \texttt{prod\_invariantFactors\_dvd\_coeff}\\
+Corollary~\ref{cor:B}(1), as $v_p(c_j)\ge d_p-2j$ & \texttt{prime\_pow\_dvd\_coeff}\\
+Corollary~\ref{cor:B}(2), for the polynomial $c$ & \texttt{X\_pow\_dvd\_mod\_prime}\\
+Corollary~\ref{cor:B}(3), for the polynomial $c$ & \texttt{X\_pow\_dvd\_of\_rank}\\
+the first, third and fifth statement for \texttt{homologyModel w} & \texttt{main\_theorem}\\
+\eqref{eq:LMabs}, the absolute value in \eqref{eq:LM} & \texttt{lickorish\_millett}\\
+$V\in J_{f(d)}$ and the lower bounds of Theorem~\ref{thm:X}, for every $d$ & \texttt{prime\_three\_theorem}\\
+the same lower bounds for all allowed exponents $a$ & \texttt{three\_pow\_ee\_dvd\_series}\\
+Theorem~\ref{thm:X} for $d\le5$: the bounds are attained & \texttt{exact\_series\_of\_le\_five}\\
+Theorem~\ref{thm:F} for $d\le5$: $f(d)$ is the largest number & \texttt{level\_of\_le\_five}\\
+Theorem~\ref{thm:P}, first paragraph, for every number of strands & \texttt{theorem\_P}\\
+Theorem~\ref{thm:P}, second paragraph: $\rho=-\lambda^2$ with the sum \eqref{eq:explicit}, for an odd number of strands & \texttt{theorem\_P\_explicit}\\
+four colourings as in \eqref{eq:explicit} exist & \texttt{exists\_paperBasis}\\
+$\rho$ does not depend on $a$, and it does not change if the braid is multiplied by a product of conjugates of $\sigma_i^{\pm3}$ & \texttt{rho\_move}\\
+the Chen link has $d=4$ and $\rho=-1$ & \texttt{rho\_chen}\\
+the trivial link $O_5$ has $d=4$ and $\rho=0$ & \texttt{rho\_trivial}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The first five statements hold for every group $H$ as above, so also the second and the fourth hold for \texttt{homologyModel w}. That $V_L$ lies in $I_d$, as in Corollary~\ref{cor:B}(1), is not a separate statement in Lean; it follows at once from the divisibility of the $c_j$.
+
+For $d\le5$ the links that attain the bounds in the formal proof are connected sums and split unions made from trefoils, trivial components and the Chen link. For the Chen link Lean evaluates the trace of the braid modulo $243$ at $t=2$ inside the proof.
+
+Theorem~\ref{thm:P} is proved for every group $H$ as above. The files contain formal versions of parts of Lemmas~\ref{lem:curvature}, \ref{lem:vectors}, \ref{lem:lift}, \ref{lem:lowest}, \ref{lem:alternating}, \ref{lem:c2} and~\ref{lem:alphaD}, in the form that the formal proof needs. These are not always the statements that are printed here. For example, it is proved for a basis of $\mathcal K_3$ that the values of $Q_\beta$ in question are $0$ or equal to each other, and not that $Q_\beta$ is alternating.
+
+\subsection{What is not proved in Lean}
+The following points are outside the formal proof.
+\begin{enumerate}
+\item The theorem of Alexander, that every link is the closure of a braid.
+\item That the state sum of a diagram is an invariant of the link in $S^3$. The invariance under Reidemeister moves is proved in TauCeti, but the theorem of Reidemeister is not formalised.
+\item That $\rho$ is an invariant of the link in general. The formal statements are the independence of $a$, the invariance under the multiplication in Table~\ref{tab:lean} for a fixed number of strands, and Theorem~\ref{thm:P} for each braid word.
+\item That $H$ is the first homology group of the double branched cover. This is Lemma~\ref{lem:M0} together with Lemma~\ref{lem:colourings-H}.
+\item That the bounds of Theorems~\ref{thm:F} and~\ref{thm:X} are attained for $d\ge6$. This is proved in Section~\ref{sec:ring} with the ring links.
+\end{enumerate}
+The formal proof also contains none of the other results of this paper. In particular, Proposition~\ref{prop:C}, Theorem~\ref{thm:D}, Theorems~\ref{thm:three-given} and~\ref{thm:five-given}, Proposition~\ref{prop:E} for general $K$, the statements on $d=5$ in Section~\ref{sec:values} and the exact statements of Lemmas~\ref{lem:lift}, \ref{lem:lowest} and~\ref{lem:alternating} are not part of it.
+
+\subsection{The formal proofs and the proofs in this paper}
+The formal proofs do not follow the text of this paper line by line, so they confirm the theorems and not each single lemma. The work on Theorems~\ref{thm:A}, \ref{thm:F} and~\ref{thm:X} led to simpler proofs, which we have used here: the trace in which one strand is left open and the maps of small rank in Sections~\ref{sec:exterior} to~\ref{sec:divisibility}, the conjugates of $\sigma_i^{\pm p}$ in Proposition~\ref{prop:E}, the common induction in Section~\ref{sec:three}, and the proof of \eqref{eq:LMabs} by counting. One difference remains there: where we use the link $L_\infty$ of a $3$-move, the formal proof uses two closed braids.
+
+For Theorem~\ref{thm:P} we have kept our proof. The formal proof is shorter in several places.
+
+\begin{remark}\label{rem:shorter}
+The following ways to shorten the proof of Theorem~\ref{thm:P} come from the formal proof. They are only described here; the proofs in this paper do not use them.
+\begin{enumerate}
+\item \emph{Lemma~\ref{lem:alphaD}, Steps 1 and 2.} The links with turn-backs, their numbers $d$ and the two circles can be left out. Let $k\in\mathcal K_3$, and let $\gamma=g\sigma_ig^{-1}$ be a braid whose vector $v=b^0(g)w_i$ satisfies $\langle v,k\rangle\ne0$. In the algebra of Section~\ref{sec:absolute} the element of $\gamma$ is $-\frac\xi3(\omega+U_v+U_{-v})$. Conjugation with $U_k$ fixes the element $g_\beta$ and multiplies $U_v$ by a third root of unity that is not $1$. So the coefficient of $U_0$ in $U_{\pm v}\,g_\beta$ is $0$. Since $-\frac\xi3\omega=\xi^{-1}$, this gives $\tr(S_\beta)(\zeta)=\xi\cdot\tr(S_{\gamma\beta})(\zeta)$.
+\item \emph{The meaning of $\mathcal D$.} Let $\gamma_1,\dots,\gamma_4$ be conjugates of generators whose vectors are dual to the basis $k_1,\dots,k_4$ of $\mathcal K_3$. Then $\mathcal D$ is modulo $3$ the value of $\tr(S_{\gamma_1\gamma_2\gamma_3\gamma_4\beta})$ at $t=-1$. By (1) we have $\tr(S_\beta)=x^4\,\tr(S_{\gamma_1\gamma_2\gamma_3\gamma_4\beta})+\Phi\,g$ with $g\in R$, and $\alpha=\mathcal D$ follows if we compare the coefficients and use that $81$ divides $c_0$ and $9$ divides $c_1$.
+\item \emph{Lemma~\ref{lem:lowest}.} The matrices $\mathsf U$ and $\mathsf V$ can be replaced by one identity: the determinants of all matrices $N+\sum_{i=1}^ru_i\otimes\psi'_i$ follow from a single one that is invertible.
+\item \emph{The coefficients $c_1$ and $c_2$.} A recursion over the letters of the braid word gives them as sums over one or two crossings, without the symbols of Section~\ref{sec:symbols}.
+\item \emph{Lemma~\ref{lem:curvature}.} In region coordinates the lemma holds for every number of strands and for colourings with any alternating sum. Part (c) is then needed only for a constant colouring in one of the four places, because of the symmetry (a).
+\item \emph{Lemma~\ref{lem:vectors}.} In region coordinates a braid can change the colour of a region freely if the two neighbouring regions have different colours. The lemma follows by induction, in steps of two regions.
+\item \emph{Lemma~\ref{lem:alternating}, Step 1.} With the identity of (3) the exact kernel of $b^0(\beta'')-1$ is not needed. It is enough that $d(L'')\ge2$ and that $3$ divides $c_1$. The step then holds for all $\beta$ with $d(L)\ge4$.
+\item \emph{The step from $\beta'$ to $\beta$.} Instead of Proposition~\ref{prop:rho} one can use a family of ideals. For integers $u,v$ take the power series in $K_4^0\,\Z[[x]]$ with $9\mid u\,c_2+3v\,c_4$. Each of these ideals contains the products of $\Phi$ with the elements of $K_3^0\,\Z[[x]]$, so $3$-moves do not change whether the polynomial lies in it.
+\end{enumerate}
+\end{remark}
+
+\subsection{The files}
+The Lean source is in the subfolder \texttt{lean} of the folder \repositoryfolder{} of the public repository \repositoryaddress{}. The final statements are in the files \texttt{Main.lean}, \texttt{Check.lean}, \texttt{Final.lean}, \texttt{SharpLevel.lean} and \texttt{TheoremP.lean}. The files \texttt{Check.lean}, \texttt{CheckThree.lean} and \texttt{CheckP.lean} print the axioms on which the statements in Table~\ref{tab:lean} depend; the output is in \texttt{logs/clean.log}.

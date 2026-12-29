@@ -1,0 +1,12 @@
+12-24 08:46:47 exit 0 : p = 7, words up to length 15: 4023328214 words tested, 24041172 passed modulo p ; 0 words printed
+12-24 08:54:11 exit 0 : p = 5, words up to length 15: 4023328214 words tested, 24041172 passed modulo p ; 0 words printed
+12-24 09:01:17 exit 0 : p = 3, words up to length 15: 4023328214 words tested, 24042196 passed modulo p ; 1024 words printed
+12-24 09:24:50 note: the plain run for p = 7 up to 17 letters was stopped; the rotations mode covers 16 and 17 letters much faster
+12-24 09:26:00 exit 0 : p = 5, one word per rotation class, exactly 16 letters: 671865840 words tested, 3918258 passed modulo p ; 0 words printed
+12-24 09:27:13 exit 0 : p = 7, one word per rotation class, exactly 16 letters: 671865840 words tested, 3918258 passed modulo p ; 0 words printed
+12-24 09:31:50 exit 0 : p = 5, one word per rotation class, exactly 17 letters: 2678679360 words tested, 8511068 passed modulo p ; 0 words printed
+12-24 09:36:28 exit 0 : p = 7, one word per rotation class, exactly 17 letters: 2678679360 words tested, 8511068 passed modulo p ; 0 words printed
+12-24 09:55:56 exit 0 : p = 5, one word per rotation class, exactly 18 letters: 10716650484 words tested, 40734282 passed modulo p ; 0 words printed
+12-24 10:19:17 exit 0 : p = 7, one word per rotation class, exactly 18 letters: 10716650484 words tested, 40734282 passed modulo p ; 0 words printed
+12-24 11:41:37 exit 0 : p = 5, one word per rotation class, exactly 19 letters: 43007271768 words tested, 89493476 passed modulo p ; 0 words printed
+12-24 14:05:40 exit 0 : p = 7, one word per rotation class, exactly 19 letters: 43007271768 words tested, 89493476 passed modulo p ; 0 words printed

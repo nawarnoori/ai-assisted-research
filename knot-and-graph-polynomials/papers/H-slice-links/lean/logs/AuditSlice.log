@@ -1,0 +1,16 @@
+AuditSlice.lean:32:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+AuditSlice.lean:32:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+@JonesFitting.audit_order : ∀ {m : ℤ} {c : Polynomial ℤ},
+  JonesFitting.IsExpansion JonesFitting.auditWord.closure.jonesPolynomial m c →
+    Polynomial.X ∣ c ∧ Odd (c.coeff 1) ∧ ¬Polynomial.X ^ 2 ∣ c
+'JonesFitting.audit_linkData' depends on axioms: [propext, Quot.sound]
+'JonesFitting.audit_condM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.audit_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.audit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

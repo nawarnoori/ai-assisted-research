@@ -1,0 +1,5 @@
+R15_enum_r5_unpruned.txt ranks {5} size pairs equal 11 different 0 sets 605 max 8 pairs in the paper for the last rank 11
+R15_enum_r6_unpruned.txt ranks {6} size pairs equal 17 different 0 sets 9430 max 13 pairs in the paper for the last rank 17
+R15_enum_r7_pruned.txt ranks {7} size pairs equal 24 different 0 sets 174037 max 21 pairs in the paper for the last rank 24
+R15_enum_r8_pruned.txt ranks {8} size pairs equal 32 different 0 sets 3840246 max 34 pairs in the paper for the last rank 32
+R15_enum_r9_pruned.txt ranks {9} size pairs equal 41 different 0 sets 95447428 max 55 pairs in the paper for the last rank 41

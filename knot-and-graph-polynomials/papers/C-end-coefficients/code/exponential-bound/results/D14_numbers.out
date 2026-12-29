@@ -1,0 +1,35 @@
+a = 4716275733/4426816000 = 1.065388; a, b, g >= 1: True; a b^2 g^2 = 1677/1000; 1/(bg) = 1677/2104 = 0.797053
+  S1    1.000000  exactly 1
+  S2    0.900067  below 1
+  I1    0.970370  below 1
+  I2    0.892229  below 1
+  I3    0.999405  below 1
+  I4.0  0.848127  below 1
+  I4.b  0.967184  below 1
+  I4.c  0.998321  below 1
+  T.a2  0.849466  below 1
+  T.a3  0.995168  below 1
+  N.a1  0.587694  below 1
+  N.a2  0.902487  below 1
+  N.c   0.963526  below 1
+bound of Theorem B' at r = 1, 2, 3: 1.3367, 2.2416, 3.7591
+below 1/2 theta^(r+1) and below (120/149) 1.68^r for all r >= 1: True
+best rate of the list (grid in b and g): 1/t = 1.67637, b/(2t) = 1.0000, g = 1.05223, a = 1.06371; tight: ['S1', 'I3', 'I4.c']
+limit: u = 1.291411, rate u^2 = 1.667742, t = 0.599613, b = 1.199226, g = 1.076870, a = 1
+  S1    at the limit 1.000000
+  S2    at the limit 0.925609
+  I1    at the limit 0.986787
+  I2    at the limit 0.928617
+  I3    at the limit 1.000000
+  I4.0  at the limit 0.862330
+  I4.b  at the limit 1.022855
+  I4.c  at the limit 1.053824
+  T.a2  at the limit 0.916347
+  T.a3  at the limit 1.049233
+  N.a1  at the limit 0.612277
+  N.a2  at the limit 0.957198
+  N.c   at the limit 1.001645
+Dbl(hexagon), S1 followed by I2 in both copies: sum of weights 0.892229 at A', 0.928617 at the limit
+Q_largest_by_sizes.txt: 93 lines, largest ratio (0.798058522447676, 3, 5, 5, 3)
+Q2_largest_by_sizes_to8.txt: 94 lines, largest ratio (0.8922294280965019, 2, 3, 3, 2)
+Q2_largest_by_sizes_to9.txt: 135 lines, largest ratio (0.8922294280965019, 2, 3, 3, 2)

@@ -1,0 +1,2 @@
+crossing identities: cases 360 failures 0
+Q_c = 4(<v,y><v',y'>-<v,y'><v',y>)+8<v,v'><y,y'>: failures 0 of 200

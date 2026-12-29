@@ -1,0 +1,2 @@
+counts {('nonzero', 6, 'L,L1'): 33260, ('nonzero', 6, 'L1,L2'): 49890, ('pairs', 6, 'L,L1'): 33480, ('pairs', 6, 'L1,L2'): 50220, ('values differ', 6): 1790}
+failures (for odd nullity they are expected) {}

@@ -1,0 +1,7 @@
+degree 3 dim L_n 2 rank of D 1
+  A {'122': 1, '212': -2, '221': 1} B {'112': 1, '121': -2, '211': 1} S -1
+degree 4 dim L_n 3 rank of D 0
+degree 5 dim L_n 6 rank of D 3
+  S -1 B[21111] 1 A[12222] 0 congruent mod 2: True
+  S 2 B[21111] 0 A[12222] 0 congruent mod 2: True
+  S 1 B[21111] 0 A[12222] -1 congruent mod 2: True

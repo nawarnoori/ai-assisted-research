@@ -1,0 +1,22 @@
+omega: u2 -0 -0 -1 +0 +0 +1 +1 -1 -0 +0 -0 +0 +1 n2
+rho: mirror true flipped 0: m 4 eps 5 4 V(-1)=0 true
+rho: mirror true flipped 1: m 4 eps 4 5 V(-1)=0 true
+rho: mirror false flipped 0: m -4 eps -5 -4 V(-1)=0 true
+rho: mirror false flipped 1: m -4 eps -4 -5 V(-1)=0 true
+string links 6000
+  (2) ok: 6000
+  (3) ok: 6000
+  (4) S_2, S_3 ok: 6000
+  (5) ok: 4049
+  (7) ok, V(-1)=0: 3986
+  (8) ok: 3000
+  (8) ok with some r=1: 2266
+  (P,Q) not 0: 1505
+  4|m and eps1+eps2 odd: 15
+  A(i) degrees 1-4 ok: 6000
+  A(ii) (P,Q) in D_5 ok: 6000
+  b'(-1)=0 mod 8 ok: 3986
+  m!=0 and degree 4 or 5 of l_1 not a Lie element: 2003
+  product relation ok: 6000
+  stacking: longitudes additive to degree 5: 3000
+  m histogram {-8: 1, -7: 2, -5: 10, -4: 23, -3: 35, -2: 134, -1: 785, 0: 3997, 1: 798, 2: 140, 3: 38, 4: 27, 5: 5, 7: 3, 8: 1, 9: 1}

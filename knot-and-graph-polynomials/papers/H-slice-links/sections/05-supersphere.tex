@@ -1,0 +1,111 @@
+\section{Colourings by the supersphere}\label{sec:supersphere}
+
+\subsection{The supersphere and its reflections}
+Let $\mathcal E$ be a Grassmann algebra on finitely many odd generators, with even part $\mathcal E_0$ and odd part $\mathcal E_1$, over an integral domain of characteristic $0$. Let $V(\mathcal E)=\mathcal E_0\oplus\mathcal E_1\oplus\mathcal E_1$, with elements $p=(\zeta,\xi,\eta)$, and put
+\[
+(p,p')=\zeta\zeta'+\xi\eta'-\eta\xi'\in\mathcal E_0 .
+\]
+This form is $\mathcal E_0$-bilinear and symmetric. The \emph{supersphere} is the set
+\[
+\mathbb S(\mathcal E)=\{(1-\xi\eta,\ \xi,\ \eta):\ \xi,\eta\in\mathcal E_1\}.
+\]
+Since $(\xi\eta)^2=0$, its elements satisfy $(p,p)=(1-\xi\eta)^2+2\xi\eta=1$. If $\mathcal E$ is over an integral domain of characteristic $0$, then $\mathbb S(\mathcal E)$ is the set of all $p$ with $(p,p)=1$ for which $\zeta$ has the constant term $1$, because the equation $\zeta^2=1-2\xi\eta$ has only one such solution. For $p\in\mathbb S(\mathcal E)$ let
+\[
+\rho_p(v)=2(p,v)\,p-v .
+\]
+Then $\rho_p$ is additive, $\rho_p(p)=p$, $\rho_p^2=1$, and $\rho_p$ preserves the form. We also have the following facts.
+\begin{enumerate}
+\item[(i)] $\rho_p$ maps $\mathbb S(\mathcal E)$ to itself, because it preserves the form, and for $v\in\mathbb S(\mathcal E)$ the first coordinate of $\rho_p(v)$ has the constant term $2-1=1$.
+\item[(ii)] If $g$ is an additive and $\mathcal E_0$-linear automorphism of $V(\mathcal E)$ that preserves the form and $\mathbb S(\mathcal E)$, then $\rho_{g(p)}=g\rho_pg^{-1}$.
+\item[(iii)] $\rho_p$ determines $p$. For if $\rho_p=\rho_{p'}$, then $p'=\rho_{p'}(p')=\rho_p(p')=2(p,p')p-p'$, so $p'=cp$ with $c=(p,p')$. The constant term of $c$ is $1$, and $c^2=(p',p')=1$, so $c=1$.
+\end{enumerate}
+
+\begin{lemma}\label{lem:quandle}
+Let $p_1=(1-C_1A_1,\,C_1,\,A_1)$ and $p_{i+1}=\vartheta_i(p_i)$, as elements of $\mathbb S(\mathcal O)$. Then
+\begin{equation}\label{eq:quandle}
+\vartheta_i(p_i)=p_{i+1},\qquad\vartheta_i(p_{i+1})=\rho_{p_{i+1}}(p_i),\qquad\vartheta_i(p_j)=p_j\ \text{ for }j\ne i,i+1 .
+\end{equation}
+If $p_i=(\zeta_i,\xi_i,\eta_i)$, then the linear parts are
+\begin{equation}\label{eq:linear}
+\xi_i=C_i+\cdots,\qquad\eta_i=A_i+2\sum_{j<i}A_j+\cdots .
+\end{equation}
+So the $\xi_i$ and $\eta_i$ are again free generators of $\mathcal O$ over $\Z$.
+\end{lemma}
+\begin{proof}
+The element $p_i$ involves only generators with index at most $i$. So $\vartheta_j(p_i)=p_i$ for $j>i$. For $j<i-1$ the braid relations give the same: we have
+\[
+\vartheta_j(p_{j+2})=\vartheta_j\vartheta_{j+1}\vartheta_j(p_j)=\vartheta_{j+1}\vartheta_j\vartheta_{j+1}(p_j)=\vartheta_{j+1}\vartheta_j(p_j)=p_{j+2},
+\]
+and $\vartheta_j$ commutes with $\vartheta_{j+2},\dots,\vartheta_{i-1}$.
+
+The second equation for $i=1$ is the identity
+\begin{equation}\label{eq:finite}
+\vartheta_1(p_2)=\rho_{p_2}(p_1),\qquad p_2=(1-\xi_2\eta_2,\xi_2,\eta_2),
+\end{equation}
+in the Grassmann algebra with the four generators $A_1,A_2,C_1,C_2$. Put
+\[
+a=A_1,\qquad b=2A_1+A_2,\qquad c=C_2,\qquad d=2C_2-C_1 .
+\]
+These are also free generators, and $C_1=2c-d$, $A_2=b-2a$. In \eqref{eq:theta} we have $\varepsilon_1=bc$ and $\varepsilon_1'=a(2c-d)-2ac=-ad$. So $\vartheta_1(C_1)=c(1+ad)$ and
+\begin{align*}
+\vartheta_1(a)&=b(1-ad),&\vartheta_1(b)&=2b(1-ad)-a(1+bc),\\
+\vartheta_1(c)&=d(1-bc),&\vartheta_1(d)&=2d(1-bc)-c(1+ad).
+\end{align*}
+The point $p_1$ has $\xi_1=2c-d$ and $\eta_1=a$, and $p_2=\vartheta_1(p_1)$ has $\xi_2=c(1+ad)$ and $\eta_2=b(1-ad)$. In the following calculation products with a repeated generator are $0$.
+
+\emph{The left side.} We have
+\[
+\vartheta_1(ad)=b(1-ad)\bigl(2d(1-bc)-c(1+ad)\bigr)=2bd-bc .
+\]
+So the odd coordinates of $\vartheta_1(p_2)$ are
+\begin{align*}
+\vartheta_1(\xi_2)&=\vartheta_1(c)\,(1+2bd-bc)=d(1-bc)(1-bc)=d+2bdc,\\
+\vartheta_1(\eta_2)&=\vartheta_1(b)\,(1-2bd+bc)=2b-2bad-a(1+bc)(1-2bd+bc)=2b-a-2abc+4abd .
+\end{align*}
+
+\emph{The right side.} The first coordinates are $\zeta_1=1-\xi_1\eta_1=1+2ac-ad$ and $\zeta_2=1-\xi_2\eta_2=1+bc$, because $\xi_2\eta_2=cb(1+ad)(1-ad)=-bc$. Hence
+\[
+\zeta_2\zeta_1=1+2ac-ad+bc-bcad,\qquad\xi_2\eta_1=-ac,\qquad\eta_2\xi_1=2bc-bd-2bcad .
+\]
+In the last product we used $b\,ad\,(2c-d)=2badc=2bcad$. So
+\[
+g=(p_2,p_1)=\zeta_2\zeta_1+\xi_2\eta_1-\eta_2\xi_1=1+ac-ad-bc+bd+bcad .
+\]
+This gives $g\,\xi_2=c+bdc$ and $g\,\eta_2=b-abc+2abd$. The odd coordinates of $\rho_{p_2}(p_1)=2g\,p_2-p_1$ are therefore
+\begin{align*}
+2g\,\xi_2-\xi_1&=2c+2bdc-(2c-d)=d+2bdc,\\
+2g\,\eta_2-\eta_1&=2b-a-2abc+4abd .
+\end{align*}
+They agree with the left side. The first coordinates agree too, because both sides lie in $\mathbb S(\mathcal O)$ by (i), and a point of $\mathbb S(\mathcal O)$ is determined by its odd coordinates.
+
+For larger $i$ we use induction. The automorphism $\vartheta_{i-1}\vartheta_i$ maps $p_{i-1}$ to $\vartheta_{i-1}(p_{i-1})=p_i$, and it maps $p_i$ to $\vartheta_{i-1}(p_{i+1})=p_{i+1}$. By the braid relations, $\vartheta_i=(\vartheta_{i-1}\vartheta_i)\,\vartheta_{i-1}\,(\vartheta_{i-1}\vartheta_i)^{-1}$. So
+\[
+\vartheta_i(p_{i+1})=\vartheta_{i-1}\vartheta_i\bigl(\vartheta_{i-1}(p_i)\bigr)=\vartheta_{i-1}\vartheta_i\bigl(\rho_{p_i}(p_{i-1})\bigr)=\rho_{p_{i+1}}(p_i).
+\]
+The linear parts follow by induction from the linear parts of \eqref{eq:theta}, $A_i\mapsto2A_i+A_{i+1}$ and $C_i\mapsto C_{i+1}$. The matrix that expresses them by the $A_i,C_i$ is triangular with diagonal $1$.
+\end{proof}
+
+\subsection{The meaning}\label{sec:meaning}
+Let $z$ be a point of $\mathcal O$ and $z_i=z(p_i)$. By \eqref{eq:quandle} the tuple for the point $z\circ\vartheta_i$ is $(\dots,z_{i+1},\rho_{z_{i+1}}(z_i),\dots)$, with the new entries at the places $i,i+1$. For $z\circ\vartheta_i^{-1}$ it is $(\dots,\rho_{z_i}(z_{i+1}),z_i,\dots)$. We read the word $\beta$ from left to right and draw its closed braid diagram as follows. At a letter $\sigma_i$ the strand from place $i+1$ passes over to place $i$ and keeps its value $p$; the other strand passes under it, and its value $p'$ changes to $\rho_p(p')$. For $\sigma_i^{-1}$ the strand from place $i$ passes over. So the tuples $(z_1,\dots,z_n)$ with $z\circ\vartheta_\beta=z$ are the \emph{colourings of this diagram by $\mathbb S(\mathcal E)$}: each arc has a value, and at each crossing the two values of the lower strand are exchanged by the reflection in the value of the upper strand. The diagram represents $L$ or its mirror image, depending on the convention for $\sigma_i$. (If the word is read in the other direction, one gets the same diagram turned over, with the orientation reversed.) The linear part of a colouring is a pair of Fox colourings, since $\rho_p(p')$ is $2p-p'$ in degree one.
+
+\subsection{The colourings exist}
+\begin{lemma}\label{lem:colourings}
+Let $L$ satisfy \eqref{eq:M}, and let $L$ be the closure of the braid $\beta$ on $n$ strands. Let $\mathcal E$ be the Grassmann algebra over the ring $\Z_2$ of $2$-adic integers on $2(\mu-1)$ odd generators $\omega_j,\omega_j'$, $2\le j\le\mu$. Then there are a point $z\colon\mathcal O\to\mathcal E$ with
+\[
+z\circ\vartheta_\beta=z,\qquad z(A_1)=z(C_1)=0,
+\]
+and places $i_2,\dots,i_\mu$ such that $z(\xi_{i_j})=\omega_j$ and $z(\eta_{i_j})=\omega_j'$ for $2\le j\le\mu$.
+\end{lemma}
+\begin{proof}
+Let $\mathcal D$ be the diagram of Section~\ref{sec:meaning}. The condition \eqref{eq:M} is not affected by mirror images and orientations, so we may assume that $\mathcal D$ represents $L$. For each arc let $g\in\pi_L$ be its Wirtinger generator. Let $i_1=1,i_2,\dots,i_\mu$ be places on the $\mu$ components, and let $m_j$ be the generator of the arc that starts at the place $i_j$. By Lemma~\ref{lem:meridians} we can use these meridians in \eqref{eq:M}.
+
+\emph{A group that is close to the identity.} Put $V=V(\mathcal E)$, a free $\Z_2$-module of finite rank, and let $\mathcal G$ be the group of automorphisms of $V$ that is generated by all $\rho_p$ with $p\in\mathbb S(\mathcal E)$. Since $\rho_p(v)=2(p,v)p-v\equiv v$ modulo $2$, all elements of $\mathcal G$ are congruent to the identity modulo $2$. The commutator of an automorphism that is $1$ modulo $2^a$ with one that is $1$ modulo $2^b$ is $1$ modulo $2^{a+b}$. So $\gamma_k\mathcal G$ is congruent to the identity modulo $2^k$. Let $\mathcal G_k$ be the image of $\mathcal G$ in the automorphisms of $V/2^kV$. Then $\gamma_k\mathcal G_k=1$.
+
+\emph{The homomorphisms.} Put $p_{(1)}=(1,0,0)$ and $p_{(j)}=(1-\omega_j\omega_j',\omega_j,\omega_j')$ for $j\ge2$. The homomorphism $F_\mu\to\mathcal G_k$ that maps $x_j$ to the image of $\rho_{p_{(j)}}$ factors through $F_\mu/\gamma_kF_\mu$. So by \eqref{eq:M} there is a homomorphism $\chi_k\colon\pi_L\to\mathcal G_k$ that maps $m_j$ to the image of $\rho_{p_{(j)}}$. It is the only one, because every homomorphism $\pi_L\to\mathcal G_k$ factors through $\pi_L/\gamma_k\pi_L$, which is generated by the $m_j$. So the $\chi_k$ are compatible with the maps $\mathcal G_{k+1}\to\mathcal G_k$.
+
+\emph{From the homomorphisms to a colouring.} Each Wirtinger generator is conjugate to one of the $m_j$. For each arc we fix an element $h\in\pi_L$ with $g=hm_jh^{-1}$, where $h=1$ if $g=m_j$. The elements $\chi_k(h)(p_{(j)})\in V/2^kV$ are compatible for all $k$, so they define an element $p(g)\in V$. For each $k$ let $h_k\in\mathcal G$ be an element with the image $\chi_k(h)$. It is $\mathcal E_0$-linear and preserves the form and $\mathbb S(\mathcal E)$, because every reflection does. So $h_k(p_{(j)})$ lies in $\mathbb S(\mathcal E)$, and it is congruent to $p(g)$ modulo $2^k$. Two consequences follow. First, the coordinates of $p(g)$ satisfy $\zeta=1-\xi\eta$ modulo $2^k$ for every $k$, so $p(g)\in\mathbb S(\mathcal E)$. Secondly, by (ii), $\chi_k(g)$ is the image of $h_k\rho_{p_{(j)}}h_k^{-1}=\rho_{h_k(p_{(j)})}$, and this is congruent to $\rho_{p(g)}$ modulo $2^k$.
+
+At a crossing with the upper generator $g$ and the lower generators $g',g''$ the Wirtinger relation is $g''=g^{\pm1}g'g^{\mp1}$. So $\rho_{p(g'')}$ and $\rho_{p(g)}\rho_{p(g')}\rho_{p(g)}=\rho_{p''}$ with $p''=\rho_{p(g)}(p(g'))$ are congruent modulo $2^k$ for every $k$. Hence they are equal, and $p(g'')=\rho_{p(g)}(p(g'))$ by (iii). So the elements $p(g)$ form a colouring of $\mathcal D$ by $\mathbb S(\mathcal E)$.
+
+By Lemma~\ref{lem:quandle} there is exactly one point $z\colon\mathcal O\to\mathcal E$ such that $z(\xi_i)$ and $z(\eta_i)$ are the odd coordinates of the value at the place $i$, for all $i$. By Section~\ref{sec:meaning}, $z\circ\vartheta_\beta=z$. The value at the first place is $p_{(1)}=(1,0,0)$, so $z(C_1)=z(A_1)=0$. The values $p_{(j)}$ at the places $i_j$ give the last statement.
+\end{proof}

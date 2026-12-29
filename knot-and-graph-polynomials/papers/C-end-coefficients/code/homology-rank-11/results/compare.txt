@@ -1,0 +1,2 @@
+size 20: first 321 files, 238869241 entries, 119092460 different, checksum 10d5beeb52239ec5; second 3374 files, 245596462 entries, 119092460 different, checksum 10d5beeb52239ec5; only first 0, only second 0
+size 21: first 142 files, 52896420 entries, 52896420 different, checksum e5f8ddb2c533878b; second 2257 files, 52896420 entries, 52896420 different, checksum e5f8ddb2c533878b; only first 0, only second 0

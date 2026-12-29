@@ -1,0 +1,1 @@
+1 {'tried': 60000, 'lk0 links': 5530, 'lk0 distinct': 90, 'a3=0': 5529, 'max|a3|': 4, 'det nonzero': 2956, 'lk!=0 links': 249, 'lk0 W!=v': 22, 'a3=4 mod 8': 1}

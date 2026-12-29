@@ -1,0 +1,5 @@
+$ U5_check dual
+Proposition 6, signed false: 77068 plane multigraphs with explicit duals, K(G)=K(G*), N[c,m](G)=prod(w) N[m,c](G*) for c,m<=3, pure cases hold; Fitt_2!=Z in 2000, singular in 0
+Proposition 6, signed true: 73317 plane multigraphs with explicit duals, K(G)=K(G*), N[c,m](G)=prod(w) N[m,c](G*) for c,m<=3, pure cases hold; Fitt_2!=Z in 2000, singular in 23123
+triangle with weights 2,1,1: K [5]; dual with the same weights: [4]
+exit 0

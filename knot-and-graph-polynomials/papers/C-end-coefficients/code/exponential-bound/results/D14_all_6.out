@@ -1,0 +1,15 @@
+mode all, 6 points: 6 trees, 196608 pictures (every simple graph H), of these 144515 with f = 0
+reduced connected pictures checked: 0; instances (picture, cluster, x in B): 0; terms checked: 0
+pictures on which the inequality was tested: 196608; second evaluator used 192 times, definition used 0 times; single edges skipped: 0
+cases (number of times checked):
+smallest losses seen, as (rank; X; Y), against the claimed losses:
+largest sum of weights with the TRUE losses, at the weights of A' and at the limit weights:
+places with y1 = y2: 0, at 0 of them (NT) as printed gives a wrong value; places with y1 != y2 whose neighbourhoods in R overlap: 0
+largest |f|/bound over non-empty pictures: 0.892229 at T: 0-1 0-2 0-3 1-4 1-5 ; H: 2-3 2-4 2-5 3-4 3-5 4-5
+largest |f|/bound by rank:
+   rank  1: 0.610825 at T: 0-1 0-2 1-3 2-4 3-5 ; H: 4-5
+   rank  2: 0.806204 at T: 0-1 0-2 0-3 1-4 2-5 ; H: 3-4 3-5 4-5
+   rank  3: 0.892229 at T: 0-1 0-2 0-3 1-4 1-5 ; H: 2-3 2-4 2-5 3-4 3-5 4-5
+   rank  4: 0.749078 at T: 0-1 0-2 0-3 1-4 1-5 ; H: 1-3 2-3 2-4 2-5 4-5
+   rank  5: 0.468736 at T: 0-1 0-2 0-3 1-4 1-5 ; H: 0-5 1-3 2-3 2-4 4-5
+FAILURES: 0

@@ -1,0 +1,2 @@
+counts {('Q=12R', 5): 432, ('Q=12R', 6): 343, ('T!=0', 5): 310, ('family', 'G'): 2512, ('links', 5): 1513, ('links', 6): 999, ('nonzero', 5): 1463, ('nonzero', 6): 808, ('reversed odd lambda', 5): 0, ('reversed odd lambda', 6): 0, ('reversed', 5): 1513, ('reversed', 6): 999}
+failures {}

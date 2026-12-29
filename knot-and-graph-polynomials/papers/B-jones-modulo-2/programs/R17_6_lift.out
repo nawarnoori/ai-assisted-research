@@ -1,0 +1,11 @@
+family 1 n 0 conditions [True, True, True, True, True]
+family 1 n 1 conditions [True, True, True, True, True]
+family 2 n 0 conditions [True, True, True, True, True]
+family 2 n 1 conditions [True, True, True, True, True]
+family 3 n 0 conditions [True, True, True, True, True]
+family 3 n 1 conditions [True, True, True, True, True]
+family 4 n 0 conditions [True, True, True, True, True]
+family 4 n 1 conditions [True, True, True, True, True]
+reductions are the eight reference polynomials: True
+random allowed polynomials: 2000, failures 0
+control, one coefficient changed by 2: conditions still true in 0 of 500

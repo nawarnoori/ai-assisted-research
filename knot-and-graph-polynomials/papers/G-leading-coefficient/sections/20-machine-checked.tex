@@ -1,0 +1,39 @@
+\section{Machine-checked parts}\label{sec:lean}
+
+Theorems~\ref{thm:A} and~\ref{thm:B}, up to sign, have been formalised for closures of braid words in the proof assistant Lean~4 \cite{Lean}, with the libraries Mathlib \cite{Mathlib} and TauCeti \cite{TauCeti}. The formal proofs contain no gaps (no \texttt{sorry}), and no axiom was added; they depend only on the three standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The proofs in this paper are complete without them. The Lean source, the log of the build and a description are in the subfolder \texttt{lean} of the folder \repositoryfolder{} of the public repository \repositoryaddress{}.
+
+\subsection{What is proved}
+Let $w$ be a braid word on any number $n\ge1$ of strands. The formal statements are about the following objects. The polynomial $V$ is the state sum of the closure of $w$, and the $c_j$ are the coefficients of any polynomial $c$ with $V=s^a\,c(s^2+1)$ for an integer $a$. The group $H$ is any group for which $H\oplus\Z$ is isomorphic to the cokernel of $B-1$; one such group is constructed for each $w$ and is called \texttt{homologyModel w}. Its rank is $\nu$. The matrix $N$, the tensor $Q$, the map $\Top$ and the elements $\At$ and $\Tt$ are defined as in this paper. The sign $\varepsilon_{\mathrm{Lean}}=\pm1$ below depends on $w$, on $a$ and on the bases. The main statements are in Table~\ref{tab:lean}.
+
+\begin{table}[ht]
+\caption{Statements on Theorems~\ref{thm:A} and~\ref{thm:B} that are proved in Lean for closures of braid words. All names belong to the name space \texttt{JonesFitting}.}\label{tab:lean}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.56\textwidth}>{\raggedright\arraybackslash}p{0.38\textwidth}@{}}
+\toprule
+statement & names\\
+\midrule
+Theorem~\ref{thm:A}, for all bases of the two kernels of $N$: $c_i=0$ for $i<j$, and $j!\,c_j=\varepsilon_{\mathrm{Lean}}\,|\Tors H|\Top(Q^j)$ & \texttt{main\_theoremA}, \texttt{theoremA}\\
+the case $\nu=2$, with $Q$ written as a sum over the crossings & \texttt{theoremA\_two}\\
+the case $\nu=2$ for an odd number of strands, with one basis of $\K$ on both sides & \texttt{main\_theoremA\_common}, \texttt{theoremA\_common}\\
+Theorem~\ref{thm:B} for $\nu=2k+1$, multiplied by $k!$, with $\det(C')\,G$ in place of $G$, so that there are no fractions & \texttt{main\_theoremB}, \texttt{theoremB}, \texttt{theoremB\_split}\\
+the case $\nu=1$ as a sum over the crossings & \texttt{theoremB\_one}\\
+Lemma~\ref{lem:N}(a), and in Lemma~\ref{lem:N}(b): $\kappa N=0$ if and only if $\kappa\pr$ is invariant under $B$ & \texttt{redMat\_mulVec\_eq\_zero}, \texttt{mem\_leftKer\_iff}\\
+Lemma~\ref{lem:radical}, for the explicit sum over the crossings & \texttt{qForm\_one\_eq\_zero}, \texttt{qForm\_alt\_eq\_zero}\\
+the terms with $m=m'$ in \eqref{eq:T} are $0$ & \texttt{pairT\_self}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The three statements whose names begin with \texttt{main} have no hypothesis except the rank of the group and, for the second one, the parity of the number of strands.
+
+\subsection{What is not proved in Lean}
+\begin{enumerate}
+\item The exact sign as a statement about the series $\mathcal V(\beta)$ of \eqref{eq:trace}. The formal proof uses a series of its own, which was compared with $\mathcal V(\beta)$ by hand only. Theorem~A$'$ and the formula with the sign in Theorem~\ref{thm:B} are not proved either.
+\item The form of Theorem~\ref{thm:A} with one common basis of $\K$ on both sides for $\nu\ge4$ (Section~\ref{sec:canonical}).
+\item That $Q$ depends only on the braid and not on the word, and the symmetries (P7)(a) and~(b).
+\item Theorem~\ref{thm:C} and all other results of Sections~\ref{sec:R} to~\ref{sec:slice}.
+\item The theorem of Alexander, that every link is the closure of a braid; the theorem of Reidemeister, by which the state sum is an invariant of the link; and that $H$ is the first homology group of the double branched cover.
+\end{enumerate}
+
+\subsection{The formal proof and the proof in this paper}
+The formal proof uses a variant of the shorter way of Remark~\ref{rem:shorter}. So it confirms the theorems, but not each lemma of Sections~\ref{sec:even} and~\ref{sec:odd}. It also confirms that Theorems~\ref{thm:A} and~\ref{thm:B} need no condition on the parity of $n$. As examples, the values $|c_1|=12$ for $T(3,6)$ and for $T(4,4)$ are proved in Lean from Theorem~\ref{thm:A}. The formal statements were compared with this paper in a separate check by an AI system that had not taken part in the formalisation. No person has done this yet.

@@ -1,0 +1,115 @@
+\section{The tensor of a braid}\label{sec:tensor}
+
+We keep the notation of Section~\ref{sec:symbols}: $n=2j+1$ is odd, $M=\Z^n$, $W\subset M$ is the module of the vectors with alternating sum $0$, and $b^0(\beta)$ is the action of a braid $\beta$ on $M$ at $t=-1$. In this section we compute the symbol of a braid. It is the exponential of a sum of one simple term for each crossing, and on the vectors that are fixed by the braid this sum has the symmetries of a curvature tensor.
+
+\subsection{Region coordinates}
+The form $\alt\in M^*$ is the alternating sum, $\alt(y)=y_1-y_2+y_3-\cdots+y_n$. So $W$ is the kernel of $\alt$, and $\alt(e_1)=\alt(f_0)=1$. Hence $M=W\oplus\Z f_0=W\oplus\Z e_1$. The maps $b^0(\beta)$ preserve $\alt$, because $\alt(w_i)=0$. Every form in $M^*$ can be written in one way as $\langle v,\cdot\rangle+k\,\alt$ with $v\in W$ and $k\in\Z$, because the form $\langle\cdot,\cdot\rangle$ is unimodular on $W$.
+
+For $v\in W$ write $v=\sum_{k=1}^{n-1}a_k(v)\,w_k$, and put $a_0(v)=a_n(v)=0$. We call the numbers $a_k(v)$ the \emph{region coordinates} of $v$. If the coordinates $v_1,\dots,v_n$ of $v$ are the colours of the strands, then we can think of $a_k(v)$ as a colour of the region between the strands $k$ and $k+1$. We have
+\begin{equation}\label{eq:region}
+v_k=a_{k-1}(v)+a_k(v),\qquad\langle v,e_k\rangle=a_{k-1}(v)-a_k(v)\qquad(1\le k\le n),
+\end{equation}
+where the second equation follows from $\langle w_k,e_k\rangle=-1$ and $\langle w_{k-1},e_k\rangle=1$. So the first equation determines the region coordinates from the colours, one after the other.
+
+\subsection{The symbol of a braid}
+Let $f_1,\dots,f_r\in M$ and $\psi_1,\dots,\psi_r\in M^*$. We regard the element $f_1\cdots f_r\,\psi_r\cdots\psi_1$ of $\Lambda(M\oplus M^*)$ as a function of $r$ forms $\kappa_1,\dots,\kappa_r\in M^*$ and $r$ vectors $y_1,\dots,y_r\in M$, namely
+\begin{equation}\label{eq:function}
+(\kappa_1,\dots,\kappa_r;\,y_1,\dots,y_r)\ \mapsto\ \det\bigl(\kappa_i(f_k)\bigr)_{i,k}\cdot\det\bigl(\psi_k(y_i)\bigr)_{i,k} .
+\end{equation}
+So the elements of $\Lambda^2M\otimes\Lambda^2M^*$ are functions $Q(\kappa,\kappa';y,y')$ that are linear in each argument, alternating in $\kappa,\kappa'$ and alternating in $y,y'$. An isometry $g=b^0(\beta)$ acts on them by
+\[
+(gQ)(\kappa,\kappa';y,y')=Q(\kappa\circ g,\kappa'\circ g;\,g^{-1}y,g^{-1}y') .
+\]
+For $v,v'\in W$ we write $Q(v,v';y,y')$ for $Q(\langle v,\cdot\rangle,\langle v',\cdot\rangle;y,y')$. Since $\langle v,g(\cdot)\rangle=\langle g^{-1}v,\cdot\rangle$, the action of $g$ replaces all four arguments by their images under $g^{-1}$.
+
+For $1\le i<n$ let $\pi_i=e_ie_{i+1}\,e_{i+1}^*e_i^*$. This is the element that belongs to the operator $P_i$ of Section~\ref{sec:exterior}. As a function it is
+\begin{equation}\label{eq:pi}
+\pi_i(\kappa,\kappa';y,y')=\det\begin{pmatrix}\kappa(e_i)&\kappa(e_{i+1})\\\kappa'(e_i)&\kappa'(e_{i+1})\end{pmatrix}\cdot\det\begin{pmatrix}y_i&y_{i+1}\\y'_i&y'_{i+1}\end{pmatrix}.
+\end{equation}
+
+\begin{lemma}\label{lem:Q}
+For every braid word $\beta$ there is an element $Q_\beta\in\Lambda^2M\otimes\Lambda^2M^*$ with
+\[
+\symb(F_\beta)=\exp(x\,Q_\beta).
+\]
+These elements satisfy
+\begin{equation}\label{eq:cocycle}
+Q_{\sigma_i^{\pm1}}=\pm\pi_i,\qquad Q_{\beta\beta'}=Q_\beta+b^0(\beta)\,Q_{\beta'} .
+\end{equation}
+So $Q_\beta$ is a sum over the crossings of $\beta$: the letter $\sigma_i^{\pm1}$ contributes $\pm b^0(\gamma)\pi_i$, where $\gamma$ is the part of the word to the left of this letter.
+\end{lemma}
+\begin{proof}
+Let first $\beta=\sigma_i^{\pm1}$. By Lemma~\ref{lem:factor} and the proof of Lemma~\ref{lem:symbol}(c),
+\[
+S_i=\Lambda(1+\Psi)\,\Lambda(b_i^0)\,(1-xt^{-1}P_i),\qquad S_i^{-1}=\Lambda(1+\Psi')\,\Lambda((b_i^0)^{-1})\,(1-xP_i),
+\]
+where $\Lambda(1+\Psi)$ and $\Lambda(1+\Psi')$ are of the form $1+y\,w_i\wedge\iota_\psi$ with $y$ divisible by $x$. These two operators have only one pair at each power of $x$, so their symbol is $1$. At $x=0$ we have $-t^{-1}=1$. So by Lemma~\ref{lem:symbol}(a), (b) the symbol of $F_\beta$ is $1\pm x\,(b_i^0)^{\pm1}\pi_i$. The map $b_i^0$ has determinant $1$ on the span of $e_i$ and $e_{i+1}$ (see the proof of Lemma~\ref{lem:factor}; the determinant is $-t$). So $b_i^0\pi_i=\pi_i$. Since $\pi_i^2=0$, the symbol is $\exp(\pm x\,\pi_i)$.
+
+For a product we have $F_{\beta\beta'}=F_\beta\cdot\Lambda(b^0(\beta))\,F_{\beta'}\,\Lambda(b^0(\beta))^{-1}$. By Lemma~\ref{lem:symbol}(a), (b), $\symb(F_{\beta\beta'})$ is $\symb(F_\beta)$ times the image of $\symb(F_{\beta'})$ under $b^0(\beta)$. Since the symbols commute, the exponents are added.
+\end{proof}
+
+It does not matter whether we read the vectors above or below the crossing, because $b_i^0\pi_i=\pi_i$. By Lemma~\ref{lem:TL} the operators $S_i$ satisfy the braid relations. So $S_\beta$, $F_\beta$ and $Q_\beta$ depend only on the braid $\beta$ and not on the word.
+
+\subsection{The symmetries}
+The next lemma is about the values of $Q_\beta$ on vectors that are fixed by $b^0(\beta)$. If $R'$ is a commutative ring, we extend the functions $Q_\beta$ linearly to arguments in $W\otimes R'$ and $M^*\otimes R'$.
+
+\begin{lemma}\label{lem:curvature}
+Let $\beta$ be a braid on $n$ strands, let $R'$ be a commutative ring in which $2$ is invertible, and let $v,v',y,y'$ be elements of $W\otimes R'$ that are fixed by $b^0(\beta)$. Then:
+\begin{enumerate}
+\item[\textup{(a)}] $Q_\beta(v,v';y,y')=Q_\beta(y,y';v,v')$;
+\item[\textup{(b)}] $Q_\beta(v,v';y,y')+Q_\beta(v',y;v,y')+Q_\beta(y,v;v',y')=0$;
+\item[\textup{(c)}] $Q_\beta(\kappa,\kappa';z,z')=0$ if at least one of the arguments $\kappa,\kappa'$ is $\alt$, or at least one of the arguments $z,z'$ is $f_0$, and the other arguments are of the form $\langle v,\cdot\rangle$ and $y$ as above.
+\end{enumerate}
+\end{lemma}
+
+Part (a) and part (b), which is the first identity of Bianchi, are the symmetries of the Riemann curvature tensor. So on the space of the vectors in $W\otimes R'$ that are fixed by $b^0(\beta)$, the function $Q_\beta$ is an \emph{algebraic curvature tensor}.
+
+\begin{proof}
+\emph{The principle.} If $Z$ is any function of the arguments with values in $R'$, let $gZ$ be the function in which all arguments are replaced by their images under $g^{-1}$. The functions $Z'_\beta=b^0(\beta)Z-Z$ satisfy the rule $Z'_{\beta\beta'}=Z'_\beta+b^0(\beta)Z'_{\beta'}$, which is the rule for $Q$ in \eqref{eq:cocycle}. Moreover $Z'_\beta$ is $0$ on arguments that are fixed by $b^0(\beta)$. \emph{So an expression that is linear in $Q$ vanishes on the fixed vectors as soon as there is one function $Z$, independent of $i$, such that for each generator $\sigma_i$ the same expression in $\pi_i$ is equal to $b_i^0Z-Z$.} For $\sigma_i^{-1}$ the equation follows from the rule.
+
+\emph{Notation.} In this proof $p,q,r,u$ are linear functions on $W$ that belong to a fixed $i$: for a vector of $W$ let $p=a_{i-1}$, $q=a_i$ and $r=a_{i+1}$ be its region coordinates, and $u=p-r$. The coordinates $i$ and $i+1$ of the vector are $p+q$ and $q+r$. The map $(b_i^0)^{-1}$ replaces the coordinates $(y_i,y_{i+1})$ by $(y_{i+1},2y_{i+1}-y_i)$. So it changes only one of the region coordinates, namely $a_i$, and it replaces $q$ by $q-u$. For two linear functions $f,g$ on $W$ let $[fg]$ be the alternating function $(v,v')\mapsto f(v)g(v')-f(v')g(v)$. Put
+\[
+\mathsf a=[uq]=[pq]+[qr],\qquad \mathsf b=[rp]=[ru].
+\]
+We write $f\otimes g$ for the product of a function $f$ of the first arguments and a function $g$ of the last arguments. By \eqref{eq:region} the first determinant in \eqref{eq:pi} for the forms $\langle v,\cdot\rangle,\langle v',\cdot\rangle$ is the value of $[p-q,\,q-r]=[pq]-[pr]+[qr]=\mathsf a+\mathsf b$. The second one is the value of $[p+q,\,q+r]=[pq]+[pr]+[qr]=\mathsf a-\mathsf b$. So on $W$
+\begin{equation}\label{eq:piAB}
+\pi_i=(\mathsf a+\mathsf b)\otimes(\mathsf a-\mathsf b).
+\end{equation}
+Let $g_k=[a_{k-1}a_k]$ for $k=1,\dots,n$. Under $(b_i^0)^{-1}$ the function $g_i=[pq]$ becomes $[pq]+[pr]=g_i-\mathsf b$, the function $g_{i+1}=[qr]$ becomes $[qr]-[pr]=g_{i+1}+\mathsf b$, and the other $g_k$ do not change. Note that $g_i+g_{i+1}=\mathsf a$.
+
+\emph{Part (a).} By \eqref{eq:piAB}, $\pi_i$ minus the function with the two pairs of arguments exchanged is $-2(\mathsf a\otimes \mathsf b-\mathsf b\otimes \mathsf a)$. Put $f\wedge g=f\otimes g-g\otimes f$ and $Z=\sum_{k<l}g_k\wedge g_l$. We compute $b_i^0Z-Z$. The terms in which exactly one of the indices is $i$ or $i+1$ do not change in total, because $g_i+g_{i+1}$ does not change. The term with $k=i$, $l=i+1$ changes from $g_i\wedge g_{i+1}$ to $(g_i-\mathsf b)\wedge(g_{i+1}+\mathsf b)$, that is, by
+\[
+g_i\wedge \mathsf b-\mathsf b\wedge g_{i+1}=(g_i+g_{i+1})\wedge \mathsf b=\mathsf a\wedge \mathsf b .
+\]
+So $\pi_i$ minus the function with the pairs exchanged is $-2(b_i^0Z-Z)$, and (a) follows from the principle.
+
+\emph{Part (b).} Write $\mathcal S(Q)$ for the left side of (b), and $Q=Q^{\mathrm{sym}}+Q^{\mathrm{alt}}$, where $Q^{\mathrm{sym}}$ is symmetric and $Q^{\mathrm{alt}}$ is skew under the exchange of the two pairs of arguments. By (a), $Q_\beta^{\mathrm{alt}}$ is $0$ on the fixed vectors. So $\mathcal S(Q_\beta)=\mathcal S(Q_\beta^{\mathrm{sym}})$ there. For one crossing we have $\pi_i=\mathsf a\otimes \mathsf a-\mathsf b\otimes \mathsf b-\mathsf a\otimes \mathsf b+\mathsf b\otimes \mathsf a$, so $\pi_i^{\mathrm{sym}}=\mathsf a\otimes \mathsf a-\mathsf b\otimes \mathsf b$. For $\mathsf a=[uq]$ we have
+\[
+\mathsf a(v,v')\mathsf a(y,y')+\mathsf a(v',y)\mathsf a(v,y')+\mathsf a(y,v)\mathsf a(v',y')=0 .
+\]
+This is the Pl\"ucker relation for the $2\times2$ minors of the $2\times4$ matrix of the values of $u$ and $q$ at the four vectors. The same holds for $\mathsf b=[ru]$. So $\mathcal S(\pi_i^{\mathrm{sym}})=0$ for all arguments in $W$. By \eqref{eq:cocycle}, $Q_\beta^{\mathrm{sym}}$ is the sum over all crossings of the functions $\pm\pi_i^{\mathrm{sym}}$ at transported vectors. Hence $\mathcal S(Q_\beta^{\mathrm{sym}})=0$.
+
+\emph{Part (c).} We give the function $Z$ in each case.
+
+\emph{One argument $f_0$.} The second determinant in \eqref{eq:pi} for the vectors $y,f_0$ is $y_i-y_{i+1}=u(y)$. So the component of $\pi_i$ for the arguments $(v,v';y,f_0)$ is $(\mathsf a+\mathsf b)\otimes u$. Let $\mathbf y_k=a_{k-1}+a_k$ be the $k$-th coordinate as a function on $W$, and take $Z_1=\sum_kg_k\otimes\mathbf y_k$. The terms with $k=i,i+1$ change by
+\begin{multline*}
+([pq]-\mathsf b)\otimes(p+q-u)-[pq]\otimes(p+q)+([qr]+\mathsf b)\otimes(q+r-u)-[qr]\otimes(q+r)\\
+=-\mathsf a\otimes u-\mathsf b\otimes(p-r)=-(\mathsf a+\mathsf b)\otimes u ,
+\end{multline*}
+and the other terms do not change. So the component is $-(b_i^0Z_1-Z_1)$.
+
+\emph{One argument $\alt$.} We have $\alt(e_i)=\varepsilon$ and $\alt(e_{i+1})=-\varepsilon$ with $\varepsilon=(-1)^{i-1}$. The first determinant for $\alt,\langle v,\cdot\rangle$ is $\varepsilon((q-r)+(p-q))=\varepsilon u(v)$, so the component is $\varepsilon\,u\otimes(\mathsf a-\mathsf b)$. Take $Z_2=\sum_k(-1)^k(a_{k-1}-a_k)\otimes g_k$. The terms with $k=i,i+1$ change by $(-1)^i$ times
+\begin{multline*}
+(p-q+u)\otimes([pq]-\mathsf b)-(p-q)\otimes[pq]-(q-u-r)\otimes([qr]+\mathsf b)+(q-r)\otimes[qr]\\
+=u\otimes([pq]+[qr])-(p-q+u+q-u-r)\otimes \mathsf b=u\otimes(\mathsf a-\mathsf b).
+\end{multline*}
+Since $(-1)^i=-\varepsilon$, the component is $-(b_i^0Z_2-Z_2)$.
+
+\emph{The arguments $(\alt,\langle v,\cdot\rangle;f_0,y)$.} The component is $\varepsilon u(v)\cdot(y_{i+1}-y_i)=-\varepsilon\,u\otimes u$. Take $Z_3=\sum_k(-1)^k\,\mathbf y_k\otimes\mathbf y_k$. We compute its change for the quadratic form; the bilinear form follows by polarisation. Under $(b_i^0)^{-1}$ it changes by
+\[
+(-1)^i\bigl[y_{i+1}^2-(2y_{i+1}-y_i)^2-y_i^2+y_{i+1}^2\bigr]=-2(-1)^i(y_{i+1}-y_i)^2=2\varepsilon\,u(y)^2 .
+\]
+So the component is $-\frac12(b_i^0Z_3-Z_3)$.
+
+The cases with $\alt$ or $f_0$ in the other place follow because $Q_\beta$ is alternating in each pair of arguments. For the same reason the value is $0$ if $\kappa=\kappa'=\alt$ or $z=z'=f_0$.
+\end{proof}

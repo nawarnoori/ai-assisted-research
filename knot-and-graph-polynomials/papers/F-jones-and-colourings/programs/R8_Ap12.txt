@@ -1,0 +1,16 @@
+base braids j = 1 letters [12]
+base braids j = 2 letters [40]
+mode Ap groups 3000 failures 0
+  B': pairs (group,p) for the same link 530
+  exceptional case: groups 120
+  exceptional case: sign change needed 43
+  j=1 different finite exponents 778
+  j=1 finite prediction, H infinite 187
+  j=1 groups 1557
+  j=1 prediction infinite or at the cap 265
+  j=2 different finite exponents 641
+  j=2 finite prediction, H infinite 263
+  j=2 groups 1443
+  j=2 prediction infinite or at the cap 154
+  step 1: only one sign works 627
+  step 1: steps 8886

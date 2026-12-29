@@ -1,0 +1,17 @@
+(nu, torsion, set of eps): links, non-zero entries of Q compared
+  (2, 'free', ()) [2, 0]
+  (2, 'free', ('-1',)) [1, 1]
+  (2, 'torsion', ()) [7, 0]
+  (2, 'torsion', ('-1',)) [4, 4]
+  (3, 'free', ()) [2, 0]
+  (3, 'free', ('-1',)) [8, 43]
+  (3, 'torsion', ()) [6, 0]
+  (3, 'torsion', ('-1',)) [32, 170]
+  (4, 'free', ()) [1, 0]
+  (4, 'free', ('-1',)) [14, 407]
+  (4, 'torsion', ('-1',)) [7, 58]
+  (5, 'free', ('-1',)) [4, 28]
+  (5, 'torsion', ()) [2, 0]
+  (5, 'torsion', ('-1',)) [12, 161]
+  (6, 'free', ('-1',)) [5, 52]
+links with half-integral linking numbers 39

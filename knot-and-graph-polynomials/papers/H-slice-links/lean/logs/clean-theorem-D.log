@@ -1,0 +1,1368 @@
+ok  TauCeti.LinearAlgebra.CliffordAlgebra.Grading 2s
+ok  TauCeti.Data.Finset.Sort 2s
+ok  TauCeti.LinearAlgebra.ExteriorPower.Basic 3s
+ok  TauCeti.Order.Hom.PowersetCard 1s
+ok  TauCeti.LinearAlgebra.CliffordAlgebra.Contraction 3s
+ok  TauCeti.Algebra.TemperleyLieb.Basic 2s
+ok  TauCeti.Algebra.TemperleyLieb.Tower 1s
+ok  JonesFitting.Minors 3s
+ok  TauCeti.Algebra.TemperleyLieb.Trace.Basic 1s
+ok  TauCeti.LinearAlgebra.Matrix.ExtendLast 1s
+ok  TauCeti.Logic.Function.Update 1s
+ok  TauCeti.Data.Int.Cast.Basic 0s
+ok  TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction 4s
+ok  TauCeti.GroupTheory.Perm.Basic 2s
+ok  TauCeti.Algebra.TemperleyLieb.MarkovTrace 3s
+ok  TauCeti.GroupTheory.GroupAction.Closure 1s
+ok  TauCeti.GroupTheory.Perm.Partition 2s
+ok  TauCeti.GroupTheory.Coxeter.Basic 1s
+ok  JonesFitting.Grassmann 4s
+ok  TauCeti.GroupTheory.Perm.OrbitCount.Basic 1s
+ok  TauCeti.GroupTheory.Coxeter.Artin 1s
+ok  TauCeti.GroupTheory.Coxeter.Matrix 1s
+ok  TauCeti.GroupTheory.Perm.Cycle.Reversal 1s
+ok  TauCeti.Algebra.Group.NormalizerQuotient.Basic 1s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Basic 2s
+ok  TauCeti.Data.Setoid.Basic 1s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Word 1s
+ok  TauCeti.KnotTheory.Markov.Basic 1s
+ok  TauCeti.KnotTheory.Burau.Basic 2s
+ok  TauCeti.KnotTheory.TemperleyLieb 2s
+ok  TauCeti.Algebra.GroupAction.OrbitRelQuotient 3s
+ok  JonesFitting.Regular 9s
+/proj/src/JonesFitting/Regular.lean:80:8: warning: automatically included section variable(s) unused in theorem `JonesFitting.hat_gg`:
+  [Fintype ι']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:82:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.gg_mul_self`:
+  [Fintype ι']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:91:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.dd_gg_mul`:
+  [Fintype ι']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:99:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.hat_dd`:
+  [Fintype ι']
+  [DecidableEq ι']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι'] [DecidableEq ι'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:102:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.dd_mul`:
+  [Fintype ι']
+  [DecidableEq ι']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι'] [DecidableEq ι'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:105:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.dd_algebraMap`:
+  [Fintype ι']
+  [DecidableEq ι']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι'] [DecidableEq ι'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:147:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.Fermions.rhoF_epsF`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:167:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.Fermions.act1_comm`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:174:60: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [act1, mul_assoc, H.εγ, H.εε, H.cc i j, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Regular.lean:176:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.Fermions.act1_sq`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:194:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.Fermions.der1_act1`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:209:37: warning: This simp argument is unused:
+  sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [der1, act1, Sum.elim_inl, Sum.elim_inr, LinearMap.sub_apply, LinearMap.mulLeft_apply,
+    LinearMap.comp_apply, LinearMap.mulRight_apply, AlgHom.toLinearMap_apply, map_mul, H.εγ, smul_mul_assoc,
+    mul_smul_comm, neg_mul, smul_neg, reduceCtorEq, ite_false, map_sub, map_smul, H.εε, mul_neg, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Regular.lean:225:6: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [der1, act1, Sum.elim_inr, LinearMap.sub_apply, LinearMap.mulLeft_apply, LinearMap.comp_apply,
+    LinearMap.mulRight_apply, AlgHom.toLinearMap_apply, map_mul, H.εα, H.εγ, mul_smul_comm, sub_mul, neg_mul, smul_neg,
+    map_sub, map_smul, H.εε, mul_neg, Sum.inr.injEq, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Regular.lean:225:37: warning: This simp argument is unused:
+  sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [der1, act1, Sum.elim_inr, LinearMap.sub_apply, LinearMap.mulLeft_apply, LinearMap.comp_apply,
+    LinearMap.mulRight_apply, AlgHom.toLinearMap_apply, map_mul, H.εα, H.εγ, smul_mul_assoc, mul_smul_comm, neg_mul,
+    smul_neg, map_sub, map_smul, H.εε, mul_neg, Sum.inr.injEq, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Regular.lean:241:27: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Regular.lean:243:57: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Regular.lean:271:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.mkQ_eq`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Regular.lean:357:33: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Regular.lean:362:33: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+ok  JonesFitting.CutTrace 4s
+ok  JonesFitting.Fock 6s
+ok  TauCeti.GroupTheory.Perm.SwapFactors 2s
+ok  TauCeti.Combinatorics.Enumerative.PerfectMatching 2s
+ok  JonesFitting.Letter 8s
+ok  JonesFitting.Expansion 5s
+ok  TauCeti.Data.Fin.Basic 3s
+ok  TauCeti.Algebra.Group.Action.End 1s
+ok  TauCeti.GroupTheory.Perm.WreathProduct.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Basic 3s
+ok  TauCeti.KnotTheory.BraidWord.PDCode 2s
+ok  TauCeti.GroupTheory.Perm.SumCongr 3s
+ok  TauCeti.GroupTheory.GroupAction.Free 1s
+ok  TauCeti.GroupTheory.Perm.Centralizer 1s
+ok  TauCeti.KnotTheory.PDCode.Components 1s
+ok  JonesFitting.Word 10s
+/proj/src/JonesFitting/Word.lean:98:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.epsF_word`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Word.lean:129:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/proj/src/JonesFitting/Word.lean:133:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/proj/src/JonesFitting/Word.lean:125:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.Fermions.four`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Word.lean:157:35: warning: This simp argument is unused:
+  add_mul e
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_add, mul_sub, sub_mul, add_mul _ _ e, mul_one, one_mul, smul_mul_assoc, mul_smul_comm,
+    h2] at h5 ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Word.lean:200:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.Fermions.even_letter`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Word.lean:241:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.ev_lift`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Word.lean:248:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.gg_mem`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Word.lean:250:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.three_mem`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+ok  TauCeti.Data.Finset.Iterate 1s
+ok  TauCeti.Data.Finsupp.Multiset 1s
+ok  TauCeti.GroupTheory.GroupAction.Orbit.Closure 1s
+ok  TauCeti.Combinatorics.PermutationTriple.Basic 2s
+ok  TauCeti.Data.Sym.Basic 1s
+ok  TauCeti.GroupTheory.Perm.SigmaCongr 1s
+ok  TauCeti.GroupTheory.GroupAction.Orbit.Finset 1s
+ok  TauCeti.GroupTheory.Perm.OrbitCount.FinRotate 1s
+ok  TauCeti.GroupTheory.Perm.ComputedCycleType 1s
+ok  TauCeti.Algebra.Polynomial.Laurent.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Kauffman 2s
+ok  TauCeti.Combinatorics.PermutationTriple.CycleData 1s
+ok  TauCeti.KnotTheory.PDCode.Circle 1s
+ok  TauCeti.Combinatorics.PermutationTriple.DisjointSum 1s
+ok  TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic 1s
+ok  TauCeti.KnotTheory.PDCode.DisjointUnion.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.DisjointUnion 1s
+ok  TauCeti.Combinatorics.PermutationTriple.OrbitDecomposition.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.One.Basic 2s
+ok  TauCeti.KnotTheory.BraidWord.ClosingArcs 2s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Circle 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Two.Basic 3s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.DisjointUnion.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Basic 16s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Two.Circles 3s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Local 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Circles 1s
+ok  TauCeti.Logic.Equiv.Fin.Basic 1s
+ok  TauCeti.Algebra.BigOperators.Finset.PartialSum 1s
+ok  TauCeti.KnotTheory.PDCode.RotateCrossing 1s
+ok  TauCeti.Algebra.BigOperators.Fin 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Kauffman 5s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Trefoil 8s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reconnect 1s
+ok  TauCeti.Data.List.Rotate 1s
+ok  TauCeti.KnotTheory.PDCode.ClaspInsertion.Basic 25s
+ok  TauCeti.KnotTheory.BraidWord.Components 1s
+ok  TauCeti.KnotTheory.PDCode.ClaspInsertion.Planar 1s
+ok  TauCeti.KnotTheory.BraidWord.Relabel 1s
+ok  TauCeti.KnotTheory.PDCode.CrossingInsertion 5s
+ok  TauCeti.KnotTheory.PDCode.Oriented.ClaspInsertion 1s
+ok  TauCeti.Data.List.Swap 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.CrossingInsertion 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Jones.Basic 2s
+ok  TauCeti.KnotTheory.BraidWord.CrossinglessComponents 1s
+ok  TauCeti.KnotTheory.BraidWord.DoubleCrossing.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Jones.Skein 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence 1s
+ok  TauCeti.KnotTheory.BraidWord.DoubleCrossing.ExternalArcs 1s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.HeckeSkein 2s
+ok  TauCeti.KnotTheory.BraidWord.StrandIncl 1s
+ok  TauCeti.KnotTheory.BraidWord.CrossingInsertion 2s
+ok  TauCeti.KnotTheory.BraidWord.Cyclic 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Orientation 1s
+ok  TauCeti.KnotTheory.BraidWord.Commute 1s
+ok  TauCeti.KnotTheory.BraidWord.Stabilization 2s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Clasp 3s
+ok  TauCeti.KnotTheory.BraidWord.BraidRelation 4s
+ok  TauCeti.KnotTheory.Markov.Skein 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Face 1s
+ok  TauCeti.KnotTheory.BraidWord.ArtinEquivalence 1s
+ok  TauCeti.LinearAlgebra.ExteriorAlgebra.AlgebraMapInv 1s
+ok  TauCeti.LinearAlgebra.ExteriorAlgebra.Dimension 1s
+ok  TauCeti.KnotTheory.BraidWord.Equivalence 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Closure 1s
+ok  TauCeti.KnotTheory.Markov.Closure 1s
+ok  TauCeti.KnotTheory.BraidWord.Jones 1s
+ok  JonesFitting.Count 5s
+/proj/src/JonesFitting/Count.lean:77:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.CountData.step`:
+  [IsDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+ok  TauCeti.LinearAlgebra.QuadraticForm.Basic 1s
+ok  JonesFitting.Linear 6s
+ok  TauCeti.LinearAlgebra.Determinant.Prod 1s
+ok  JonesFitting.Braid 4s
+ok  TauCeti.LinearAlgebra.BilinearForm.Basic 2s
+ok  JonesFitting.Coefficients 6s
+ok  TauCeti.LinearAlgebra.Multilinear.Span 1s
+ok  TauCeti.LinearAlgebra.BilinearMap.Multilinear 1s
+ok  JonesFitting.Operators 10s
+/proj/src/JonesFitting/Operators.lean:65:27: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Operators.lean:65:49: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Operators.lean:159:43: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/proj/src/JonesFitting/Operators.lean:196:28: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Operators.lean:196:28: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Operators.lean:196:28: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Operators.lean:196:28: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Operators.lean:196:55: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fac, hsj, hsk, Function.update_self, Function.update_of_ne hjk, ite_true, Bool.false_eq_true,
+    ite_false, one_mul, LinearMap.add_apply, LinearMap.sub_apply, LinearMap.smul_apply, Module.End.mul_apply, hcr,
+    map_smul, hPj, hPk, hPk', dd_gg_mul, hjk, hkj, hQj, hQk, hX, hX', hJJ, hKJ, map_neg, mul_neg, mul_zero, sub_zero,
+    zero_sub, mul_sub, smul_zero, neg_zero, map_zero, mul_smul_comm, smul_neg, neg_neg, mul_add, add_zero, zero_add,
+    spinCap_self, spinCap_true_false, spinCap_false_true, zero_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Operators.lean:196:64: warning: This simp argument is unused:
+  map_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fac, hsj, hsk, Function.update_self, Function.update_of_ne hjk, ite_true, Bool.false_eq_true,
+    ite_false, one_mul, LinearMap.add_apply, LinearMap.sub_apply, LinearMap.smul_apply, Module.End.mul_apply, hcr,
+    map_sub, hPj, hPk, hPk', dd_gg_mul, hjk, hkj, hQj, hQk, hX, hX', hJJ, hKJ, map_neg, mul_neg, mul_zero, sub_zero,
+    zero_sub, mul_sub, smul_zero, neg_zero, map_zero, mul_smul_comm, smul_neg, neg_neg, mul_add, add_zero, zero_add,
+    spinCap_self, spinCap_true_false, spinCap_false_true, zero_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Operators.lean:198:17: warning: This simp argument is unused:
+  neg_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fac, hsj, hsk, Function.update_self, Function.update_of_ne hjk, ite_true, Bool.false_eq_true,
+    ite_false, one_mul, LinearMap.add_apply, LinearMap.sub_apply, LinearMap.smul_apply, Module.End.mul_apply, hcr,
+    map_sub, map_smul, hPj, hPk, hPk', dd_gg_mul, hjk, hkj, hQj, hQk, hX, hX', hJJ, hKJ, map_neg, mul_neg, mul_zero,
+    sub_zero, zero_sub, mul_sub, smul_zero, map_zero, mul_smul_comm, smul_neg, neg_neg, mul_add, add_zero, zero_add,
+    spinCap_self, spinCap_true_false, spinCap_false_true, zero_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Operators.lean:198:71: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fac, hsj, hsk, Function.update_self, Function.update_of_ne hjk, ite_true, Bool.false_eq_true,
+    ite_false, one_mul, LinearMap.add_apply, LinearMap.sub_apply, LinearMap.smul_apply, Module.End.mul_apply, hcr,
+    map_sub, map_smul, hPj, hPk, hPk', dd_gg_mul, hjk, hkj, hQj, hQk, hX, hX', hJJ, hKJ, map_neg, mul_neg, mul_zero,
+    sub_zero, zero_sub, mul_sub, smul_zero, neg_zero, map_zero, mul_smul_comm, smul_neg, neg_neg, add_zero, zero_add,
+    spinCap_self, spinCap_true_false, spinCap_false_true, zero_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Operators.lean:198:90: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fac, hsj, hsk, Function.update_self, Function.update_of_ne hjk, ite_true, Bool.false_eq_true,
+    ite_false, one_mul, LinearMap.add_apply, LinearMap.sub_apply, LinearMap.smul_apply, Module.End.mul_apply, hcr,
+    map_sub, map_smul, hPj, hPk, hPk', dd_gg_mul, hjk, hkj, hQj, hQk, hX, hX', hJJ, hKJ, map_neg, mul_neg, mul_zero,
+    sub_zero, zero_sub, mul_sub, smul_zero, neg_zero, map_zero, mul_smul_comm, smul_neg, neg_neg, mul_add, add_zero,
+    spinCap_self, spinCap_true_false, spinCap_false_true, zero_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Operators.lean:200:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/proj/src/JonesFitting/Operators.lean:200:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/proj/src/JonesFitting/Operators.lean:200:37: warning: Unused tactic linter: `linear_combination hq` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/proj/src/JonesFitting/Operators.lean:200:61: warning: Unused tactic linter: `linear_combination -hq` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/proj/src/JonesFitting/Operators.lean:274:58: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mulVec, diagonal_apply, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Operators.lean:288:54: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mulVec, diagonal_apply, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Operators.lean:305:58: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mulVec, diagonal_apply, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  TauCeti.LinearAlgebra.Determinant.Basic 2s
+ok  TauCeti.KnotTheory.Alexander 2s
+ok  TauCeti.RingTheory.FittingIdeal.Basic 2s
+ok  JonesFitting.Point 15s
+/proj/src/JonesFitting/Point.lean:24:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.hat_emb`:
+  [CharZero K]
+  [IsDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] [IsDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Point.lean:35:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.dcomb_mul`:
+  [CharZero K]
+  [IsDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] [IsDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Point.lean:40:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.dcomb_algebraMap`:
+  [CharZero K]
+  [IsDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] [IsDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Point.lean:43:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.hat_dcomb`:
+  [CharZero K]
+  [IsDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] [IsDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Point.lean:47:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.dcomb_emb`:
+  [CharZero K]
+  [IsDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] [IsDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Point.lean:76:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/proj/src/JonesFitting/Point.lean:73:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.exists_grLift`:
+  [CharZero K]
+  [IsDomain R]
+  [Fintype G]
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] [IsDomain R] [Fintype G] [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Point.lean:95:45: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/proj/src/JonesFitting/Point.lean:99:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/proj/src/JonesFitting/Point.lean:84:0: warning: automatically included section variable(s) unused in theorem `JonesFitting.exists_eq_lp_mul`:
+  [IsDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/JonesFitting/Point.lean:124:6: warning: Unused tactic linter: `change z g ∈ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+ok  TauCeti.RingTheory.FittingIdeal.Generators 1s
+ok  TauCeti.LinearAlgebra.Matrix.Congruence 1s
+ok  TauCeti.RingTheory.FittingIdeal.SmithNormalForm 1s
+ok  TauCeti.LinearAlgebra.Matrix.CornerMinor 2s
+ok  JonesFitting.Level 4s
+ok  TauCeti.KnotTheory.Burau.Alexander 2s
+ok  TauCeti.GroupTheory.Perm.Splice 1s
+ok  JonesFitting.Main 5s
+/proj/src/JonesFitting/Main.lean:156:22: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+      (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+        (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+
+ok  TauCeti.KnotTheory.Markov.Components 7s
+ok  JonesFitting.Weil 5s
+/proj/src/JonesFitting/Weil.lean:305:15: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_true, add_neg_cancel_right, ← chi_neg, neg_neg, om_neg_left, om_add_right, om_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  JonesFitting.Supersphere 11s
+/proj/src/JonesFitting/Supersphere.lean:263:21: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1, e2, mul_sub, mul_neg, aa, bb, mul_zero, neg_zero, add_zero, zero_add, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Supersphere.lean:263:30: warning: This simp argument is unused:
+  mul_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1, e2, mul_add, mul_neg, aa, bb, mul_zero, neg_zero, add_zero, zero_add, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Supersphere.lean:263:39: warning: This simp argument is unused:
+  mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1, e2, mul_add, mul_sub, aa, bb, mul_zero, neg_zero, add_zero, zero_add, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Supersphere.lean:263:52: warning: This simp argument is unused:
+  bb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1, e2, mul_add, mul_sub, mul_neg, aa, mul_zero, neg_zero, add_zero, zero_add, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Supersphere.lean:263:56: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1, e2, mul_add, mul_sub, mul_neg, aa, bb, neg_zero, add_zero, zero_add, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Supersphere.lean:263:66: warning: This simp argument is unused:
+  neg_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1, e2, mul_add, mul_sub, mul_neg, aa, bb, mul_zero, add_zero, zero_add, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Supersphere.lean:263:96: warning: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1, e2, mul_add, mul_sub, mul_neg, aa, bb, mul_zero, neg_zero, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  JonesFitting.Exists 5s
+ok  JonesFitting.LickorishMillett 6s
+/proj/src/JonesFitting/LickorishMillett.lean:363:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+/proj/src/JonesFitting/LickorishMillett.lean:367:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+
+ok  JonesFitting.TwoGroup 3s
+ok  JonesFitting.Pole 3s
+ok  JonesFitting.Moves 6s
+/proj/src/JonesFitting/Moves.lean:94:84: warning: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_add, add_mul, smul_mul_smul_comm, mul_one, one_mul, he, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  JonesFitting.Tests 8s
+(1, [-2, 2, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+(2, [3, -5, 4, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+(9, [0, -12, 40, -66, 64, -38, 13, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+[(2, 1), (6, 1), (8, -1)]
+
+ok  JonesFitting.Check 4s
+@coeff_mem_minorIdeal : ∀ {n : ℕ} (w : BraidWord (n + 1)) (m : ℤ) (c : Polynomial ℤ),
+  w.closure.jonesPolynomial =
+      LaurentPolynomial.T m * Polynomial.eval₂ LaurentPolynomial.C (LaurentPolynomial.T 2 + 1) c →
+    ∀ (j : ℕ), c.coeff j ∈ minorIdeal (1 - burauInt w) (n - 2 * j)
+@coeff_mem_fittingIdeal : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [inst_1 : Module.Finite ℤ H]
+  (w : BraidWord (n + 1)) (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) (m : ℤ) (c : Polynomial ℤ),
+  IsExpansion w.closure.jonesPolynomial m c → ∀ (j : ℕ), c.coeff j ∈ fittingIdeal ℤ H (2 * j)
+@prod_invariantFactors_dvd_coeff : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H]
+  (w : BraidWord (n + 1)) (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) {r : ℕ} (h : Fin r → ℤ),
+  (∀ (i j : Fin r), i ≤ j → h i ∣ h j) →
+    ∀ (eH : H ≃ₗ[ℤ] (i : Fin r) → ℤ ⧸ Ideal.span {h i}) (m : ℤ) (c : Polynomial ℤ),
+      IsExpansion w.closure.jonesPolynomial m c → ∀ (j : ℕ), ∏ i with ↑i < r - 2 * j, h i ∣ c.coeff j
+@prime_pow_dvd_coeff : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H] (w : BraidWord (n + 1))
+  (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) (p : ℕ) [inst_2 : Fact (Nat.Prime p)] (m : ℤ) (c : Polynomial ℤ),
+  IsExpansion w.closure.jonesPolynomial m c →
+    ∀ (j : ℕ), ↑p ^ (finrank (ZMod p) (TensorProduct ℤ (ZMod p) H) - 2 * j) ∣ c.coeff j
+@X_pow_dvd_mod_prime : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H] (w : BraidWord (n + 1))
+  (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) (p : ℕ) [inst_2 : Fact (Nat.Prime p)] (m : ℤ) (c : Polynomial ℤ),
+  IsExpansion w.closure.jonesPolynomial m c →
+    Polynomial.X ^ ((finrank (ZMod p) (TensorProduct ℤ (ZMod p) H) + 1) / 2) ∣
+      Polynomial.map (Int.castRingHom (ZMod p)) c
+@X_pow_dvd_of_rank : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H] (w : BraidWord (n + 1))
+  (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) (m : ℤ) (c : Polynomial ℤ),
+  IsExpansion w.closure.jonesPolynomial m c → Polynomial.X ^ ((finrank ℤ H + 1) / 2) ∣ c
+'JonesFitting.coeff_mem_minorIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.coeff_mem_fittingIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.prod_invariantFactors_dvd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.prime_pow_dvd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.X_pow_dvd_mod_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.X_pow_dvd_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.homologyModelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.exists_isExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.jones_hopf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.jones_trefoil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.trefoil_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.torus44_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ok  JonesFitting.Reach 5s
+/proj/src/JonesFitting/Reach.lean:29:33: warning: This simp argument is unused:
+  smul_mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_add, add_mul, mul_one, one_mul, smul_mul_assoc, mul_smul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Reach.lean:93:13: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+
+ok  JonesFitting.PrimeThree 6s
+ok  JonesFitting.Final 6s
+/proj/src/JonesFitting/Final.lean:33:22: warning: This simp argument is unused:
+  Matrix.sub_mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, f, hb, Matrix.one_apply, Pi.single_apply, eq_comm, Matrix.mulVec, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Final.lean:33:41: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, f, hb, Matrix.sub_mulVec, Pi.single_apply, eq_comm, Matrix.mulVec, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'JonesFitting.prime_three_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ok  JonesFitting.Families 4s
+ok  JonesFitting.Value 6s
+ok  JonesFitting.Chen 8s
+ok  JonesFitting.Sharp 4s
+/proj/src/JonesFitting/Sharp.lean:28:62: warning: This simp argument is unused:
+  Polynomial.coeff_ofNat_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cTrefoil, Polynomial.coeff_X, Polynomial.coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Sharp.lean:31:62: warning: This simp argument is unused:
+  Polynomial.coeff_ofNat_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cTrefoil, Polynomial.coeff_X, Polynomial.coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Sharp.lean:145:8: warning: Unused tactic linter: `exact attained_two_trefoils 0` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+ok  JonesFitting.Slice 8s
+/proj/src/JonesFitting/Slice.lean:68:39: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/proj/src/JonesFitting/Slice.lean:73:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/proj/src/JonesFitting/Slice.lean:121:74: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/proj/src/JonesFitting/Slice.lean:123:46: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/proj/src/JonesFitting/Slice.lean:167:52: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Slice.lean:199:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/proj/src/JonesFitting/Slice.lean:249:17: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Slice.lean:275:41: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Slice.lean:275:65: warning: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+/proj/src/JonesFitting/Slice.lean:371:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+
+ok  JonesFitting.SharpLevel 4s
+/proj/src/JonesFitting/SharpLevel.lean:58:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/proj/src/JonesFitting/SharpLevel.lean:92:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+
+ok  JonesFitting.CheckThree 3s
+'JonesFitting.prime_three_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.jones_mem_JJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_ee_dvd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_dvd_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_dvd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_dvd_coeff_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_dvd_coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.lickorish_millett' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_ee_dvd_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.chen_coeff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.attained_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.attained_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.attained_of_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.exact_of_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.exact_series_of_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.level_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.level_of_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ok  JonesFitting.Colouring 7s
+/proj/src/JonesFitting/Colouring.lean:141:23: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:142:23: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:153:21: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:154:21: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:158:23: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:159:23: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:319:90: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:320:9: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:333:11: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:333:20: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:336:93: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:337:11: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:319:90: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:320:9: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:333:11: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:333:20: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:336:93: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:337:11: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:323:90: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:324:9: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:333:11: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:333:20: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:336:93: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:337:11: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:323:90: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:324:9: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:333:11: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:333:20: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:336:93: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:337:11: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:319:49: warning: This simp argument is unused:
+  h1'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [letterImg, toFam, act, he, h1, hj, hk, Sum.elim_inl, Sum.elim_inr, if_true, if_false, e2, e3, two,
+    posImg, negImg, neg_smul, one_smul, neg_neg, sub_neg_eq_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Colouring.lean:323:49: warning: This simp argument is unused:
+  h1'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [letterImg, toFam, act, he, h1, hj, hk, Sum.elim_inl, Sum.elim_inr, if_true, if_false, e2, e3, two,
+    posImg, negImg, neg_smul, one_smul, neg_neg, sub_neg_eq_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Colouring.lean:332:59: warning: This simp argument is unused:
+  h2'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [letterImg, toFam, act, he, h2, h3, h4, hj, hk, Sum.elim_inl, Sum.elim_inr, if_true, if_false, e2,
+    e3, two, posImg, negImg, neg_smul, one_smul, neg_neg, sub_neg_eq_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Colouring.lean:334:9: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/proj/src/JonesFitting/Colouring.lean:382:27: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/JonesFitting/Colouring.lean:385:27: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/JonesFitting/Colouring.lean:390:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/proj/src/JonesFitting/Colouring.lean:391:25: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+
+ok  JonesFitting.Existence 10s
+/proj/src/JonesFitting/Existence.lean:175:10: warning: Unused tactic linter: `abel1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/proj/src/JonesFitting/Existence.lean:365:19: warning: `Subgroup.lowerCentralSeries.map` has been deprecated: Use `map_lowerCentralSeries` and `lowerCentralSeries_mono` instead.
+/proj/src/JonesFitting/Existence.lean:412:37: warning: `Subgroup.lowerCentralSeries.map` has been deprecated: Use `map_lowerCentralSeries` and `lowerCentralSeries_mono` instead.
+
+ok  JonesFitting.Meridians 6s
+/proj/src/JonesFitting/Meridians.lean:177:20: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+
+ok  JonesFitting.CheckSlice 3s
+@numComponents_pos : ∀ {n : ℕ} (w : BraidWord (n + 1)), 0 < numComponents w
+'JonesFitting.numComponents_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+@jones_eval_one : ∀ {n : ℕ} (w : BraidWord (n + 1)),
+  (LaurentPolynomial.eval₂ (RingHom.id ℤ) 1) w.closure.jonesPolynomial = (-2) ^ (numComponents w - 1)
+'JonesFitting.jones_eval_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@jones_eval_neg_one : ∀ {n : ℕ} (w : BraidWord (n + 1)),
+  (LaurentPolynomial.eval₂ (RingHom.id ℤ) (-1)) w.closure.jonesPolynomial = 2 ^ (numComponents w - 1)
+'JonesFitting.jones_eval_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+odd_eval_neg_one : ∀ (W : LaurentPolynomial ℤ),
+  (LaurentPolynomial.eval₂ (RingHom.id ℤ) 1) W = 1 → Odd ((LaurentPolynomial.eval₂ (RingHom.id ℤ) (-1)) W)
+'JonesFitting.odd_eval_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@odd_coeff_of_X_pow_dvd : ∀ {n : ℕ} (w : BraidWord (n + 1)) {m : ℤ} {c : Polynomial ℤ},
+  IsExpansion w.closure.jonesPolynomial m c →
+    Polynomial.X ^ (numComponents w - 1) ∣ c → Odd (c.coeff (numComponents w - 1))
+'JonesFitting.odd_coeff_of_X_pow_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+@not_X_pow_dvd : ∀ {n : ℕ} (w : BraidWord (n + 1)) {m : ℤ} {c : Polynomial ℤ},
+  IsExpansion w.closure.jonesPolynomial m c →
+    Polynomial.X ^ (numComponents w - 1) ∣ c → ¬Polynomial.X ^ numComponents w ∣ c
+'JonesFitting.not_X_pow_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+jones_trivial_link : ∀ (k : ℕ),
+  (BraidWord.closure []).jonesPolynomial = (-(LaurentPolynomial.T 1 + LaurentPolynomial.T (-1))) ^ k
+'JonesFitting.jones_trivial_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+@exists_quotient : ∀ {n : ℕ} (w : BraidWord (n + 1)) {m : ℤ} {c : Polynomial ℤ},
+  IsExpansion w.closure.jonesPolynomial m c →
+    Polynomial.X ^ (numComponents w - 1) ∣ c →
+      ∃ W,
+        w.closure.jonesPolynomial = (BraidWord.closure []).jonesPolynomial * inT W ∧
+          (LaurentPolynomial.eval₂ (RingHom.id ℤ) 1) W = 1 ∧ Odd ((LaurentPolynomial.eval₂ (RingHom.id ℤ) (-1)) W)
+'JonesFitting.exists_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.refl_refl : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M]
+  {p v : Super.Tr R M}, Super.NoTwo R M → Super.IsPt p → Super.IsVec v → Super.refl p (Super.refl p v) = v
+'JonesFitting.Super.refl_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.refl_self : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M]
+  {p : Super.Tr R M}, Super.NoTwo R M → Super.IsPt p → Super.refl p p = p
+'JonesFitting.Super.refl_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.form_refl : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M]
+  {p v w : Super.Tr R M},
+  Super.NoTwo R M →
+    Super.IsPt p → Super.IsVec v → Super.IsVec w → Super.form (Super.refl p v) (Super.refl p w) = Super.form v w
+'JonesFitting.Super.form_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.refl_conj : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M]
+  {p v : Super.Tr R M} {g : Super.Tr R M → Super.Tr R M},
+  (∀ (v w : Super.Tr R M), g (v - w) = g v - g w) →
+    (∀ (c : ExteriorAlgebra R M) (v : Super.Tr R M), hat c = c → g (Super.sm c v) = Super.sm c (g v)) →
+      (∀ (v w : Super.Tr R M), Super.IsVec v → Super.IsVec w → Super.form (g v) (g w) = Super.form v w) →
+        Super.IsVec p → Super.IsVec v → g (Super.refl p v) = Super.refl (g p) (g v)
+'JonesFitting.Super.refl_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.refl_injective : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M]
+  [inst_2 : Module R M] {p q : Super.Tr R M},
+  Super.NoTwo R M →
+    Super.IsPt p → Super.IsPt q → (∀ (v : Super.Tr R M), Super.IsVec v → Super.refl p v = Super.refl q v) → p = q
+'JonesFitting.Super.refl_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.second_point : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M]
+  [inst_2 : Module R M] {a b c d : ExteriorAlgebra R M},
+  Super.NoTwo R M →
+    Super.Odd4 a b c d →
+      Super.shear (a, c) (Super.toPt (b, d)) =
+        (1 - d * (1 - a * c) * ((2 * a + b) * (1 + a * c - 2 * (a * d))), d * (1 - a * c),
+          (2 * a + b) * (1 + a * c - 2 * (a * d)))
+'JonesFitting.Super.second_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.pos_identities : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M]
+  [inst_2 : Module R M] {a b c d : ExteriorAlgebra R M},
+  Super.NoTwo R M →
+    Super.Odd4 a b c d →
+      Super.toPt (Super.posImg a b c d).1 = Super.shear (a, c) (Super.toPt (b, d)) ∧
+        Super.shear (Super.posImg a b c d).1 (Super.toPt (Super.posImg a b c d).2) =
+            Super.refl (Super.shear (a, c) (Super.toPt (b, d))) (Super.toPt (a, c)) ∧
+          ∀ (v : Super.Tr R M),
+            Super.shear (Super.posImg a b c d).1 (Super.shear (Super.posImg a b c d).2 v) =
+              Super.shear (a, c) (Super.shear (b, d) v)
+'JonesFitting.Super.pos_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.neg_identities : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M]
+  [inst_2 : Module R M] {a b c d : ExteriorAlgebra R M},
+  Super.NoTwo R M →
+    Super.Odd4 a b c d →
+      Super.shear (Super.negImg a b c d).1 (Super.toPt (Super.negImg a b c d).2) = Super.toPt (a, c) ∧
+        Super.toPt (Super.negImg a b c d).1 = Super.refl (Super.toPt (a, c)) (Super.shear (a, c) (Super.toPt (b, d))) ∧
+          ∀ (v : Super.Tr R M),
+            Super.shear (Super.negImg a b c d).1 (Super.shear (Super.negImg a b c d).2 v) =
+              Super.shear (a, c) (Super.shear (b, d) v)
+'JonesFitting.Super.neg_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.form_shear : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M]
+  {v w : Super.Tr R M} {a b : ExteriorAlgebra R M},
+  Super.NoTwo R M →
+    hat a = -a →
+      hat b = -b →
+        Super.IsVec v → Super.IsVec w → Super.form (Super.shear (a, b) v) (Super.shear (a, b) w) = Super.form v w
+'JonesFitting.Super.form_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.pp_act : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M],
+  Super.NoTwo R M →
+    ∀ {y : ℕ → Super.Pr R M},
+      (∀ (i : ℕ), Super.OddP (y i)) → ∀ (i : ℕ) (e : ℤˣ), Super.pp (Super.act i e y) = Super.colAct i e (Super.pp y)
+'JonesFitting.Super.pp_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.pp_injective : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M]
+  [inst_2 : Module R M],
+  Super.NoTwo R M → ∀ {y y' : ℕ → Super.Pr R M}, (∀ (i : ℕ), Super.OddP (y i)) → Super.pp y = Super.pp y' → y = y'
+'JonesFitting.Super.pp_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.pp_surjective : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M]
+  [inst_2 : Module R M],
+  Super.NoTwo R M →
+    ∀ {q : ℕ → Super.Tr R M}, (∀ (i : ℕ), Super.IsPt (q i)) → ∃ y, (∀ (i : ℕ), Super.OddP (y i)) ∧ Super.pp y = q
+'JonesFitting.Super.pp_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Colouring.exists_fixedFamily : ∀ {K : Type u_1} [inst : Field K] [CharZero K] {n r : ℕ} {w : BraidWord (n + 1)}
+  {q : ℕ → Super.Tr K (Fin r → K)}, Colouring K w r q → ∃ z, FixedFamily K w r z
+'JonesFitting.Colouring.exists_fixedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+@X_pow_dvd_of_colouring : ∀ {K : Type u_1} [inst : Field K] [CharZero K] {n r : ℕ} (w : BraidWord (n + 1))
+  {q : ℕ → Super.Tr K (Fin r → K)},
+  Colouring K w r q →
+    ∀ {m : ℤ} {c : Polynomial ℤ}, IsExpansion w.closure.jonesPolynomial m c → Polynomial.X ^ (r / 2) ∣ c
+'JonesFitting.X_pow_dvd_of_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+@order_eq_of_colouring : ∀ {K : Type u_1} [inst : Field K] [CharZero K] {n : ℕ} (w : BraidWord (n + 1))
+  {q : ℕ → Super.Tr K (Fin (2 * (numComponents w - 1)) → K)},
+  Colouring K w (2 * (numComponents w - 1)) q →
+    ∀ {m : ℤ} {c : Polynomial ℤ},
+      IsExpansion w.closure.jonesPolynomial m c →
+        Polynomial.X ^ (numComponents w - 1) ∣ c ∧
+          Odd (c.coeff (numComponents w - 1)) ∧ ¬Polynomial.X ^ numComponents w ∣ c
+'JonesFitting.order_eq_of_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+@quotient_of_colouring : ∀ {K : Type u_1} [inst : Field K] [CharZero K] {n : ℕ} (w : BraidWord (n + 1))
+  {q : ℕ → Super.Tr K (Fin (2 * (numComponents w - 1)) → K)},
+  Colouring K w (2 * (numComponents w - 1)) q →
+    ∃ W,
+      w.closure.jonesPolynomial = (BraidWord.closure []).jonesPolynomial * inT W ∧
+        (LaurentPolynomial.eval₂ (RingHom.id ℤ) 1) W = 1 ∧ Odd ((LaurentPolynomial.eval₂ (RingHom.id ℤ) (-1)) W)
+'JonesFitting.quotient_of_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+@pow_eq_one_of_filtration : ∀ {A : Type u_1} [inst : AddCommGroup A] {p e m : ℕ} {F : ℕ → AddSubgroup A},
+  Antitone F →
+    F 0 = ⊤ →
+      F m = ⊥ →
+        (∀ (a : A), p ^ e • a = 0) →
+          ∀ (g : A ≃ₗ[ℤ] A), (∀ (i : ℕ), ∀ a ∈ F i, g a - a ∈ F (i + 1)) → g ^ p ^ (e * m) = 1
+'JonesFitting.pow_eq_one_of_filtration' depends on axioms: [propext, Classical.choice, Quot.sound]
+@isPGroup_of_filtration : ∀ {A : Type u_1} [inst : AddCommGroup A] {p e m : ℕ} {F : ℕ → AddSubgroup A},
+  Antitone F →
+    F 0 = ⊤ →
+      F m = ⊥ →
+        (∀ (a : A), p ^ e • a = 0) →
+          ∀ (G : Subgroup (A ≃ₗ[ℤ] A)), (∀ g ∈ G, ∀ (i : ℕ), ∀ a ∈ F i, g a - a ∈ F (i + 1)) → IsPGroup p ↥G
+'JonesFitting.isPGroup_of_filtration' depends on axioms: [propext, Classical.choice, Quot.sound]
+@pow_eq_zero_of_many : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M]
+  [inst_2 : Module R M] {ι : Type u_3} {θ : ι → ExteriorAlgebra R M} [inst_3 : Fintype ι],
+  (∀ (i : ι), hat (θ i) = -θ i) →
+    (∀ (i : ι), θ i * θ i = 0) →
+      ∀ {k : ℕ}, Fintype.card ι ≤ 2 * k → ∀ {G : ExteriorAlgebra R M}, G ∈ many θ 2 → G ^ (k + 1) = 0
+'JonesFitting.pow_eq_zero_of_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+@pow_mul_exp_mem : ∀ {𝓛 : Type u_1} [inst : Ring 𝓛] [inst_1 : Algebra ℚ 𝓛] (B : Subalgebra ℚ 𝓛) {x y G E : 𝓛} {k : ℕ},
+  x * y = 1 →
+    x ∈ B →
+      G ∈ B →
+        E ∈ B →
+          Commute y G →
+            Commute y E → Commute G E → G ^ (k + 1) = 0 → IsNilpotent E → x ^ k * IsNilpotent.exp (y * G + E) ∈ B
+'JonesFitting.pow_mul_exp_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CountData.dvd_one : ∀ {R : Type u_1} {B : Type u_2} [inst : CommRing R] [IsDomain R] [inst_2 : Ring B]
+  [inst_3 : Algebra R B] {p r : ℕ} {x : R} {N : ℕ} {τ : B →ₗ[R] R} {hat : B →ₐ[R] B} {θ : Fin p ⊕ Fin r → B}
+  {D : Fin p ⊕ Fin r → B →ₗ[R] B}, CountData x N τ hat θ D → x ≠ 0 → x ^ N ∣ x ^ ((p + 1) / 2) * τ 1
+'JonesFitting.CountData.dvd_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@point_count : ∀ {K : Type u_1} {R : Type u_2} {G : Type u_3} [inst : Field K] [CharZero K] [inst_2 : CommRing R]
+  [IsDomain R] [inst_4 : Fintype G] [inst_5 : DecidableEq G] {r : ℕ} (c : K →+* R) (res : R →+* K) {x : R},
+  x ≠ 0 →
+    (∀ (a : R), ∃ a', a = c (res a) + x * a') →
+      ∀ {P : G → Prop} [inst_6 : DecidablePred P] {z : G → Gr K (Fin r)},
+        (∀ (g : G), hat (z g) = -z g) →
+          (∀ (g : G), ¬P g → z g = 0) →
+            Algebra.adjoin K (Set.range z) = ⊤ →
+              ∀ (zb : Gr R G →+* Gr K (Fin r)),
+                (∀ (g : G), zb (gen1 R g) = z g) →
+                  (∀ (a : R), zb ((algebraMap R (Gr R G)) a) = (algebraMap K (Gr K (Fin r))) (res a)) →
+                    ∀ {τ : Gr R G →ₗ[R] R},
+                      (∀ (g : G), ¬P g → ∀ (f : Gr R G), τ (gen1 R g * f) = 0) →
+                        (∀ (g : G),
+                            P g →
+                              ∃ f₀ m,
+                                zb f₀ = 0 ∧ ∀ (h : Gr R G), x * τ ((dd g) h) = τ (hat h * f₀) + x * τ (hat h * m)) →
+                          ∀ {N : ℕ},
+                            Fintype.card { g // P g } = 2 * N →
+                              ∀ {L₀ : List G},
+                                L₀.Nodup →
+                                  (∀ g ∈ L₀, P g) → (∀ (f : Gr R G), x ^ N ∣ τ (lp (gen1 R) L₀ * f)) → x ^ (r / 2) ∣ τ 1
+'JonesFitting.point_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Fermions.regular : ∀ {R : Type u_1} {E : Type u_2} {J : Type u_3} [inst : CommRing R] [inst_1 : Ring E]
+  [inst_2 : Algebra R E] [inst_3 : Fintype J] [inst_4 : DecidableEq J] {α γ : J → E} {ε : E →ₐ[R] E} {x : R}
+  [IsNoetherian R E] (H : Fermions α γ ε),
+  x ∈ Ring.jacobson R →
+    ∀ {S : E} {s : Free R J →ₐ[R] Free R J} (hS : Normalises α γ ε x S s)
+      (hsq : ∀ (j : J), ev (s (FreeAlgebra.ι R (Sum.inr j))) * ev (s (FreeAlgebra.ι R (Sum.inr j))) = 0),
+      Function.Surjective ⇑(psi ⋯ hsq) →
+        ∀ (w : Free R J), ∃ f₀ f₁, (rhoF α γ x) w * S = ((H.act x) (f₀ + x • f₁)) S ∧ (psi ⋯ hsq) f₀ = ev w
+'JonesFitting.Fermions.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Fermions.normalises : ∀ {R : Type u_1} {E : Type u_2} {J : Type u_3} [inst : CommRing R] [inst_1 : Ring E]
+  [inst_2 : Algebra R E] [Fintype J] [inst_4 : DecidableEq J] {α γ : J → E} {ε : E →ₐ[R] E} {t u : R},
+  Fermions α γ ε →
+    t * u = 1 →
+      ∀ (w : List (J × J × ℤˣ)), (∀ l ∈ w, l.1 ≠ l.2.1) → Normalises α γ ε (1 + t) (opW α γ t u w) (wordSub t u w)
+'JonesFitting.Fermions.normalises' depends on axioms: [propext, Classical.choice, Quot.sound]
+@psi_surjective : ∀ {R : Type u_1} {J : Type u_2} [inst : CommRing R] [inst_1 : Fintype J] [inst_2 : DecidableEq J]
+  {t u : R} (h2 : IsUnit 2),
+  t * u = 1 →
+    ∀ (w : List (J × J × ℤˣ)),
+      (∀ l ∈ w, l.1 ≠ l.2.1) →
+        ∀
+          (hodd :
+            ∀ (g : J ⊕ J), hat (ev ((wordSub t u w) (FreeAlgebra.ι R g))) = -ev ((wordSub t u w) (FreeAlgebra.ι R g))),
+          Function.Surjective ⇑(psi hodd ⋯)
+'JonesFitting.psi_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+@crossing_eq : ∀ {R : Type u_1} [inst : CommRing R] {n : ℕ} (a : Rˣ) {j k : Fin n},
+  ↑k = ↑j + 1 →
+    ↑a • 1 + ↑a⁻¹ • TemperleyLieb.spinGenerator (a ^ 2) j k = ↑a • Spos (tt a) (alp a j) (alp a k) (gam a j) (gam a k) ∧
+      ↑a⁻¹ • 1 + ↑a • TemperleyLieb.spinGenerator (a ^ 2) j k =
+        ↑a⁻¹ • Sneg (tinv a) (alp a j) (alp a k) (gam a j) (gam a k)
+'JonesFitting.crossing_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@openTrace_eq : ∀ {R : Type u_1} [inst : CommRing R] {n : ℕ} (a : Rˣ) (X : SpM R (n + 1)),
+  openTrace (a ^ 2) X = (-↑(a ^ 2)) ^ (n + 1) * otr a X
+'JonesFitting.openTrace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@eval_jones_eq : ∀ {R : Type u_1} [inst : CommRing R] {n : ℕ} (a : Rˣ),
+  IsLeftRegular (TemperleyLieb.jonesDelta a) →
+    ∀ (w : BraidWord (n + 1)),
+      ∃ U,
+        IsUnit U ∧
+          (LaurentPolynomial.eval₂ (Int.castRingHom R) (a⁻¹ ^ 2)) w.closure.jonesPolynomial = U * otr a (opB a w)
+'JonesFitting.eval_jones_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@otr_dvd : ∀ {K : Type u_1} {R : Type u_2} [inst : Field K] [CharZero K] [inst_2 : CommRing R] [IsDomain R]
+  [IsNoetherianRing R] {n r : ℕ} (a : Rˣ) (c : K →+* R) (res : R →+* K),
+  1 + tt a ≠ 0 →
+    1 + tt a ∈ Ring.jacobson R →
+      res (1 + tt a) = 0 →
+        (∀ (b : R), ∃ b', b = c (res b) + (1 + tt a) * b') →
+          ∀ {w : BraidWord (n + 1)} {z : Fin (n + 1) ⊕ Fin (n + 1) → Gr K (Fin r)},
+            FixedFamily K w r z → (1 + tt a) ^ (r / 2) ∣ otr a (opB a w)
+'JonesFitting.otr_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+@X_pow_dvd_of_fixedFamily : ∀ {K : Type u_1} [inst : Field K] [CharZero K] {n r : ℕ} (w : BraidWord (n + 1))
+  {z : Fin (n + 1) ⊕ Fin (n + 1) → Gr K (Fin r)},
+  FixedFamily K w r z →
+    ∀ {m : ℤ} {c : Polynomial ℤ}, IsExpansion w.closure.jonesPolynomial m c → Polynomial.X ^ (r / 2) ∣ c
+'JonesFitting.X_pow_dvd_of_fixedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+@order_eq_of_fixedFamily : ∀ {K : Type u_1} [inst : Field K] [CharZero K] {n : ℕ} (w : BraidWord (n + 1))
+  {z : Fin (n + 1) ⊕ Fin (n + 1) → Gr K (Fin (2 * (numComponents w - 1)))},
+  FixedFamily K w (2 * (numComponents w - 1)) z →
+    ∀ {m : ℤ} {c : Polynomial ℤ},
+      IsExpansion w.closure.jonesPolynomial m c →
+        Polynomial.X ^ (numComponents w - 1) ∣ c ∧
+          Odd (c.coeff (numComponents w - 1)) ∧ ¬Polynomial.X ^ numComponents w ∣ c
+'JonesFitting.order_eq_of_fixedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+@quotient_of_fixedFamily : ∀ {K : Type u_1} [inst : Field K] [CharZero K] {n : ℕ} (w : BraidWord (n + 1))
+  {z : Fin (n + 1) ⊕ Fin (n + 1) → Gr K (Fin (2 * (numComponents w - 1)))},
+  FixedFamily K w (2 * (numComponents w - 1)) z →
+    ∃ W,
+      w.closure.jonesPolynomial = (BraidWord.closure []).jonesPolynomial * inT W ∧
+        (LaurentPolynomial.eval₂ (RingHom.id ℤ) 1) W = 1 ∧ Odd ((LaurentPolynomial.eval₂ (RingHom.id ℤ) (-1)) W)
+'JonesFitting.quotient_of_fixedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.point_of_refl : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M]
+  [inst_2 : Module R M],
+  Super.NoTwo R M →
+    ∀ {m : ℕ} {p q : Super.Tr R M},
+      Super.IsPt p →
+        Super.IsPt q →
+          (∀ (v : Super.Tr R M), Super.IsVec v → Super.Ct (m + 1) (Super.refl p v) (Super.refl q v)) → Super.Ct m p q
+'JonesFitting.Super.point_of_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.refl_isPt : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M],
+  Super.NoTwo R M → ∀ {p q : Super.Tr R M}, Super.IsPt p → Super.IsPt q → Super.IsPt (Super.refl p q)
+'JonesFitting.Super.refl_isPt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Super.lcs_le_cong : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M]
+  (m : ℕ), ⊤.lowerCentralSeries m ≤ Super.cong m
+'JonesFitting.Super.lcs_le_cong' depends on axioms: [propext, Classical.choice, Quot.sound]
+@exists_colouring : ∀ {R : Type u_1} {M : Type u_2} [inst : CommRing R] [inst_1 : AddCommGroup M] [inst_2 : Module R M],
+  Super.NoTwo R M →
+    (∀ (b : ExteriorAlgebra R M), (∀ (m : ℕ), Super.Cg m b 0) → b = 0) →
+      (∀ (s : ℕ → ExteriorAlgebra R M),
+          (∀ (m : ℕ), Super.Cg m (s (m + 1)) (s m)) → ∃ b, ∀ (m : ℕ), Super.Cg m b (s m)) →
+        ∀ {Γ : Type u_3} {ι : Type u_4} [inst_3 : Group Γ] {n : ℕ} (w : BraidWord (n + 1)) {x : ℕ → Γ},
+          grpWord x w = x →
+            ∀ {idx : ι → ℕ},
+              CondM (FreeGroup.lift fun j => x (idx j)) →
+                (∀ (i : ℕ), ∃ j, IsConj (x (idx j)) (x i)) →
+                  ∀ {P : ι → Super.Tr R M},
+                    (∀ (j : ι), Super.IsPt (P j)) →
+                      ∃ Q, (∀ (i : ℕ), Super.IsPt (Q i)) ∧ colWord Q w = Q ∧ ∀ (j : ι), Q (idx j) = P j
+'JonesFitting.exists_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+@LinkData.exists_colouring : ∀ {n : ℕ} {w : BraidWord (n + 1)} {Γ : Type u_1} [inst : Group Γ] {x : ℕ → Γ} {k : ℕ}
+  {idx : Fin (k + 1) → ℕ},
+  LinkData w Γ x k idx → CondM (FreeGroup.lift fun j => x (idx j)) → ∃ q, Colouring ℚ_[2] w (2 * k) q
+'JonesFitting.LinkData.exists_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+@order_eq_of_condM : ∀ {n : ℕ} (w : BraidWord (n + 1)) {Γ : Type u_1} [inst : Group Γ] {x : ℕ → Γ}
+  {idx : Fin (numComponents w - 1 + 1) → ℕ},
+  LinkData w Γ x (numComponents w - 1) idx →
+    CondM (FreeGroup.lift fun j => x (idx j)) →
+      ∀ {m : ℤ} {c : Polynomial ℤ},
+        IsExpansion w.closure.jonesPolynomial m c →
+          Polynomial.X ^ (numComponents w - 1) ∣ c ∧
+            Odd (c.coeff (numComponents w - 1)) ∧ ¬Polynomial.X ^ numComponents w ∣ c
+'JonesFitting.order_eq_of_condM' depends on axioms: [propext, Classical.choice, Quot.sound]
+@quotient_of_condM : ∀ {n : ℕ} (w : BraidWord (n + 1)) {Γ : Type u_1} [inst : Group Γ] {x : ℕ → Γ}
+  {idx : Fin (numComponents w - 1 + 1) → ℕ},
+  LinkData w Γ x (numComponents w - 1) idx →
+    CondM (FreeGroup.lift fun j => x (idx j)) →
+      ∃ W,
+        w.closure.jonesPolynomial = (BraidWord.closure []).jonesPolynomial * inT W ∧
+          (LaurentPolynomial.eval₂ (RingHom.id ℤ) 1) W = 1 ∧ Odd ((LaurentPolynomial.eval₂ (RingHom.id ℤ) (-1)) W)
+'JonesFitting.quotient_of_condM' depends on axioms: [propext, Classical.choice, Quot.sound]
+@strandGen_closed : ∀ {n : ℕ} (w : BraidWord (n + 1)), grpWord (strandGen w) w = strandGen w
+'JonesFitting.strandGen_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+linkData_nil : ∀ (n : ℕ),
+  (LinkData [] (FreeGroup (Fin (n + 1))) (freeSeq n) n fun j => ↑j) ∧ CondM (FreeGroup.lift fun j => freeSeq n ↑j)
+'JonesFitting.linkData_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ALL OK 167 of 167
+exit=0

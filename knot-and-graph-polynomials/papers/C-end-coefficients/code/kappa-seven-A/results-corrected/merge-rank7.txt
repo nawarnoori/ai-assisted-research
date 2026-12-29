@@ -1,0 +1,7 @@
+rank 7: 9041 of 9041 parts are present, 0 missing, 0 more than once, 0 unknown
+cases examined: 50468528; processor time: 1.125 core-hours
+largest |f| found: 21
+graphs with |f| > 13, up to isomorphism: |f| = 14: 8, |f| = 15: 9, |f| = 16: 6, |f| = 17: 2, |f| = 18: 1, |f| = 19: 1, |f| = 21: 1
+the graphs with |f| = 21 (f, |E(H)|, number of cuts, edges of H ; cuts ; chord word):
+  -21 13 13 [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (1, 5), (1, 7), (2, 4), (2, 6), (3, 4), (3, 5)] ; [2, 4, 8, 64, 93, 125, 127, 16, 68, 40, 20, 24, 32] ; AINTIGTSRGAEMRZPYMCDJYUOVJBFVQFKQOXKBDLXUPWLCEHWZSNH   [26 vertices, 41 edges, found 4 times]
+COMPLETE: every part appears exactly once and all graphs pass the checks

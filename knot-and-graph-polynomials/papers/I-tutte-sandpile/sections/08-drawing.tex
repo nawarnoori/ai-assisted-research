@@ -1,0 +1,141 @@
+\section{A drawing of the graph, and operators}\label{sec:drawing}
+
+Let $G$ be a connected plane graph with a root vertex $0$, and let $r=|V|-1$.
+
+\subsection{The drawing}
+In this subsection all curves, regions and homeomorphisms are piecewise linear. The \emph{height} of a point in the plane $\mathbb R^2$ is its second coordinate.
+
+\begin{lemma}\label{lem:drawing}
+In the plane there are closed regions $X_v$ for the vertices $v$ of $G$ and horizontal segments $\beta_e$ for the edges $e$ of $G$ with the following properties.
+\begin{enumerate}
+\item The regions $X_v$ are pairwise disjoint. For $v\ne0$ the region $X_v$ is a disc. The boundary of $X_0$ is a curve without end points, the \emph{long curve}. Outside a large square the long curve consists of two vertical half-lines, one going up and one going down, and $X_0$ is the part of the plane on its left.
+\item The segments $\beta_e$ are pairwise disjoint. If $e$ joins $v$ and $v'$, then $\beta_e$ joins a boundary point of $X_v$ and a boundary point of $X_{v'}$, and its other points lie outside all regions. The boundary curves are vertical near the ends of the segments.
+\item The boundary curves of the regions have finitely many local maxima and minima of the height and no horizontal pieces. The heights of these maxima and minima and of the segments are pairwise different.
+\item For $A\subset E$ let $X_A$ be the union of all $X_v$ and of thin horizontal bands along the segments $\beta_e$ with $e\in A$. The components of $X_A$ correspond to the components of the graph $(V,A)$, and the complement of $X_A$ has $m(A)+1$ components. For $A=E$ the components of the complement correspond to the faces of $G$, such that the faces on the left and on the right of an edge $e$ are those on the left and on the right of $\beta_e$, if $\beta_e$ is directed like $e$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+We draw $G$ on the sphere with polygonal edges. In the interior of each edge $e$ we choose a short segment $\beta_e$. If we remove the interiors of all $\beta_e$ from the graph, then a tree remains for each vertex $v$: the vertex with its half-edges. These trees are disjoint. We choose thin closed neighbourhoods $X_v$ of these trees that are pairwise disjoint discs and meet the segments only near their ends, and we shorten each $\beta_e$ such that only its two end points lie on the discs. A loop at $v$ gives a segment with both ends on $X_v$.
+
+For $A\subset E$ the set $X_A$ is a thickening of the plane graph $(V,A)$ with some additional half-edges, which do not matter. So its components correspond to the components of $(V,A)$, and the components of its complement correspond to the faces of the plane graph $(V,A)$. By Euler's formula a plane graph with $k(A)$ components has $1+k(A)-|V|+|A|=m(A)+1$ faces. This gives (4), and (4) remains true under all homeomorphisms that preserve the orientation.
+
+Next we choose a point on the boundary of $X_0$ that is not an end of a segment, and remove it from the sphere. The rest of the sphere is homeomorphic to the plane. The removed point lies on the boundary of $X_0$, so removing it changes neither the complement of $X_A$ nor the components of $X_A$, and (4) stays true. We can choose the homeomorphism such that it preserves the orientation, and such that near the removed point the two pieces of the boundary of $X_0$ become the two vertical half-lines in (1), with $X_0$ on the left. This gives (1).
+
+It remains to straighten the drawing. For each $e$ let $\mathcal N_e$ be a closed disc around $\beta_e$ that meets the boundary curves in two arcs, one through each end of $\beta_e$, and nothing else of the drawing. We take these discs pairwise disjoint. Up to a homeomorphism that preserves the orientation, $\mathcal N_e$ is a square, the two arcs are vertical lines through the square, and $\beta_e$ is a horizontal segment between them; we call this the standard picture. In the interior of $\mathcal N_e$ we choose a small square $\mathcal Q_e$ with horizontal and vertical sides, with the centres of these squares at different heights. There is a homeomorphism of the plane that maps $\mathcal N_e$ onto $\mathcal Q_e$ with the standard picture in $\mathcal Q_e$ and that is the identity outside a slightly larger disc $\mathcal N'_e$: it is prescribed on the two boundary curves of the ring between $\mathcal N_e$ and $\mathcal N'_e$, and it extends to the ring because both prescribed maps preserve the orientation. We take the discs $\mathcal N'_e$ pairwise disjoint, and we enlarge the square in (1) such that it contains all of them. Then the homeomorphisms for different $e$ do not disturb each other, and (1) stays true. After these changes, for all $e$ at the same time, the segments are horizontal and at different heights, and the boundary curves are vertical near their ends. At last we move the corners of the boundary curves a little, outside a neighbourhood of the segments, such that there are no horizontal pieces and all heights in (3) are different. If the changes are small enough, the boundary curves stay disjoint and without self-intersections, and the new drawing is the image of the old one under a homeomorphism of the plane that preserves the orientation and fixes the segments. So (1), (2) and (4) stay true.
+\end{proof}
+
+A horizontal line at a height that does not occur in (3) meets the boundary curves in finitely many points. We call them \emph{strands} and number them $1,\dots,n$ from left to right. The \emph{gaps} are the intervals between them, numbered $0,\dots,n$; gap $0$ is on the left of strand $1$, and gap $n$ on the right of strand $n$. Gap $0$ lies in $X_0$. If we cross a strand, we go from one of the regions $X_v$ to the outside or back. So the even gaps lie in the regions $X_v$, and the odd gaps lie outside. We say that the even gaps are \emph{grey} and the odd gaps are \emph{white}. Gap $n$ lies outside for each height, so $n$ is odd. Far below and far above we have $n=1$. If we go up, we meet three kinds of events (Figure~\ref{fig:events}).
+\begin{itemize}
+\item A \emph{cup} in position $i$ is a local minimum. Two new strands appear, which get the numbers $i$ and $i+1$. The numbers of the old strands $i,i+1,\dots$ increase by $2$.
+\item A \emph{cap} in position $l$ is a local maximum. The strands $l$ and $l+1$ meet and disappear. The numbers of the later strands decrease by $2$.
+\item An \emph{edge} in position $i$ is a segment $\beta_e$ between the strands $i$ and $i+1$. Here $i$ is odd, because $\beta_e$ lies outside the regions. The region on the left of $\beta_e$ contains gap $i-1$, and the region on the right contains gap $i+1$.
+\end{itemize}
+Since $n=1$ at both ends, there are as many caps as cups. Let $\mu$ be their number. Example: if $G$ has only the vertex $0$ and no edges, then there is only the long curve and no event.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.85,lab/.style={font=\small}]
+\begin{scope}
+\draw (0,0)--(0,1.8) (2.6,0)--(2.6,1.8);\draw (0.7,1.8) .. controls (0.7,0.2) and (1.9,0.2) .. (1.9,1.8);
+\node[lab] at (0.7,2.05) {$i$};\node[lab] at (1.9,2.05) {$i{+}1$};\node[lab] at (1.3,-0.4) {cup};
+\end{scope}
+\begin{scope}[xshift=4.6cm]
+\draw (0,0)--(0,1.8) (2.6,0)--(2.6,1.8);\draw (0.7,0) .. controls (0.7,1.6) and (1.9,1.6) .. (1.9,0);
+\node[lab] at (0.7,-0.25) {$l$};\node[lab] at (1.9,-0.25) {$l{+}1$};\node[lab] at (1.3,-0.7) {cap};
+\end{scope}
+\begin{scope}[xshift=9.2cm]
+\fill[gray!25] (-0.5,0) rectangle (0.5,1.8);\fill[gray!25] (1.9,0) rectangle (2.9,1.8);
+\draw (0.5,0)--(0.5,1.8) (1.9,0)--(1.9,1.8);\draw[very thick] (0.5,0.9)--node[above,lab]{$\beta_e$}(1.9,0.9);
+\node[lab] at (0.5,-0.25) {$i$};\node[lab] at (1.9,-0.25) {$i{+}1$};\node[lab] at (0,0.9) {$X_v$};\node[lab] at (2.4,0.9) {$X_{v'}$};\node[lab] at (1.2,-0.7) {edge ($i$ odd)};
+\end{scope}
+\end{tikzpicture}
+\caption{The three kinds of events.}\label{fig:events}
+\end{figure}
+
+\subsection{The operators}\label{sec:operators}
+Let $P_n$ be the free $\Rx$-module with the basis $\eps_1,\dots,\eps_n$, and let $\ext P_n$ be its exterior algebra. For a linear map $a\colon P_n\to P_{n'}$ let $\ext(a)\colon\ext P_n\to\ext P_{n'}$ be the induced map. For a linear form $\theta$ on $P_n$ let $\iota_\theta$ be the \emph{contraction} on $\ext P_n$: it is linear, $\iota_\theta(1)=0$, and
+\begin{equation}\label{eq:contraction}
+\iota_\theta(f\wedge z)=\theta(f)\,z-f\wedge\iota_\theta(z)\qquad(f\in P_n,\ z\in\ext P_n).
+\end{equation}
+We use the rules $\ext(a)(f\wedge z)=a(f)\wedge\ext(a)(z)$ and $\iota_\theta\ext(a)=\ext(a)\iota_{\theta\circ a}$. We write $y_1,\dots,y_n$ for the coordinates of $y\in P_n$. For $1\le i<n$ put
+\[
+\omega_i=\eps_i+\eps_{i+1}\in P_n,\qquad\theta_i(y)=t\,y_i+y_{i+1} .
+\]
+Note that $\theta_i(\omega_i)=t+1=x$. The element $-t=1-x$ is a unit. We define linear maps
+\begin{align*}
+\sigma_i&\colon P_n\to P_{n+2},& \eps_k&\mapsto\eps_k\ (k<i),& \eps_k&\mapsto-t\,\eps_{k+2}\ (k\ge i),\\
+\pi_l&\colon P_{n+2}\to P_n,& \eps_k&\mapsto\eps_k\ (k<l),& \eps_l,\eps_{l+1}&\mapsto0,\quad \eps_k\mapsto(-t)^{-1}\eps_{k-2}\ (k>l+1),
+\end{align*}
+and the operators
+\begin{align*}
+\text{cup:}\quad&C_i\colon\ext P_n\to\ext P_{n+2},\quad C_i(z)=\omega_i\wedge\ext(\sigma_i)(z)&&(1\le i\le n+1),\\
+\text{cap:}\quad&B_l\colon\ext P_{n+2}\to\ext P_n,\quad B_l(z)=\ext(\pi_l)\,\iota_{\theta_l}(z)&&(1\le l\le n+1),\\
+\text{edge:}\quad&1+w_e\Theta_i,\quad\Theta_i=C_iB_i .
+\end{align*}
+The factors $-t$ and $(-t)^{-1}$ are chosen such that the next lemma has no signs.
+
+\begin{lemma}\label{lem:relations}
+For all positions for which both sides are defined we have
+\begin{enumerate}
+\item $B_iC_i=x$,
+\item $B_{i+1}C_i=t$ and $B_{i-1}C_i=1$,
+\item $B_lC_i=t\,C_iB_{l-2}$ if $l\ge i+2$,
+\item $B_lC_i=t^{-1}C_{i-2}B_l$ if $l\le i-2$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+By the two rules and \eqref{eq:contraction} we have for all $i$ and $l$
+\begin{equation}\label{eq:BC}
+B_lC_i(z)=\theta_l(\omega_i)\,\ext(\pi_l\sigma_i)(z)-\pi_l(\omega_i)\wedge\ext(\pi_l\sigma_i)\,\iota_{\theta_l\circ\sigma_i}(z).
+\end{equation}
+
+(1) We have $\theta_i(\omega_i)=x$, $\pi_i\sigma_i=1$ and $\pi_i(\omega_i)=0$.
+
+(2) Let $l=i+1$. Then $\theta_l(\omega_i)=t$ and $\pi_l(\omega_i)=\eps_i$. The map $\kappa=\pi_l\sigma_i$ sends $\eps_i$ to $0$, because $\sigma_i(\eps_i)=-t\,\eps_{i+2}=-t\,\eps_{l+1}$, and it fixes the other $\eps_k$. The form $\theta_l\circ\sigma_i$ is $-t$ times the $i$-th coordinate. If $z$ is a product of basis vectors without $\eps_i$, then the second term of \eqref{eq:BC} is $0$ and $B_lC_iz=t\,z$. If $z=\eps_i\wedge z'$ with such a product $z'$, then the first term is $0$ and the second one is $-\eps_i\wedge(-t)z'=t\,z$.
+
+Let $l=i-1$. Then $\theta_l(\omega_i)=1$, because only $\eps_i=\eps_{l+1}$ contributes, and $\pi_l(\omega_i)=\pi_l(\eps_{i+1})=(-t)^{-1}\eps_{i-1}$. The map $\pi_l\sigma_i$ sends $\eps_{i-1}$ to $0$ and fixes the other $\eps_k$; for $k\ge i$ the factors $-t$ and $(-t)^{-1}$ cancel. The form $\theta_l\circ\sigma_i$ is $t$ times the coordinate $i-1$. As before we get $z$ if $z$ does not contain $\eps_{i-1}$, and $-(-t)^{-1}t\,z=z$ if $z=\eps_{i-1}\wedge z'$.
+
+(3) Here $\theta_l(\omega_i)=0$, $\pi_l(\omega_i)=\omega_i$ and $\theta_l\circ\sigma_i=-t\,\theta_{l-2}$. Further $\pi_l\sigma_i=\sigma_i\pi_{l-2}$: both maps fix $\eps_k$ for $k<i$, send $\eps_k$ to $-t\,\eps_{k+2}$ for $i\le k<l-2$, to $0$ for $k=l-2,l-1$, and to $\eps_k$ for $k\ge l$. So \eqref{eq:BC} is $-\omega_i\wedge\ext(\sigma_i)\ext(\pi_{l-2})(-t)\,\iota_{\theta_{l-2}}(z)=t\,C_iB_{l-2}(z)$.
+
+(4) Here $\theta_l(\omega_i)=0$, $\pi_l(\omega_i)=(-t)^{-1}\omega_{i-2}$ and $\theta_l\circ\sigma_i=\theta_l$. Further $\pi_l\sigma_i=\sigma_{i-2}\pi_l$: both maps fix $\eps_k$ for $k<l$, send $\eps_l,\eps_{l+1}$ to $0$, send $\eps_k$ to $(-t)^{-1}\eps_{k-2}$ for $l+1<k<i$, and to $\eps_k$ for $k\ge i$. So \eqref{eq:BC} is $-(-t)^{-1}C_{i-2}B_l(z)=t^{-1}C_{i-2}B_l(z)$.
+\end{proof}
+
+\subsection{Pictures without edges}
+Let $\tau$ be a finite sequence of cups and caps, given by their positions, that leads from one strand to one strand. It describes a picture of one long curve and $\ell$ closed curves in the plane, without crossings. Again we call the even gaps grey and the odd gaps white; so each component of the complement of the curves is grey or white. Let $\ell_{\mathrm{w}}$ be the number of the closed curves for which the component that touches the curve from inside is white. We put
+\begin{equation}\label{eq:delta}
+\delta(\tau)=\sum_{\text{caps}}\Bigl\lceil\frac l2\Bigr\rceil-\sum_{\text{cups}}\Bigl\lfloor\frac i2\Bigr\rfloor ,
+\end{equation}
+where $l$ and $i$ are the positions of the caps and cups.
+
+\begin{lemma}\label{lem:words}
+The product of the operators $C_i$ and $B_l$ of $\tau$, the lowest event first, is the scalar $t^{\,\delta(\tau)-\ell_{\mathrm{w}}}x^{\,\ell}$ on $\ext P_1$.
+\end{lemma}
+\begin{proof}
+We use induction on the length of $\tau$, and for equal length on the number of pairs that consist of a cup and a later cap. If $\tau$ is empty, both sides are $1$. Otherwise the first event is a cup, because a cap needs two strands, and the last event is a cap. So there is a cup that is followed directly by a cap, say in the positions $i$ and $l$. We apply Lemma~\ref{lem:relations} and check that both sides change by the same factor.
+\begin{itemize}
+\item \emph{$l=i$.} The cup and the cap form a closed curve around a disc without other curves. Inside is gap $i$. If we remove the curve, the product of the operators loses the factor $x$, and $\ell$ decreases by $1$. The number $\delta$ decreases by $\lceil\frac i2\rceil-\lfloor\frac i2\rfloor$, which is $1$ for odd $i$ and $0$ for even $i$. The number $\ell_{\mathrm{w}}$ decreases by the same amount, because the inside is white if and only if $i$ is odd.
+\item \emph{$l=i+1$ or $l=i-1$.} We remove the two events, which straightens a curve. The closed curves and their colours stay. We have $\lceil\frac{i+1}2\rceil-\lfloor\frac i2\rfloor=1$ and $\lceil\frac{i-1}2\rceil-\lfloor\frac i2\rfloor=0$ for all $i$, in agreement with the factors $t$ and $1$ in (2).
+\item \emph{$l\ge i+2$.} We exchange the two events. The cap gets the position $l-2$ and the cup keeps its position. The picture changes only by a deformation, and the colours stay. The number $\delta$ decreases by $1$, in agreement with the factor $t$ in (3).
+\item \emph{$l\le i-2$.} We exchange the two events. The cup gets the position $i-2$ and the cap keeps its position. The number $\delta$ increases by $1$, in agreement with the factor $t^{-1}$ in (4).
+\end{itemize}
+In the first two cases the length decreases. In the last two cases the length stays, and the number of pairs of a cup and a later cap decreases by $1$.
+\end{proof}
+
+\subsection{The series as an entry of a product}\label{sec:entry}
+We return to the drawing of $G$. Let $\mathcal T$ be the product of the operators of all events, the lowest event first: $C_i$ for a cup, $B_l$ for a cap, and $1+w_e\Theta_i$ for an edge. For a linear map $\mathcal T\colon\ext P_1\to\ext P_1$ let $\langle\mathcal T\rangle$ be the coefficient of $1$ in $\mathcal T(1)$. Let $\delta$ be the number \eqref{eq:delta} for the cups and caps of the drawing.
+
+\begin{proposition}\label{prop:entry}
+We have $\langle\mathcal T\rangle=t^{\,\delta+r}F(G,w)$.
+\end{proposition}
+\begin{proof}
+We multiply out. For a set $A\subset E$ we take the summand $w_e\Theta_i$ for $e\in A$ and the summand $1$ for $e\notin A$. The operator $\Theta_i=C_iB_i$ belongs to a cap that is followed by a cup in the same position. In the picture, the strands $i$ and $i+1$ are joined to each other below $\beta_e$ and above $\beta_e$. So the curves of the new picture are the boundary curves of the region $X_A$ of Lemma~\ref{lem:drawing}, and the grey part of the plane is $X_A$. The additional cap and cup of an edge $e\in A$ have the same odd position $i$, so they add $\lceil\frac i2\rceil-\lfloor\frac i2\rfloor=1$ to $\delta$. By Lemma~\ref{lem:words} the term of $A$ is
+\[
+w^A\,t^{\,\delta+|A|-\ell_{\mathrm{w}}}\,x^{\,\ell}.
+\]
+
+We count the curves. By Lemma~\ref{lem:drawing}(4) the region $X_A$ has $k(A)=c(A)+1$ components, and its complement has $m(A)+1$ components. Exactly one grey and one white component are unbounded, namely those that contain the points far on the left and far on the right. Every other component is bounded. It has exactly one outer boundary curve, which is a closed curve, and it is the component that touches this curve from inside. Conversely, the component that touches a given closed curve from inside is bounded, and the curve is its outer boundary. So the closed curves correspond to the bounded components, and
+\[
+\ell=c(A)+m(A),\qquad\ell_{\mathrm{w}}=m(A).
+\]
+The exponent of $t$ is $\delta+|A|-m(A)=\delta+r-c(A)$. The sum over all $A$ is $t^{\,\delta+r}F(G,w)$.
+\end{proof}

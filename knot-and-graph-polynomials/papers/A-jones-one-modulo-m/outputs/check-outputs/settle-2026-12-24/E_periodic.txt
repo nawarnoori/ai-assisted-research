@@ -1,0 +1,22 @@
+test 1: Lemma B1, random words with crossings and cup-cap pairs
+ p = 3 : 60 words agree
+ p = 5 : 60 words agree
+ p = 7 : 60 words agree
+test 2: closures of p-th powers of braids on 2..p-1 strands
+ p = 3, 2 strands, words up to 9 letters: 10 knots, V = 1 modulo p: 0, allowed by V = 1 modulo (p, t^p - 1): 10
+ p = 5, 2 strands, words up to 9 letters: 10 knots, V = 1 modulo p: 0, allowed by V = 1 modulo (p, t^p - 1): 0
+ p = 5, 3 strands, words up to 8 letters: 6512 knots, V = 1 modulo p: 0, allowed by V = 1 modulo (p, t^p - 1): 0
+ p = 5, 4 strands, words up to 7 letters: 17312 knots, V = 1 modulo p: 0, allowed by V = 1 modulo (p, t^p - 1): 17312
+ p = 7, 2 strands, words up to 9 letters: 10 knots, V = 1 modulo p: 0, allowed by V = 1 modulo (p, t^p - 1): 0
+ p = 7, 3 strands, words up to 8 letters: 6512 knots, V = 1 modulo p: 0, allowed by V = 1 modulo (p, t^p - 1): 0
+ p = 7, 4 strands, words up to 7 letters: 17312 knots, V = 1 modulo p: 0, allowed by V = 1 modulo (p, t^p - 1): 0
+ p = 7, 5 strands, words up to 6 letters: 5632 knots, V = 1 modulo p: 0, allowed by V = 1 modulo (p, t^p - 1): 0
+ p = 7, 6 strands, words up to 5 letters: 512 knots, V = 1 modulo p: 0, allowed by V = 1 modulo (p, t^p - 1): 512
+test 3: quotients that are not closed braids (words containing cup-cap pairs)
+ p = 5 strands 2 : (winding number, V = 1 modulo p): count {(2, False): 364}
+ p = 5 strands 3 : (winding number, V = 1 modulo p): count {(1, False): 141, (1, True): 662, (3, False): 304}
+ p = 5 strands 4 : (winding number, V = 1 modulo p): count {(2, False): 299, (4, False): 101}
+ p = 7 strands 3 : (winding number, V = 1 modulo p): count {(1, False): 145, (1, True): 676, (3, False): 259}
+ p = 7 strands 4 : (winding number, V = 1 modulo p): count {(2, False): 288, (4, False): 104}
+ p = 7 strands 5 : (winding number, V = 1 modulo p): count {(1, False): 47, (1, True): 86, (3, False): 91, (5, False): 36}
+

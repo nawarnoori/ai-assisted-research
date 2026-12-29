@@ -1,0 +1,2 @@
+16 crossings [1, -2, -1, -1, -2, -2, -1, -1, -2, 1, 1, 1, 1, 1, 1, 1] strands 3 components 3 order 2 H1 (1, [12]) linking [[0, 4, -2], [4, 0, -2], [-2, -2, 0]] V = +1*q^-12 +1*q^-2 +1*q^2 +1*q^12
+finished: strands 3 all words up to length 16 ; words tested 43046720 , of order at least 2 (any nullity) 36588

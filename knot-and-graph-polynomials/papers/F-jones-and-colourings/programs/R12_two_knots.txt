@@ -1,0 +1,9 @@
+80 crossings 18 components 1 Jones x^36 - 3 x^34 + 6 x^32 - 9 x^30 + 9 x^28 - 6 x^26 + 6 x^22 - 12 x^20 + 15 x^18 - 15 x^16 + 12 x^14 - 6 x^12 + 3 x^10
+81 crossings 18 components 1 Jones x^36 - 3 x^34 + 6 x^32 - 9 x^30 + 9 x^28 - 6 x^26 + 6 x^22 - 12 x^20 + 15 x^18 - 15 x^16 + 12 x^14 - 6 x^12 + 3 x^10
+braid components 1
+80 21.299665974 all tetrahedra positively oriented H1 Z canonical cells retriangulated into 28 tetrahedra
+81 21.2996659739 all tetrahedra positively oriented H1 Z canonical cells retriangulated into 27 tetrahedra
+braid 21.299665974 all tetrahedra positively oriented H1 Z canonical cells retriangulated into 27 tetrahedra
+80 81 same isometry signature: False | is_isometric_to: not asked
+80 braid same isometry signature: False | is_isometric_to: not asked
+81 braid same isometry signature: True | is_isometric_to: True

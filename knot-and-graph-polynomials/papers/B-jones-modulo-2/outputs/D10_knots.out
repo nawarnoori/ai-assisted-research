@@ -1,0 +1,54 @@
+trefoil n=1: [1, 3, 4] writhe 3
+V(n,empty) {0: [0], 1: [1, 3, 4], 2: [-2, -1, 0, 1, 2], 3: [1, 2, 4, 5, 6], 4: [-2, -1, 2, 3, 4], 5: [1, 2, 6, 7, 8]}
+m_n {0: -6, 1: -2, 2: -4, 3: 0, 4: -2, 5: 2} as claimed: True
+8 ABF classes reached by [(0, False), (1, False), (2, False), (3, False), (4, True), (5, False), (4, False), (1, True)]
+coset 0 g [] -> n 0 S [] mirror False crossings 2 writhe -2 exponents 0 to 0 EQUAL 0.0s
+coset 0 g [30] -> n 0 S [36] mirror False crossings 126 writhe -2 exponents 0 to 38 EQUAL 0.0s
+coset 0 g [-7, -1] -> n 0 S [-1, 5] mirror False crossings 116 writhe -2 exponents -7 to 7 EQUAL 0.0s
+coset 0 g [-7, -4, 0, 9] -> n 0 S [-1, 2, 6, 15] mirror False crossings 236 writhe -2 exponents -7 to 17 EQUAL 0.0s
+coset 0 g [-9, -2, -1, 2, 3, 4] -> n 0 S [-3, 4, 5, 8, 9, 10] mirror False crossings 330 writhe -2 exponents -9 to 12 EQUAL 0.1s
+coset 1 g [] -> n 1 S [] mirror False crossings 3 writhe 3 exponents 1 to 4 EQUAL 0.0s
+coset 1 g [30] -> n 1 S [32] mirror False crossings 119 writhe 3 exponents 1 to 38 EQUAL 0.0s
+coset 1 g [-7, -2] -> n 1 S [-5, 0] mirror False crossings 115 writhe 3 exponents -7 to 6 EQUAL 0.0s
+coset 1 g [-3, -1, 8, 9] -> n 1 S [-1, 1, 10, 11] mirror False crossings 229 writhe 3 exponents -3 to 17 EQUAL 0.0s
+coset 1 g [-3, -2, 2, 3, 5, 9] -> n 1 S [-1, 0, 4, 5, 7, 11] mirror False crossings 329 writhe 3 exponents -3 to 17 EQUAL 0.1s
+coset 2 g [] -> n 2 S [2, 3] mirror False crossings 112 writhe 0 exponents 2 to 7 EQUAL 0.0s
+coset 2 g [-25] -> n 2 S [-21, 2, 3] mirror False crossings 204 writhe 0 exponents -25 to 7 EQUAL 0.0s
+coset 2 g [-4, 9] -> n 2 S [0, 2, 3, 13] mirror False crossings 232 writhe 0 exponents -4 to 17 EQUAL 0.0s
+coset 2 g [-2, 0, 5, 6] -> n 2 S [3, 4, 9, 10] mirror False crossings 226 writhe 0 exponents -2 to 14 EQUAL 0.0s
+coset 2 g [-9, -4, 0, 4, 7, 8] -> n 2 S [-5, 0, 2, 3, 4, 8, 11, 12] mirror False crossings 440 writhe 0 exponents -9 to 16 EQUAL 0.2s
+coset 3 g [] -> n 3 S [] mirror False crossings 5 writhe 5 exponents 1 to 6 EQUAL 0.0s
+coset 3 g [30] -> n 3 S [30] mirror False crossings 117 writhe 5 exponents 1 to 38 EQUAL 0.0s
+coset 3 g [-8, -7] -> n 3 S [-8, -7] mirror False crossings 121 writhe 5 exponents -8 to 6 EQUAL 0.0s
+coset 3 g [-6, -2, 0, 1] -> n 3 S [-6, -2, 0, 1] mirror False crossings 221 writhe 5 exponents -6 to 9 EQUAL 0.0s
+coset 3 g [-5, 0, 1, 2, 3, 4] -> n 3 S [-5, 0, 1, 2, 3, 4] mirror False crossings 325 writhe 5 exponents -5 to 12 EQUAL 0.1s
+coset 4 g [] -> n 4 S [-5, -3, -2] mirror True crossings 166 writhe -2 exponents 3 to 7 EQUAL 0.0s
+coset 4 g [30] -> n 4 S [-36, -5, -3, -2] mirror True crossings 278 writhe -2 exponents 3 to 38 EQUAL 0.1s
+coset 4 g [-1, 0] -> n 4 S [-6, -3, -2] mirror True crossings 168 writhe -2 exponents -1 to 8 EQUAL 0.0s
+coset 4 g [-7, -5, -4, 0] -> n 4 S [-6, -5, -3, -1, 1] mirror True crossings 272 writhe -2 exponents -7 to 8 EQUAL 0.0s
+coset 4 g [-8, -1, 5, 6, 7, 9] -> n 4 S [-15, -13, -12, -11, -3, -2, 2] mirror True crossings 392 writhe -2 exponents -8 to 17 EQUAL 0.1s
+coset 5 g [] -> n 5 S [-2] mirror False crossings 61 writhe 7 exponents 0 to 7 EQUAL 0.0s
+coset 5 g [17] -> n 5 S [-2, 15] mirror False crossings 143 writhe 7 exponents 0 to 25 EQUAL 0.0s
+coset 5 g [-3, 4] -> n 5 S [-5, -2, 2] mirror False crossings 173 writhe 7 exponents -3 to 12 EQUAL 0.0s
+coset 5 g [-4, -3, -1, 7] -> n 5 S [-6, -5, -3, -2, 5] mirror False crossings 281 writhe 7 exponents -4 to 15 EQUAL 0.0s
+coset 5 g [-9, -8, -1, 1, 4, 9] -> n 5 S [-11, -10, -3, -2, -1, 2, 7] mirror False crossings 395 writhe 7 exponents -9 to 17 EQUAL 0.1s
+coset 6 g [] -> n 4 S [0, 1] mirror False crossings 110 writhe 2 exponents 0 to 7 EQUAL 0.0s
+coset 6 g [-13] -> n 4 S [-11, 0, 1] mirror False crossings 182 writhe 2 exponents -13 to 7 EQUAL 0.0s
+coset 6 g [3, 7] -> n 4 S [0, 1, 5, 9] mirror False crossings 226 writhe 2 exponents 0 to 15 EQUAL 0.0s
+coset 6 g [-6, 0, 6, 9] -> n 4 S [-4, 0, 1, 2, 8, 11] mirror False crossings 338 writhe 2 exponents -6 to 17 EQUAL 0.1s
+coset 6 g [-8, -7, -5, -4, 2, 3] -> n 4 S [-6, -5, -3, -2, 0, 1, 4, 5] mirror False crossings 430 writhe 2 exponents -8 to 11 EQUAL 0.1s
+coset 7 g [] -> n 1 S [-4, -3, -2] mirror True crossings 161 writhe -3 exponents 0 to 6 EQUAL 0.0s
+coset 7 g [-13] -> n 1 S [-4, -3, -2, 7] mirror True crossings 227 writhe -3 exponents -13 to 6 EQUAL 0.0s
+coset 7 g [0, 7] -> n 1 S [-13, -6, -4, -3, -2] mirror True crossings 279 writhe -3 exponents 3 to 15 EQUAL 0.0s
+coset 7 g [-7, -2, 5, 8] -> n 1 S [-14, -11, -3, -2, 1] mirror True crossings 285 writhe -3 exponents -7 to 16 EQUAL 0.1s
+coset 7 g [-8, -6, -4, 1, 3, 7] -> n 1 S [-13, -9, -7, -4, -3, 0, 2] mirror True crossings 385 writhe -3 exponents -8 to 15 EQUAL 0.1s
+coset 0 g [0] -> n 0 S [6] mirror False crossings 66 writhe -2 exponents 2 to 8 EQUAL 0.0s
+coset 0 g [-1] -> n 0 S [5] mirror False crossings 64 writhe -2 exponents -1 to 7 EQUAL 0.0s
+coset 0 g [1] -> n 0 S [7] mirror False crossings 68 writhe -2 exponents 0 to 9 EQUAL 0.0s
+coset 0 g [-40] -> n 0 S [-34] mirror False crossings 120 writhe -2 exponents -40 to 0 EQUAL 0.0s
+coset 0 g [40] -> n 0 S [46] mirror False crossings 146 writhe -2 exponents 0 to 48 EQUAL 0.0s
+coset 0 g [0, 1, 2, 3, 4, 5, 6, 7] -> n 0 S [6, 7, 8, 9, 10, 11, 12, 13] mirror False crossings 430 writhe -2 exponents 1 to 15 EQUAL 0.1s
+coset 0 g [-20, 20] -> n 0 S [-14, 26] mirror False crossings 184 writhe -2 exponents -20 to 28 EQUAL 0.0s
+coset 0 g [-3, -2, -1, 0, 1] -> n 0 S [3, 4, 5, 6, 7] mirror False crossings 268 writhe -2 exponents -3 to 9 EQUAL 0.0s
+window [-5,5]: allowed 64
+equal 112 different 0 distinct targets 110

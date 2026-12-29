@@ -1,0 +1,88 @@
+length 1: 1 new vectors, 2 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 2: 5 new vectors, 7 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 3: 12 new vectors, 19 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 4: 40 new vectors, 59 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 5: 126 new vectors, 185 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 6: 426 new vectors, 611 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 7: 1463 new vectors, 2074 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 8: 5229 new vectors, 7303 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 9: 19267 new vectors, 26570 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 10: 72975 new vectors, 99545 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 11: 282185 new vectors, 381730 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 12: 1107816 new vectors, 1489546 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 13: 4395285 new vectors, 5884831 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 14: 17565266 new vectors, 23450097 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 15: 70544800 new vectors, 93994897 in all, hits so far: 0 modulo 5, 0 modulo 7
+length 16: 284273805 new vectors, 378268702 in all, hits so far: 0 modulo 5, 0 modulo 7
+extra letters: piece 0 of 14214 done; words tried per level [540000, 2769561]; hits [0, 0]
+extra letters: piece 200 of 14214 done; words tried per level [35820000, 224599851]; hits [0, 0]
+extra letters: piece 400 of 14214 done; words tried per level [72900000, 457500348]; hits [0, 0]
+extra letters: piece 600 of 14214 done; words tried per level [107820000, 710901063]; hits [0, 0]
+extra letters: piece 800 of 14214 done; words tried per level [144000000, 981040671]; hits [0, 0]
+extra letters: piece 1000 of 14214 done; words tried per level [180360000, 1251205983]; hits [0, 0]
+extra letters: piece 1200 of 14214 done; words tried per level [216180000, 1518070140]; hits [0, 0]
+extra letters: piece 1400 of 14214 done; words tried per level [252360000, 1790603316]; hits [0, 0]
+extra letters: piece 1600 of 14214 done; words tried per level [288180000, 2062289097]; hits [0, 0]
+extra letters: piece 1800 of 14214 done; words tried per level [324180000, 2334462642]; hits [0, 0]
+extra letters: piece 2000 of 14214 done; words tried per level [360180000, 2603576043]; hits [0, 0]
+extra letters: piece 2200 of 14214 done; words tried per level [396360000, 2874111309]; hits [0, 0]
+extra letters: piece 2400 of 14214 done; words tried per level [432000000, 3142630368]; hits [0, 0]
+extra letters: piece 2600 of 14214 done; words tried per level [468360000, 3414703995]; hits [0, 0]
+extra letters: piece 2800 of 14214 done; words tried per level [505800000, 3692874357]; hits [0, 0]
+extra letters: piece 3000 of 14214 done; words tried per level [539820000, 3947970888]; hits [0, 0]
+extra letters: piece 3200 of 14214 done; words tried per level [575820000, 4218843843]; hits [0, 0]
+extra letters: piece 3400 of 14214 done; words tried per level [612180000, 4495740660]; hits [0, 0]
+extra letters: piece 3600 of 14214 done; words tried per level [647820000, 4766731911]; hits [0, 0]
+extra letters: piece 3800 of 14214 done; words tried per level [684900000, 5046489954]; hits [0, 0]
+extra letters: piece 4000 of 14214 done; words tried per level [719100000, 5305881375]; hits [0, 0]
+extra letters: piece 4200 of 14214 done; words tried per level [755820000, 5587185564]; hits [0, 0]
+extra letters: piece 4400 of 14214 done; words tried per level [791640000, 5855458248]; hits [0, 0]
+extra letters: piece 4600 of 14214 done; words tried per level [828360000, 6139597743]; hits [0, 0]
+extra letters: piece 4800 of 14214 done; words tried per level [864180000, 6415415658]; hits [0, 0]
+extra letters: piece 5000 of 14214 done; words tried per level [900000000, 6688872819]; hits [0, 0]
+extra letters: piece 5200 of 14214 done; words tried per level [936360000, 6968264175]; hits [0, 0]
+extra letters: piece 5400 of 14214 done; words tried per level [973260000, 7251450390]; hits [0, 0]
+extra letters: piece 5600 of 14214 done; words tried per level [1008900000, 7519584987]; hits [0, 0]
+extra letters: piece 5800 of 14214 done; words tried per level [1044180000, 7781642298]; hits [0, 0]
+extra letters: piece 6000 of 14214 done; words tried per level [1080000000, 8058200229]; hits [0, 0]
+extra letters: piece 6200 of 14214 done; words tried per level [1115640000, 8330196258]; hits [0, 0]
+extra letters: piece 6400 of 14214 done; words tried per level [1152000000, 8609557419]; hits [0, 0]
+extra letters: piece 6600 of 14214 done; words tried per level [1187460000, 8875991601]; hits [0, 0]
+extra letters: piece 6800 of 14214 done; words tried per level [1224180000, 9155876274]; hits [0, 0]
+extra letters: piece 7000 of 14214 done; words tried per level [1260180000, 9431561943]; hits [0, 0]
+extra letters: piece 7200 of 14214 done; words tried per level [1295640000, 9701801199]; hits [0, 0]
+extra letters: piece 7400 of 14214 done; words tried per level [1332720000, 9982682424]; hits [0, 0]
+extra letters: piece 7600 of 14214 done; words tried per level [1368180000, 10252039878]; hits [0, 0]
+extra letters: piece 7800 of 14214 done; words tried per level [1403640000, 10518554394]; hits [0, 0]
+extra letters: piece 8000 of 14214 done; words tried per level [1440360000, 10795361787]; hits [0, 0]
+extra letters: piece 8200 of 14214 done; words tried per level [1476000000, 11065926744]; hits [0, 0]
+extra letters: piece 8400 of 14214 done; words tried per level [1513260000, 11349979587]; hits [0, 0]
+extra letters: piece 8600 of 14214 done; words tried per level [1548180000, 11615211099]; hits [0, 0]
+extra letters: piece 8800 of 14214 done; words tried per level [1584360000, 11893490082]; hits [0, 0]
+extra letters: piece 9000 of 14214 done; words tried per level [1620180000, 12166244460]; hits [0, 0]
+extra letters: piece 9200 of 14214 done; words tried per level [1656180000, 12444468606]; hits [0, 0]
+extra letters: piece 9400 of 14214 done; words tried per level [1692000000, 12719911554]; hits [0, 0]
+extra letters: piece 9600 of 14214 done; words tried per level [1728720000, 13003312932]; hits [0, 0]
+extra letters: piece 9800 of 14214 done; words tried per level [1764000000, 13274585244]; hits [0, 0]
+extra letters: piece 10000 of 14214 done; words tried per level [1800180000, 13551358671]; hits [0, 0]
+extra letters: piece 10200 of 14214 done; words tried per level [1836180000, 13826970954]; hits [0, 0]
+extra letters: piece 10400 of 14214 done; words tried per level [1872180000, 14101697781]; hits [0, 0]
+extra letters: piece 10600 of 14214 done; words tried per level [1908000000, 14375999115]; hits [0, 0]
+extra letters: piece 10800 of 14214 done; words tried per level [1944180000, 14654083500]; hits [0, 0]
+extra letters: piece 11000 of 14214 done; words tried per level [1980540000, 14935664286]; hits [0, 0]
+extra letters: piece 11200 of 14214 done; words tried per level [2016180000, 15209017605]; hits [0, 0]
+extra letters: piece 11400 of 14214 done; words tried per level [2052360000, 15478829658]; hits [0, 0]
+extra letters: piece 11600 of 14214 done; words tried per level [2088180000, 15760192041]; hits [0, 0]
+extra letters: piece 11800 of 14214 done; words tried per level [2124360000, 16045170552]; hits [0, 0]
+extra letters: piece 12000 of 14214 done; words tried per level [2160900000, 16330318137]; hits [0, 0]
+extra letters: piece 12200 of 14214 done; words tried per level [2196000000, 16603043076]; hits [0, 0]
+extra letters: piece 12400 of 14214 done; words tried per level [2232720000, 16883778078]; hits [0, 0]
+extra letters: piece 12600 of 14214 done; words tried per level [2268540000, 17163334152]; hits [0, 0]
+extra letters: piece 12800 of 14214 done; words tried per level [2304000000, 17438319621]; hits [0, 0]
+extra letters: piece 13000 of 14214 done; words tried per level [2340360000, 17715878667]; hits [0, 0]
+extra letters: piece 13200 of 14214 done; words tried per level [2376360000, 17990651016]; hits [0, 0]
+extra letters: piece 13400 of 14214 done; words tried per level [2411460000, 18264661398]; hits [0, 0]
+extra letters: piece 13600 of 14214 done; words tried per level [2448180000, 18553419333]; hits [0, 0]
+extra letters: piece 13800 of 14214 done; words tried per level [2483280000, 18827528364]; hits [0, 0]
+extra letters: piece 14000 of 14214 done; words tried per level [2519820000, 19108476414]; hits [0, 0]
+extra letters: piece 14200 of 14214 done; words tried per level [2556180000, 19386078678]; hits [0, 0]

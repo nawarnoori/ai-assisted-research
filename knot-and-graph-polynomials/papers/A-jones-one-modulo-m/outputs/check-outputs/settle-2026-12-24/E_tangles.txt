@@ -1,0 +1,50 @@
+34 families (some equal): fixed part of at most 2 crossings, free row on the outside or the inside
+150 random drawings (|n| <= 14) agree with the coefficient formula
+55 knots:
+   ('always', 2) 58
+   ('always', 3) 58
+   ('always', 5) 58
+   ('always', 7) 58
+   ('families', 2) 16626
+   ('families', 3) 16626
+   ('families', 5) 16626
+   ('families', 7) 16626
+   ('finite', 2) 2219
+   ('finite', 3) 2186
+   ('finite', 5) 2186
+   ('finite', 7) 2186
+   ('largest N', 2) 16
+   ('largest N', 3) 16
+   ('largest N', 5) 16
+   ('largest N', 7) 16
+   ('largest |n| of a finite hit', 2) 8
+   ('largest |n| of a finite hit', 3) 8
+   ('largest |n| of a finite hit', 5) 8
+   ('largest |n| of a finite hit', 7) 8
+   ('largest |n|/N', 2) 0.8
+   ('largest |n|/N', 3) 0.8
+   ('largest |n|/N', 5) 0.8
+   ('largest |n|/N', 7) 0.8
+   ('values', 2) 1588650
+   ('values', 3) 1588650
+   ('values', 5) 1588650
+   ('values', 7) 1588650
+in the families where every n works, V modulo p is the same for n and n+2: 108 pairs drawn
+   16nh_0398217 crossing 4 tangle ('F', [('v', 2), ('h', -1), ('v', -1)]) V = {-11: -5, -10: 15, -9: -30, -8: 45, -7: -55, -6: 60, -5: -55, -4: 45, -3: -30, -2: 15, -1: -5, 0: 1}
+   16nh_0398217 crossing 4 tangle ('E', [('h', 2), ('v', 1), ('h', -1)]) V = {-11: -5, -10: 15, -9: -30, -8: 45, -7: -55, -6: 60, -5: -55, -4: 45, -3: -30, -2: 15, -1: -5, 0: 1}
+   16nh_0398217 crossing 4 tangle ('E', [('h', 4), ('v', -1), ('h', 1)]) V = {-11: -5, -10: 15, -9: -30, -8: 45, -7: -55, -6: 60, -5: -55, -4: 45, -3: -30, -2: 15, -1: -5, 0: 1}
+two seeds of known knots for 5:
+   ('V = 1 mod p, V != 1', 5) 18
+   ('families', 5) 1088
+   ('families', 7) 1088
+   ('finite', 5) 18
+   ('largest N', 5) 17
+   ('largest N', 7) 17
+   ('largest |n| of a finite hit', 5) 4
+   ('largest |n|/N', 5) 0.31
+   ('values', 5) 122944
+   ('values', 7) 122944
+
+real	1m29.763s
+user	1m18.555s
+sys	0m6.823s

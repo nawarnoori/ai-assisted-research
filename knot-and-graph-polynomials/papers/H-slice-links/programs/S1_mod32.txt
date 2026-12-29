@@ -1,0 +1,4 @@
+    265 leading coefficient mod 32 up to sign: 1
+     99 leading coefficient mod 32 up to sign: 15
+    390 leading coefficient mod 32 up to sign: 7
+    946 leading coefficient mod 32 up to sign: 9

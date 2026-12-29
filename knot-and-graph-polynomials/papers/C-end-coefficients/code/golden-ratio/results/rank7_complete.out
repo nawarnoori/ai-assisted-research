@@ -1,0 +1,8 @@
+GRAPHS bad_lines 0 not_reduced 0
+RANK 7 graphs 43038 largest_f 21 not_connected 193 phi^rank 29.034
+SUM reduced_connected 42845 no_step 0 phi_violations 0 local_X 42845 local_Y 42845 local_either 42845 deeper 0 with_P 42457 without_P 388 without_P_good_R_at_X 388 without_P_good_R_at_Y 388 all_raw_losses_1 27119 failures 0
+USE side_X P 42457 S2 28641 S 42845 alpha 13940 indicator 6602
+USE side_Y P 42457 S2 19609 S 42845 alpha 10687 indicator 5173
+CHECKS identity3 0 lemmaS 476731 lemmaS2 222562 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.723279 rows 3 1536 13 14 2816 3328 960 4117 120 4192 6304 4120 2240
+NODES 0 SECONDS 1.0

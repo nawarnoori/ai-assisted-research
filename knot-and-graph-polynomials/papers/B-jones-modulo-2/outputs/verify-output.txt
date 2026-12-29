@@ -1,0 +1,106 @@
+--- 1. The module M (Section 2 and Lemma 3.2)
+PASS <v,v> = 0, <cup_1,v> = 0, <cup_2,v> = 1 + 1/t
+PASS the determinant of the form is d^3
+PASS the generators preserve the form
+PASS the generators satisfy the braid relations on M
+PASS sigma_1 v = v, sigma_1 cup_1 = t cup_1, sigma_1 cup_2 = cup_2 + s cup_1
+PASS in the basis cup_1, s^-1 cup_2, s^-2 cup_3 sigma_2 has the reduced Burau matrix
+PASS in this basis the form is the matrix J of Cooper and Long modulo 2
+--- 2. The braid u (Lemma 3.3)
+PASS u has 52 letters after free reduction
+PASS u v = v
+PASS u cup_1 = cup_1 + alpha v with the alpha of the paper
+PASS u cup_2 = cup_2 + mu cup_1 + lambda v with the mu and lambda of the paper
+PASS chi(u) = t^-4 (1+t)^4 (1+t+t^2)
+PASS u is pure and has exponent sum 0
+     crossing sums of the pairs of strands of u: {(1, 2): 0, (1, 3): 0, (1, 4): 4, (2, 3): -4, (2, 4): 0, (3, 4): 0}
+PASS a, b and u act as the identity on the matchings of four points (algebra of diagrams)
+--- 3. Consequences, tested again by multiplying diagrams (Lemmas 3.1 to 3.5)
+PASS chi(sigma_1^k u sigma_1^-k) = t^k chi(u) and the sums of pairs cancel, k = -8..8
+PASS inserted tangle = 1 + chi (1 + E/d) for 12 random products of conjugates
+--- 4. The knots without inserted braid and with one copy of u (Lemma 3.5 and Proposition 3.6)
+PASS f = 1 + t^2 + t^6 + t^8, and f is the polynomial of Aiello, Baader and Ferretti modulo 2
+PASS n = 0: writhe -2, V(K_n) and V(K(n,{0})) - V(K_n) = t^-6 f
+PASS n = 1: writhe 3, V(K_n) and V(K(n,{0})) - V(K_n) = t^-2 f
+PASS n = 2: writhe 0, V(K_n) and V(K(n,{0})) - V(K_n) = t^-4 f
+PASS n = 3: writhe 5, V(K_n) and V(K(n,{0})) - V(K_n) = t^0 f
+PASS n = 4: writhe 2, V(K_n) and V(K(n,{0})) - V(K_n) = t^-2 f
+PASS n = 5: writhe 7, V(K_n) and V(K(n,{0})) - V(K_n) = t^2 f
+PASS the same for n = 6,...,13
+PASS n = -6: one component, passed in the order of the proof of Lemma 3.5, writhe -8
+PASS n = -5: one component, passed in the order of the proof of Lemma 3.5, writhe -3
+PASS n = -4: one component, passed in the order of the proof of Lemma 3.5, writhe -6
+PASS n = -3: one component, passed in the order of the proof of Lemma 3.5, writhe -1
+PASS n = -2: one component, passed in the order of the proof of Lemma 3.5, writhe -4
+PASS n = -1: one component, passed in the order of the proof of Lemma 3.5, writhe 1
+PASS n = 0: one component, passed in the order of the proof of Lemma 3.5, writhe -2
+PASS n = 1: one component, passed in the order of the proof of Lemma 3.5, writhe 3
+PASS n = 2: one component, passed in the order of the proof of Lemma 3.5, writhe 0
+PASS n = 3: one component, passed in the order of the proof of Lemma 3.5, writhe 5
+PASS n = 4: one component, passed in the order of the proof of Lemma 3.5, writhe 2
+PASS n = 5: one component, passed in the order of the proof of Lemma 3.5, writhe 7
+PASS n = 6: one component, passed in the order of the proof of Lemma 3.5, writhe 4
+     437 crossings, writhe -3, largest coefficient about 2^61
+PASS exact integers for a large knot with odd negative writhe
+     400 crossings, writhe -2, largest coefficient about 2^55
+PASS exact integers for a large knot with even negative writhe
+--- 5. The eight classes and the count (Section 1 and proof of Theorem 1.1)
+PASS f = (t^2 - t + 1) h over the integers, and h = 1+t+t^2+t^4+t^5+t^6 modulo 2
+PASS family of O modulo 2: O for even n, 5_2 for odd n (n = -8..8)
+PASS family of 3_1 modulo 2: 3_1 for even n, 10_{160} for odd n (n = -8..8)
+PASS family of 5_1 modulo 2: 5_1 for even n, 9_{43} for odd n (n = -8..8)
+PASS family of 8_{21} modulo 2: 8_{21} for even n, 10_{140} for odd n (n = -8..8)
+PASS the eight polynomials are different, with exponents in [0, 7]
+PASS the eight reference polynomials are pairwise not congruent modulo f
+PASS reference O = predicted V for n = 0, S = [], mirror image False
+PASS reference 3_1 = predicted V for n = 1, S = [], mirror image False
+PASS reference 5_1 = predicted V for n = 2, S = [2, 3], mirror image False
+PASS reference 5_2 = predicted V for n = 3, S = [], mirror image False
+PASS reference 8_{21} = predicted V for n = 4, S = [-5, -3, -2], mirror image True
+PASS reference 9_{43} = predicted V for n = 5, S = [-2], mirror image False
+PASS reference 10_{140} = predicted V for n = 4, S = [0, 1], mirror image False
+PASS reference 10_{160} = predicted V for n = 1, S = [-4, -3, -2], mirror image True
+PASS exactly 8 polynomials of degree at most 7 are allowed
+PASS window [-5, 2]: 8 allowed polynomials = 2^3
+PASS window [-5, 3]: 16 allowed polynomials = 2^4
+PASS window [-5, 4]: 32 allowed polynomials = 2^5
+PASS window [-5, 5]: 64 allowed polynomials = 2^6
+PASS window [-5, 6]: 128 allowed polynomials = 2^7
+PASS window [-5, 7]: 256 allowed polynomials = 2^8
+PASS window [-5, 8]: 512 allowed polynomials = 2^9
+--- 6. The formula against integer Jones polynomials, all exponents compared exactly
+PASS the 8 reference polynomials
+PASS the examples of the second table (8)
+PASS all 64 allowed polynomials with exponents in [-5, 5]
+PASS 60 random knots K(n,S) and mirror images, up to 290 crossings
+     knots compared in this section: 140
+--- 7. Section 5: odd primes
+PASS V(8_21) = 1 + (t-1)h and V(5_1) = V(3_1) - t h over the integers
+PASS the four families give 10 classes modulo 3
+PASS span 9 modulo 3, lowest exponent 0: 40 allowed, 20 with end product (-1)^c
+PASS span 10 modulo 3, lowest exponent 0: 120 allowed, 60 with end product (-1)^c
+PASS w = c(t-i) satisfies w wbar = -(t+1/t) modulo 17, 41, 73, 89, 97
+--- 8. Propositions 1.3 and 5.4, Corollary 3.7 and the remark in Section 5.1
+PASS of all 256 residues modulo f exactly the 8 allowed ones satisfy the four conditions of Proposition 1.3
+PASS the four conditions agree with 'allowed' for all 8192 polynomials with exponents in [-6, 6]
+PASS 1 + t + t^3 is 1 + (t-1)^2 + (t-1)^3 modulo 2
+     Arf 0: 242 knots, Arf 1: 158 knots, 41 different polynomials
+PASS D_2(V) = D_3(V) = Arf modulo 2 and conditions (1)-(5) for 400 closed braids
+PASS the Jones polynomials of 3_1, 5_1 and 5_2 over the integers, from diagrams
+PASS their values at i are -1, -1, 1, and at the sixth root of unity z they are 2z-1, -1, -1
+PASS classes modulo (p, f) of the sums of 3_1, 5_1, 5_2 = classes of the families; 8, 10 and 4m of them, p < 50
+     4m for p = 5, 7, 11, 13, 17: [16, 24, 40, 24, 64]
+PASS Corollary 3.7: 6 knots for each reference polynomial, 48 different Jones polynomials over the integers
+PASS 300 allowed polynomials lift to R + fG with the conditions (1)-(5)
+PASS the determinant of the form over the integers is delta (t + 1/t), delta = -(s + 1/s)
+PASS the entries of the matrix of u are polynomials in t, and chi(u) = (1+t) m_12 + m_22 + 1
+PASS isotropic vectors exist over the field with p^2 elements, p = 3, 5, 7, 11, 13
+PASS S_1, S_2 are automorphisms with S_1 S_2 S_1 = S_2 S_1 S_2, and sigma_1, sigma_2 act on a, b in the same way
+     letters of the two braids: 518, 416; reduced words in a, b: 204, 164
+PASS [c,u] and [c,u'] act as the identity on M modulo 2 and are non-trivial in the free group on a, b
+--- 9. The generated parts of paper.tex
+PASS paper.tex contains the current 'braid'
+PASS paper.tex contains the current 'references'
+PASS paper.tex contains the current 'examples'
+Regina 7.4 agreed over the integers on 170 diagrams, writhes included
+checks passed: 88, failed: 0, 9 seconds

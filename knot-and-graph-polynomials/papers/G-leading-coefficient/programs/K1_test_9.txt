@@ -1,0 +1,85 @@
+seed 3 nmax 9 failures 0
+  nu 0 all         174 of 174
+  nu 0 blocks      22 of 22
+  nu 0 c_j not 0   174 of 174
+  nu 0 n even      111 of 111
+  nu 0 n odd       63 of 63
+  nu 0 no torsion  11 of 11
+  nu 0 random      30 of 30
+  nu 0 sum         3 of 3
+  nu 0 torsion     163 of 163
+  nu 0 twists      119 of 119
+  nu 1 all         1041 of 1041
+  nu 1 blocks      465 of 465
+  nu 1 c_j not 0   1039 of 1039
+  nu 1 c_j=0       2 of 2
+  nu 1 n even      507 of 507
+  nu 1 n odd       534 of 534
+  nu 1 no torsion  245 of 245
+  nu 1 random      257 of 257
+  nu 1 split       31 of 31
+  nu 1 sum         38 of 38
+  nu 1 torsion     796 of 796
+  nu 1 twists      250 of 250
+  nu 2 all         999 of 999
+  nu 2 blocks      579 of 579
+  nu 2 c_j not 0   462 of 462
+  nu 2 c_j=0       537 of 537
+  nu 2 n even      452 of 452
+  nu 2 n odd       547 of 547
+  nu 2 no torsion  299 of 299
+  nu 2 random      174 of 174
+  nu 2 split       23 of 23
+  nu 2 sum         68 of 68
+  nu 2 torsion     700 of 700
+  nu 2 twists      155 of 155
+  nu 3 all         869 of 869
+  nu 3 blocks      443 of 443
+  nu 3 c_j not 0   453 of 453
+  nu 3 c_j=0       416 of 416
+  nu 3 n even      406 of 406
+  nu 3 n odd       463 of 463
+  nu 3 no torsion  212 of 212
+  nu 3 random      139 of 139
+  nu 3 split       58 of 58
+  nu 3 sum         71 of 71
+  nu 3 torsion     657 of 657
+  nu 3 twists      158 of 158
+  nu 4 all         724 of 724
+  nu 4 blocks      459 of 459
+  nu 4 c_j not 0   147 of 147
+  nu 4 c_j=0       577 of 577
+  nu 4 n even      324 of 324
+  nu 4 n odd       400 of 400
+  nu 4 no torsion  211 of 211
+  nu 4 random      72 of 72
+  nu 4 split       51 of 51
+  nu 4 sum         50 of 50
+  nu 4 torsion     513 of 513
+  nu 4 twists      92 of 92
+  nu 5 all         645 of 645
+  nu 5 blocks      454 of 454
+  nu 5 c_j not 0   240 of 240
+  nu 5 c_j=0       405 of 405
+  nu 5 n even      329 of 329
+  nu 5 n odd       316 of 316
+  nu 5 no torsion  224 of 224
+  nu 5 random      60 of 60
+  nu 5 split       47 of 47
+  nu 5 sum         56 of 56
+  nu 5 torsion     421 of 421
+  nu 5 twists      28 of 28
+  nu 6 all         493 of 493
+  nu 6 blocks      378 of 378
+  nu 6 c_j not 0   22 of 22
+  nu 6 c_j=0       471 of 471
+  nu 6 n even      175 of 175
+  nu 6 n odd       318 of 318
+  nu 6 no torsion  187 of 187
+  nu 6 random      36 of 36
+  nu 6 split       41 of 41
+  nu 6 sum         31 of 31
+  nu 6 torsion     306 of 306
+  nu 6 twists      7 of 7
+  sign with signature (c_j not 0): {2: [462, 462], 6: [22, 22], 4: [147, 147], 0: [174, 174]}
+  violations of Q in 2Z, sectional in 6Z, symmetry: [0, 2216]

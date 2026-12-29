@@ -1,0 +1,43 @@
+M1_x1 {'lk 0, V(-1) != 0': 32843, 'lk 0, V(-1)=0': 52151, 'W != v': 170, 'mu computed': 1713, 'mu != 0': 87, 'mu = 4 mod 8': 85}
+   mu mod 16 = 0, W-v mod 128 = 0 1544
+   mu mod 16 = 0, W-v mod 128 = 32 6
+   mu mod 16 = 0, W-v mod 128 = 64 5
+   mu mod 16 = 0, W-v mod 128 = 96 71
+   mu mod 16 = 12, W-v mod 128 = 112 16
+   mu mod 16 = 12, W-v mod 128 = 16 21
+   mu mod 16 = 12, W-v mod 128 = 48 4
+   mu mod 16 = 12, W-v mod 128 = 80 4
+   mu mod 16 = 4, W-v mod 128 = 112 16
+   mu mod 16 = 4, W-v mod 128 = 16 22
+   mu mod 16 = 4, W-v mod 128 = 80 2
+   mu mod 16 = 8, W-v mod 128 = 32 1
+   mu mod 16 = 8, W-v mod 128 = 96 1
+M1_x2 {'lk 0, V(-1) != 0': 32889, 'lk 0, V(-1)=0': 52297, 'W != v': 173, 'mu computed': 1745, 'mu != 0': 86, 'mu = 4 mod 8': 83}
+   mu mod 16 = 0, W-v mod 128 = 0 1572
+   mu mod 16 = 0, W-v mod 128 = 32 9
+   mu mod 16 = 0, W-v mod 128 = 64 1
+   mu mod 16 = 0, W-v mod 128 = 96 77
+   mu mod 16 = 12, W-v mod 128 = 112 19
+   mu mod 16 = 12, W-v mod 128 = 16 14
+   mu mod 16 = 12, W-v mod 128 = 48 4
+   mu mod 16 = 12, W-v mod 128 = 80 10
+   mu mod 16 = 4, W-v mod 128 = 112 10
+   mu mod 16 = 4, W-v mod 128 = 16 19
+   mu mod 16 = 4, W-v mod 128 = 48 3
+   mu mod 16 = 4, W-v mod 128 = 80 4
+   mu mod 16 = 8, W-v mod 128 = 32 1
+   mu mod 16 = 8, W-v mod 128 = 96 2
+M1_x3 {'lk 0, V(-1) != 0': 32752, 'lk 0, V(-1)=0': 52098, 'W != v': 179, 'mu computed': 1728, 'mu != 0': 82, 'mu = 4 mod 8': 80}
+   mu mod 16 = 0, W-v mod 128 = 0 1549
+   mu mod 16 = 0, W-v mod 128 = 32 6
+   mu mod 16 = 0, W-v mod 128 = 64 4
+   mu mod 16 = 0, W-v mod 128 = 96 87
+   mu mod 16 = 12, W-v mod 128 = 112 19
+   mu mod 16 = 12, W-v mod 128 = 16 17
+   mu mod 16 = 12, W-v mod 128 = 48 5
+   mu mod 16 = 12, W-v mod 128 = 80 4
+   mu mod 16 = 4, W-v mod 128 = 112 16
+   mu mod 16 = 4, W-v mod 128 = 16 12
+   mu mod 16 = 4, W-v mod 128 = 48 4
+   mu mod 16 = 4, W-v mod 128 = 80 3
+   mu mod 16 = 8, W-v mod 128 = 96 2

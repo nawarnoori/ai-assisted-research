@@ -1,0 +1,5 @@
+A: 9565936 reduced words of 1..14 letters, 4781216 knots, V=1 for 345912, knots with V!=1 and V=1 modulo some m>=2: 0
+B: 247622 knots h^d w with A+B<=17, |d|<=8: V=1 for 1, V=1 only modulo some m: 0, failed claims of the proof: 0
+C2: tau=1, words L^-1 R in Xu's shape up to 14 letters: 97248 knots, listed coefficients found 97242
+C2: tau=2, words L^-1 R in Xu's shape up to 14 letters: 97248 knots, listed coefficients found 90
+C: 23988 band words up to 9 letters; positive words 4920, coefficient +-1 at t^g missing 0 times; words L^-1 R 19068, listed shape 804

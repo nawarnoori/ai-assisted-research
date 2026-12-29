@@ -1,0 +1,100 @@
+\section{Applications to \texorpdfstring{$3$}{3}-moves}\label{sec:applications}
+
+Corollary~\ref{cor:threemoves} says that the class of $V_L$ modulo $J_{\min(d+1,\lceil(d-1)/2\rceil+4)}$, up to multiplication by units, is an invariant of $3$-moves. Two links are \emph{$3$-move equivalent} if they are related by a finite sequence of $3$-moves and isotopies. We recall that $\ord_3(L)$ is the order of $V_L$ modulo $3$ at $t=-1$.
+
+\subsection{Consequences for trivial links and for the type}
+\begin{corollary}\label{cor:reducible}
+Let $L$ be $3$-move equivalent to a trivial link, and let $d=d(L)$.
+\begin{enumerate}
+\item If $d\le6$, then $V_L\equiv u\,x^d$ modulo $J_{d+1}$ with a unit $u$. In particular $V_L\in J_d$, $\ord_3(L)=d$, and the type of $L$ is $(1,0,\dots,0)$.
+\item If $d\ge7$, then $V_L\in J_m$ and $\ord_3(L)\ge m$ for $m=\min(d,\lceil(d-1)/2\rceil+4)$.
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+The trivial link is $O_{d+1}$, since $3$-moves do not change $d$. Its polynomial is $\pm s^{-d}x^d$. We apply Corollary~\ref{cor:threemoves} to each $3$-move. For $d\le6$ the ideal in this corollary is $J_{d+1}$, and modulo $3$ the elements of $J_{d+1}$ are multiples of $x^{d+1}$. This gives (1). For $d\ge7$ the ideal is contained in $J_m$, and $x^d\in J_m$. This gives (2).
+\end{proof}
+
+For $d=7$ and $d=8$ we have $m=d$, so $V_L\in J_d$ in these cases too.
+
+\begin{corollary}\label{cor:membership}
+Let $L$ and $L'$ be $3$-move equivalent, and suppose that $d=d(L)=d(L')\le6$. Then $V_L\in J_d$ if and only if $V_{L'}\in J_d$. If this is the case, then $L$ and $L'$ have the same type.
+\end{corollary}
+\begin{proof}
+By Corollary~\ref{cor:threemoves}, $V_{L'}\equiv uV_L$ modulo $J_{d+1}$ with a unit $u$.
+\end{proof}
+
+\begin{remark}\label{rem:order}
+The number $\ord_3(L)$ is not an invariant of $3$-moves if $\ord_3(L)>d(L)$. The closure $K_+$ of $(\sigma_1\sigma_2\sigma_3\sigma_4)^{10}\sigma_1^3\sigma_2^3\sigma_3^3\sigma_4^3$ is a knot with $d=4$ and $\ord_3=5$. It is $3$-move equivalent to the link $C$, which has $\ord_3=9$, and to the Chen link, which has $\ord_3=7$.
+\end{remark}
+
+For small $d$ the two classical evaluations of $V_L$ are enough.
+
+\begin{proposition}\label{prop:elementary}
+Let $L$ be a link with $d=d(L)$. The following statements follow from \eqref{eq:LM} and $3^d\mid c_0$ alone.
+\begin{enumerate}
+\item If $d\le2$, then $\ord_3(L)=d$ and $V_L\in J_d$.
+\item If $d\ge3$, then $3$ divides $c_0$, $c_1$ and $c_2$, and $V_L\in J_3$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Let $\zeta=e^{i\pi/3}$ and $\xi=1+\zeta$. Then $\xi^2=3\zeta=3\xi-3$, and hence $\xi^3=6\xi-9$. Every element of $\Z[\zeta]$ is $m+n\xi$ with $m,n\in\Z$. It is a multiple of $\xi^2$ if and only if $3\mid m,n$, and of $\xi^3$ if and only if $9\mid m$ and $3\mid n$. Since $i\sqrt3$ is $\xi$ times a unit, \eqref{eq:LM} says that $\sum c_j\xi^j$ is $\xi^d$ times a unit.
+
+(1) For $d=0$ the number $c_0$ is not divisible by $3$. For $d=1$ we have $3\mid c_0$, and $3\mid c_1$ would make $\sum c_j\xi^j$ a multiple of $\xi^2$. For $d=2$ we have $9\mid c_0$ and the sum is a multiple of $\xi^2$, so $3\mid c_1$; if also $3\mid c_2$, the sum would be a multiple of $\xi^3$. The level is as claimed by Lemma~\ref{lem:level}.
+
+(2) Modulo $\xi^3$ the sum is $(c_0-3c_2)+(c_1+3c_2)\xi$. So $9\mid c_0-3c_2$ and $3\mid c_1$. As $27\mid c_0$, also $3\mid c_2$. Now apply Lemma~\ref{lem:level}.
+\end{proof}
+
+\subsection{The Chen link and the Borromean rings}
+Table~\ref{tab:named} lists the values for some links with $d=4$ and $d=5$. The words are in the file \texttt{data/named\_words.txt} in the folder \repositoryfolder{} of the public repository \repositoryaddress{}. $K_{24}$ is the closure of
+$\sigma_1^2\sigma_2\sigma_1^2\sigma_3\sigma_2\sigma_1^2\sigma_4\sigma_3^2\sigma_2^{-1}\sigma_4\sigma_3\sigma_2^{-1}\sigma_1\sigma_2^{-1}\sigma_3^{-1}\sigma_4\sigma_3^{-1}\sigma_2\sigma_3^{-1}\sigma_4^{-1}$. For the Chen link we use the word in \cite[(3.1)]{Bakshi}, which is the same braid as $(\sigma_1^{-1}\sigma_2\sigma_3\sigma_4^{-1}\sigma_3)^4$. The link $C$ was defined before Corollary~\ref{cor:chen}, and $K_+$ is defined in Remark~\ref{rem:order}.
+
+\begin{table}[ht]
+\caption{Links that are not $3$-move equivalent to trivial links, and two trivial links for comparison.}\label{tab:named}
+\begin{tabular}{lrrrl}
+\toprule
+link & components & $d$ & $\ord_3$ & type\\
+\midrule
+$O_5$ & 5 & 4 & 4 & $(1,0,0)$\\
+Chen link & 5 & 4 & 7 & $(0,1,0)$\\
+$C$, the closure of $(\sigma_1\sigma_2\sigma_3\sigma_4)^{10}$ & 5 & 4 & 9 & $(0,1,0)$\\
+$K_{24}$ & 1 & 4 & 5 & $(0,1,0)$\\
+$K_+$ & 1 & 4 & 5 & $(0,1,0)$\\
+torus link $T(6,6)$ & 6 & 4 & 5 & $(0,1,0)$\\
+\midrule
+$O_6$ & 6 & 5 & 5 & $(1,0,0)$\\
+Chen link and a trivial component & 6 & 5 & 8 & $(0,1,0)$\\
+$C$ and a trivial component & 6 & 5 & 10 & $(0,1,0)$\\
+$2$-parallel of the Borromean rings & 6 & 5 & 5 & $(1,2,0)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Proof of Corollary~\ref{cor:chen}]
+The first statement is Corollary~\ref{cor:reducible}. The braid $(\sigma_1\sigma_2\sigma_3\sigma_4)^{10}$ acts trivially on $3$-colourings (Section~\ref{sec:trivial}), so $d(C)=4$. The Chen link is $3$-move equivalent to $C$, so it has $d=4$ too. The polynomials were computed (Section~\ref{sec:computations}). The polynomial of the Chen link is
+\begin{align*}
+t^{-6}&-8t^{-5}+32t^{-4}-78t^{-3}+136t^{-2}-186t^{-1}+221-218t+193t^2\\
+&-140t^3+81t^4-26t^5+14t^7-8t^8+2t^9 .
+\end{align*}
+Given the polynomials, the values of $\ord_3$ are finite checks by hand.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:borromean}]
+All three links have $d=5$; here the Chen link is the link with $20$ crossings. Their types are $(1,0,0)$, $(0,1,0)$ and $(1,2,0)$ by Table~\ref{tab:named}. No two of these vectors differ by a factor $\pm1$ or $\pm i$. Apply Corollary~\ref{cor:membership}.
+\end{proof}
+
+\subsection{Braids on five strands, and links with few crossings}
+\begin{corollary}\label{cor:five-strands}
+Let $L$ be the closure of a braid on at most five strands. Then $V_L\in J_d$, and $\ord_3(L)=d(L)$ if and only if $L$ is $3$-move equivalent to a trivial link. If $d(L)=4$, this holds if and only if $\rho(L)=0$.
+\end{corollary}
+\begin{proof}
+We have $d\le4$, so the first statement is Theorem~\ref{thm:F}. Chen \cite{Chen} proved that $L$ is $3$-move equivalent to a trivial link, to the Chen link or to its mirror image; we quote this from \cite[Section~4.4]{Bakshi}. The Chen link and its mirror image have type $(0,1,0)$. The first entry $0$ means $\ord_3>d$. Apply Corollaries~\ref{cor:reducible} and~\ref{cor:membership}. The last statement follows from Corollary~\ref{cor:dfour}, because the first entry of the type is not $0$ if and only if $\rho(L)=0$.
+\end{proof}
+
+\begin{corollary}\label{cor:crossings}
+A link $L$ with at most $19$ crossings satisfies the statements of Corollary~\ref{cor:reducible}. In particular, if $d(L)\le6$, then $\ord_3(L)=d(L)$ and $V_L\in J_d$.
+\end{corollary}
+\begin{proof}
+Such a link is $3$-move equivalent to a trivial link by \cite[Theorem~1.1(1)]{Bakshi}; the proof of this theorem is computer-assisted.
+\end{proof}
+
+By part (2) of the same theorem a link $L$ with $20$ crossings is $3$-move equivalent to a trivial link or to the Chen link, possibly with additional trivial components. So by Corollary~\ref{cor:membership}, if $L$ has $20$ crossings and $d(L)\le6$, then $V_L\in J_d$, and the type of $L$ is $(1,0,\dots,0)$ or $(0,1,0,\dots,0)$; here a trivial component multiplies the polynomial by $-s^{-1}x$ and adds $1$ to $d$.

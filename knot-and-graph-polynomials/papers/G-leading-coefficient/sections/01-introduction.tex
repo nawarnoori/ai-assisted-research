@@ -1,0 +1,125 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}\label{sec:questions}
+Let $V_L$ be the Jones polynomial \cite{Jones85} of an oriented link $L$ in $S^3$. We put $s=t^{1/2}$ and $x=t+1$. The polynomial $V_L$ is a power of $s$ times a polynomial in $t$ with integer coefficients, so it can be written as
+\begin{equation}\label{eq:expansion}
+V_L=s^a\bigl(c_0+c_1x+c_2x^2+\cdots\bigr),\qquad a\in\Z,\quad c_j\in\Z .
+\end{equation}
+If $a$ is replaced by $a+2i$, the sum is multiplied by $t^{-i}=(-1+x)^{-i}$, and we allow every such $a$. This changes the first coefficient that is not $0$ only by a sign. We call the smallest $j$ with $c_j\ne0$ the \emph{order} of $V_L$ at $t=-1$. Eisermann \cite{Eisermann} studied this number under the name \emph{Jones nullity}. The question of this paper is what the first coefficient is that is not forced to be $0$.
+
+\subsection{The order for slice links}\label{sec:introD}
+Eisermann \cite[Theorem~1]{Eisermann} proved that for a ribbon link with $\mu$ components the order is $\mu-1$, and asked whether this holds for slice links \cite[Question~7.1]{Eisermann}. We answer this in the companion paper \cite{PaperH}, by a method that does not use the double branched cover. We quote the result, because we compare it with a bound that follows from the results of this paper (Section~\ref{sec:slice}). No proof in this paper uses it.
+
+\begin{theorem}[{\cite[Theorem~1 and Corollary~1.1]{PaperH}}]\label{thm:H}
+Let $L$ be a link with $\mu$ components whose Milnor invariants all vanish; for example, let $L$ bound $\mu$ disjoint discs in the $4$-ball, one for each component, smooth or only locally flat. Then the order of $V_L$ at $t=-1$ is exactly $\mu-1$.
+\end{theorem}
+
+\subsection{The first coefficient}
+Let $\Sigma$ be the double cover of $S^3$ branched along $L$. Let $\nu$ be its first Betti number $b_1(\Sigma)$, which we call the \emph{nullity} of $L$, and let $|\Tors|$ be the order of the torsion subgroup of $H_1(\Sigma;\Z)$. For $\nu=0$ it is classical that $|c_0|=|V_L(-1)|=|\Tors|$. The following is \F{Corollary 1.2(3)}, and Theorems~\ref{thm:A} and~\ref{thm:B} below contain it again:
+\begin{equation}\label{eq:bound}
+c_j=0\quad\text{for all }j<\nu/2 .
+\end{equation}
+So the first coefficient that can be different from $0$ is $c_{\lceil\nu/2\rceil}$. Our question is what this number is. Since the $c_j$ are defined only up to a common sign, we state the sign for the limit of $V_L/(t+1)^{\lceil\nu/2\rceil}$ for $s\to i$, which does not depend on the exponent $a$. For $\nu\le2$ the answer was known, with its sign (Section~\ref{sec:known}): for $\nu=0$ it is classical, and for $\nu=1$ and $\nu=2$ it is a consequence of the theorem of Garoufalidis \cite{Garoufalidis} on the Casson--Walker--Lescop invariant, which extends a theorem of Mullins \cite{Mullins}, and of formulas of Lescop \cite{Lescop}. We treat every $\nu$.
+
+\subsection{Formulas for closed braids}
+Every link is the closure of a braid word $\beta$ on some number $n$ of strands. In Section~\ref{sec:setup} we attach the following objects to $\beta$.
+\begin{itemize}
+\item A square integer matrix $N$ of size $n-1$, made from the Burau matrix of $\beta$ at $t=-1$. Its cokernel is $H_1(\Sigma;\Z)$.
+\item A number $D=\pm|\Tors|$ and a linear map $\Top$, which reads off the coefficient of highest degree of an element of an exterior algebra on the left and the right kernel of $N$. They depend on bases of these kernels, but the product $D\cdot\Top$ does not.
+\item A tensor $Q$, which is a sum of one explicit term for each crossing \eqref{eq:Qsum}.
+\end{itemize}
+
+\begin{mainthm}\label{thm:A}
+Let $L$ be the closure of a braid word on $n$ strands, and let its nullity be $\nu=2j$. Take the expansion \eqref{eq:expansion} that belongs to the trace formula \eqref{eq:unit}. Then $c_0=\dots=c_{j-1}=0$ and
+\[
+c_j=D\cdot\Top\bigl(Q^j/j!\bigr).
+\]
+\end{mainthm}
+
+For an odd number of strands, $Q$ restricts to a tensor on the lattice $\K$ of those colourings of the closed braid whose alternating sum is $0$, and we can use one basis of $\K$ on both sides. We write $\Topc$ for the map $\Top$ in this normalisation. It does not depend on the basis. This determines the sign.
+
+\begin{thmAprime}\label{thm:Aprime}
+Let $L$ have nullity $\nu=2j$, and let $\sign(L)$ be its signature, with the convention that the positive trefoil has the signature $-2$. Present $L$ as the closure of a braid with an odd number of strands. Then
+\[
+\lim_{s\to i}\frac{V_L}{(t+1)^j}=(-1)^j\,i^{\sign(L)}\,|\Tors|\cdot\Topc\bigl(Q^j/j!\bigr).
+\]
+\end{thmAprime}
+
+For $\nu=0$ we have $Q^0/0!=1$ and $\Topc(1)=1$. In this case the theorem is the classical formula $V_L(-1)=i^{\sign(L)}\,|\Tors|$, which we use in the proof.
+
+For odd nullity there is a similar formula with two additional terms. The term $\At$ is a sum over the crossings, and the term $\Tt$ is a sum over the pairs of crossings, in which the two crossings are joined by a Green's function. Both are defined in Section~\ref{sec:odd}.
+
+\begin{mainthm}\label{thm:B}
+Let $L$ be the closure of a braid word on $n$ strands, and let its nullity be $\nu=2j-1$. Take the same expansion as in Theorem~\ref{thm:A}. Then $c_0=\dots=c_{j-1}=0$ and
+\begin{equation}\label{eq:B}
+c_j=-D\cdot\Top\Bigl(\frac{Q^{j-1}}{(j-1)!}\cdot\At+\frac{Q^{j-2}}{(j-2)!}\cdot\Tt\Bigr).
+\end{equation}
+For $j=1$ only the first term is present, with $Q^0=1$. If the number of strands is odd, and $\Topc$ denotes the map $\Top$ for the bases \eqref{eq:bases} of the two kernels, which come from one basis of $\K$, then
+\[
+\lim_{s\to i}\frac{V_L}{(t+1)^j}=(-1)^{j+1}\,i^{\sign(L)+1}\,|\Tors|\cdot\Topc\Bigl(\frac{Q^{j-1}}{(j-1)!}\cdot\At+\frac{Q^{j-2}}{(j-2)!}\cdot\Tt\Bigr).
+\]
+\end{mainthm}
+
+\subsection{What the tensor \texorpdfstring{$Q$}{Q} is}
+The covering involution of $\Sigma$ acts as $-1$ on $H^1(\Sigma)$ and as $+1$ on $H^3(\Sigma)$. So all triple cup products of classes in $H^1(\Sigma)$ vanish (Lemma~\ref{lem:half}), and by Poincar\'e duality the products $a\cup b$ of two such classes vanish rationally. In this situation there is a secondary product. For classes $a,b,c,d$ in $H^1(\Sigma)$ choose closed $1$-forms, which we denote by the same letters, and $1$-forms $\eta_{ab}$ with $d\eta_{ab}=a\wedge b$, and put
+\begin{equation}\label{eq:introR}
+\begin{aligned}
+\ell(ab;cd)&=\int_\Sigma\eta_{ab}\wedge c\wedge d,\\
+R(a,b;c,d)&=\tfrac13\bigl(2\ell(ab;cd)-\ell(bc;ad)-\ell(ca;bd)\bigr).
+\end{aligned}
+\end{equation}
+If the closed forms are concentrated near dual surfaces $F_a,F_b,F_c,F_d$, then $\ell(ab;cd)$ is the linking number of the curves $F_a\cap F_b$ and $F_c\cap F_d$. The number $\ell(ab;cd)$ depends on the choices, but $R$ does not. This $R$ is a known object: it is the Bianchi--Massey tensor of Crowley and Nordstr\"om \cite{CrowleyNordstrom} for the classes of degree $1$ (Section~\ref{sec:BM}). It has the symmetries of the Riemann curvature tensor.
+
+\begin{mainthm}\label{thm:C}
+Let $\beta$ be a braid with an odd number of strands, $L$ its closure, and identify $\K$ with $H^1(\Sigma;\Z)$ as in Section~\ref{sec:openbook}. Let $\Sigma$ have the orientation that is lifted from $S^3$, where the letters $\sigma_i$ are positive crossings. Then
+\[
+Q=12\,R\qquad\text{on }H^1(\Sigma;\Z).
+\]
+\end{mainthm}
+
+It is no restriction that the number of strands is odd, because one can add a strand and one letter without changing the link. The sign of $R$ depends on the orientation of $\Sigma$. Linking numbers are taken with the usual sign, for which the two components of the positive Hopf link have the linking number $+1$. Theorems~A$'$ and~\ref{thm:C} give the following consequence.
+
+\begin{corollary}\label{cor:C1}
+Let $L$ be an oriented link of even nullity $\nu=2j$, and let $\Sigma$ have the orientation that is lifted from $S^3$. Then
+\[
+\lim_{s\to i}\frac{V_L}{(t+1)^j}=(-12)^j\,i^{\sign(L)}\,|\Tors|\cdot\Topc\bigl(R^j/j!\bigr),
+\qquad\text{so}\qquad
+|c_j|=12^j\cdot|\Tors|\cdot\bigl|\Topc\bigl(R^j/j!\bigr)\bigr| .
+\]
+Here $\Topc$ is taken for any basis of $H^1(\Sigma;\Z)$, the same on both sides. So $|c_{\nu/2}|$ depends only on the $3$-manifold $\Sigma$, namely on $|\Tors|$, on the lattice $H^1(\Sigma;\Z)$ and on the Bianchi--Massey tensor on this lattice. The limit without the factor $i^{\sign(L)}$ depends, with its sign, only on the oriented manifold $\Sigma$.
+\end{corollary}
+
+For $\nu=2$ and a basis $a,b$ of $H^1(\Sigma;\Z)$ this says that the limit is $-12\,i^{\sign(L)}\,|\Tors|\cdot\ell(ab;ab)$, where $\ell(ab;ab)$ is the linking number of the curve $F_a\cap F_b$ with a parallel copy. This case was known.
+
+\subsection{Consequences}
+Section~\ref{sec:consequences} contains the following.
+\begin{enumerate}
+\item For $\nu=2$ the values of $|c_1|$ are exactly the multiples of $12$. For $\nu=4$ the number $24$ divides $c_2$, and $48$ divides $c_2$ if $|\Tors|$ is odd. The values $24$ and $48$ occur (Proposition~\ref{prop:values}). For every $j\ge1$ the greatest common divisor of the numbers $c_j$ of all links of nullity $2j$ is $6\cdot2^j$, and for those with odd $|\Tors|$ it is $3\cdot4^j$ (Theorem~\ref{thm:gcd}).
+\item For the torus links $T(2k,2km)$ we have $|c_{k-1}|=m^k(2k)!/k!$. For $m=1$ these are the numbers $2,12,120,1680,\dots$ (Proposition~\ref{prop:torus}). This is a special case of a theorem of Sakuma \cite{Sakuma} from 1988; our proof is different.
+\item The tensor $R$ is an invariant of homology cobordism, so it is an invariant of concordance of links, also if the annuli are only locally flat (Proposition~\ref{prop:cobordism} and Corollary~\ref{cor:concordance}).
+\item If two links of even nullity $2j$ are concordant and their coefficients $c_j$ are not $0$, then the limits, divided by $i^{\sign(L)}$, have the same sign, and their quotient is the square of a quotient of odd integers (Theorem~\ref{thm:concordance}). So a link with $\nu\equiv2$ modulo $4$ and $c_{\nu/2}\ne0$ is not concordant to its mirror image (Corollary~\ref{cor:mirror}). The order of $V_L$ at $t=-1$ itself is not an invariant of concordance (Remark~\ref{rem:oddconc}).
+\end{enumerate}
+
+\noindent The invariance of $R$ gives a bound for slice links. If $R=0$, then the order of $V_L$ at $t=-1$ is at least $\lceil2\nu/3\rceil$ (Proposition~\ref{prop:twothirds}), and $R=0$ for links that bound disjoint locally flat discs. For such links Theorem~\ref{thm:H} gives the exact order. Proposition~\ref{prop:twothirds} is about more links, namely all links with $R=0$. For these it cannot be improved: the bound is attained for every $\nu$ (Proposition~\ref{prop:sharp}).
+
+\subsection{What is new, and what is not}\label{sec:novelty}
+Section~\ref{sec:literature} gives the sources. In short:
+\begin{itemize}
+\item \emph{Known:} the values of $c_{\lceil\nu/2\rceil}$ for $\nu\le2$, also with the sign that belongs to the value $t^{1/2}=i$ (Section~\ref{sec:known}); the value of $c_{\lceil\nu/2\rceil}$ for certain parallel links of every nullity, with its sign if the two boundary curves of each band are oriented in parallel (Sakuma \cite[Theorem~2]{Sakuma}, see Section~\ref{sec:known}), which contains the values in Proposition~\ref{prop:torus}(1), and those in part~(2) for $m=1$; the tensor $R$ and its independence of the choices; the relation of the Jones representation with the second Johnson homomorphism in genus $2$ (Kasahara \cite{Kasahara}); extensions of the Johnson homomorphisms to crossed homomorphisms (Morita \cite{Morita93} for the first one, Day \cite{Day} and others for the higher ones), and the comparison of one of them with a sum over the crossings of a braid, in degree $1$ (Kuno and Yaguchi \cite{KunoYaguchi}); the interpretation of the second Johnson homomorphism by Massey products of mapping tori (Johnson, Morita \cite{Morita91}); and the method of counting the legs of diagrams (Cochran and Melvin \cite{CochranMelvin}).
+\item \emph{New, as far as we know:} Theorem~\ref{thm:A} for $\nu\ge4$ and Theorem~\ref{thm:B} for $\nu\ge3$, as statements on all links; the formula for the tensor $Q$ as a sum over the crossings; the consequences of these, among them Corollary~\ref{cor:C1} for $\nu\ge4$, Theorem~\ref{thm:concordance} and Corollary~\ref{cor:mirror}, Propositions~\ref{prop:twothirds} and~\ref{prop:sharp}, Theorem~\ref{thm:gcd}, and the values for torus links in Proposition~\ref{prop:torus}(2) for $m\ge2$ and $h\ge2$. The last ones may follow from the closed formulas for the Jones polynomials of torus links.
+\item \emph{Theorem~\ref{thm:C}.} We did not find the equation $Q=12R$ stated, and its left side, the sum over the crossings, is new as far as we know. But the equation follows for every nullity from Theorem~A$'$ with $\nu=2$ and from known theorems: Garoufalidis' theorem and Lescop's formula for first Betti number $2$ give the case $\nu=2$, and the general case follows by restriction to planes and the Bianchi identity. This is the proof in Section~\ref{sec:C}.
+\end{itemize}
+
+\subsection{What the proofs use}\label{sec:uses}
+All main results of this paper use lemmas of the companion paper \cite{PaperF}, a preprint that has not been refereed either. We restate these lemmas in Section~\ref{sec:quoted} as the facts (P1) to (P7), and Appendix~\ref{app:facts} repeats their complete proofs. So this paper can be read without \cite{PaperF}. Theorems~\ref{thm:A} and~\ref{thm:B} use (P1) to (P6). Theorem~A$'$ and Theorem~\ref{thm:C} use (P7) too. Corollary~\ref{cor:C1} and Propositions~\ref{prop:values}, \ref{prop:torus} and~\ref{prop:twothirds} depend on the same facts through these theorems. Lemma~\ref{lem:ell} and Proposition~\ref{prop:cobordism} do not depend on them. The companion paper \cite{PaperH} is used in no proof.
+
+Theorem~A$'$ uses in addition the classical value of $V_L(-1)$ for links of nullity $0$. So does the formula with the sign in Theorem~\ref{thm:B}. Theorem~\ref{thm:C} uses Theorem~A$'$ for $\nu=2$ and two theorems from the literature: Garoufalidis' theorem \cite[Theorem~1]{Garoufalidis} on the Casson--Walker--Lescop invariant of $\Sigma$, and Lescop's formula \cite[T5.2]{Lescop} for this invariant for first Betti number $2$. The supplement to this paper, the file \texttt{supplement-second-proof.pdf}, contains an independent second proof of Theorem~\ref{thm:C}, which uses theorems of Brendle, Margalit and Putman, of A'Campo, and of Bass, Milnor and Serre instead. Proposition~\ref{prop:twothirds} uses Theorem~\ref{thm:C}. Proposition~\ref{prop:cobordism} and its consequences for locally flat annuli use basic facts on topological $4$-manifolds, which we quote from the survey of Friedl, Nagel, Orson and Powell \cite{FNOP}, and Sullivan's piecewise linear forms.
+
+One result depends on statements of \cite{PaperF} that are not proved in this paper: Theorem~\ref{thm:gcd} uses \F{Proposition~8.3} for the factor $3$ and \F{Proposition~13.2} for its exactness. The proofs are too long to be repeated here. Section~\ref{sec:gcd} says what holds without them.
+
+In Proposition~\ref{prop:values} one greatest common divisor and the occurrence of the values $24$ and $48$ are computations. No other theorem, proposition, lemma or corollary in Sections~\ref{sec:setup} to~\ref{sec:slice} rests on a computer; the numbers in Remarks~\ref{rem:nu3}, \ref{rem:oddconc} and~\ref{rem:sharp} and in Example~\ref{ex:mirror} do. Statements that we do not prove are marked as conjectures or as questions, or they name their source.
+
+For closures of braid words, the vanishing in Theorems~\ref{thm:A} and~\ref{thm:B} and the formulas for $c_j$ in them, up to sign, have also been checked by the proof assistant Lean; the exact sign for our series $\mathcal V(\beta)$ and the formulas for the limits, a common basis on both sides for $\nu\ge4$, Theorem~\ref{thm:C}, and the topological facts behind the set-up have not. Section~\ref{sec:lean} says exactly what was checked.
+
+\subsection{Organisation}
+Section~\ref{sec:setup} contains the set-up and the lemmas that we quote. Sections~\ref{sec:even} and~\ref{sec:odd} prove Theorems~\ref{thm:A}, A$'$ and~\ref{thm:B}. Section~\ref{sec:R} is about the tensor $R$, and Section~\ref{sec:C} proves Theorem~\ref{thm:C}. Section~\ref{sec:consequences} contains the consequences, among them those on concordance and on divisibility, and Section~\ref{sec:slice} what $R$ says on slice links. Section~\ref{sec:conjectures} contains conjectures, Section~\ref{sec:literature} the literature, Section~\ref{sec:computations} the numerical tests, Section~\ref{sec:lean} the parts that were checked in Lean, and Section~\ref{sec:open} the limits of our literature search. Appendix~\ref{app:facts} contains the proofs of the facts from Section~\ref{sec:quoted}.

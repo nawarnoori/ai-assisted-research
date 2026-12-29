@@ -1,0 +1,20 @@
+17nh_2646527+17nh_2646527+17nh_2646527: 77 crossings after simplifying; SnapPea says geometric, volume 107.818972
+M+17nh_2646527+17nh_2646527+17nh_2646527+17nh_2646527: 121 crossings after simplifying; SnapPea says not geometric, volume 163.087305
+17nh_2646527+17nh_2646527+piece_mod5: 427 crossings after simplifying; SnapPea says not geometric, volume 857.960600
+17nh_2646527+piece_mod5+piece_mod5: 777 crossings after simplifying; SnapPea says degenerate
+14nh_08463+17nh_2646527+piece_mod5: 424 crossings after simplifying; SnapPea says not geometric, volume 849.914972
+piece_mod5+piece_mod5+piece_mod5: 1127 crossings after simplifying; SnapPea says not geometric, volume 2358.258625
+15nh_019788+15nh_019788+15nh_019788: 71 crossings after simplifying; SnapPea says not geometric, volume 85.212508
+17nh_2646527+14nh_08463: 30 crossings after simplifying; SnapPea says geometric, volume 44.538689
+14nh_08463+16nh_0910128+14nh_08463: 42 crossings after simplifying; SnapPea says geometric, volume 64.766855
+17nh_2646527+16nh_0910128+14nh_08463: 45 crossings after simplifying; SnapPea says geometric, volume 72.837905
+17nh_2646527+16nh_0910128+17nh_2887784: 48 crossings after simplifying; SnapPea says geometric, volume 80.910359
+14nh_08463+16nh_0910128+17nh_4082646+14nh_08463: 58 crossings after simplifying; SnapPea says geometric, volume 93.074010
+17nh_2646527+16nh_0910128+17nh_4082646+14nh_08463: 61 crossings after simplifying; SnapPea says geometric, volume 101.144595
+17nh_2646527+16nh_0910128+17nh_4082646+17nh_2887784: 64 crossings after simplifying; SnapPea says geometric, volume 109.217279
+piece_mod5+16nh_0910128+17nh_2646527: 396 crossings after simplifying; SnapPea says not geometric, volume 831.041681
+piece_mod5+16nh_0910128+14nh_08463: 393 crossings after simplifying; SnapPea says degenerate
+piece_mod5+16nh_0910128+17nh_4082646+17nh_2646527: 412 crossings after simplifying; SnapPea says geometric, volume 859.352641
+piece_mod5+piece_mod5: 731 crossings after simplifying; SnapPea says geometric, volume 1552.812424
+piece_mod5+14nh_08463: 378 crossings after simplifying; SnapPea says geometric, volume 794.696358
+piece_mod5+17nh_2646527: 381 crossings after simplifying; SnapPea says geometric, volume 802.715148

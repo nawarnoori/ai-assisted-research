@@ -1,0 +1,6 @@
+S_c lies in F (at most 2k pairs in x^k): True
+Gram matrix [[0, 1, 0, 0], [-1, 0, 0, 0], [0, 0, 0, 1], [0, 0, -1, 0]]
+symbol degree 0 is 1: True
+symbol of x is Theta: True terms 100
+symbol of x^2 is Theta^2/2: True terms 25
+Q_c (40 crossings) = Theta: True  trace of Q_c on Lambda^2: 40

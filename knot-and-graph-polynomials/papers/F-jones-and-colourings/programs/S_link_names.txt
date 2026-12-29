@@ -1,0 +1,8 @@
+SnapPy 3.3.2  Regina 7.4
+the table diagram of L12n1998 and the closed braid (s1 s2)^6 are the same diagram: True
+L12n1998 (12 crossings after simplification) and T(3,6) (12) : same link, common diagram mabcdefghmadijehklmbcijfgklZyMQ----
+K(1,4) (12 crossings after simplification) and T(3,6) (12) : same link, common diagram mabcdefghmadijehklmbcijfgklZyMQ----
+K(2,2) (12 crossings after simplification) and T(4,4) (12) : same link, common diagram mabcdefmafghijmbcklijmdeghlklwMA----
+L14n63006 (14 crossings after simplification) and K(2,-4) (14) : same link, common diagram oabcdefghoahifejklobmdjknocmgilnNiTdl-VX5j
+control: K(1,-8) (16 crossings after simplification) and K(2,-4) (14) : no common diagram found
+control: K(2,2) (12 crossings after simplification) and T(3,6) (12) : no common diagram found

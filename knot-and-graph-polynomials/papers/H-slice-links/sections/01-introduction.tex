@@ -1,0 +1,114 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{Eisermann's theorems and the questions}\label{sec:questions}
+Let $V_L$ be the Jones polynomial \cite{Jones85} of an oriented link $L$ in $S^3$ with the components $K_1,\dots,K_\mu$. We put $s=t^{1/2}$. Let $O_\mu$ be the trivial link with $\mu$ components, so $V_{O_\mu}=(-s-s^{-1})^{\mu-1}$. The \emph{order} of $V_L$ at $t=-1$ is the largest $j$ such that $(t+1)^j$ divides $V_L$ in $\Z[s,s^{-1}]$. We write
+\begin{equation}\label{eq:W}
+W_L=V_L/V_{O_\mu}.
+\end{equation}
+For a knot $W_K=V_K$, and $V_K(-1)$ is the determinant of $K$ with a sign.
+
+Eisermann \cite{Eisermann} proved two theorems on ribbon links with $\mu$ components. Theorem~1 there says that the order of $V_L$ at $t=-1$ is $\mu-1$ and that $V_{O_\mu}$ divides $V_L$. Theorem~2 there says that $W_L(-1)\equiv V_{K_1}(-1)\cdots V_{K_\mu}(-1)$ modulo $32$, and in particular $W_L(-1)\equiv1$ modulo $8$. A link is \emph{slice} if it bounds $\mu$ disjoint discs in the $4$-ball, one for each component, and a \emph{boundary link} if its components bound disjoint compact oriented surfaces in $S^3$. This paper answers the following questions, except the last one, whose answer follows from results in print (Section~\ref{sec:converse}).
+\begin{itemize}
+\item Eisermann \cite[Question~7.1]{Eisermann}: ``Do Theorems~1 and~2 generalize from ribbon links to slice links?''
+\item Eisermann \cite[Question~7.8]{Eisermann}: ``Which other geometric properties imply that $V(L)$ is divisible by $V(\bigcirc^n)$? Do they imply that $L=K_1\cup\dots\cup K_n$ satisfies $\det V(L)\equiv\det(K_1)\cdots\det(K_n)$ modulo~$32$? More concretely: does this hold for boundary links?'' Here $\det V(L)=W_L(-1)$, and $\bigcirc^n$ is the trivial link.
+\item Suzuki, in the problem list \cite[Questions~4.3 and~4.4]{Ohtsuki2012}: if all Milnor invariants of $L$ vanish, does $V_{O_\mu}$ divide $V_L$, with a quotient in $\Z[t,t^{-1}]$? Is the converse true? (The list writes this condition with the unnormalised polynomial.)
+\end{itemize}
+
+\subsection{Results}\label{sec:results}
+\emph{All Milnor invariants of $L$ vanish} means in this paper that $\bar\mu_L(i_1\dots i_r)=0$ for all $r\ge2$ and all sequences of indices, with repetitions allowed; the linking numbers are included. The Whitehead link shows that the invariants without repeated indices do not suffice. An equivalent condition is that the homomorphism from the free group $F_\mu$ to the link group that is given by meridians induces an isomorphism on all quotients by the terms of the lower central series. We call this the condition \eqref{eq:M}; see Section~\ref{sec:condition}. It holds for boundary links and for slice links.
+
+\begin{mainthm}\label{thm:order}
+Let $L$ be a link with $\mu$ components that satisfies \eqref{eq:M}; equivalently, all Milnor invariants of $L$ vanish. Then the order of $V_L$ at $t=-1$ is exactly $\mu-1$. Moreover, $V_L$ is divisible by $V_{O_\mu}$, and the quotient $W_L$ is a Laurent polynomial in $t$ with integer coefficients, with
+\begin{equation}\label{eq:Wvalues}
+W_L(1)=1\qquad\text{and}\qquad W_L(-1)\ \text{odd}.
+\end{equation}
+\end{mainthm}
+
+\begin{corollary}\label{cor:discs}
+The conclusions of Theorem~\ref{thm:order} hold for every link that bounds $\mu$ disjoint discs in the $4$-ball, one for each component, where the discs are smooth or only locally flat. The $4$-ball may be replaced by a compact connected $4$-manifold with the boundary $S^3$ and with the rational homology of a point.
+\end{corollary}
+
+\begin{mainthm}\label{thm:slice}
+Let $L$ be a link with the components $K_1,\dots,K_\mu$ that bounds $\mu$ disjoint discs in the $4$-ball, one for each component, smooth or only locally flat. Then
+\[
+W_L(-1)\equiv V_{K_1}(-1)\cdots V_{K_\mu}(-1)\pmod{32}\qquad\text{and}\qquad W_L(-1)\equiv1\pmod8 .
+\]
+The $4$-ball may be replaced by a compact connected $4$-manifold with the boundary $S^3$ and with the homology of a point with coefficients $\Z/2$.
+\end{mainthm}
+
+\begin{mainthm}\label{thm:milnor}
+Let $L$ satisfy \eqref{eq:M}. Then $W_L-V_{K_1}\cdots V_{K_\mu}$ is divisible by $(t-1)^4(t^2+t+1)(t^2+1)$ in $\Z[t,t^{-1}]$. So
+\[
+W_L(-1)\equiv V_{K_1}(-1)\cdots V_{K_\mu}(-1)\pmod{32}.
+\]
+In particular this holds for boundary links.
+\end{mainthm}
+
+\begin{mainthm}\label{thm:pairs}
+Let $L$ satisfy \eqref{eq:M}. Then
+\[
+W_L(-1)-\prod_iV_{K_i}(-1)\equiv\sum_{i<j}\Bigl(W_{K_i\cup K_j}(-1)-V_{K_i}(-1)V_{K_j}(-1)\Bigr)\pmod{128}.
+\]
+The number $128$ is optimal.
+\end{mainthm}
+
+The next two theorems do not need \eqref{eq:M}. For two components with the linking number $l$ let $a_3$ be the coefficient of $z^3$ in the Conway polynomial, $a_2$ the coefficient of $z^2$ for a knot, and $\lambda=a_3(L)-l\,(a_2(K_1)+a_2(K_2))$. This is an invariant of Kirk and Livingston \cite{KirkLivingston}. For $l=0$ it is $a_3(L)$, which is up to sign the Sato--Levine invariant and the Milnor invariant $\bar\mu(1122)$.
+
+\begin{mainthm}\label{thm:mu}
+Let $L=K_1\cup K_2$ be an oriented link with two components, with the linking number $l$ and with $V_L(-1)=0$. Then $W_L\in\Z[t,t^{-1}]$, the number $k=l/4$ is an integer, $4$ divides $\lambda-k$, and
+\begin{equation}\label{eq:rule}
+W_L(-1)\equiv V_{K_1}(-1)\,V_{K_2}(-1)+4(\lambda-k)+8k^2\pmod{32}.
+\end{equation}
+More precisely, $W_L-t^{6k}\,V_{K_1}V_{K_2}=(t-1)^2(t^2+t+1)(t^2+1)\,Q$ with $Q\in\Z[t,t^{-1}]$ and $Q(1)=k^2$.
+
+In particular, let $l=0$. Then $\bar\mu(1122)$ is divisible by $4$, and
+\begin{equation}\label{eq:rulezero}
+W_L(-1)\equiv V_{K_1}(-1)\,V_{K_2}(-1)+16\cdot\frac{\bar\mu(1122)}4\pmod{32}.
+\end{equation}
+More precisely, $W_L-V_{K_1}V_{K_2}=(t-1)^3(t^2+t+1)(t^2+1)\,Q_0$ with $Q_0\in\Z[t,t^{-1}]$ and $Q_0(1)=a_3(L)/4$.
+\end{mainthm}
+
+\begin{mainthm}\label{thm:many}
+Let $L$ be a link with $\mu\ge2$ components whose linking numbers are all $0$, and suppose that $W_L\in\Z[t,t^{-1}]$. Then
+\[
+W_L-V_{K_1}\cdots V_{K_\mu}=(t-1)^3(t^2+t+1)(t^2+1)\,Q,\qquad Q\in\Z[t,t^{-1}],\qquad Q(1)=\frac14\sum_{i<j}a_3(K_i\cup K_j).
+\]
+So $4$ divides $\sum_{i<j}a_3(K_i\cup K_j)$, and $W_L(-1)\equiv\prod_iV_{K_i}(-1)+4\sum_{i<j}a_3(K_i\cup K_j)$ modulo $32$.
+\end{mainthm}
+
+So the answers are as follows. Question~7.1 of Eisermann: yes, for both theorems. Question~7.8 for boundary links: yes, for the divisibility and for the congruence; and \eqref{eq:M} is one property of the kind that the first part asks for. Eisermann also asks \cite[Question~7.10]{Eisermann} whether the order is an invariant of concordance: no for the Jones polynomial of general links, by an example of two links with three components (Section~\ref{sec:conjectures}). Suzuki's Question~4.3: yes, by Theorem~\ref{thm:order}. Suzuki's Question~4.4, the converse: no, for every number of components from $2$ on; this follows from a theorem of Sakuma and also from an example of Eisermann (Section~\ref{sec:converse}). Another condition for the order was proposed by du Preez, Silva, Yu and Gong \cite{DSYG}, namely that the Alexander nullity has its maximal value. This condition is not sufficient (Proposition~\ref{prop:counter}).
+
+The number $32$ is optimal in Theorems~\ref{thm:slice} and~\ref{thm:milnor}, by an example of Eisermann. In a rational homology ball the congruence modulo $32$ remains true, but the congruence modulo $8$ fails for the figure-eight knot (Remark~\ref{rem:figureeight}).
+
+\subsection{Credit: what was known, and what we did not find in print}\label{sec:novelty}
+\emph{The method of the congruence theorems is due to Nikkuni.} The method combines the classical values of $V_L$ at a primitive cube root of unity and at $i$ with a power of $t-1$. For links that are related by $C_n$-moves this is Theorem~1.2 of \cite{Nikkuni}: ``(1) If two oriented links $L$ and $M$ are $C_2$-equivalent, then $V_L(t)-V_M(t)$ is divisible by $(t-1)^2(t^2+t+1)$. (2) For any integer $n\ge3$, if two oriented links $L$ and $M$ are $C_n$-equivalent, then $V_L(t)-V_M(t)$ is divisible by $(t-1)^n(t^2+t+1)(t^2+1)$.'' At $t=-1$ the last factor is $2^{n+1}$ up to sign. Theorems~\ref{thm:slice} to~\ref{thm:many} apply the same idea to $W_L$ and to the alternating sums over sublinks. The power of $t-1$ comes from Milnor invariants instead of $C_n$-moves. For knots the use of the values at $1$ and at a cube root of unity goes back to Jones \cite[Proposition~12.5]{Jones87}.
+
+\emph{Results of others that contain parts of ours.}
+\begin{itemize}
+\item \emph{Eisermann} \cite{Eisermann}: Theorems~\ref{thm:order} and~\ref{thm:slice} for ribbon links, and the optimality of $32$. The link 10n57 of \cite[Example~6.11]{Eisermann} shows that the converse in Suzuki's Question~4.4 is false (Section~\ref{sec:converse}).
+\item \emph{Sakuma} \cite[Theorem~1]{Sakuma}: if each of the $\mu$ components of a link is replaced by the boundary of a band around it, for instance with an odd number of half twists, then $(t+1)^{\mu-1}$ divides the Jones polynomial of the new link. With this theorem of 1988 and odd numbers of half twists, every link that does not satisfy \eqref{eq:M} gives a negative answer to Suzuki's Question~4.4, also with linking numbers $0$ (Section~\ref{sec:converse}). We found no place where this question is answered, but we do not claim the answer as new.
+\item \emph{Habiro} \cite[Remark~8.11]{Habiro} announced the divisibility in Theorem~\ref{thm:order} for boundary links; according to Suzuki the announced paper also covers links that are ribbon concordant to boundary links. We found no printed proof of this. The same remark states Lemma~\ref{lem:YS}(b) for boundary links without proof.
+\item \emph{Suzuki} proved a divisibility of the coloured Jones polynomial for ribbon links \cite[Theorem~1.5]{SuzukiRibbon} and for boundary links \cite[Theorem~1.6]{SuzukiBoundary}, where Habiro had conjectured it; \cite[Theorem~2.2]{SuzukiColoured} states both. This contains Lemma~\ref{lem:YS}(b) for these links (Section~\ref{sec:pairs}). It does not give the divisibility in Theorem~\ref{thm:order}. But if that divisibility is known for a ribbon or boundary link and for its sublinks, then Suzuki's theorem, the classical value at $i$ and Nikkuni's argument give Theorems~\ref{thm:milnor} and~\ref{thm:pairs} for this link, with the modulus $128$. For ribbon links it is known by Eisermann's theorem, so for them these two theorems are consequences of results in print.
+\item \emph{Habegger and Masbaum} \cite{HabeggerMasbaum} supply the main input of Lemma~\ref{lem:YS}: Milnor invariants are the tree part of the Kontsevich integral.
+\item \emph{Cha} \cite[Theorem~C]{Cha}: for each $n$, the Milnor invariants of $L$ of order at most $n$ vanish if and only if $L$ bounds a twisted Whitney tower of order $n+1$ in a rational homology $4$-ball. Slice discs in a rational homology ball are such towers for every $n$. So Lemma~\ref{lem:discs}, the Milnor half of Corollary~\ref{cor:discs}, is not new.
+\item \emph{Kirk and Livingston} \cite{KirkLivingston}: the invariant $\lambda$ and its change at a crossing. The combination $\lambda-k$ of \eqref{eq:rule} occurs in a remark of Ogasa that is reported there (Section~\ref{sec:litcong}). \emph{Cochran} \cite{Cochran85}: the relation of $a_3$ with the Sato--Levine invariant.
+\item \emph{Elementary facts.} That $4$ divides $l$ and that $4$ divides $a_3(L)$ if $l=0$, in Theorem~\ref{thm:mu}, follows in one line from $\nabla_L(2i)=0$, without the Jones polynomial (Section~\ref{sec:muproof}).
+\end{itemize}
+
+\emph{What we did not find in print.}
+\begin{itemize}
+\item Theorem~\ref{thm:order}, Theorem~\ref{thm:milnor} and Lemma~\ref{lem:YS}(b) for all links with vanishing Milnor invariants, and Theorem~\ref{thm:slice} for slice links;
+\item Theorem~\ref{thm:pairs} for all links with vanishing Milnor invariants, and the optimality of $128$; we also did not find the statement for ribbon links, for which it follows as explained above;
+\item the rule \eqref{eq:rulezero} modulo $32$ with $a_3/4$, the rule \eqref{eq:rule} for every linking number, and Theorem~\ref{thm:many};
+\item the statement on the Jones polynomial in Corollary~\ref{cor:discs} for discs in rational homology balls;
+\item the counterexamples of Proposition~\ref{prop:counter};
+\item the answer to Eisermann's Question~7.10 for the Jones polynomial, which is a short consequence of Sakuma's example; for this point we made only a short search (Section~\ref{sec:conjectures});
+\item the limit of the braid action at $t\to-1$ as an action on tuples of points of a supersphere, and its use for a bound on the order (Sections~\ref{sec:limit} to~\ref{sec:intermediate}).
+\end{itemize}
+``Not found'' is weaker than ``new''. Section~\ref{sec:literature} describes the search and lists the sources that we could not read.
+
+\subsection{The idea of the proof for the order}
+The Jones polynomial is a trace of a product of braid operators on an exterior algebra (Section~\ref{sec:operators}). When $t$ tends to $-1$, these operators behave like the exponential of $1/(t+1)$ times a function of anticommuting variables, and the conjugation with them becomes an action of the braid group on tuples of points of the unit sphere in a space with one ordinary and two anticommuting coordinates, the \emph{supersphere}. The critical points of the function are the colourings of the link diagram by the supersphere. A colouring corresponds to a homomorphism from the link group to a group of reflections, which is nilpotent modulo each power of $2$. So for a link with \eqref{eq:M} there is a family of colourings with $2(\mu-1)$ odd parameters, as for the trivial link. A count of the anticommuting variables shows that the order is at least $\mu-1$, and equality follows from the value of $V_L$ at $t=1$.
+
+\subsection{What the proofs use}\label{sec:uses}
+Theorem~\ref{thm:order} is proved completely in this paper, except for four classical facts (Remark~\ref{rem:rests}). Corollary~\ref{cor:discs} uses in addition Stallings' rational theorem and tubular neighbourhoods. Theorems~\ref{thm:slice}, \ref{thm:milnor} and~\ref{thm:pairs} use Theorem~\ref{thm:order}, the classical values \eqref{eq:special} and Lemma~\ref{lem:YS}, which rests on the statements (HM1) to (LM) in Section~\ref{sec:pairs}. Theorem~\ref{thm:mu} uses only the classical values, the skein relation, the Conway polynomial and, for \eqref{eq:rulezero}, Cochran's theorem that $a_3=\pm\bar\mu(1122)$. Theorem~\ref{thm:many} uses the classical values and Lemmas~\ref{lem:YS}(a), \ref{lem:division} and~\ref{lem:muskein}. The file \texttt{supplement-old-proofs.pdf} contains an independent second proof of Theorems~\ref{thm:slice} and~\ref{thm:milnor} and of \eqref{eq:rulezero}. Exact computations enter only in Propositions~\ref{prop:counter} and~\ref{prop:converse} and in the examples.

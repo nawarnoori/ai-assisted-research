@@ -1,0 +1,42 @@
+\section{Symbols of braids}\label{sec:symbols}
+
+Two proofs remain: that the bounds of Theorem~\ref{thm:X} are attained, and Theorem~\ref{thm:P}. For both we need the first coefficients of $V_L$ for closed braids and not only their divisibility. This section and the next one prepare the computation. They hold for all primes.
+
+We keep the notation of Sections~\ref{sec:exterior} and~\ref{sec:matrix} for $n$ strands. By Lemma~\ref{lem:trace}, $V_L$ is up to a unit the weighted trace $\tr(S_\beta)$ if $L$ is the closure of $\beta$.
+
+\subsection{Symbols}
+Let $M=\Z^n$ as in Section~\ref{sec:action}, and let $M^*$ be the dual module. We regard $R$ as a subring of $\Z[[x]]$. So every operator on $\Lambda$ that we consider can be written as $Y=\sum_{k\ge0}x^kY_k$, where the $Y_k$ are operators on the exterior algebra $\Lambda_\Z$ of $M$ over $\Z$. All operators in this section preserve the degree.
+
+For $J=\{i_1<\dots<i_a\}$ put $\iota_J=\iota_{i_a}\cdots\iota_{i_1}$. Then $\iota_J(e_J)=1$, and $\iota_J(e_\Omega)=0$ if $J\not\subset\Omega$. We write $e_I\iota_J$ for the operator $v\mapsto e_I\wedge\iota_J(v)$. The operators $e_I\iota_J$ with $I,J\subset\{1,\dots,n\}$ form a basis of the group of all operators on $\Lambda_\Z$: the coefficients of an operator in this basis can be found one after another, for $J$ of increasing size, from its values at the elements $e_J$. For an operator that preserves the degree only sets with $|I|=|J|$ occur. We call $|J|$ the \emph{number of pairs} of $e_I\iota_J$. For $f\in M$ and $\psi\in M^*$ the relation \eqref{eq:car} lets us write each product of operators as a combination of the $e_I\iota_J$. A step either exchanges a contraction with a multiplication and changes the sign, or it removes one pair. So the number of pairs of a product is at most the sum of the numbers of pairs of the factors.
+
+Let $\mathcal F$ be the set of the operators $Y=\sum_kx^kY_k$ for which every $Y_k$ is a combination of operators $e_I\iota_J$ with at most $2k$ pairs. By the last remark $\mathcal F$ is a ring. For $Y\in\mathcal F$ let $Y_k'$ be the part of $Y_k$ with exactly $2k$ pairs. We regard it as an element of the exterior algebra $\Lambda(M\oplus M^*)$, by replacing each $\iota_\psi$ by $\psi$. The \emph{symbol} of $Y$ is
+\[
+\symb(Y)=\sum_{k\ge0}x^k\,Y_k'\in\Lambda(M\oplus M^*)[[x]] .
+\]
+
+\begin{lemma}\label{lem:symbol}
+\textup{(a)} The map $\symb$ is a homomorphism of rings from $\mathcal F$ to a commutative ring.
+\textup{(b)} Let $g\in\mathrm{GL}(M)$. If $Y\in\mathcal F$, then $\Lambda(g)Y\Lambda(g)^{-1}\in\mathcal F$, and its symbol is obtained from $\symb(Y)$ by the action of $g$ on $M$ and on $M^*$, where $g$ maps $\psi\in M^*$ to $\psi\circ g^{-1}$.
+\textup{(c)} Let $\beta$ be a braid word. Then $S_\beta=F_\beta\,\Lambda(b^0(\beta))$, where $F_\beta$ and $F_\beta^{-1}$ lie in $\mathcal F$.
+\end{lemma}
+\begin{proof}
+(a) In a product of two operators $e_I\iota_J$ only the term in which no pair is removed has the full number of pairs. This term is the product in $\Lambda(M\oplus M^*)$. The symbols lie in the part of even degree of this algebra, which is commutative.
+
+(b) We have $\Lambda(g)\iota_\psi\Lambda(g)^{-1}=\iota_{\psi\circ g^{-1}}$, and the conjugation with $\Lambda(g)$ replaces the multiplication by $f$ by the multiplication by $g(f)$. So the number of pairs does not change.
+
+(c) Let first $\beta=\sigma_i^{\pm1}$. From $\varphi_i=t\,e_i^*+e_{i+1}^*$, $t=-1+x$ and $t^{-1}=-(1+x+x^2+\cdots)$ we get
+\[
+b_i(f)=b_i^0(f)-x\,e_i^*(f)\,w_i,\qquad b_i^{-1}(f)=(b_i^0)^{-1}(f)+(x+x^2+\cdots)\,e_{i+1}^*(f)\,w_i .
+\]
+So $b_i^{\pm1}=(1+\Psi)\circ(b_i^0)^{\pm1}$, where $\Psi(f)=y\,\psi(f)\,w_i$ with $y\in x\Z[[x]]$ and $\psi\in M^*$. Now $\Lambda(1+\Psi)$ is the operator $1+y\,w_i\wedge\iota_\psi$, since in the product $(f_1+\Psi(f_1))\wedge(f_2+\Psi(f_2))\wedge\cdots$ all terms with two or more factors $w_i$ are $0$. This operator lies in $\mathcal F$. The operators $1-xt^{-1}P_i$ and $1-xP_i$ in Lemma~\ref{lem:factor} also lie in $\mathcal F$, because $P_i=e_{\{i,i+1\}}\iota_{\{i,i+1\}}$ has two pairs. So by Lemma~\ref{lem:factor} and by (b) the operator $S_i^{\pm1}$ is of the form $F\,\Lambda((b_i^0)^{\pm1})$ with $F\in\mathcal F$. For a longer word we move all $\Lambda((b_i^0)^{\pm1})$ to the right and use (b). This gives $S_\beta=F_\beta\Lambda(b^0(\beta))$ with $F_\beta\in\mathcal F$. Finally $F_\beta^{-1}=\Lambda(b^0(\beta))\,S_{\beta}^{-1}=\Lambda(b^0(\beta))\,F_{\beta^{-1}}\,\Lambda(b^0(\beta))^{-1}$, which lies in $\mathcal F$ by (b).
+\end{proof}
+
+\subsection{Symplectic submodules}
+From now on let $n=2j+1$ be odd. We use the module $W\subset M$ of the vectors with alternating sum $0$, its alternating unimodular form $\langle\cdot,\cdot\rangle$ and the vector $f_0$ of Section~\ref{sec:action}. So $W$ has the basis $w_1,\dots,w_{2j}$ and $M=W\oplus\Z f_0$. The maps $b^0(\beta)$ fix $f_0$, map $W$ to itself and preserve the form.
+
+Let $U\subset W$ be a submodule on which the form is unimodular. We call it a \emph{symplectic submodule}. Choose a symplectic basis of $U$, that is, a basis $a_1,b_1,a_2,b_2,\dots$ with $\langle a_i,b_i\rangle=1$ for which all other products of two different basis elements, up to order, are $0$. Let $a_i^*,b_i^*\in M^*$ be the forms $a_i^*(y)=-\langle b_i,y\rangle$ and $b_i^*(y)=\langle a_i,y\rangle$. On $U$ they are the dual basis, and they are $0$ on $f_0$ and on the orthogonal complement of $U$ in $W$. We define the following elements of $\Lambda(M\oplus M^*)$, where we leave out the sign $\wedge$:
+\[
+\vartheta_U=\sum_i(a_ia_i^*+b_ib_i^*),\qquad e_U=\sum_ia_ib_i,\qquad f_U=\sum_ib_i^*a_i^*,\qquad \Theta_U=2\,(\vartheta_U^2+4\,e_Uf_U).
+\]
+These elements do not depend on the choice of the symplectic basis: $\vartheta_U$ belongs to the identity map of $U$, and $e_U$ and $f_U$ belong to the form on $U$. So $\Theta_U$ depends only on $U$, and if $g=b^0(\beta)$ for a braid $\beta$, then $g$ maps $\Theta_U$ to $\Theta_{g(U)}$. If $U$ has rank $4$, then $\Theta_U^3=0$, because $\Theta_U^3$ lies in the product of $\Lambda^6(U)=0$ with another factor.
+

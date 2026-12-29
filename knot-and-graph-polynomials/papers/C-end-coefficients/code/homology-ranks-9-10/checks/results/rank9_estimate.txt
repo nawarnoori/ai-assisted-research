@@ -1,0 +1,10 @@
+size 9: 11 parts, mean 0.00 s, longest 0.00 s , projected graphs 15593
+size 10: 12 parts, mean 0.00 s, longest 0.02 s , projected graphs 370560
+size 11: 11 parts, mean 0.02 s, longest 0.22 s , projected graphs 2674828
+size 12: 11 parts, mean 0.13 s, longest 0.76 s , projected graphs 17809711
+size 13: 11 parts, mean 0.12 s, longest 0.44 s , projected graphs 15532660
+size 14: 11 parts, mean 0.36 s, longest 0.70 s , projected graphs 32770420
+size 15: 11 parts, mean 0.40 s, longest 0.69 s , projected graphs 9049577
+size 16: 12 parts, mean 1.00 s, longest 1.06 s , projected graphs 2134613
+size 17: 11 parts, mean 4.41 s, longest 4.64 s , projected graphs 99840
+projected: 0.46 core-hours (standard error 0.01), 80 million graphs with repeats (standard error 11), output 1.4 MB

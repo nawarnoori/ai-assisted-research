@@ -1,0 +1,27 @@
+trefoil parallels 2 nu 1 |Tors| 1 Q=0 on K True order 1 first coeff -23
+trefoil parallels 3 nu 2 |Tors| 3 Q=0 on K True order 2 first coeff -261
+trefoil parallels 4 nu 3 |Tors| 1 Q=0 on K True order 3 first coeff 3985
+mirror trefoil parallels 2 nu 1 |Tors| 1 Q=0 on K True order 1 first coeff -23
+mirror trefoil parallels 3 nu 2 |Tors| 3 Q=0 on K True order 2 first coeff 261
+mirror trefoil parallels 4 nu 3 |Tors| 1 Q=0 on K True order 3 first coeff 3985
+T25 parallels 2 nu 1 |Tors| 1 Q=0 on K True order 1 first coeff -71
+T25 parallels 3 nu 2 |Tors| 5 Q=0 on K True order 2 first coeff -1315
+T25 parallels 4 nu 3 |Tors| 1 Q=0 on K True order 3 first coeff 33841
+fig8 parallels 2 nu 1 |Tors| 1 Q=0 on K True order 1 first coeff 25
+fig8 parallels 3 nu 2 |Tors| 5 Q=0 on K True order 2 first coeff -509
+6_2 parallels 2 nu 1 |Tors| 1 Q=0 on K True order 1 first coeff 25
+6_2 parallels 3 nu 2 |Tors| 11 Q=0 on K True order 2 first coeff -1235
+6_3 parallels 2 nu 1 |Tors| 1 Q=0 on K True order 1 first coeff -23
+6_3 parallels 3 nu 2 |Tors| 13 Q=0 on K True order 2 first coeff 1067
+unknot2 parallels 2 nu 1 |Tors| 1 Q=0 on K True order 1 first coeff 1
+unknot2 parallels 3 nu 2 |Tors| 1 Q=0 on K True order 2 first coeff 1
+unknot2 parallels 4 nu 3 |Tors| 1 Q=0 on K True order 3 first coeff 1
+unknot3 parallels 2 nu 1 |Tors| 1 Q=0 on K True order 1 first coeff 1
+unknot3 parallels 3 nu 2 |Tors| 1 Q=0 on K True order 2 first coeff -1
+T34 parallels 2 nu 1 |Tors| 1 Q=0 on K True order 1 first coeff -119
+T34 parallels 3 nu 2 |Tors| 3 Q=0 on K True order 2 first coeff -1125
+nu: links, c!=0, T-term!=0, odd n (sign tested), signed-B failures, failures
+1 [9, 9, 0, 9, 0, 0]
+2 [9, 0, 0, 9, 0, 0]
+3 [4, 0, 0, 4, 0, 0]
+seconds 7

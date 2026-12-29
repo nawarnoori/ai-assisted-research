@@ -1,0 +1,152 @@
+rank 2, 2 edges in T, 1 trees, part 0 of 1: 1 nodes, 0 hits, 0 graphs so far
+rank 2, 3 edges in T, 2 trees, part 0 of 1: 5 nodes, 1 hits, 0 graphs so far
+sizes 2 3 3 graphs 1 largest_f 2 largest_b 2 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+rank 3, 3 edges in T, 2 trees, part 0 of 1: 2 nodes, 0 hits, 0 graphs so far
+rank 3, 4 edges in T, 3 trees, part 0 of 1: 11 nodes, 3 hits, 0 graphs so far
+rank 3, 5 edges in T, 6 trees, part 0 of 1: 20 nodes, 2 hits, 0 graphs so far
+sizes 3 4 4 graphs 1 largest_f 1 largest_b 1 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 3 4 5 graphs 2 largest_f 2 largest_b 2 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 3 5 5 graphs 2 largest_f 3 largest_b 3 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+rank 4, 4 edges in T, 3 trees, part 0 of 1: 3 nodes, 0 hits, 0 graphs so far
+rank 4, 5 edges in T, 6 trees, part 0 of 1: 54 nodes, 21 hits, 0 graphs so far
+rank 4, 6 edges in T, 11 trees, part 0 of 1: 68 nodes, 19 hits, 0 graphs so far
+rank 4, 7 edges in T, 23 trees, part 0 of 1: 91 nodes, 10 hits, 0 graphs so far
+sizes 4 5 5 graphs 4 largest_f 3 largest_b 3 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 4 5 6 graphs 10 largest_f 0 largest_b 2 b>f 4 (largest 2) several_degrees 4 most_degrees 2 contractible_homology 6 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 4 5 7 graphs 7 largest_f 1 largest_b 1 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 4 6 6 graphs 10 largest_f 4 largest_b 4 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 4 6 7 graphs 9 largest_f 3 largest_b 3 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 4 7 7 graphs 10 largest_f 5 largest_b 5 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+rank 5, 5 edges in T, 6 trees, part 0 of 1: 21 nodes, 3 hits, 0 graphs so far
+rank 5, 6 edges in T, 11 trees, part 0 of 1: 356 nodes, 220 hits, 0 graphs so far
+rank 5, 7 edges in T, 23 trees, part 0 of 1: 723 nodes, 426 hits, 0 graphs so far
+rank 5, 8 edges in T, 47 trees, part 0 of 1: 654 nodes, 261 hits, 0 graphs so far
+rank 5, 9 edges in T, 106 trees, part 0 of 1: 790 nodes, 88 hits, 0 graphs so far
+sizes 5 5 5 graphs 3 largest_f 2 largest_b 2 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 6 6 graphs 13 largest_f 3 largest_b 3 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 6 7 graphs 56 largest_f 4 largest_b 4 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 6 8 graphs 96 largest_f 2 largest_b 2 b>f 13 (largest 2) several_degrees 13 most_degrees 2 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 6 9 graphs 55 largest_f 1 largest_b 2 b>f 24 (largest 2) several_degrees 24 most_degrees 2 contractible_homology 7 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 7 7 graphs 109 largest_f 5 largest_b 5 b>f 14 (largest 2) several_degrees 14 most_degrees 2 contractible_homology 13 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 7 8 graphs 191 largest_f 4 largest_b 4 b>f 49 (largest 3) several_degrees 49 most_degrees 2 contractible_homology 20 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 7 9 graphs 126 largest_f 3 largest_b 3 b>f 33 (largest 3) several_degrees 33 most_degrees 2 contractible_homology 3 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 8 8 graphs 148 largest_f 6 largest_b 6 b>f 37 (largest 3) several_degrees 37 most_degrees 2 contractible_homology 2 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 8 9 graphs 113 largest_f 5 largest_b 5 b>f 21 (largest 4) several_degrees 21 most_degrees 2 contractible_homology 1 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 5 9 9 graphs 88 largest_f 8 largest_b 8 b>f 8 (largest 5) several_degrees 8 most_degrees 2 contractible_homology 1 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+rank 6, 6 edges in T, 11 trees, part 0 of 1: 82 nodes, 20 hits, 0 graphs so far
+rank 6, 7 edges in T, 23 trees, part 0 of 1: 4115 nodes, 2966 hits, 0 graphs so far
+rank 6, 8 edges in T, 47 trees, part 0 of 1: 9440 nodes, 7140 hits, 0 graphs so far
+rank 6, 9 edges in T, 106 trees, part 0 of 1: 13081 nodes, 8319 hits, 0 graphs so far
+rank 6, 10 edges in T, 235 trees, part 0 of 1: 8748 nodes, 3347 hits, 0 graphs so far
+rank 6, 11 edges in T, 551 trees, part 0 of 1: 6774 nodes, 450 hits, 0 graphs so far
+sizes 6 6 6 graphs 4 largest_f 2 largest_b 2 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 6 7 graphs 16 largest_f 3 largest_b 3 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 7 7 graphs 153 largest_f 5 largest_b 5 b>f 11 (largest 2) several_degrees 11 most_degrees 2 contractible_homology 13 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 7 8 graphs 457 largest_f 3 largest_b 3 b>f 58 (largest 3) several_degrees 58 most_degrees 2 contractible_homology 61 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 7 9 graphs 868 largest_f 4 largest_b 4 b>f 0 (largest 0) several_degrees 4 most_degrees 2 contractible_homology 46 torsion_not_excluded 0 wedge_not_shown 0 wide 4
+sizes 6 7 10 graphs 996 largest_f 4 largest_b 4 b>f 18 (largest 2) several_degrees 18 most_degrees 2 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 7 11 graphs 492 largest_f 3 largest_b 3 b>f 79 (largest 2) several_degrees 79 most_degrees 2 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 8 8 graphs 1049 largest_f 6 largest_b 6 b>f 3 (largest 4) several_degrees 7 most_degrees 2 contractible_homology 29 torsion_not_excluded 0 wedge_not_shown 0 wide 4
+sizes 6 8 9 graphs 2542 largest_f 7 largest_b 7 b>f 154 (largest 4) several_degrees 154 most_degrees 2 contractible_homology 113 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 8 10 graphs 2497 largest_f 6 largest_b 6 b>f 490 (largest 3) several_degrees 490 most_degrees 2 contractible_homology 163 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 8 11 graphs 1052 largest_f 4 largest_b 4 b>f 387 (largest 4) several_degrees 387 most_degrees 2 contractible_homology 59 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 9 9 graphs 3183 largest_f 8 largest_b 8 b>f 523 (largest 6) several_degrees 523 most_degrees 2 contractible_homology 164 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 9 10 graphs 3516 largest_f 8 largest_b 8 b>f 1139 (largest 5) several_degrees 1139 most_degrees 2 contractible_homology 227 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 9 11 graphs 1620 largest_f 5 largest_b 5 b>f 689 (largest 5) several_degrees 689 most_degrees 2 contractible_homology 38 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 10 10 graphs 2152 largest_f 10 largest_b 10 b>f 848 (largest 5) several_degrees 848 most_degrees 2 contractible_homology 88 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 10 11 graphs 1195 largest_f 8 largest_b 8 b>f 445 (largest 7) several_degrees 445 most_degrees 2 contractible_homology 38 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 6 11 11 graphs 450 largest_f 13 largest_b 13 b>f 143 (largest 9) several_degrees 143 most_degrees 2 contractible_homology 14 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+rank 7, 7 edges in T, 23 trees, part 0 of 1: 979 nodes, 354 hits, 0 graphs so far
+rank 7, 8 edges in T, 47 trees, part 0 of 1: 54764 nodes, 43178 hits, 0 graphs so far
+rank 7, 9 edges in T, 106 trees, part 0 of 1: 200000 nodes, 170184 hits, 0 graphs so far
+rank 7, 10 edges in T, 235 trees, part 0 of 1: 260703 nodes, 208899 hits, 0 graphs so far
+rank 7, 11 edges in T, 551 trees, part 0 of 1: 223709 nodes, 141764 hits, 0 graphs so far
+rank 7, 12 edges in T, 1301 trees, part 0 of 1: 119648 nodes, 39567 hits, 0 graphs so far
+rank 7, 13 edges in T, 3159 trees, part 0 of 1: 95700 nodes, 4682 hits, 0 graphs so far
+sizes 7 7 7 graphs 26 largest_f 3 largest_b 3 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 9 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 7 8 graphs 140 largest_f 2 largest_b 2 b>f 25 (largest 2) several_degrees 25 most_degrees 2 contractible_homology 8 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 7 9 graphs 188 largest_f 4 largest_b 4 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 8 8 graphs 1059 largest_f 5 largest_b 5 b>f 5 (largest 3) several_degrees 5 most_degrees 2 contractible_homology 9 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 8 9 graphs 4503 largest_f 6 largest_b 6 b>f 397 (largest 3) several_degrees 397 most_degrees 2 contractible_homology 297 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 8 10 graphs 8516 largest_f 5 largest_b 5 b>f 1903 (largest 4) several_degrees 1903 most_degrees 2 contractible_homology 1233 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 8 11 graphs 12028 largest_f 4 largest_b 4 b>f 1786 (largest 4) several_degrees 1817 most_degrees 2 contractible_homology 1368 torsion_not_excluded 0 wedge_not_shown 0 wide 31
+sizes 7 8 12 graphs 11931 largest_f 4 largest_b 4 b>f 138 (largest 2) several_degrees 271 most_degrees 2 contractible_homology 1541 torsion_not_excluded 0 wedge_not_shown 0 wide 133
+sizes 7 8 13 graphs 5141 largest_f 4 largest_b 4 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 316 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 9 9 graphs 13945 largest_f 8 largest_b 8 b>f 2534 (largest 4) several_degrees 2534 most_degrees 2 contractible_homology 1491 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 9 10 graphs 38963 largest_f 8 largest_b 8 b>f 6801 (largest 6) several_degrees 6897 most_degrees 2 contractible_homology 3801 torsion_not_excluded 0 wedge_not_shown 0 wide 96
+sizes 7 9 11 graphs 58486 largest_f 8 largest_b 8 b>f 5010 (largest 6) several_degrees 5273 most_degrees 3 contractible_homology 4374 torsion_not_excluded 0 wedge_not_shown 0 wide 369
+sizes 7 9 12 graphs 44231 largest_f 8 largest_b 8 b>f 3435 (largest 4) several_degrees 3681 most_degrees 3 contractible_homology 3381 torsion_not_excluded 0 wedge_not_shown 0 wide 319
+sizes 7 9 13 graphs 14559 largest_f 6 largest_b 6 b>f 2600 (largest 4) several_degrees 2600 most_degrees 2 contractible_homology 782 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 10 10 graphs 45647 largest_f 10 largest_b 10 b>f 4773 (largest 7) several_degrees 4959 most_degrees 3 contractible_homology 2547 torsion_not_excluded 0 wedge_not_shown 0 wide 236
+sizes 7 10 11 graphs 78446 largest_f 11 largest_b 11 b>f 8545 (largest 8) several_degrees 8849 most_degrees 3 contractible_homology 4329 torsion_not_excluded 0 wedge_not_shown 0 wide 372
+sizes 7 10 12 graphs 63477 largest_f 10 largest_b 10 b>f 12535 (largest 6) several_degrees 12648 most_degrees 3 contractible_homology 3346 torsion_not_excluded 0 wedge_not_shown 0 wide 214
+sizes 7 10 13 graphs 21329 largest_f 9 largest_b 9 b>f 6879 (largest 6) several_degrees 6879 most_degrees 2 contractible_homology 948 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 11 11 graphs 62360 largest_f 13 largest_b 13 b>f 13154 (largest 10) several_degrees 13301 most_degrees 3 contractible_homology 3906 torsion_not_excluded 0 wedge_not_shown 0 wide 215
+sizes 7 11 12 graphs 57612 largest_f 13 largest_b 13 b>f 19479 (largest 9) several_degrees 19521 most_degrees 3 contractible_homology 3479 torsion_not_excluded 0 wedge_not_shown 0 wide 77
+sizes 7 11 13 graphs 21792 largest_f 10 largest_b 10 b>f 9555 (largest 9) several_degrees 9555 most_degrees 2 contractible_homology 966 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 12 12 graphs 27446 largest_f 16 largest_b 16 b>f 11953 (largest 10) several_degrees 11953 most_degrees 2 contractible_homology 1348 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 12 13 graphs 12121 largest_f 13 largest_b 13 b>f 5628 (largest 13) several_degrees 5628 most_degrees 2 contractible_homology 517 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 7 13 13 graphs 4682 largest_f 21 largest_b 21 b>f 1960 (largest 15) several_degrees 1960 most_degrees 2 contractible_homology 184 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 8 8 graphs 88 largest_f 4 largest_b 4 b>f 1 (largest 2) several_degrees 1 most_degrees 2 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 8 9 graphs 558 largest_f 5 largest_b 5 b>f 56 (largest 2) several_degrees 56 most_degrees 2 contractible_homology 91 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 8 10 graphs 891 largest_f 3 largest_b 3 b>f 242 (largest 3) several_degrees 242 most_degrees 2 contractible_homology 197 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 8 11 graphs 649 largest_f 3 largest_b 3 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 9 9 graphs 3262 largest_f 8 largest_b 8 b>f 605 (largest 3) several_degrees 605 most_degrees 2 contractible_homology 154 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 9 10 graphs 16188 largest_f 7 largest_b 7 b>f 1352 (largest 5) several_degrees 1389 most_degrees 2 contractible_homology 930 torsion_not_excluded 0 wedge_not_shown 0 wide 37
+sizes 8 9 11 graphs 51689 largest_f 8 largest_b 8 b>f 3566 (largest 5) several_degrees 3660 most_degrees 3 contractible_homology 5116 torsion_not_excluded 0 wedge_not_shown 0 wide 191
+sizes 8 9 12 graphs 106459 largest_f 6 largest_b 6 b>f 20229 (largest 4) several_degrees 20229 most_degrees 2 contractible_homology 16177 torsion_not_excluded 0 wedge_not_shown 0 wide 4
+sizes 8 9 13 graphs 164384 largest_f 4 largest_b 4 b>f 43093 (largest 4) several_degrees 43197 most_degrees 2 contractible_homology 29139 torsion_not_excluded 0 wedge_not_shown 0 wide 104
+sizes 8 9 14 graphs 159287 largest_f 3 largest_b 4 b>f 33526 (largest 4) several_degrees 34570 most_degrees 2 contractible_homology 20134 torsion_not_excluded 0 wedge_not_shown 0 wide 1044
+sizes 8 9 15 graphs 60987 largest_f 3 largest_b 3 b>f 8970 (largest 3) several_degrees 10333 most_degrees 2 contractible_homology 8027 torsion_not_excluded 0 wedge_not_shown 0 wide 1363
+sizes 8 10 10 graphs 50489 largest_f 10 largest_b 10 b>f 4228 (largest 7) several_degrees 4273 most_degrees 3 contractible_homology 1853 torsion_not_excluded 0 wedge_not_shown 0 wide 74
+sizes 8 10 11 graphs 128382 largest_f 11 largest_b 11 b>f 23182 (largest 7) several_degrees 23221 most_degrees 3 contractible_homology 12237 torsion_not_excluded 0 wedge_not_shown 0 wide 64
+sizes 8 10 12 graphs 198586 largest_f 10 largest_b 10 b>f 50230 (largest 7) several_degrees 50697 most_degrees 3 contractible_homology 29141 torsion_not_excluded 0 wedge_not_shown 0 wide 592
+sizes 8 10 13 graphs 209655 largest_f 8 largest_b 8 b>f 54325 (largest 6) several_degrees 55592 most_degrees 3 contractible_homology 36619 torsion_not_excluded 0 wedge_not_shown 0 wide 1857
+sizes 8 10 14 graphs 118935 largest_f 8 largest_b 8 b>f 27066 (largest 5) several_degrees 27894 most_degrees 3 contractible_homology 17406 torsion_not_excluded 0 wedge_not_shown 0 wide 2530
+sizes 8 10 15 graphs 30763 largest_f 4 largest_b 4 b>f 6449 (largest 3) several_degrees 7075 most_degrees 3 contractible_homology 3722 torsion_not_excluded 0 wedge_not_shown 0 wide 1421
+sizes 8 11 11 graphs 377753 largest_f 13 largest_b 13 b>f 86306 (largest 10) several_degrees 86724 most_degrees 3 contractible_homology 36485 torsion_not_excluded 0 wedge_not_shown 0 wide 456
+sizes 8 11 12 graphs 852796 largest_f 14 largest_b 14 b>f 188362 (largest 10) several_degrees 190828 most_degrees 3 contractible_homology 81231 torsion_not_excluded 0 wedge_not_shown 0 wide 3648
+sizes 8 11 13 graphs 1067445 largest_f 12 largest_b 12 b>f 184236 (largest 11) several_degrees 190460 most_degrees 3 contractible_homology 90316 torsion_not_excluded 0 wedge_not_shown 0 wide 10107
+sizes 8 11 14 graphs 688857 largest_f 12 largest_b 12 b>f 113052 (largest 10) several_degrees 118686 most_degrees 3 contractible_homology 48575 torsion_not_excluded 0 wedge_not_shown 0 wide 9930
+sizes 8 11 15 graphs 184437 largest_f 10 largest_b 10 b>f 41078 (largest 6) several_degrees 42665 most_degrees 3 contractible_homology 11295 torsion_not_excluded 0 wedge_not_shown 0 wide 3378
+sizes 8 12 12 graphs 790977 largest_f 16 largest_b 16 b>f 160149 (largest 12) several_degrees 165284 most_degrees 3 contractible_homology 49392 torsion_not_excluded 0 wedge_not_shown 0 wide 7153
+sizes 8 12 13 graphs 1027190 largest_f 17 largest_b 17 b>f 191909 (largest 12) several_degrees 200913 most_degrees 3 contractible_homology 60929 torsion_not_excluded 0 wedge_not_shown 0 wide 14520
+sizes 8 12 14 graphs 675615 largest_f 16 largest_b 16 b>f 162002 (largest 13) several_degrees 167872 most_degrees 3 contractible_homology 38892 torsion_not_excluded 0 wedge_not_shown 0 wide 13069
+sizes 8 12 15 graphs 193177 largest_f 15 largest_b 15 b>f 64398 (largest 10) several_degrees 65792 most_degrees 3 contractible_homology 9350 torsion_not_excluded 0 wedge_not_shown 0 wide 4204
+sizes 8 13 13 graphs 371765 largest_f 20 largest_b 20 b>f 101609 (largest 16) several_degrees 104164 most_degrees 3 contractible_homology 23331 torsion_not_excluded 0 wedge_not_shown 0 wide 5914
+sizes 8 13 14 graphs 278032 largest_f 18 largest_b 18 b>f 102989 (largest 17) several_degrees 104521 most_degrees 3 contractible_homology 16055 torsion_not_excluded 0 wedge_not_shown 0 wide 4768
+sizes 8 13 15 graphs 87537 largest_f 16 largest_b 17 b>f 39927 (largest 17) several_degrees 40336 most_degrees 3 contractible_homology 3582 torsion_not_excluded 0 wedge_not_shown 0 wide 1557
+sizes 8 14 14 graphs 169785 largest_f 26 largest_b 26 b>f 68410 (largest 18) several_degrees 69676 most_degrees 3 contractible_homology 7527 torsion_not_excluded 0 wedge_not_shown 0 wide 3042
+sizes 8 14 15 graphs 60701 largest_f 21 largest_b 21 b>f 27825 (largest 21) several_degrees 28149 most_degrees 3 contractible_homology 2374 torsion_not_excluded 0 wedge_not_shown 0 wide 986
+sizes 8 15 15 graphs 7261 largest_f 25 largest_b 25 b>f 3024 (largest 21) several_degrees 3024 most_degrees 2 contractible_homology 217 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 8 8 graphs 43 largest_f 3 largest_b 3 b>f 0 (largest 0) several_degrees 0 most_degrees 1 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 8 9 graphs 684 largest_f 5 largest_b 5 b>f 49 (largest 2) several_degrees 49 most_degrees 2 contractible_homology 54 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 8 10 graphs 1605 largest_f 3 largest_b 3 b>f 549 (largest 3) several_degrees 549 most_degrees 2 contractible_homology 220 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 8 11 graphs 1027 largest_f 2 largest_b 3 b>f 477 (largest 3) several_degrees 477 most_degrees 2 contractible_homology 22 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 9 9 graphs 8097 largest_f 7 largest_b 7 b>f 1328 (largest 3) several_degrees 1328 most_degrees 2 contractible_homology 1063 torsion_not_excluded 0 wedge_not_shown 0 wide 0
+sizes 8 9 10 graphs 39694 largest_f 7 largest_b 7 b>f 4608 (largest 5) several_degrees 4634 most_degrees 2 contractible_homology 2463 torsion_not_excluded 0 wedge_not_shown 0 wide 26
+sizes 8 9 11 graphs 79024 largest_f 8 largest_b 8 b>f 2889 (largest 5) several_degrees 3100 most_degrees 3 contractible_homology 2374 torsion_not_excluded 0 wedge_not_shown 0 wide 262
+sizes 8 9 12 graphs 74789 largest_f 8 largest_b 8 b>f 8428 (largest 4) several_degrees 8436 most_degrees 2 contractible_homology 487 torsion_not_excluded 0 wedge_not_shown 0 wide 9
+sizes 8 9 13 graphs 32276 largest_f 6 largest_b 6 b>f 9855 (largest 4) several_degrees 9861 most_degrees 2 contractible_homology 33 torsion_not_excluded 0 wedge_not_shown 0 wide 6
+sizes 8 9 14 graphs 1955 largest_f 3 largest_b 4 b>f 1068 (largest 4) several_degrees 1092 most_degrees 2 contractible_homology 0 torsion_not_excluded 0 wedge_not_shown 0 wide 24
+sizes 8 10 10 graphs 94422 largest_f 10 largest_b 10 b>f 4888 (largest 7) several_degrees 5046 most_degrees 3 contractible_homology 5789 torsion_not_excluded 0 wedge_not_shown 0 wide 186
+sizes 8 10 11 graphs 392943 largest_f 10 largest_b 10 b>f 62789 (largest 7) several_degrees 62806 most_degrees 3 contractible_homology 36250 torsion_not_excluded 0 wedge_not_shown 0 wide 55
+sizes 8 10 12 graphs 796966 largest_f 10 largest_b 10 b>f 195784 (largest 7) several_degrees 196135 most_degrees 3 contractible_homology 73129 torsion_not_excluded 0 wedge_not_shown 0 wide 449
+sizes 8 10 13 graphs 892298 largest_f 8 largest_b 8 b>f 201455 (largest 7) several_degrees 204270 most_degrees 3 contractible_homology 65621 torsion_not_excluded 0 wedge_not_shown 0 wide 3193
+sizes 8 10 14 graphs 553306 largest_f 8 largest_b 8 b>f 73858 (largest 7) several_degrees 79102 most_degrees 3 contractible_homology 33270 torsion_not_excluded 0 wedge_not_shown 0 wide 5717
+sizes 8 10 15 graphs 150799 largest_f 7 largest_b 7 b>f 17150 (largest 5) several_degrees 19502 most_degrees 3 contractible_homology 5740 torsion_not_excluded 0 wedge_not_shown 0 wide 2539
+sizes 8 11 11 graphs 382907 largest_f 12 largest_b 12 b>f 100341 (largest 10) several_degrees 100828 most_degrees 3 contractible_homology 30106 torsion_not_excluded 0 wedge_not_shown 0 wide 599
+sizes 8 11 12 graphs 796685 largest_f 14 largest_b 14 b>f 228798 (largest 10) several_degrees 231593 most_degrees 3 contractible_homology 52196 torsion_not_excluded 0 wedge_not_shown 0 wide 3590
+sizes 8 11 13 graphs 849771 largest_f 12 largest_b 12 b>f 200674 (largest 9) several_degrees 206749 most_degrees 3 contractible_homology 50425 torsion_not_excluded 0 wedge_not_shown 0 wide 9951
+sizes 8 11 14 graphs 476218 largest_f 12 largest_b 12 b>f 85951 (largest 10) several_degrees 91814 most_degrees 3 contractible_homology 24954 torsion_not_excluded 0 wedge_not_shown 0 wide 10075
+sizes 8 11 15 graphs 124259 largest_f 11 largest_b 11 b>f 20710 (largest 7) several_degrees 22338 most_degrees 3 contractible_homology 3812 torsion_not_excluded 0 wedge_not_shown 0 wide 3446
+sizes 8 12 12 graphs 602469 largest_f 16 largest_b 16 b>f 146007 (largest 12) several_degrees 149792 most_degrees 3 contractible_homology 42763 torsion_not_excluded 0 wedge_not_shown 0 wide 5985
+sizes 8 12 13 graphs 759683 largest_f 18 largest_b 18 b>f 167638 (largest 14) several_degrees 173409 most_degrees 3 contractible_homology 52404 torsion_not_excluded 0 wedge_not_shown 0 wide 10154
+sizes 8 12 14 graphs 475298 largest_f 16 largest_b 16 b>f 115595 (largest 12) several_degrees 119494 most_degrees 3 contractible_homology 30553 torsion_not_excluded 0 wedge_not_shown 0 wide 8470
+sizes 8 12 15 graphs 128517 largest_f 15 largest_b 15 b>f 38211 (largest 10) several_degrees 39283 most_degrees 3 contractible_homology 6825 torsion_not_excluded 0 wedge_not_shown 0 wide 2743
+sizes 8 13 13 graphs 802562 largest_f 21 largest_b 21 b>f 189731 (largest 17) several_degrees 196862 most_degrees 3 contractible_homology 48882 torsion_not_excluded 0 wedge_not_shown 0 wide 13387
+sizes 8 13 14 graphs 578283 largest_f 21 largest_b 21 b>f 180555 (largest 16) several_degrees 185184 most_degrees 3 contractible_homology 32751 torsion_not_excluded 0 wedge_not_shown 0 wide 10919
+sizes 8 13 15 graphs 182477 largest_f 17 largest_b 17 b>f 71776 (largest 14) several_degrees 72881 most_degrees 3 contractible_homology 8603 torsion_not_excluded 0 wedge_not_shown 0 wide 3383
+sizes 8 14 14 graphs 178182 largest_f 26 largest_b 26 b>f 76376 (largest 18) several_degrees 77114 most_degrees 3 contractible_homology 9952 torsion_not_excluded 0 wedge_not_shown 0 wide 3076
+sizes 8 14 15 graphs 66250 largest_f 21 largest_b 21 b>f 31120 (largest 20) several_degrees 31310 most_degrees 3 contractible_homology 3169 torsion_not_excluded 0 wedge_not_shown 0 wide 992
+sizes 8 15 15 graphs 29763 largest_f 34 largest_b 34 b>f 14040 (largest 25) several_degrees 14147 most_degrees 3 contractible_homology 1198 torsion_not_excluded 0 wedge_not_shown 0 wide 506

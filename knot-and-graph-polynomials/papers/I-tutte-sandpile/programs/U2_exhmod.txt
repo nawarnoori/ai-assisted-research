@@ -1,0 +1,13 @@
+$ U2_check exhmod
+all signs n=3: 12 graphs, Fitt_2!=Z 0, Fitt_4!=Z 0, failures 0
+all signs n=4: 144 graphs, Fitt_2!=Z 0, Fitt_4!=Z 0, failures 0
+all signs n=5: 2064 graphs, Fitt_2!=Z 0, Fitt_4!=Z 0, failures 0
+all signs n=6: 50560 graphs, Fitt_2!=Z 5918, Fitt_4!=Z 0, failures 0
+all multiplicities 1,2,3 or 2-path n=3: 80 graphs, Fitt_2!=Z 0, Fitt_4!=Z 0, failures 0
+all multiplicities 1,2,3 or 2-path n=4: 5760 graphs, Fitt_2!=Z 13, Fitt_4!=Z 0, failures 0
+all multiplicities 1,2,3 or 2-path n=5: 485120 graphs, Fitt_2!=Z 5339, Fitt_4!=Z 1, failures 0
+
+real	0m1.375s
+user	0m1.371s
+sys	0m0.004s
+exit 0

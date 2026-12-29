@@ -1,0 +1,93 @@
+\section{A characterisation of planar graphs}\label{sec:planarity}
+
+In this section we prove Theorem~\ref{thm:planarity}. The graphs $G$ and $G'$ have weights $1$; other weights occur only as a tool.
+
+\subsection{Planar graphs satisfy the condition}
+If $G$ is planar and connected, then every graph $G'$ in the theorem is planar and connected. So $N[0,1](G')\in\Fitt_2(K(G'))$ by Proposition~\ref{prop:pure}. The proof of this proposition uses only the forest formula and planar duality.
+
+\subsection{Weights on \texorpdfstring{$K_5$}{K5} and \texorpdfstring{$K_{3,3}$}{K33}}
+Let $\F$ be a field. We use the following weights in $\F$.
+\begin{itemize}
+\item On $K_5$ the edge between the vertices $i$ and $j$ has the weight $\xi_i\xi_j$, where $\xi_1,\dots,\xi_5$ are non-zero elements of $\F$ with the sum $0$. Let $\varrho=\xi_1\cdots\xi_5$.
+\item On $K_{3,3}$ with the classes $\{a_1,a_2,a_3\}$ and $\{b_1,b_2,b_3\}$ the edge $a_ib_j$ has the weight $\xi_i\zeta_j$, where all $\xi_i$ and $\zeta_j$ are non-zero, $\xi_1+\xi_2+\xi_3=0$ and $\zeta_1+\zeta_2+\zeta_3=0$. Let $\varrho=\xi_1\xi_2\xi_3\zeta_1\zeta_2\zeta_3$.
+\end{itemize}
+
+\begin{lemma}\label{lem:minusthree}
+For these weights the $\F$-vector space $K$ has dimension $3$, and $N[0,1]=-3\varrho^2$. For each edge $e$, the weighted number of the spanning trees that contain $e$ is $0$.
+\end{lemma}
+\begin{proof}
+\emph{The Laplacian.} Let $\Lambda$ be the matrix of the full Laplacian. For $K_5$ the diagonal entry at $i$ is $\xi_i\sum_{j\ne i}\xi_j=-\xi_i^2$. So $\Lambda$ is the matrix with the entries $-\xi_i\xi_j$, which has rank $1$. For $K_{3,3}$ the sum of the weights at each vertex is $0$. So all diagonal entries are $0$, and $\Lambda$ has the entries $-\xi_i\zeta_j$ for the pairs $a_i,b_j$ and $0$ otherwise; it has rank $2$. In both cases the kernel of $\Lambda$ has dimension $4$. By \eqref{eq:reducedkernel} the kernel of $L$ has dimension $3$, and so has $K$.
+
+\emph{Subgraphs with one cycle.} We group them by their cycle. Let $\mathcal B$ be the set of the vertices on the cycle. The subgraph consists of the cycle and of a spanning forest in which each component contains exactly one vertex of $\mathcal B$. By the matrix-tree theorem for principal minors the weighted number of these forests is the determinant $\Lambda_{\mathcal B}$ of $\Lambda$ without the rows and columns in $\mathcal B$. In the weight of the cycle each $\xi$ and $\zeta$ that belongs to a vertex in $\mathcal B$ occurs twice.
+
+For $K_5$: if $|\mathcal B|=3$, then $\Lambda_{\mathcal B}$ is a minor of size $2$ of a matrix of rank $1$, so it is $0$. If $|\mathcal B|=4$ and $i$ is the vertex that is missing, then $\Lambda_{\mathcal B}=-\xi_i^2$ and the cycle has the weight $\varrho^2/\xi_i^2$; the product is $-\varrho^2$. If $|\mathcal B|=5$, then the weight of the cycle is $\varrho^2$. There are $15$ cycles of length $4$ and $12$ cycles of length $5$. So $N[0,1]=-15\varrho^2+12\varrho^2=-3\varrho^2$.
+
+For $K_{3,3}$: if $|\mathcal B|=4$ and $a_i,b_j$ are the vertices that are missing, then
+\[
+\Lambda_{\mathcal B}=\det\begin{pmatrix}0&-\xi_i\zeta_j\\-\xi_i\zeta_j&0\end{pmatrix}=-(\xi_i\zeta_j)^2 ,
+\]
+and the cycle has the weight $\varrho^2/(\xi_i\zeta_j)^2$; the product is $-\varrho^2$. If $|\mathcal B|=6$, then the weight of the cycle is $\varrho^2$. There are $9$ cycles of length $4$ and $6$ cycles of length $6$. So $N[0,1]=-9\varrho^2+6\varrho^2=-3\varrho^2$.
+
+\emph{Trees that contain $e$.} Their weighted number is $w_e$ times the determinant of $\Lambda$ without the rows and columns of the two ends of $e$. For $K_5$ this is a minor of size $3$ of a matrix of rank $1$, and for $K_{3,3}$ a minor of size $4$ of a matrix of rank $2$. So it is $0$.
+\end{proof}
+
+So these two graphs with these weights violate the condition over $\F$ if the characteristic of $\F$ is not $3$: here $\Fitt_2(K)=0$.
+
+\subsection{Graphs that are not planar violate the condition}\label{sec:nonplanar}
+Let $G$ be connected and not planar, and let $p\ge5$ be any prime. We construct a graph $G'$ such that $p$ divides all elements of $\Fitt_2(K(G'))$, but not $N[0,1](G')$.
+
+By Wagner's theorem \cite{Wagner} the graph $G$ has a minor $G_0$ that is $K_5$ or $K_{3,3}$. Since $G$ is connected, we can enlarge the branch sets until they contain all vertices of $G$. So there are a forest $E_1\subset E$ and a set $E_2\subset E\setminus E_1$ such that we get $G_0$ if we contract the edges in $E_1$ and delete the edges in $E_2$.
+
+We choose weights $w_e$ on $G_0$ as in Lemma~\ref{lem:minusthree} for $\F=\F_p$. This is possible for $p\ge5$: take $\xi=(1,1,1,1,-4)$ for $K_5$ and $\xi=\zeta=(1,1,-2)$ for $K_{3,3}$. For each edge $e$ of $G_0$ let $n_e\in\{1,\dots,p-1\}$ be the integer with the residue $w_e$. We define $G'$ as follows.
+\begin{itemize}
+\item Each edge in $E_1$ is replaced by a path of $p$ edges.
+\item Each edge in $E_2$ is replaced by $p$ parallel edges.
+\item Each other edge $e$ is an edge of $G_0$. It is replaced by $n_e$ parallel edges.
+\end{itemize}
+Let $G_0'$ be the graph $G_0$ with each edge $e$ replaced by $n_e$ parallel edges. The next steps show that modulo $p$ the paths act like a contraction and the classes of $p$ parallel edges like a deletion.
+
+\emph{Step 1: $N[0,1](G')\equiv N[0,1](G_0')$ modulo $p$.} Let $A$ be the edge set of a connected spanning subgraph of $G'$ with exactly one independent cycle. At most one edge of each of the paths for $E_1$ is missing in $A$, because $A$ is connected. If one edge is missing, then it can be any of the $p$ edges of the path; the number of components and the number of independent cycles do not depend on the choice. So modulo $p$ we have to count only the sets $A$ that contain all paths completely. Now consider the class of $p$ parallel edges for an edge $e\in E_2$. Since $A$ has only one independent cycle, it contains at most two edges of the class, and at most one if $e$ is a loop of $G$. There are $p$ ways to choose one edge and $p(p-1)/2$ ways to choose two, and both numbers are divisible by $p$. So modulo $p$ we have to count only the sets $A$ that contain no edge of the classes. Since $E_1$ is a forest, the sets $A$ that remain correspond to the connected spanning subgraphs of $G_0'$ with exactly one independent cycle.
+
+\emph{Step 2: $N[0,1](G_0')\equiv-3\varrho^2$ modulo $p$.} A connected spanning subgraph of $G_0'$ with one independent cycle contains at most two edges of each class of parallel edges. Those with at most one edge of each class are counted by $N[0,1]$ of the graph $G_0$ with the weights $n_e$, which is $-3\varrho^2$ by Lemma~\ref{lem:minusthree}. The others contain two edges of exactly one class, which belongs to an edge $e$ of $G_0$, and they form a spanning tree of $G_0$ that contains $e$. There are $\binom{n_e}2$ choices for the two edges. So the number of these subgraphs for a given $e$ is $\binom{n_e}2n_e^{-1}$ times the weighted number of the trees that contain $e$. Since $p$ does not divide $n_e$, this is $0$ modulo $p$ by the last statement of the lemma.
+
+\emph{Step 3: $K(G')\otimes\F_p$ has dimension $3$.} By \eqref{eq:reducedkernel} and Lemma~\ref{lem:minusthree} we have to show that the kernels of the full Laplacians of $G'$ and $G_0'$ on functions with values in $\F_p$ have the same dimension. Let $\varphi$ be a function on the vertices of $G'$ with $\Lap\varphi=0$. For an edge from $v$ to $v'$ we call $\varphi(v')-\varphi(v)$ the \emph{current} through the edge. The equation $\Lap\varphi=0$ says that at each vertex the currents that go out add up to $0$. Along a path for an edge in $E_1$ the current is constant. So the difference of the values at the two ends of the path is $p$ times the current, which is $0$. So $\varphi$ has the same value at all vertices of $G$ that lie in the same branch set, and it gives a function $\varphi'$ on the vertices of $G_0'$. The $p$ edges in a class for $E_2$ carry together $p$ times the same current, which is $0$. Now we add the equations at all vertices of one branch set and at the inner vertices of its paths. The currents in the paths cancel, and the classes for $E_2$ contribute $0$. What remains is the equation for $\varphi'$ at the corresponding vertex of $G_0'$. So $\Lap\varphi'=0$.
+
+Conversely, let a function $\varphi'$ on the vertices of $G_0'$ with $\Lap\varphi'=0$ be given. We give all vertices of a branch set the value of $\varphi'$. We must choose the currents in the paths for $E_1$; they determine $\varphi$ on the inner vertices of the paths, and the values at the two ends of a path agree because $p$ times the current is $0$. In each branch set the edges of $E_1$ form a tree. At each vertex the sum of all currents must be $0$. On a tree such currents exist if and only if the currents that enter the branch set from outside add up to $0$, and then they are unique. This condition is the equation $\Lap\varphi'=0$. So $\varphi\mapsto\varphi'$ is an isomorphism between the two kernels.
+
+\emph{Conclusion.} By Step 3 three invariant factors of $K(G')$ are divisible by $p$, so $\Fitt_2(K(G'))\subset p\Z$. By Steps 1 and 2 the number $N[0,1](G')\equiv-3\varrho^2$ is not divisible by $p$, because $p\ge5$. So $G'$ violates the condition. This completes the proof of Theorem~\ref{thm:planarity}. \qed
+
+\subsection{Remarks}
+\begin{remark}\label{rem:family}
+The condition for $G$ alone is not sufficient for planarity: $K_{3,3}$ satisfies \eqref{eq:D}. Its invariant factors that are not $1$ are $3,3,9$. So $\Fitt_4(K)=\Z$ and only $c+m\le1$ matters, and $3$ divides $117$ and $78$. For $p=5$ the proof uses only paths of $5$ edges and classes with at most $5$ edges. So it is enough to test the finitely many graphs $G'$ in which each edge is replaced by at most $5$ parallel edges or by a path of at most $5$ edges.
+\end{remark}
+
+\begin{remark}[the primes $2$ and $3$]\label{rem:twothree}
+This proof cannot work modulo $2$ or $3$. In fact, \emph{for every graph, if at least three invariant factors of $K$ are divisible by $p\in\{2,3\}$, then $p$ divides $N[0,1]$.} We prove this with two known values of the Tutte polynomial. By Theorem~\ref{thm:forests} the number $p$ divides $N[1,0]$ in this case.
+
+For $p=2$ we have $T_G(-1,-1)=\pm2^b$ with $b\ge3$ \cite{RosenstiehlRead}. By \eqref{eq:tutte} with $u=v=-2$ this number is congruent to $N[0,0]-2(N[1,0]+N[0,1])$ modulo $4$. Since $8$ divides $N[0,0]$, the sum $N[1,0]+N[0,1]$ is even.
+
+For $p=3$ let $\omega=e^{2\pi i/3}$ and $\varpi=\omega-1$. In the ring $\Z[\omega]$ the number $3$ is a unit times $\varpi^2$, and $\omega^2-1$ is a unit times $\varpi$. By Jaeger's theorem \cite{Jaeger} we have $|T_G(\omega,\omega^2)|^2=3^d$ with $d=\dim K\otimes\F_3\ge3$. So $\varpi^3$ divides $T_G(\omega,\omega^2)$. Modulo $\varpi^2$ this number is $N[0,0]+N[1,0]\varpi+N[0,1](\omega^2-1)$, and $3$ divides $N[0,0]$ and $N[1,0]$. So $\varpi^2$ divides $N[0,1](\omega^2-1)$, hence $\varpi$ divides $N[0,1]$, and so does $3$.
+\end{remark}
+
+\begin{example}[a small graph]\label{ex:Y}
+For $G=K_{3,3}$ there is a smaller graph $G'$. Let $Y$ be the graph in Figure~\ref{fig:Y}: the edge $a_1b_3$ is replaced by a path of two edges, and each of the four edges $a_ib_j$ with $i\in\{2,3\}$ and $j\in\{1,2\}$ by two parallel edges. It has $7$ vertices, $14$ edges and $625$ spanning trees, and
+\[
+K(Y)\cong\Z/5\oplus\Z/5\oplus\Z/25,\qquad N[0,1](Y)=1576\equiv1\pmod5 .
+\]
+So $Y$ violates the condition. These numbers come from a computation, which was repeated in Lean (Section~\ref{sec:lean}). Among the graphs that arise from $K_{3,3}$ by multiplying and subdividing edges, $Y$ is the smallest that violates the condition: an exhaustive search by computer found no violation with at most $13$ edges, and with $14$ edges only the graph $Y$, up to the symmetries of $K_{3,3}$. The proof of Theorem~\ref{thm:planarity} does not use this.
+\end{example}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.05,every node/.style={circle,draw,fill=white,inner sep=1.6pt},lab/.style={draw=none,fill=none,inner sep=1pt}]
+\coordinate (a1) at (0,2);\coordinate (a2) at (2.5,2);\coordinate (a3) at (5,2);
+\coordinate (b1) at (0,0);\coordinate (b2) at (2.5,0);\coordinate (b3) at (5,0);
+\coordinate (z) at (1.25,1.5);
+\draw (a1)--(b1) (a1)--(b2) (a1)--(z)--(b3) (a2)--(b3) (a3)--(b3);
+\foreach \u/\v in {a2/b1,a2/b2,a3/b1,a3/b2}{\draw (\u) to[bend left=7] (\v);\draw (\u) to[bend right=7] (\v);}
+\foreach \p in {a1,a2,a3,b1,b2,b3,z} \node at (\p) {};
+\node[lab] at (0,2.3) {$a_1$};\node[lab] at (2.5,2.3) {$a_2$};\node[lab] at (5,2.3) {$a_3$};
+\node[lab] at (0,-0.3) {$b_1$};\node[lab] at (2.5,-0.3) {$b_2$};\node[lab] at (5,-0.3) {$b_3$};
+\end{tikzpicture}
+\caption{The graph $Y$ with $14$ edges. The vertex near $a_1$ subdivides the edge $a_1b_3$.}\label{fig:Y}
+\end{figure}

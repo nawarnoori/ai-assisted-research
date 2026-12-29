@@ -1,0 +1,5 @@
+j=3 strands=7 crossings=718; submodules are P_v+P_(v+1) modulo 9: True
+j=4 strands=9 crossings=2330; submodules are P_v+P_(v+1) modulo 9: True
+j=5 strands=11 crossings=5346; submodules are P_v+P_(v+1) modulo 9: True
+j=6 strands=13 crossings=10198; submodules are P_v+P_(v+1) modulo 9: True
+j=7 strands=15 crossings=17318; submodules are P_v+P_(v+1) modulo 9: True

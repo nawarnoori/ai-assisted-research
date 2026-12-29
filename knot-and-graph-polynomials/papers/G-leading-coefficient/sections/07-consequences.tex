@@ -1,0 +1,289 @@
+\section{Consequences}\label{sec:consequences}
+
+\subsection{Integrality and the values for nullity \texorpdfstring{$2$}{2} and \texorpdfstring{$4$}{4}}
+Choose a basis of $H^1(\Sigma;\Z)$, connected dual surfaces for it, and closed forms that are concentrated near these surfaces. For this choice put $\bar\ell=2\ell$. By Lemmas~\ref{lem:ell}(d) and~\ref{lem:half}, $\bar\ell$ has integer values on the basis. It depends on the choice, but $Q$ does not. Theorem~\ref{thm:C} says
+\begin{equation}\label{eq:Qint}
+Q(a,b;c,d)=2\bigl(2\bar\ell(ab;cd)-\bar\ell(bc;ad)-\bar\ell(ca;bd)\bigr).
+\end{equation}
+So $Q$ has even values, $Q(a,b;a,b)=6\,\bar\ell(ab;ab)$ is divisible by $6$, and modulo $3$ the tensor $Q$ is totally alternating. The last statement is in accordance with \F{Lemma~15.2}, which says the same for the $3$-colourings of links with $3^5$ of them.
+
+\begin{proposition}\label{prop:values}
+\begin{enumerate}
+\item The values of $|c_1|$ for the links of nullity $2$ are exactly the multiples of $12$, including $0$.
+\item Let $L$ be a link of nullity $4$. Then $24$ divides $c_2$, and if $|\Tors|$ is odd, then $48$ divides $c_2$. The values $|c_2|=24$ and $|c_2|=48$ occur, the first one with $|\Tors|=2$ and the second one with $|\Tors|=1$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+If $|\Tors|$ is odd, then $a\cup b=0$ for $a,b\in H^1(\Sigma;\Z)$, by Lemma~\ref{lem:half}. Then $\ell$ has integer values on the basis, and $\bar\ell$ has even values.
+
+(1) By Corollary~\ref{cor:C1}, $|c_1|=6\,|\Tors|\cdot|\bar\ell(ab;ab)|$ for a basis $a,b$. Either $|\Tors|$ or $\bar\ell(ab;ab)$ is even. So $12$ divides $c_1$. The torus link $T(3,6m)$ with $m\ge1$ has $c_1=\pm12m$ (Proposition~\ref{prop:torus}(2) with $h=1$), and the trivial link with three components has $c_1=0$.
+
+(2) By \eqref{eq:top4} and \eqref{eq:Qint}, $\Topc(Q^2/2)$ is a quadratic form in the entries of $\bar\ell$ with integer coefficients. The greatest common divisor of its coefficients is $12$. This is an exact computation (Section~\ref{sec:computations}). If $|\Tors|$ is odd, all entries of $\bar\ell$ are even, so $48$ divides $\Topc(Q^2/2)$. If $|\Tors|$ is even, then $2\cdot12$ divides $c_2=\pm|\Tors|\cdot\Topc(Q^2/2)$. That $24$ and $48$ occur was found by computer: there is a closed braid on $6$ strands with $\nu=4$, $|\Tors|=2$ and $|c_2|=24$, and one on $5$ strands with $\nu=4$, $|\Tors|=1$ and $|c_2|=48$. The braid words are in the file \texttt{programs/K2\_values.txt}, and $c_2$ was computed for them in two ways, from the formula of Theorem~\ref{thm:A} and from the Kauffman states of the diagram.
+\end{proof}
+
+That $12$ divides $c_1$ for $\nu=2$ is not new. It follows at once from Garoufalidis' theorem, because Lescop's invariant is an integer for first Betti number $2$ by \cite[T5.2, pp.~13--14]{Lescop}: it is $-|\Tors|$ times a self-linking number, and $|\Tors|$ times this number is an integer. That $24$ and $48$ are best possible as common divisors can also be seen from examples that can be checked by hand: $|c_2|$ is $120$ for $T(6,6)$ and $144$ for $T(4,4)\cs T(4,4)$, with the greatest common divisor $24$; and it is $240$ for $T(5,10)$ and $144$ for $T(3,6)\cs T(3,6)$, both with $|\Tors|=1$, with the greatest common divisor $48$.
+
+\subsection{Torus links}
+\begin{proposition}\label{prop:torus}
+Let $m\ge1$.
+\begin{enumerate}
+\item For $k\ge1$ the torus link $T(2k,2km)$ has $\nu=2k-2$, $|\Tors|=2m$ and
+\[
+|c_{k-1}|=m^k\,\frac{(2k)!}{k!} .
+\]
+\item For $h\ge1$ the torus link $T(2h+1,2m(2h+1))$ has $\nu=2h$, $|\Tors|=1$ and $|c_h|=(4m)^h\,(2h+1)!!$.
+\end{enumerate}
+Here $(2h+1)!!=1\cdot3\cdot5\cdots(2h+1)$.
+\end{proposition}
+
+For $m=1$ the numbers in (1) are $2,12,120,1680,30240,\dots$ We use the following notation from \F{Section~10.2}. Let $U$ be a symplectic lattice of rank $2g$ with the symplectic basis $p_i,q_i$ and the dual basis $p_i^*,q_i^*$. Put $\mathsf H=\sum_i(p_ip_i^*+q_iq_i^*)$, $\mathsf X=\sum_ip_iq_i$ and $\mathsf Y=\sum_iq_i^*p_i^*$, elements of the exterior algebra of $U\oplus U^*$. Let $\omega$ be the form of $U$. By \eqref{eq:function} and the formula of Cauchy and Binet, $\mathsf H^2$ is the function $2\bigl(\omega(v,y)\omega(v',y')-\omega(v,y')\omega(v',y)\bigr)$ and $\mathsf X\mathsf Y$ is the function $\omega(v,v')\,\omega(y,y')$; see also \F{proof of Lemma~12.1, Step~6}. So by \eqref{eq:projection}
+\begin{equation}\label{eq:sl2}
+12\,\pi(\omega\otimes\omega)=2\,(\mathsf H^2+4\mathsf X\mathsf Y).
+\end{equation}
+
+\begin{lemma}\label{lem:moment}
+On a symplectic lattice of rank $2g$ the top coefficient of $\exp(\mathsf H^2+4\mathsf X\mathsf Y)$ is $\pm2^g(2g+1)!!$.
+\end{lemma}
+\begin{proof}
+First let $g=1$, and let $\varpi=pp^*qq^*$. Then $\mathsf H^2=2\varpi$ and $\mathsf X\mathsf Y=\varpi$, and all other products of two of the elements $\mathsf H,\mathsf X,\mathsf Y$ are $0$. So the top coefficient of $\exp(\alpha\mathsf H+\beta\mathsf X+\gamma\mathsf Y)$ is $\alpha^2+\beta\gamma$. For general $g$ the elements $\mathsf H,\mathsf X,\mathsf Y$ are sums over the $g$ symplectic pairs, so the top coefficient is $(\alpha^2+\beta\gamma)^g$. Let $\zeta=(\zeta_1,\zeta_2,\zeta_3)$ be a standard normal vector in $\R^3$. The mean of
+\[
+\exp\bigl(\sqrt2\,(\zeta_1\mathsf H+(\zeta_2+i\zeta_3)\mathsf X+(\zeta_2-i\zeta_3)\mathsf Y)\bigr)
+\]
+is $\exp\bigl(\mathsf H^2+(\mathsf X+\mathsf Y)^2-(\mathsf X-\mathsf Y)^2\bigr)=\exp(\mathsf H^2+4\mathsf X\mathsf Y)$. So the top coefficient of $\exp(\mathsf H^2+4\mathsf X\mathsf Y)$ is the mean of $(2|\zeta|^2)^g$, which is $2^g\cdot3\cdot5\cdots(2g+1)$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:torus}]
+(1) Put $g=k-1$. The components of the link are regular fibres of the Seifert fibration of $S^3$ whose fibres are the orbits of $\lambda(z_1,z_2)=(\lambda z_1,\lambda^mz_2)$, $|\lambda|=1$. This fibration has the Euler number $\pm1/m$ and, for $m>1$, one exceptional fibre, of order $m$. Its linking number with the link is $2k$, which is even, so its preimage in $\Sigma$ consists of two curves. So $\Sigma$ is Seifert fibred over a surface of genus $g$, the double cover of the sphere branched at $2k$ points, with the Euler number $\pm2/m$ and with two exceptional fibres of order $m$. Hence $\nu=2g$, and $|\Tors|$ is the absolute value of the Euler number times the product of the orders of the exceptional fibres, that is, $\frac2m\cdot m^2=2m$. All of $H^1(\Sigma)$ comes from the base. Let $\omega$ be the intersection form of the base. The surfaces dual to $a$ and $b$ are preimages of curves in the base, so $F_a\cap F_b$ consists of $\omega(a,b)$ regular fibres, counted with signs. Two regular fibres have the linking number $\mp m/2$, the negative inverse of the Euler number. So $\ell=\pm\frac m2\,\omega\otimes\omega$, and by Theorem~\ref{thm:C} and \eqref{eq:sl2}
+\[
+Q=\pm6m\,\pi(\omega\otimes\omega)=\pm m\,(\mathsf H^2+4\mathsf X\mathsf Y).
+\]
+By Lemma~\ref{lem:moment} and Theorem~A$'$,
+\[
+|c_{k-1}|=2m\cdot m^g\cdot2^g(2g+1)!!=m^k\,2^k(2k-1)!!=m^k\,\frac{(2k)!}{k!} .
+\]
+
+(2) The link is the closure of $z_h^m$ on $2h+1$ strands. The map $\bu(z_h)$ is $1$. So $N=0$, $\nu=2h$, $|\Tors|=1$ and $\K=W$. By \eqref{eq:cocycle} and Lemma~\ref{lem:zh}, $Q=m\,Q_{z_h}=2m\,(\mathsf H^2+4\mathsf X\mathsf Y)$, with the elements $\mathsf H,\mathsf X,\mathsf Y$ for $U=W$. By Lemma~\ref{lem:moment} the top coefficient of $Q^h/h!$ is $\pm(2m)^h2^h(2h+1)!!$.
+\end{proof}
+
+The numbers $2^g(2g+1)!!$ are moments of the length of a normal vector in dimension $3$. For $T(4,4m)$ and $T(3,6m)$ the base of the Seifert fibration is a torus, and the values $12m^2$ and $12m$ follow from Lescop's formula \cite[Proposition~6.1.1]{Lescop} and Garoufalidis' theorem. So it was also known in substance that every multiple of $12$ occurs in Proposition~\ref{prop:values}(1). 
+
+Part (1) for all $k$ and $m$, and part (2) for $m=1$ and all $h$, are special cases of a theorem of Sakuma \cite[Theorem~2]{Sakuma}, which is quoted in Section~\ref{sec:known}. It is about links that arise when every component of a link is replaced by the boundary of a band around it. The full twists of the bands are counted with respect to the framing $0$. The link $T(2k,2km)$ arises in this way from $T(k,km)$, with $m$ full twists in each band. So all entries of the matrix $\Lambda$ of Section~\ref{sec:known} are $m$. Since $\sum_\sigma z^{|\sigma|}=z(z+1)\cdots(z+k-1)$, where $\sigma$ runs over the permutations of $k$ elements and $|\sigma|$ is the number of cycles of $\sigma$, the theorem gives
+\[
+|c_{k-1}|=4^km^k\sum_\sigma2^{-|\sigma|}=4^km^k\cdot\tfrac12\cdot\tfrac32\cdots\tfrac{2k-1}2=m^k\,\frac{(2k)!}{k!} .
+\]
+The link $T(2h+1,4h+2)$ arises from $h$ regular fibres and the exceptional fibre of the fibration in the proof of (1) for the exponent $2$, with $2$ full twists in the band around each regular fibre and a half twist in the band around the exceptional one. Here $\Lambda=\frac12vv^{\mathsf T}$ with $v=(1,2,\dots,2)$, a vector with $h+1$ entries, and the theorem gives $|c_h|=4^h(2h+1)!!$. Part (1) is also proved in \F{Proposition~6.4}, from the closed formula for the Jones polynomials of torus links. We found no source for part (2) with $m\ge2$ and $h\ge2$. It may follow from the closed formula in the same way.
+
+\subsection{Homology cobordism and locally flat concordance}\label{sec:cobordism}
+\begin{proposition}\label{prop:cobordism}
+Let $X_0$ and $X_1$ be closed oriented $3$-manifolds on which all triple cup products of classes of degree $1$ vanish. Let $\mathcal X$ be a compact oriented topological $4$-manifold with the boundary $-X_0\cup X_1$ such that both inclusions $X_i\to\mathcal X$ are isomorphisms in rational homology. Then the tensors $R$ of $X_0$ and $X_1$ correspond to each other under the isomorphisms $H^1(X_0;\R)\cong H^1(\mathcal X;\R)\cong H^1(X_1;\R)$.
+\end{proposition}
+\begin{proof}
+If $\mathcal X$ is smooth, there is a short proof with the theorem of Stokes. We choose closed $1$-forms $a,b,c,d$ and forms $\eta_{ab}$ with $d\eta_{ab}=a\wedge b$ on $\mathcal X$. Then $\ell_1(ab;cd)-\ell_0(ab;cd)=\int_{\mathcal X}a\wedge b\wedge c\wedge d$, which is totally alternating, so $\pi$ is $0$ on it. The following proof needs no smooth structure.
+
+\emph{A class in an algebra.} Let $\mathcal A$ be a commutative differential graded algebra over a field that contains $\Q$, and suppose that all products of two cohomology classes of degree $1$ are $0$. We omit the sign $\wedge$. For closed elements $a,b,c,d$ of degree $1$ choose $\eta_{ab},\eta_{bc},\eta_{ca}$ with $d\eta_{ab}=ab$, $d\eta_{bc}=bc$, $d\eta_{ca}=ca$, and put
+\begin{equation}\tag{C2}\label{eq:z}
+z(a,b;c,d)=\tfrac13\bigl(2\,\eta_{ab}\,cd-\eta_{bc}\,ad-\eta_{ca}\,bd\bigr).
+\end{equation}
+This element is closed, because its differential is $\frac13(2abcd-bcad-cabd)$ and $bcad=cabd=abcd$.
+
+\emph{Its class depends only on the classes of $a,b,c,d$.} If $\eta_{ab}$ changes by a closed element $u$, then $z$ changes by $\frac23u\,cd$. This is exact, because $cd$ is exact. The same holds for $\eta_{bc}$ and $\eta_{ca}$. Now let $a$ change by $df$. We may change $\eta_{ab}$ by $fb$ and $\eta_{ca}$ by $-fc$. Since $d(f\eta_{bc}d)=df\,\eta_{bc}\,d+f\,bcd$, the element $\eta_{bc}\,df\,d$ is equal to $f\,bcd$ up to an exact element. So $z$ changes, up to exact elements, by $\frac13(2f\,bcd-f\,bcd+f\,cbd)=0$. If $b$ changes by $df$, we change $\eta_{ab}$ by $-fa$ and $\eta_{bc}$ by $fc$; if $c$ changes by $df$, we change $\eta_{bc}$ by $-fb$ and $\eta_{ca}$ by $fa$. The computation is the same. If $d$ changes by $dg$, then $z$ changes, up to exact elements, by $-\frac g3(2abc-bca-cab)=0$. So the class $[z]\in H^3(\mathcal A)$ is defined, and it is natural for homomorphisms of algebras. This is a special case of the lemma of Crowley and Nordstr\"om on the independence of the choices \cite[Lemma~2.5]{CrowleyNordstrom}. For the algebra of smooth forms on $X_i$ the integral of \eqref{eq:z} is $R(a,b;c,d)$, by \eqref{eq:introR}.
+
+\emph{The manifold $\mathcal X$.} Let $\mathcal A$ be Sullivan's algebra of piecewise linear forms on the singular simplices of $\mathcal X$, with real coefficients. It is defined for every topological space, it is natural, and its cohomology is the real cohomology of the space \cite{FHT}. The map $H^2(\mathcal X;\R)\to H^2(X_0;\R)$ is an isomorphism, and products of classes of degree $1$ are $0$ on $X_0$. So they are $0$ on $\mathcal X$, and $[z]\in H^3(\mathcal X;\R)$ is defined for classes $a,b,c,d$ in $H^1(\mathcal X;\R)$. Its restriction to $X_i$ is the class $[z]$ of $X_i$. Since $\partial\mathcal X=-X_0\cup X_1$, the fundamental classes of $X_0$ and $X_1$ have the same image in $H_3(\mathcal X;\R)$. So $[z]$ has the same value on both.
+
+\emph{Smooth and piecewise linear forms on $X_i$.} Choose a smooth triangulation of $X_i$. The smooth forms and the piecewise linear forms are subalgebras of the algebra of the piecewise smooth forms for this triangulation, and both inclusions induce isomorphisms in cohomology that are compatible with integration. This is standard, by the theorems of de~Rham, Whitney and Sullivan. So the value of $[z]$ on the fundamental class of $X_i$ is the tensor $R$ of $X_i$.
+\end{proof}
+
+This is close to known statements. The Bianchi--Massey tensor is functorial, and Crowley and Nordstr\"om compute it from a manifold with boundary by the use of the theorem of Stokes \cite[Introduction and Lemma~4.1]{CrowleyNordstrom}.
+
+A \emph{concordance} between two oriented links $L$ and $L'$ is, in this paper, a collection of disjoint, properly embedded, locally flat annuli in $S^3\times[0,1]$, each of which joins a component of $L\subset S^3\times\{0\}$ to one of $L'\subset S^3\times\{1\}$, such that the orientations fit. Smooth annuli are a special case.
+
+\begin{corollary}\label{cor:concordance}
+The nullity $\nu$ and the tensor $R$ on $H^1(\Sigma;\Q)$ are invariants of concordance. If $L$ and $L'$ are concordant links of nullity $2j$ for which $c_j\ne0$, then the numbers $|c_j|/|\Tors|$ of $L$ and $L'$ differ by a factor that is the square of a rational number.
+\end{corollary}
+\begin{proof}
+Let $\mathcal X$ be the double cover of $S^3\times[0,1]$ branched along the annuli. By Lemma~\ref{lem:cover} below it satisfies the hypothesis of Proposition~\ref{prop:cobordism}, and the first statement follows. Let $\Sigma'$ be the double branched cover for $L'$. The isomorphism between $H^1(\Sigma;\Q)$ and $H^1(\Sigma';\Q)$ need not map the lattice of integral classes of $\Sigma$ to that of $\Sigma'$. If $\mathsf C$ is the matrix that relates bases of the two lattices, then $\Topc(R^j/j!)$ changes by the factor $\det(\mathsf C)^2$. Now use Corollary~\ref{cor:C1}.
+\end{proof}
+
+We state the lemma for a manifold that is a little more general than $S^3\times[0,1]$, because this is convenient in Section~\ref{sec:slice}.
+
+\begin{lemma}\label{lem:cover}
+Let $Y$ be a compact connected oriented topological $4$-manifold whose boundary consists of two $3$-spheres, $\partial Y=-S_0\cup S_1$, and suppose that $H_*(Y,S_0;\Z)=0$. Let $A\subset Y$ be a union of disjoint, properly embedded, oriented, locally flat annuli, each of which joins $S_0$ to $S_1$. Then the double cover $\mathcal X$ of $Y$ branched along $A$ exists. It is a compact connected oriented topological $4$-manifold with the boundary $-X_0\cup X_1$, where $X_i$ is the double cover of $S_i$ branched along the link $A\cap S_i$. For $i=0,1$ we have $H_*(\mathcal X,X_i;\Z/2)=0$, and $H_*(\mathcal X,X_i;\Z)$ is finite of odd order in every degree.
+\end{lemma}
+\begin{proof}
+\emph{Construction.} The surface $A$ has a normal vector bundle, by \cite[Theorem~5.14]{FNOP}. The bundle is trivial, because every component of $A$ has a boundary \cite[Theorem~5.5 and Proposition~5.10]{FNOP}. So there is a closed neighbourhood $A\times D^2$ that meets $\partial Y$ in a tubular neighbourhood of the two links. Let $E$ be the closure of its complement, and $E_0=E\cap S_0$. The relative homology groups of the pairs $(Y,S_0)$, $(A,A\cap S_0)\times D^2$ and $(A,A\cap S_0)\times S^1$ are $0$. So $H_*(E,E_0;\Z)=0$ by the sequence of Mayer and Vietoris. In particular $H_1(E)=H_1(E_0)$ is free on the meridians. Let $\tilde E\to E$ be the double cover for the homomorphism $H_1(E)\to\Z/2$ that maps every meridian to $1$. This homomorphism has the value $1$ on the circles $\{a\}\times S^1$. We choose the trivialisation of the normal bundle over each annulus such that the value on the core of $A\times\{1\}$ is $0$. If it is $1$, we change the trivialisation by one full twist along the core. Then the part of $\tilde E$ over $A\times S^1$ is $A\times S^1$ with the map $(a,\zeta)\mapsto(a,\zeta^2)$. So we get $\mathcal X$ from $\tilde E$ and $A\times D^2$ by gluing, with the map $(a,\zeta)\mapsto(a,\zeta^2)$ on $A\times D^2$. It is a topological manifold, and its boundary is as stated.
+
+\emph{Homology.} For the double cover $\tilde E\to E$ the singular chains with coefficients in $\Z/2$ form an exact sequence $0\to C_*(E)\to C_*(\tilde E)\to C_*(E)\to0$. The first map sends a simplex to the sum of its two lifts, and the second one is the projection. The same holds for $E_0$ and its preimage $\tilde E_0$, and for the relative chains. So $H_*(E,E_0;\Z/2)=0$ gives $H_*(\tilde E,\tilde E_0;\Z/2)=0$, and the sequence of Mayer and Vietoris gives $H_*(\mathcal X,X_0;\Z/2)=0$. The groups $H_*(\mathcal X,X_0;\Z)$ are finitely generated \cite[Corollary~3.18]{FNOP}, and their tensor products with $\Z/2$ are $0$. So they are finite of odd order. By duality $H_*(Y,S_1;\Z)=0$, and the same argument applies to $X_1$.
+\end{proof}
+
+\subsection{The signed limits of concordant links}\label{sec:signed}
+For a link $L$ of even nullity $\nu=2j$ put
+\[
+\hat c(L)=i^{-\sign(L)}\,\lim_{s\to i}\frac{V_L}{(t+1)^j}=(-12)^j\,|\Tors|\cdot\Topc\bigl(R^j/j!\bigr).
+\]
+The second equation is Corollary~\ref{cor:C1}. So $\hat c(L)$ is an integer with $|\hat c(L)|=|c_j|$, and with its sign it depends only on the oriented manifold $\Sigma$. We need a lemma on $3$-manifolds.
+
+\begin{lemma}\label{lem:square}
+Let $\mathcal X$ be a compact connected oriented topological $4$-manifold with the boundary $-X_0\cup X_1$, where $X_0$ and $X_1$ are closed connected oriented $3$-manifolds and both inclusions are isomorphisms in rational homology. Then the product of the orders of the torsion subgroups of $H_1(X_0;\Z)$ and $H_1(X_1;\Z)$ is a square.
+\end{lemma}
+\begin{proof}
+All homology groups have integer coefficients unless we say otherwise. Let $\theta_i$ be the order of the torsion subgroup of $H_1(X_i)$, and $\Theta_m$ that of $H_m(\mathcal X)$. Let $\varphi\colon K_1\to K_2$ be a homomorphism of finitely generated abelian groups that is an isomorphism over $\Q$. Let $\operatorname{ind}(\varphi)$ be the index of the image of $K_1/\mathrm{torsion}$ in $K_2/\mathrm{torsion}$. Then the kernel and the cokernel of $\varphi$ are finite, and
+\[
+\frac{|\coker\varphi|}{|\ker\varphi|}=\frac{|\text{torsion of }K_2|}{|\text{torsion of }K_1|}\cdot\operatorname{ind}(\varphi).
+\]
+Let $\mathsf k_i$ and $\mathsf m_i$ be these indices for $H_1(X_i)\to H_1(\mathcal X)$ and for $H_2(X_i)\to H_2(\mathcal X)$.
+
+\emph{The relative groups.} The group $H_2(X_i)\cong H^1(X_i)$ has no torsion, so $H_2(X_i)\to H_2(\mathcal X)$ is injective. Let $\rho_i$ be the order of the kernel of $H_1(X_i)\to H_1(\mathcal X)$. Since $X_i$ and $\mathcal X$ are connected, the exact sequence of the pair gives
+\[
+|H_1(\mathcal X,X_i)|=\rho_i\,\frac{\Theta_1\mathsf k_i}{\theta_i},\qquad|H_2(\mathcal X,X_i)|=\rho_i\,\Theta_2\,\mathsf m_i,\qquad\text{so}\quad\frac{|H_1(\mathcal X,X_i)|}{|H_2(\mathcal X,X_i)|}=\frac{\Theta_1\,\mathsf k_i}{\theta_i\,\Theta_2\,\mathsf m_i}.
+\]
+
+\emph{Duality.} We have $H_k(\mathcal X,X_0)\cong H^{4-k}(\mathcal X,X_1)$. Since these groups are finite, the last one is isomorphic to $\operatorname{Ext}(H_{3-k}(\mathcal X,X_1),\Z)$, which has the order of $H_{3-k}(\mathcal X,X_1)$. So $|H_1(\mathcal X,X_0)|=|H_2(\mathcal X,X_1)|$ and $|H_2(\mathcal X,X_0)|=|H_1(\mathcal X,X_1)|$. Hence the product of the quotients above for $i=0$ and $i=1$ is $1$, that is,
+\begin{equation}\tag{C3}\label{eq:dual}
+\theta_0\,\theta_1=\Bigl(\frac{\Theta_1}{\Theta_2}\Bigr)^2\cdot\frac{\mathsf k_0\,\mathsf k_1}{\mathsf m_0\,\mathsf m_1}.
+\end{equation}
+
+\emph{The relation of $\mathsf m_i$ and $\mathsf k_i$.} The fundamental classes of $X_0$ and $X_1$ have the same image $\xi$ in $H_3(\mathcal X;\Q)$. Consider the map $H^1(\mathcal X;\Q)\to H_2(\mathcal X;\Q)$, $a\mapsto a\cap\xi$. By naturality $a\cap\xi$ is the image of $a|_{X_i}\cap[X_i]$, for both $i$. So the map is an isomorphism, and it maps the lattice $\mathcal H_i$ of the classes $a$ whose restriction to $X_i$ is integral onto the image of $H_2(X_i)$. The lattice $H^1(\mathcal X;\Z)=\Hom(H_1(\mathcal X),\Z)$ is contained in $\mathcal H_i$ with the index $\mathsf k_i$, because the image of $H_1(X_i)$ has the index $\mathsf k_i$ in $H_1(\mathcal X)$ modulo torsion. Let $\mathsf c$ be the index of the image of $H^1(\mathcal X;\Z)$ in $H_2(\mathcal X)$ modulo torsion, a positive rational number that is defined as the quotient of two indices of lattices. Then $\mathsf c=\mathsf m_i\,\mathsf k_i$ for $i=0,1$. So $\mathsf m_0\mathsf m_1=\mathsf c^2/(\mathsf k_0\mathsf k_1)$, and \eqref{eq:dual} becomes
+\[
+\theta_0\,\theta_1=\Bigl(\frac{\Theta_1\,\mathsf k_0\,\mathsf k_1}{\Theta_2\,\mathsf c}\Bigr)^2 .
+\]
+An integer that is the square of a rational number is the square of an integer.
+\end{proof}
+
+\begin{theorem}\label{thm:concordance}
+Let $L$ and $L'$ be concordant oriented links.
+\begin{enumerate}
+\item[\textup{(a)}] They have the same nullity $\nu$. From now on let $\nu=2j$ be even.
+\item[\textup{(b)}] We have $\hat c(L)=0$ if and only if $\hat c(L')=0$.
+\item[\textup{(c)}] If these integers are not $0$, then they have the same sign, and their quotient is $(p/q)^2$ with odd integers $p,q$. So the same power of $2$ divides $c_j$ for $L$ and for $L'$.
+\item[\textup{(d)}] We have $\sign(L)=\sign(L')$. So the quotient of the two limits of $V/(t+1)^j$ is $(p/q)^2$ too.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Let $X_0=\Sigma$ and $X_1=\Sigma'$ be the double branched covers for $L$ and $L'$, and let $\mathcal X$ be the double cover of $S^3\times[0,1]$ branched along the annuli. By Lemma~\ref{lem:cover} we can apply Lemma~\ref{lem:square}, and we use the notation of its proof. Part (a) is contained in Corollary~\ref{cor:concordance}.
+
+\emph{The lattices.} By Proposition~\ref{prop:cobordism} the tensors $R$ of $X_0$ and $X_1$ come from one tensor on $H^1(\mathcal X;\R)$. Let $\mathsf t$ be the value of $\Topc(R^j/j!)$ for a basis of $H^1(\mathcal X;\Z)$. A basis of $H^1(\mathcal X;\Z)$ arises from a basis of $\mathcal H_i$ by a matrix with the determinant $\pm\mathsf k_i$. So the value for a basis of $\mathcal H_i$ is $\mathsf t/\mathsf k_i^2$, and
+\[
+\hat c=(-12)^j\,\theta_i\,\mathsf t/\mathsf k_i^2\qquad\text{for }i=0\ (L)\text{ and }i=1\ (L').
+\]
+This gives (b). If $\mathsf t\ne0$, the quotient $\hat c(L)/\hat c(L')$ is
+\begin{equation}\tag{C4}\label{eq:quotient}
+\frac{\theta_0}{\theta_1}\cdot\Bigl(\frac{\mathsf k_1}{\mathsf k_0}\Bigr)^2 .
+\end{equation}
+It is positive. By Lemma~\ref{lem:square}, $\theta_0\theta_1$ is a square, so $\theta_0/\theta_1$ is the square of a rational number, and so is \eqref{eq:quotient}.
+
+\emph{Odd integers.} By Lemma~\ref{lem:cover} the groups $H_*(\mathcal X,X_i;\Z)$ are finite of odd order. So $H_1(X_i)\to H_1(\mathcal X)$ becomes an isomorphism after the tensor product with the ring of the fractions with odd denominators. Hence $\mathsf k_i$ is odd, and the same power of $2$ divides $\theta_0$ and $\theta_1$. This gives (c), since $|c_j|=|\hat c|$.
+
+(d) The signature of oriented links is an invariant of concordance. For locally flat annuli this is a theorem of Nagel and Powell \cite{NagelPowell}. For the convenience of the reader we give an argument that uses only $\mathcal X$. Let $F$ be a connected Seifert surface of $L$. The double cover $\mathcal Z$ of $D^4$ branched along a copy of $F$ that is pushed into $D^4$ has the signature $\sign(L)$. Let $F'$ and $\mathcal Z'$ be the same for $L'$. Then $\mathcal Z\cup\mathcal X\cup-\mathcal Z'$ is the double cover of $S^4$ branched along the closed connected oriented locally flat surface $S=F\cup A\cup-F'$. By Novikov's theorem on the additivity of the signature, its signature is $\sign(L)+\sign(\mathcal X)-\sign(L')$. Here $\sign(\mathcal X)=0$, because $H_2(\partial\mathcal X;\Q)\to H_2(\mathcal X;\Q)$ is onto. The surface $S$ has a trivial normal bundle, because its self-intersection number in $S^4$ is $0$. We choose the trivialisation such that a generator of the first cohomology group of the complement of $S$, with integer coefficients, restricts to the class of the projection $S\times S^1\to S^1$. This is possible, since the restriction has the value $1$ on the meridian, and a trivialisation can be changed by any map $S\to S^1$. So this projection extends to a map from the exterior of $S$ to $S^1$. Such a map that is transverse to a point shows that $S$ bounds a locally flat $3$-manifold in $S^4$; for transversality see \cite[Theorem~10.10]{FNOP}. We push this $3$-manifold into $D^5$. The double cover of $D^5$ branched along it is a compact oriented $5$-manifold with the boundary $\mathcal Z\cup\mathcal X\cup-\mathcal Z'$. So the signature of this manifold is $0$, and $\sign(L)=\sign(L')$.
+\end{proof}
+
+For $\nu=0$ this is the known statement that the product of the determinants of concordant links of nullity $0$ is a square, together with (d). If $c_{\nu/2}=0$, the theorem says nothing on later coefficients.
+
+\begin{corollary}\label{cor:invariants}
+For links of even nullity $\nu=2j$ with $c_j\ne0$ the sign of $\hat c$, the exact power of $2$ that divides $c_j$, and the class of $|c_j|$ modulo squares of rational numbers are invariants of concordance.
+\end{corollary}
+
+By Lemma~\ref{lem:square} the statement on squares is equivalent to that of Corollary~\ref{cor:concordance}. The statements on the sign and on odd integers are additional.
+
+The \emph{mirror image} $L^*$ of an oriented link $L$ is its image under a reflection of $S^3$, with the orientation that the reflection carries over.
+
+\begin{corollary}\label{cor:mirror}
+Let $L$ be a link with $\nu\equiv2$ modulo $4$ and $c_{\nu/2}\ne0$. Then $L$ is not concordant to its mirror image, for any choice of the orientations of the components of $L$ and of the mirror image.
+\end{corollary}
+\begin{proof}
+The manifold $\Sigma$ does not depend on the orientations of the components, and neither does $\hat c$. For the mirror image $\Sigma$ has the opposite orientation, so $R$ changes its sign, and $\hat c(L^*)=(-1)^j\,\hat c(L)=-\hat c(L)$, since $j=\nu/2$ is odd. This contradicts Theorem~\ref{thm:concordance}(c).
+\end{proof}
+
+\begin{example}\label{ex:mirror}
+Let $L$ be the closure of the following braid on $4$ strands, where $i$ stands for $\sigma_i$ and $-i$ for $\sigma_i^{-1}$:
+\begin{gather*}
+-1\;\;3\;-1\;-2\;-1\;-2\;-1\;-2\;-1\;\;1\;-3\;\;1\;-2\;\;1\;\;1\;\;2\;-2\;\;1\;\;1\;\;2\;\;1\\
+2\;\;1\;\;2\;-1\;\;2\;\;3\;\;2\;-2\;-2\;-1\;-1\;-2\;-3 .
+\end{gather*}
+The link $L$ has four components, $\nu=2$, $|\Tors|=2$ and $\sign(L)=1$. With the components in the order of the strands $1,2,3,4$ at which they first appear, the linking numbers are
+\[
+\lk(1,2)=\lk(3,4)=0,\quad\lk(1,3)=2,\quad\lk(1,4)=-2,\quad\lk(2,3)=1,\quad\lk(2,4)=-2 .
+\]
+The limit of $V_L/(t+1)$ is $24\,i$, so $\hat c(L)=24$. Let $L''$ be the mirror image of $L$, in which the orientations of the third and the fourth component are reversed. Then $L''$ has the same linking numbers and the same signature $1$ as $L$, but $\hat c(L'')=-24$. So linking numbers and the signature do not exclude a concordance between $L$ and $L''$, and Corollary~\ref{cor:mirror} does. We did not compare other invariants, for example those of sublinks. These numbers were computed from the diagrams by computer.
+\end{example}
+
+\begin{remark}\label{rem:oddconc}
+Theorem~\ref{thm:concordance}(c) is false for odd nullity. For example, let $L$ be the closure of $\sigma_1^{-2}(\sigma_1\sigma_2)^{-6}$ on $3$ strands. We add a fourth strand and the factor $\gamma\sigma_2\gamma^{-1}$ with $\gamma=\sigma_3^{-1}\sigma_2\sigma_3^{-1}\sigma_2^{-3}\sigma_1^{-1}$ at the end of the word. Without this factor the fourth strand gives a trivial circle that is split from $L$, and the factor is a band that joins this circle to $L$. So the new link $L'$ is concordant to $L$. Both have $\nu=1$, and the absolute values of the limits of $V/(t+1)$ are $14$ and $302$, by computer. The number $14\cdot302$ is not a square. The obstruction of Corollary~\ref{cor:mirror} also has a limit that we cannot explain: for all $32{,}982$ links with $\nu=2$, signature $0$ and linking numbers $0$ that we made from commutators, $c_1$ was $0$.
+
+For odd nullity even the vanishing of the limit is not an invariant of concordance. Let $M$ be the closure of $\sigma_1^{12}(\sigma_1\sigma_2)^{-6}$ on $3$ strands, and let $M'$ be the closure of $\sigma_1^{12}(\sigma_1\sigma_2)^{-6}\cdot\gamma\sigma_3\gamma^{-1}$ on $4$ strands, now with $\gamma=\sigma_3\sigma_2^{-2}$. If we remove the middle letter $\sigma_3$, then $\gamma$ and $\gamma^{-1}$ cancel, and the fourth strand becomes a trivial circle that is split from $M$. The letter is a band that joins this circle to the component of the third strand. So $M$ and $M'$ are concordant, by smooth annuli. Both have three components, $\nu=1$, $|\Tors|=12$ and the signature $-3$. But
+\[
+V_M=t^{-6}(1+t^5)(1+t^7)
+\]
+has the order $2$ at $t=-1$, so its limit is $0$, and the limit of $V_{M'}/(t+1)$ is $96$, by computer. In Remark~\ref{rem:nu1} we have $\Delta''(1)=2$ for $M$ and $\Delta''(1)=18$ for $M'$. So the order of $V_L$ at $t=-1$ is not an invariant of concordance; see also \cite[Section~13.3]{PaperH}. The link $M$ is the mirror image of the link $K(1,-8)$ of Sakuma \cite[Example~1.5]{Sakuma}, see Section~\ref{sec:slicelit}. If we add $\nu-1$ split trivial circles to both links, we get concordant links of nullity $\nu$ with the orders $\nu+1$ and $\nu$, for every $\nu\ge1$. For even $\nu$ this agrees with Theorem~\ref{thm:concordance}(b), since $c_{\nu/2}=0$ for both links. The question whether the order is an invariant was asked by Eisermann \cite[Question~7.10]{Eisermann} and by du Preez, Silva, Yu and Gong \cite[Question~7.2]{DSYG}. We did not find this answer in print. It is a short consequence of Sakuma's example. The search that Section~\ref{sec:open} describes did not cover it. For this answer we made only a short search (web and arXiv, 27 December 2026) and found none; the report \cite{DSYG} of 2025 still asks the question. Eisermann asks the question for a family of polynomials $V_N$ with $N$ prime, where $V_2$ is the Jones polynomial. We show nothing for $N\ge3$.
+\end{remark}
+
+\subsection{Greatest common divisors}\label{sec:gcd}
+\begin{theorem}\label{thm:gcd}
+Let $j\ge1$.
+\begin{enumerate}
+\item[\textup{(a)}] For every link of nullity $2j$ the number $6\cdot2^j$ divides $c_j$. If $|\Tors|$ is odd, then $3\cdot4^j$ divides $c_j$.
+\item[\textup{(b)}] The number $6\cdot2^j$ is the greatest common divisor of the numbers $c_j$ of all links of nullity $2j$. The number $3\cdot4^j$ is the greatest common divisor for the links of nullity $2j$ with odd $|\Tors|$, and also for those with $|\Tors|=1$.
+\end{enumerate}
+\end{theorem}
+The proof quotes two statements from the companion paper \cite{PaperF}, a preprint that has not been refereed either: \F{Proposition~8.3} for the factor $3$ in (a), and \F{Proposition~13.2} for the exact power of $3$ in (b). Their proofs are long, and we do not repeat them here. For $j\le3$ and for every $j$ that is not divisible by $3$ we give another proof of (a) below, and for $j\le3$ also of (b).
+
+\begin{center}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+$\nu$ & $2$ & $4$ & $6$ & $8$ & $10$\\
+\midrule
+greatest common divisor for all links & $12$ & $24$ & $48$ & $96$ & $192$\\
+greatest common divisor for odd $|\Tors|$ & $12$ & $48$ & $192$ & $768$ & $3072$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{proof}
+\emph{The powers of $2$ in (a).} We use the basis of $H^1(\Sigma;\Z)$ and the forms from the beginning of this section, for which $\bar\ell=2\ell$ is integral. By \eqref{eq:Qint},
+\begin{equation}\tag{C5}\label{eq:q}
+Q=2q,\qquad q=3\bar\ell-S,\qquad S(a,b;c,d)=\bar\ell(ab;cd)+\bar\ell(bc;ad)+\bar\ell(ca;bd).
+\end{equation}
+The tensor $q$ is an integral combination of products of two generators of $\K^*$ in the first and two in the second factor. Such products commute and have the square $0$. So $q^j/j!$ is a sum over sets of $j$ different products, and it is integral. Hence
+\[
+c_j=\pm|\Tors|\cdot2^j\cdot\Topc(q^j/j!)
+\]
+is divisible by $2^j\,|\Tors|$. If $|\Tors|$ is even, then $2^{j+1}$ divides $c_j$. If $|\Tors|$ is odd, then $a\cup b=0$ over $\Z$ by Lemma~\ref{lem:half}. So $\ell$ is integral on the basis, $\bar\ell$ is even, $q$ is twice an integral tensor, and $4^j$ divides $c_j$. Since $j\ge1$, $2^{j+1}$ divides $4^j$.
+
+\emph{The factor $3$ in (a).} The dimension $d$ of $\Hom(H_1(\Sigma;\Z),\mathbb F_3)$ over the field $\mathbb F_3$ with three elements is at least $\nu=2j$. By \F{Proposition~8.3}, applied with the number $2j$ in the place of $d$, the coefficient $c_j$ is divisible by $3^{2j-2j+1}=3$.
+
+\emph{Part (b).} It is enough to find for each prime a link in which this prime does not divide $c_j$ to a higher power than in (a).
+\begin{itemize}
+\item \emph{Primes $p\ge5$.} The connected sum of $j$ copies of $T(3,6)$ has nullity $2j$, $|\Tors|=1$ and $|c_j|=12^j$, by Proposition~\ref{prop:torus}(2) and because $V$ is multiplicative.
+\item \emph{The prime $3$.} By \F{Proposition~13.2} there is for every $j\ge1$ a link with $H_1(\Sigma;\Z)\cong\Z^{2j}$ for which $c_j$ is divisible by $3$ and not by $9$. It has $|\Tors|=1$.
+\item \emph{The prime $2$, $|\Tors|=1$.} For $T(2j+1,4j+2)$ we have $|c_j|=4^j\,(2j+1)!!$ by Proposition~\ref{prop:torus}(2).
+\item \emph{The prime $2$, all links.} For $T(2k,2k)$ with $k=j+1$ we have $|c_j|=(2k)!/k!=2^{j+1}(2k-1)!!$ by Proposition~\ref{prop:torus}(1).\qedhere
+\end{itemize}
+\end{proof}
+
+\emph{Part (b) without \cite{PaperF} for $j\le3$.} For $j=1$ and $j=2$ see Proposition~\ref{prop:values} and the text after its proof. For $j=3$ the values from Proposition~\ref{prop:torus} are, with $|\Tors|=1$, $6720$ for $T(7,14)$, $1728$ for three copies of $T(3,6)$ and $2880$ for $T(5,10)\cs T(3,6)$, with the greatest common divisor $192$; and for all links $1680$ for $T(8,8)$, $1728$ for three copies of $T(4,4)$ and $1440$ for $T(6,6)\cs T(4,4)$, with the greatest common divisor $48$.
+
+\emph{The factor $3$ without \cite{PaperF} for $3\nmid j$ and for $j=3$.} The function $S$ in \eqref{eq:q} is totally alternating: it is alternating in $c,d$ and in $a,b$ by the symmetry of $\bar\ell$ in the two pairs, and it does not change under cyclic permutations of $a,b,c$. It has integral values on the basis, and $\Topc(q^j/j!)\equiv(-1)^j\,\Topc(S^j/j!)$ modulo $3$, since only integral terms occur if one expands $(3\bar\ell-S)^j/j!$. So the factor $3$ follows from the following lemma.
+
+\begin{lemma}\label{lem:three}
+Let $\alpha$ be an alternating $4$-form with integral values on a lattice of rank $2j$, regarded as a function $\alpha(ab;cd)$ of two pairs. If $j$ is not divisible by $3$, or if $j=3$, then $\Topc(\alpha^j/j!)$ is divisible by $3$.
+\end{lemma}
+\begin{proof}
+We write $\alpha$ as an element of degree $4$ of the exterior algebra on generators $e_1,\dots,e_{2j}$. We replace $e_i$ by $u_i+rv_i$, with a variable $r$ and with generators $u_i,v_i$ of a new exterior algebra, and write
+\[
+\alpha(u+rv)=\alpha_0+r\alpha_1+r^2\alpha_2+r^3\alpha_3+r^4\alpha_4 .
+\]
+Here $\alpha_k$ has the degree $4-k$ in the $u_i$ and $k$ in the $v_i$, and integral coefficients. The element $\alpha_2$ is $\alpha$ as a function of two pairs. So $\Topc(\alpha^j/j!)$ is, up to a sign, the coefficient of $\alpha_2^j/j!$ at the product of all $u_i$ and $v_i$.
+
+\emph{The case $3\nmid j$.} Let $\partial$ be the derivation of the exterior algebra with $\partial v_i=u_i$ and $\partial u_i=0$. The homomorphism that maps $v_i$ to $v_i+hu_i$ and fixes $u_i$ maps $\alpha(u+rv)$ to $\alpha((1+rh)u+rv)=\sum_kr^k(1+rh)^{4-k}\alpha_k$. The derivative at $h=0$ gives $\partial\alpha_{k+1}=(4-k)\,\alpha_k$. So $\partial\alpha_3=2\alpha_2$ and $\partial\alpha_2=3\alpha_1$. The element $\alpha_3\cdot\alpha_2^{j-1}/(j-1)!$ has the degree $2j+1$ in the $v_i$, so it is $0$. We apply $\partial$. All $\alpha_k$ have even degree, so they commute, and
+\[
+2j\cdot\frac{\alpha_2^j}{j!}=-3\,\alpha_1\alpha_3\,\frac{\alpha_2^{j-2}}{(j-2)!},
+\]
+where the right side is $0$ for $j=1$. The elements $\alpha_2^m/m!$ are integral. So $3$ divides $2j$ times the coefficient in question.
+
+\emph{The case $j=3$.} We show that $\Topc(\alpha^3/3!)=\pm6\operatorname{Pf}(\alpha)$, where $\operatorname{Pf}$ is the Pfaffian of $\alpha$, regarded as an alternating $2$-form on the dual lattice by the isomorphism of $\Lambda^4$ with the dual of $\Lambda^2$. Both sides are polynomials of degree $3$ in the coefficients of $\alpha$ that are invariant under $\mathrm{SL}_6(\Z)$, hence under $\mathrm{SL}_6(\mathbb C)$. The invariant polynomials of degree $3$ on alternating $2$-forms in dimension $6$ are the multiples of the Pfaffian. So one example is enough. Let $\epsilon_i=e_{2i-1}e_{2i}$ and $\alpha=\epsilon_1\epsilon_2+\epsilon_1\epsilon_3+\epsilon_2\epsilon_3$, which has the Pfaffian $\pm1$. The substitution maps $\epsilon_i$ to $a_i+rb_i+r^2c_i$ with
+\[
+a_i=u_{2i-1}u_{2i},\qquad b_i=u_{2i-1}v_{2i}+v_{2i-1}u_{2i},\qquad c_i=v_{2i-1}v_{2i}.
+\]
+Put $\varpi_i=a_ic_i$. Then $b_i^2=-2\varpi_i$, and $a_i^2=c_i^2=a_ib_i=b_ic_i=0$. We have $\alpha_2=x_{12}+x_{13}+x_{23}$ with $x_{ik}=a_ic_k+c_ia_k+b_ib_k$. The product $\varpi_1\varpi_2\varpi_3$ contains exactly two factors with each index. So in $\alpha_2^3/3!$ only $x_{12}x_{13}x_{23}$ contributes. Its coefficient at $\varpi_1\varpi_2\varpi_3$ is the trace of the third power of the linear map on the span of $a,b,c$ that has the eigenvalue $1$ on $a$ and $c$ and the eigenvalue $-2$ on $b$. This is $1+1-8=-6$.
+\end{proof}
+
+For $j=6,9,\dots$ we have no proof by this algebra alone. The proof of Theorem~\ref{thm:gcd} does not need one.

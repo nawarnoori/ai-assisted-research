@@ -1,0 +1,7 @@
+s25_1 B3.f.f mu 4 crossings 420 alex 3 milnor<=4 not computed order 3 states 208012
+s25_2 B3.f.f mu 4 crossings 246 alex 3 milnor<=4 None order 3 states 181258
+s25_3 B3.f.f mu 4 crossings 290 alex 3 milnor<=4 None order 3 states 117572
+s25_4 B3.f.f mu 4 crossings 252 alex 3 milnor<=4 None order 3 states 208012
+s25_5 B3.f.f mu 4 crossings 340 alex 3 milnor<=4 not computed order 3 states 208000
+s25_6 B3.f.f mu 4 crossings 224 alex 3 milnor<=4 None order 3 states 181258
+s25_7 B3.f.f mu 4 crossings 314 alex 3 milnor<=4 None order 3 states 208012

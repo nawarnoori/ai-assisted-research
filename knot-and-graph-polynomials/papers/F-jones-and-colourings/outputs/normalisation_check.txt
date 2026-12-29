@@ -1,0 +1,12 @@
+T2_5               V(-1) = 5, q_1 = 24, |q_1/(6 q_0)| = 4/5; |sign|/4 = 1, Dedekind sum s(1,5) = 1/5; agrees: True
+T2_7               V(-1) = -7, q_1 = -48, |q_1/(6 q_0)| = 8/7; |sign|/4 = 3/2, Dedekind sum s(1,7) = 5/14; agrees: True
+T2_9               V(-1) = 9, q_1 = 80, |q_1/(6 q_0)| = 40/27; |sign|/4 = 2, Dedekind sum s(1,9) = 14/27; agrees: True
+T2_11              V(-1) = -11, q_1 = -120, |q_1/(6 q_0)| = 20/11; |sign|/4 = 5/2, Dedekind sum s(1,11) = 15/22; agrees: True
+K5_2               V(-1) = -7, q_1 = -24, |q_1/(6 q_0)| = 4/7; |sign|/4 = 1/2, Dedekind sum s(2,7) = 1/14; agrees: True
+K6_1               V(-1) = 9, q_1 = 8, |q_1/(6 q_0)| = 4/27; |sign|/4 = 0, Dedekind sum s(2,9) = 4/27; agrees: True
+fig8               V(-1) = 5, q_1 = 0, |q_1/(6 q_0)| = 0; |sign|/4 = 0, Dedekind sum s(2,5) = 0; agrees: True
+T4_4               first Betti number 2, c_0 = 0, |c_1| = 12
+T3_6               first Betti number 2, c_0 = 0, |c_1| = 12
+pretzel_2_3_6_-1   first Betti number 1, c_0 = 0, |c_1| = 11
+trefoil_and_unknot first Betti number 1, c_0 = 0, |c_1| = 3
+fig8_and_unknot    first Betti number 1, c_0 = 0, |c_1| = 5

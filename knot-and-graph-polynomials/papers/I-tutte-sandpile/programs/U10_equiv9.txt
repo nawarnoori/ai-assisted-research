@@ -1,0 +1,9 @@
+distinct cases with b>=3: 7796; orders of R_G and of its diagonal differ (both cut at b): 0
+b=3 TheoremB-fails=false LV-fails=false curve-fails=false: 6726
+b=4 TheoremB-fails=false LV-fails=false curve-fails=false: 666
+b=4 TheoremB-fails=true LV-fails=true curve-fails=true: 312
+b=5 TheoremB-fails=false LV-fails=false curve-fails=false: 24
+b=5 TheoremB-fails=true LV-fails=true curve-fails=true: 59
+b=6 TheoremB-fails=false LV-fails=false curve-fails=false: 2
+b=6 TheoremB-fails=true LV-fails=true curve-fails=true: 7
+LV holds, Theorem B fails: 0

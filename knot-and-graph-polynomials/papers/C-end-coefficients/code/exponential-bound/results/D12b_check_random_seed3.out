@@ -1,0 +1,32 @@
+worst-case left-hand sides at the weights, in exact fractions:
+  I1     0.970370
+  I2     0.892229
+  I3     0.999405
+  I4.0   0.848127
+  I4.b   0.967184
+  I4.b0  0.757817
+  I4.c   0.998321
+  N.a1   0.587694
+  N.a2   0.902487
+  N.c    0.963526
+  S1     1.000000
+  S2     0.900067
+  T.a2   0.849466
+  T.a3   0.995168
+weights: t = 1000/1677, b = 2000/1677, g = 263/250, a = 1.065388, rate 1/t = 1.677000
+reduced connected pictures checked: 7360
+  case I1        6798 times, largest factor from the claimed losses 0.970370
+  case I2       29018 times, largest factor from the claimed losses 0.892229
+  case I3         527 times, largest factor from the claimed losses 0.999405
+  case I4.0       866 times, largest factor from the claimed losses 0.848127
+  case I4.b       451 times, largest factor from the claimed losses 0.967184
+  case I4.b0        3 times, largest factor from the claimed losses 0.757817
+  case I4.c       690 times, largest factor from the claimed losses 0.998321
+  case N.a1        20 times, largest factor from the claimed losses 0.587694
+  case N.a2       164 times, largest factor from the claimed losses 0.902487
+  case N.c         56 times, largest factor from the claimed losses 0.920564
+  case S1         240 times, largest factor from the claimed losses 1.000000
+  case S2        1976 times, largest factor from the claimed losses 0.900067
+  case T.a2       437 times, largest factor from the claimed losses 0.849466
+  case T.a3        54 times, largest factor from the claimed losses 0.995168
+largest |f|/bound = 0.8922 at (rank, |X|, |Y|, f) = (2, 3, 3, 2)

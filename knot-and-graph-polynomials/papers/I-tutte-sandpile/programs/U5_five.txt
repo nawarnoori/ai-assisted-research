@@ -1,0 +1,3 @@
+$ U5_check five
+planar graph with d=2 at p=5 and f_1 not divisible by 5, after 93747 graphs (120 with d=2): [(0, 1), (0, 2), (2, 3), (1, 3), (3, 0), (2, 1), (0, 4), (0, 2), (3, 5), (0, 3), (3, 6), (0, 1)] K [5, 10] N10 183 N01 111 f_1 294
+exit 0

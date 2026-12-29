@@ -1,0 +1,97 @@
+\section{Two components with any linking number}\label{sec:twocomp}
+
+In this section $L=K_1\cup K_2$ has two components and the linking number $l$. The condition \eqref{eq:M} is not assumed.
+
+\subsection{The invariant \texorpdfstring{$\lambda$}{lambda}}
+Let $\nabla_L(z)=\sum a_k(L)z^k$ be the Conway polynomial with the skein relation $\nabla_{L_+}-\nabla_{L_-}=z\nabla_{L_0}$. We use the following classical facts. For two components $a_1$ is the linking number. So for a knot, $a_2$ changes at a crossing by the linking number of the two components of $L_0$. For three components $a_2$ is the sum of the three products of two of the linking numbers. Moreover, $V_K(-1)=\nabla_K(2i)$ for a knot, and $|V_L(-1)|=|\nabla_L(2i)|$ for every link. Put
+\begin{equation}\label{eq:lambda}
+\lambda(L)=a_3(L)-l\,\bigl(a_2(K_1)+a_2(K_2)\bigr).
+\end{equation}
+This is the invariant of Kirk and Livingston \cite{KirkLivingston}, also called the generalised Sato--Levine invariant. The addendum to \cite{KirkLivingston} attributes the formula to Kanenobu, Miyazawa and Tani; it is also in Matveev and Polyak \cite[Corollary~7.3]{MatveevPolyak}. (The proof of Theorem~6.3 in \cite{KirkLivingston} displays the skein relation with $-z$; the formulas that follow it there, and the formula of the addendum, belong to the relation with $+z$, which we use.)
+
+If $l=0$, then $\lambda=a_3$, and this is up to sign the Sato--Levine invariant and the Milnor invariant $\bar\mu(1122)$. This is due to Cochran \cite{Cochran85,Cochran90}; we take it from Cochran and Tweedy \cite[Sections~1 and~4]{CochranTweedy}. The sign plays no role below.
+
+\subsection{The expansion at \texorpdfstring{$t=1$}{t=1}}
+For a link $L$ with $c$ components put $N_L=(-1)^{c-1}s^{c-1}V_L\in\Z[t,t^{-1}]$. For two components $W_L=N_L/(1+t)=N_L/(2+u)$. The skein relation of $V$ gives, for a crossing of a component with itself and for a crossing of two different components,
+\begin{align}
+N_{L_+}-N_{L_-}&=u\bigl((2+u)\,N_{L_-}-N_{L_0}\bigr),\label{eq:muself}\\
+N_{L_+}-N_{L_-}&=u\bigl((2+u)\,N_{L_-}-(1+u)\,N_{L_0}\bigr).\label{eq:mumixed}
+\end{align}
+For $t^{3l/2}$ we write the power series $(1+u)^{3l/2}$.
+
+\begin{lemma}\label{lem:muskein}
+Let $L=K_1\cup K_2$ have the linking number $l$. Then
+\[
+W_L-t^{3l/2}\,V_{K_1}V_{K_2}=\tfrac38\,l^2\,u^2+\Bigl(\tfrac32\lambda(L)+\tfrac l8-\tfrac{3l^2}8+\tfrac{7l^3}{16}\Bigr)u^3+\cdots .
+\]
+\end{lemma}
+\begin{proof}
+\emph{Step 1: the first two coefficients of $N$.} For a link with $c$ components
+\begin{equation}\label{eq:mulinear}
+N_L=2^{c-1}+\bigl((c-1)2^{c-2}+3\cdot2^{c-2}\cdot(\text{sum of the linking numbers})\bigr)u+\cdots .
+\end{equation}
+The constant term is $V_L(1)$ up to sign. For the trivial link $N=(2+u)^{c-1}$, and the formula is right. By \eqref{eq:muself} the linear coefficient changes by $2\cdot2^{c-1}-2^c=0$ at a crossing of a component with itself. By \eqref{eq:mumixed} it changes by $2\cdot2^{c-1}-2^{c-2}=3\cdot2^{c-2}$ at a crossing of two components.
+
+\emph{Step 2: three components.} Let $M=M_1\cup M_2\cup M_3$ have the linking numbers $p=\lk(M_1,M_3)$, $q=\lk(M_2,M_3)$ and $r=\lk(M_1,M_2)$, and let $p+q=l$. Put
+\[
+G=N_M-(2+u)\,N_{M_1\cup M_2}\,V_{M_3}=G_0+G_1u+G_2u^2+\cdots .
+\]
+By \eqref{eq:mulinear}, $G_0=0$ and $G_1=6l$. We claim that
+\begin{equation}\label{eq:G2}
+G_2=6(p^2+q^2)+3(p+q)+9r(p+q)+9pq=6l^2-3pq+3l+9rl .
+\end{equation}
+If $M_3$ is split from the other two components, then $G=0$. We change a crossing of $M_1$ with $M_3$ such that $p$ becomes $p+1$. The second term of $G$ does not change. In \eqref{eq:mumixed} the link $L_-$ has the linear coefficient $4+6(p+q+r)$, and $L_0$ has two components with the linking number $q+r$. So $G_2$ grows by
+\[
+2\bigl(4+6(p+q+r)\bigr)+4-\bigl(1+3(q+r)\bigr)-2=9+12p+9q+9r ,
+\]
+and so does the right side of \eqref{eq:G2}. The same holds with $M_1$ and $M_2$ interchanged. By such changes one gets from a link in which $M_3$ is split to the given link.
+
+\emph{Step 3: a crossing of $K_1$ with itself.} Let $\Phi(L)$ be the left side in the lemma, let $M_1,M_2$ be the two components of the smoothing of $K_1$, and let $M_3=K_2$. By \eqref{eq:muself} for $L$ and for $K_1$, and because $l$ does not change,
+\[
+\Phi(L_+)-\Phi(L_-)=u(2+u)\,\Phi(L_-)-u\,H,\qquad H=\frac G{2+u}+N_{M_1\cup M_2}V_{M_3}\bigl(1-t^{3l/2}\bigr).
+\]
+From \eqref{eq:mulinear}, \eqref{eq:G2} and $V_{M_3}=1+O(u^2)$ we get $H_0=0$, $H_1=3l-3l=0$ and
+\[
+H_2=\tfrac12G_2-\tfrac14G_1-2\tbinom{3l/2}2-\tfrac{3l}2(1+3r)=\tfrac34l^2-\tfrac32pq .
+\]
+So if the coefficients $\Phi_0$ and $\Phi_1$ are $0$ and $\Phi_2=\frac38l^2$ for one of the links $L_+,L_-$, then the same holds for the other one, and $\Phi_3(L_+)-\Phi_3(L_-)=2\Phi_2-H_2=\frac32pq$. On the other side, $a_3(L)$ changes by $a_2(M)=pq+pr+qr$, and $a_2(K_1)$ changes by $r$. So $\lambda$ changes by $pq+rl-lr=pq$. (This is the formula of Kirk and Livingston for the change of $\lambda$.) So both sides of the lemma change in the same way.
+
+\emph{Step 4: one link for each $l$.} We can change any link with linking number $l$ into the torus link $T(2,2l)$ with parallel strands by changing crossings of components with themselves. Indeed, first we make $K_2$ unknotted. Then $K_1$ is homotopic, in the solid torus $S^3\setminus K_2$, to $l$ times the core, and so any two such $K_1$ are related by crossing changes of $K_1$. For $T(2,2l)$, with $l\in\Z$, we have
+\[
+N=t^l+\frac{t^{l+2}+t^{3l+1}}{1+t},\qquad V_{T(2,2l+1)}=t^l+\frac{t^{l+2}-t^{3l+2}}{1+t},\qquad a_3=\frac{l^3-l}6 .
+\]
+The first two formulas hold for $l=0$. The skein relations for the braids $\sigma_1^{m}$ are $N_{T(2,2l+2)}=t^2N_{T(2,2l)}-t(t-1)V_{T(2,2l+1)}$ and $V_{T(2,2l+1)}=t^2V_{T(2,2l-1)}-(t-1)N_{T(2,2l)}$, and the two formulas satisfy them. The third one holds because $a_2(T(2,2l+1))=l(l+1)/2$. The expansion of $N$ is $2+(1+3l)u+3l^2u^2+\frac{5l^3-3l^2}2u^3+\cdots$. The components are trivial, so $\lambda=a_3$, and
+\[
+\frac N{2+u}-(1+u)^{3l/2}=\tfrac38l^2u^2+\bigl(\tfrac{11}{16}l^3-\tfrac38l^2-\tfrac l8\bigr)u^3+\cdots .
+\]
+Since $\frac32\cdot\frac{l^3-l}6+\frac l8+\frac{7l^3}{16}=\frac{11}{16}l^3-\frac l8$, this is the lemma for $T(2,2l)$.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:mu}}\label{sec:muproof}
+Let $V_L(-1)=0$. Then $1+t$ divides $N_L$, so $W_L\in\Z[t,t^{-1}]$. Moreover, $\nabla_L(2i)=0$. Division by $2i$ gives
+\[
+l-4a_3(L)+16a_5(L)-\cdots=0 .
+\]
+So $l=4k$ with an integer $k$. (If $l=0$, this also shows that $4$ divides $a_3(L)$.) Put
+\[
+\Phi=W_L-t^{6k}V_{K_1}V_{K_2}\in\Z[t,t^{-1}].
+\]
+By Lemma~\ref{lem:muskein}, $\Phi$ is divisible by $(t-1)^2$, and the quotient has the value $\frac38l^2=6k^2$ at $t=1$, which is even. We have $\Phi(\omega)=1-1=0$. Since $l$ is even, $L$ is proper, so $\Phi(i)=\pm1\mp1\in\{0,\pm2\}$. By Lemma~\ref{lem:division},
+\[
+\Phi=(t-1)^2(t^2+t+1)(t^2+1)\,Q,\qquad Q\in\Z[t,t^{-1}],\quad Q(1)=k^2 .
+\]
+Put $q_1=Q'(1)$. This is an integer. The coefficient of $u^3$ in $\Phi$ is $6q_1+12k^2$, because $(t^2+t+1)(t^2+1)=6+12u+\cdots$. We compare this with Lemma~\ref{lem:muskein} for $l=4k$ and get
+\[
+q_1=\frac{\lambda}4+\frac k{12}-3k^2+\frac{14}3k^3=\frac{\lambda-k}4+\frac{k-9k^2+14k^3}3 .
+\]
+The last fraction is an even integer, because $k-9k^2+14k^3$ is divisible by $6$ for each residue of $k$ modulo $6$. So $4$ divides $\lambda-k$. At $t=-1$ the factor in front of $Q$ is $4\cdot1\cdot2=8$, and $Q(-1)\equiv Q(1)-2Q'(1)$ modulo $4$, because $(-1)^j\equiv1-2j$ modulo $4$. So
+\[
+W_L(-1)-V_{K_1}(-1)V_{K_2}(-1)=8\,Q(-1)\equiv8k^2-16q_1\equiv8k^2-4(\lambda-k)\equiv8k^2+4(\lambda-k)\pmod{32}.
+\]
+The last step holds because $8(\lambda-k)$ is divisible by $32$. This is \eqref{eq:rule}.
+
+If $l=0$, then $k=0$, $\lambda=a_3(L)$ and $Q(1)=0$. So $t-1$ divides $Q$, and $\Phi=(t-1)^3(t^2+t+1)(t^2+1)\,Q_0$ with $Q_0(1)=Q'(1)=a_3(L)/4$. \qed
+
+\begin{remark}\label{rem:linking}
+By \eqref{eq:rule} the difference $W_L(-1)-V_{K_1}(-1)V_{K_2}(-1)$ is $8k^2$ modulo $16$. So the congruence holds modulo $16$ if and only if $8$ divides $l$, and it holds modulo $8$ for all links with two components and $V_L(-1)=0$. For $l=\pm8$ the difference is $4(\lambda-k)$ modulo $32$, and both values $0$ and $16$ occur (Section~\ref{sec:examples}).
+\end{remark}

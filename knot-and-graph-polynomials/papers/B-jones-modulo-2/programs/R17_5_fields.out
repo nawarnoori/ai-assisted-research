@@ -1,0 +1,33 @@
+F_2 in F_4, the vector of the paper: isotropic, fixed by s1; z over F_p(t): True; words 13121, coincidences 5; u fixes v: True
+F_4, w=(1+t) t (t+om)/(1+om t): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_4, Frobenius in the involution, w=om(1+t): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_9, w=c(t-i), i=(0, 1), c=(1, 1): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_9, w=c(t-i), i=(0, 1), c=(2, 2): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_9, w=c(t-i), i=(0, 2), c=(1, 2): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_9, w=c(t-i), i=(0, 2), c=(2, 1): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(2, 0), c=(0, 1), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(2, 0), c=(0, 2): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(2, 0), c=(0, 3): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(2, 0), c=(0, 4), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(2, 0), c=(1, 2), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(2, 0), c=(1, 3), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(2, 0), c=(4, 2), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(2, 0), c=(4, 3), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(3, 0), c=(0, 1): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(3, 0), c=(0, 2), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(3, 0), c=(0, 3), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(3, 0), c=(0, 4): isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(3, 0), c=(2, 1), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(3, 0), c=(2, 4), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(3, 0), c=(3, 1), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_25, w=c(t-i), i=(3, 0), c=(3, 4), Frobenius: isotropic, fixed by s1; z over F_p(t): False; words 13121, coincidences 0
+F_2 in F_4, the vector of the paper: 117186 braid words of length <=7; fix v: 1138; all hypotheses: 102; of these not the identity: 14
+F_4, w=(1+t) t (t+om)/(1+om t): 117186 braid words of length <=7; fix v: 960; all hypotheses: 88; of these not the identity: 0
+F_4, Frobenius in the involution, w=om(1+t): 117186 braid words of length <=7; fix v: 960; all hypotheses: 88; of these not the identity: 0
+F_9, w=c(t-i), i=(0, 1), c=(1, 1): 117186 braid words of length <=7; fix v: 960; all hypotheses: 88; of these not the identity: 0
+F_9, w=c(t-i), i=(0, 1), c=(2, 2): 117186 braid words of length <=7; fix v: 960; all hypotheses: 88; of these not the identity: 0
+F_9, w=c(t-i), i=(0, 2), c=(1, 2): 117186 braid words of length <=7; fix v: 960; all hypotheses: 88; of these not the identity: 0
+F_25, w=c(t-i), i=(2, 0), c=(0, 1), Frobenius: 117186 braid words of length <=7; fix v: 960; all hypotheses: 88; of these not the identity: 0
+F_25, w=c(t-i), i=(2, 0), c=(0, 2): 117186 braid words of length <=7; fix v: 960; all hypotheses: 88; of these not the identity: 0
+F_25, w=c(t-i), i=(2, 0), c=(0, 3): 117186 braid words of length <=7; fix v: 960; all hypotheses: 88; of these not the identity: 0
+control: u over F_2 satisfies all hypotheses and is not the identity: True True

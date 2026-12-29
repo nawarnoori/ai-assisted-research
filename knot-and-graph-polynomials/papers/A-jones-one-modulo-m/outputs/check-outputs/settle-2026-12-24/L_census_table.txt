@@ -1,0 +1,48 @@
+03a_torus: lines 1, not read 0, V=1: 0;
+04a_hyp: lines 1, not read 0, V=1: 0;
+05a_hyp: lines 1, not read 0, V=1: 0;
+05a_torus: lines 1, not read 0, V=1: 0;
+06a_hyp: lines 3, not read 0, V=1: 0;
+07a_hyp: lines 6, not read 0, V=1: 0;
+07a_torus: lines 1, not read 0, V=1: 0;
+08a_hyp: lines 18, not read 0, V=1: 0;
+08n_hyp: lines 2, not read 0, V=1: 0;
+08n_torus: lines 1, not read 0, V=1: 0;
+09a_hyp: lines 40, not read 0, V=1: 0;
+09a_torus: lines 1, not read 0, V=1: 0;
+09n_hyp: lines 8, not read 0, V=1: 0;
+10a_hyp: lines 123, not read 0, V=1: 0;
+10n_hyp: lines 41, not read 0, V=1: 0;
+10n_torus: lines 1, not read 0, V=1: 0;
+11a_hyp: lines 366, not read 0, V=1: 0;
+11a_torus: lines 1, not read 0, V=1: 0;
+11n_hyp: lines 185, not read 0, V=1: 0;
+12a_hyp: lines 1288, not read 0, V=1: 0;
+12n_hyp: lines 888, not read 0, V=1: 0; g=2: 4 g=3: 1 | V=t^12 mod 2: 2
+13a_hyp: lines 4877, not read 0, V=1: 0;
+13a_torus: lines 1, not read 0, V=1: 0;
+13n_hyp: lines 5108, not read 0, V=1: 0; g=2: 9 | V=t^12 mod 2: 5
+13n_satellite: lines 2, not read 0, V=1: 0;
+14a_hyp: lines 19536, not read 0, V=1: 0;
+14n_hyp: lines 27433, not read 0, V=1: 0; g=2: 35 g=3: 1 | V=t^-12 mod 2: 6 | V=t^12 mod 2: 13
+14n_satellite: lines 2, not read 0, V=1: 0;
+14n_torus: lines 1, not read 0, V=1: 0;
+15a_hyp: lines 85262, not read 0, V=1: 0;
+15a_torus: lines 1, not read 0, V=1: 0;
+15n_hyp: lines 168023, not read 0, V=1: 0; g=2: 139 g=3: 2 g=4: 1 | V=t^-12 mod 2: 10 | V=t^12 mod 2: 68
+15n_satellite: lines 6, not read 0, V=1: 0;
+15n_torus: lines 1, not read 0, V=1: 0;
+16a_hyp: lines 379799, not read 0, V=1: 0;
+16n_hyp: lines 1008895, not read 0, V=1: 0; g=2: 581 g=3: 26 g=4: 1 | V=t^-12 mod 2: 25 | V=t^12 mod 2: 240
+16n_satellite: lines 10, not read 0, V=1: 0;
+16n_torus: lines 1, not read 0, V=1: 0;
+17a_hyp: lines 1769978, not read 0, V=1: 0;
+17a_torus: lines 1, not read 0, V=1: 0;
+17n_hyp: lines 6283385, not read 0, V=1: 0; g=2: 2296 g=3: 98 g=5: 1 | V=t^-12 mod 2: 108 | V=t^12 mod 2: 1071
+17n_satellite: lines 29, not read 0, V=1: 0;
+18n_hyp: lines 39866095, not read 0, V=1: 0; g=2: 9422 g=3: 364 g=4: 22 | V=t^-12 mod 2: 609 | V=t^12 mod 2: 4368 | V=t^18 mod 3: 18
+18n_satellite: lines 86, not read 0, V=1: 0;
+19a_torus: lines 1, not read 0, V=1: 0;
+19n_hyp: lines 253510828, not read 0, V=1: 0; g=2: 40115 g=3: 1316 g=4: 61 g=5: 3 | V=t^-12 mod 2: 2824 | V=t^12 mod 2: 18938 | V=t^18 mod 3: 48
+19n_satellite: lines 245, not read 0, V=1: 0;
+finished

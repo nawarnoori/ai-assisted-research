@@ -1,0 +1,4 @@
+Bing double of all components of Whitehead mu 4 order, |leading coeff| (2, 1536) maximal order 3
+Bing double of all components of Borromean mu 6 order, |leading coeff| (3, 24576) maximal order 5
+Bing double of all components of trivial 2 mu 4 order, |leading coeff| (3, 1) maximal order 3
+Bing double of all components of ribbon 2-link mu 4 order, |leading coeff| (3, 1) maximal order 3

@@ -1,0 +1,13 @@
+crossings in the diagram: 19  components: 1
+Regina Jones (x^2 = t): 5 x^18 - 20 x^16 + 45 x^14 - 75 x^12 + 100 x^10 - 115 x^8 + 115 x^6 - 100 x^4 + 75 x^2 - 44 + 20 x^-2 - 5 x^-4
+Regina HOMFLY-PT (a, z): -5 y^4 - 9 y^2 - 4 + 9 x^-2 y^6 + 30 x^-2 y^4 + 36 x^-2 y^2 + 15 x^-2 - 4 x^-4 y^8 - 19 x^-4 y^6 - 40 x^-4 y^4 - 39 x^-4 y^2 - 15 x^-4 + 4 x^-6 y^6 + 10 x^-6 y^4 + 11 x^-6 y^2 + 5 x^-6 + x^-8 y^2
+PD code: [[2, 28, 3, 27], [4, 20, 5, 19], [5, 1, 6, 38], [8, 24, 9, 23], [9, 32, 10, 33], [12, 8, 13, 7], [13, 18, 14, 19], [15, 34, 16, 35], [17, 22, 18, 23], [20, 4, 21, 3], [21, 14, 22, 15], [24, 12, 25, 11], [26, 36, 27, 35], [28, 2, 29, 1], [30, 26, 31, 25], [31, 10, 32, 11], [33, 16, 34, 17], [36, 30, 37, 29], [37, 7, 38, 6]]
+SageMath Jones from the PD code: 5*t^9 - 20*t^8 + 45*t^7 - 75*t^6 + 100*t^5 - 115*t^4 + 115*t^3 - 100*t^2 + 75*t + 20/t - 5/t^2 - 44
+DT code: [34, -8, 28, -20, 14, 30, 18, -38, 10, -4, -26, -36, -32, 6, 12, -22, 2, -24, -16]
+SageMath Jones from the DT code: 5*t^9 - 20*t^8 + 45*t^7 - 75*t^6 + 100*t^5 - 115*t^4 + 115*t^3 - 100*t^2 + 75*t + 20/t - 5/t^2 - 44
+the two SageMath results agree, allowing for a mirror image: True
+Jones is 1 modulo 5 (PD route): True;  (DT route): True
+Jones is 1 with whole-number coefficients: False
+Jones evaluated at t = 1 (must be 1 for any knot): 1
+SageMath HOMFLY-PT from the PD code: -5*M^4 + 9*L^-2*M^6 - 4*L^-4*M^8 + 9*M^2 - 30*L^-2*M^4 + 19*L^-4*M^6 - 4 + 36*L^-2*M^2 - 40*L^-4*M^4 + 4*L^-6*M^6 - 15*L^-2 + 39*L^-4*M^2 - 10*L^-6*M^4 - 15*L^-4 + 11*L^-6*M^2 - 5*L^-6 - L^-8*M^2
+SageMath Alexander polynomial: -4*t^-4 + 26*t^-3 - 81*t^-2 + 154*t^-1 - 189 + 154*t - 81*t^2 + 26*t^3 - 4*t^4

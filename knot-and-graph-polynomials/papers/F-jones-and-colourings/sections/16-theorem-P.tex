@@ -1,0 +1,110 @@
+\section{Proof of Theorem \ref{thm:P}}\label{sec:proofP}
+
+We keep the notation of Sections~\ref{sec:rho} and~\ref{sec:lowest}. So $\beta$ is a braid on an odd number $n$ of strands with closure $L$, $B=b^0(\beta)$, and $\sum_jc_jx^j=\tr(S_\beta)$. By \eqref{eq:VJ5} the numbers $\alpha$ and $\alpha'$ in \eqref{eq:alpha} can be computed from these $c_j$.
+
+\subsection{The coefficient \texorpdfstring{$c_2$}{c2} modulo \texorpdfstring{$9$}{9}}
+\begin{lemma}\label{lem:c2}
+Let $d(L)=4$, and suppose that $(B-1)|_W$ is equivalent over $\Z/9$ to $\operatorname{diag}(C,0_4)$ with $C$ invertible. Let $k_1,\dots,k_4$ be a basis of $\mathcal K_9$, let $\mathcal D\in\Z/9$ be the element of Lemma~\ref{lem:lowest} for this basis, and let $\lambda\in\F_3$ be the element \eqref{eq:lambda} for the reduction of the basis modulo $3$. Then
+\[
+c_2\equiv-3\mathcal D\lambda^2\pmod9 .
+\]
+\end{lemma}
+The right side is well defined, because $3\lambda^2$ modulo $9$ depends only on $\lambda$ modulo $3$.
+\begin{proof}
+The map $\mathcal K_9\to\mathcal K_3$ is surjective, so the reductions form a basis of $\mathcal K_3$ and Lemma~\ref{lem:alternating} applies to them. We write $Q$ for $Q_\beta$, and we put
+\[
+x_1=Q(k_1,k_2;k_3,k_4),\qquad x_2=-Q(k_1,k_3;k_2,k_4),\qquad x_3=Q(k_1,k_4;k_2,k_3)
+\]
+in $\Z/9$. By Lemma~\ref{lem:alternating}, $x_i\equiv\lambda$ modulo $3$ for $i=1,2,3$.
+
+\emph{The sum is $0$ modulo $9$.} Lemma~\ref{lem:curvature}(b), with $R'=\Z/9$ and $(v,v',y,y')=(k_1,k_2,k_3,k_4)$, says that
+\[
+Q(k_1,k_2;k_3,k_4)+Q(k_2,k_3;k_1,k_4)+Q(k_3,k_1;k_2,k_4)=0 .
+\]
+By Lemma~\ref{lem:curvature}(a) the second term is $x_3$, and the third one is $x_2$. So $x_1+x_2+x_3=0$ in $\Z/9$.
+
+\emph{The sum $\mathcal T$ of Lemma~\ref{lem:lowest}(b).} Let first $J\ne I'$. Then $I$ and $J$ have a common element, and so $Q(k_I;k_J)\equiv0$ modulo $3$ by Lemma~\ref{lem:alternating}. Then $I'$ and $J'$ have a common element too, and the product of the two factors is $0$ modulo $9$. The terms with $J=I'$ are $Q(k_I;k_{I'})^2$, by Lemma~\ref{lem:curvature}(a) and $\varepsilon_I\varepsilon_{I'}=1$. The six sets $I$ give each of the squares $x_1^2,x_2^2,x_3^2$ twice. So $\mathcal T\equiv x_1^2+x_2^2+x_3^2$ modulo $9$.
+
+\emph{Conclusion.} Choose an integer $\lambda'$ with $\lambda'\equiv\lambda$ modulo $3$, and write $x_i=\lambda'+3r_i$. Then $3\lambda'+3(r_1+r_2+r_3)\equiv0$ modulo $9$, so $r_1+r_2+r_3\equiv-\lambda'$ modulo $3$. Hence
+\[
+\mathcal T\equiv3\lambda'^2+6\lambda'(r_1+r_2+r_3)\equiv3\lambda'^2-6\lambda'^2=-3\lambda'^2\pmod9 .
+\]
+Now the claim follows from Lemma~\ref{lem:lowest}(b).
+\end{proof}
+
+\subsection{The leading coefficient \texorpdfstring{$\alpha$}{alpha}}
+\begin{lemma}\label{lem:alphaD}
+Let $d(L)=4$, and let $\mathcal D\in\F_3$ be the element of Lemma~\ref{lem:lowest} for $q=3$, $r=4$. Then $\alpha=\mathcal D$.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:vectors} we can choose braids $g_j$ and indices $i_j$, $j=1,\dots,4$, such that the vectors $v_j=b^0(g_j)w_{i_j}$ give four linearly independent functionals $\langle v_j,\cdot\rangle$ on $\mathcal K_3$. For each $j$ we consider four operators, which we call insertions:
+\[
+\begin{array}{ll}
+\text{type }0:&1,\\
+\text{type }a\ (a=1,2):&S_{g_j}S_{i_j}^aS_{g_j}^{-1},\\
+\text{type }\infty:&X_j=S_{g_j}\Gamma_{i_j}S_{g_j}^{-1}.
+\end{array}
+\]
+Let $Y$ be the product of four insertions, one for each $j$, and of $S_\beta$. Let $L_Y$ be the link that belongs to $Y$ by Lemma~\ref{lem:trace}(b).
+
+\emph{Step 1: $d(L_Y)=4-u$, where $u$ is the number of insertions whose type is not $0$.} A $3$-colouring of the diagram $D_Y$ is given by a vector $y\in M\otimes\F_3$ at the bottom. It becomes $By$ and then passes the insertions. An insertion whose type is not $0$ changes the vector $z$ that arrives into $z+s_jv_j$. For type $a$ we have $s_j=-a\langle v_j,z\rangle$ by \eqref{eq:conjugate}. For type $\infty$ the condition is $\langle v_j,z\rangle=0$, because an arc joins two neighbouring strands, which must have the same colour; and $s_j$ is free, because the colour of the other arc is free. The colouring closes up if $\sum_js_jv_j=(1-B)y$. The right side is orthogonal to $\mathcal K_3$, and the functionals $\langle v_j,\cdot\rangle$ are independent on $\mathcal K_3$. So all $s_j$ are $0$, $By=y$, and $\langle v_j,y\rangle=0$ for all $j$ whose type is not $0$; for type $a$ this holds because $a\not\equiv0$ modulo $3$. These $y$ form a space of dimension $1+4-u$, where $1$ stands for the multiples of $f_0$.
+
+\emph{Step 2: a quotient at $t=\zeta$.} Fix the types of three insertions. Let $\mathcal V_0,\mathcal V_1,\mathcal V_2,\mathcal V_\infty$ be the values of $\tr(Y)$ at $t=\zeta$ for the four types of the remaining insertion. From $S_i=1-\Gamma_i$ and $\Gamma_i^2=(1+t)\Gamma_i$ we get $S_i^2=1-(1-t)\Gamma_i$. So
+\[
+\mathcal V_1=\mathcal V_0-\mathcal V_\infty,\qquad\mathcal V_2=\mathcal V_0-(1-\zeta)\mathcal V_\infty .
+\]
+By Lemma~\ref{lem:trace}(b), \eqref{eq:LM} and Step~1, $|\mathcal V_1|=|\mathcal V_2|=|\mathcal V_\infty|\ne0$ and $|\mathcal V_0|=\sqrt3\,|\mathcal V_\infty|$; the units have the absolute value $1$ at $t=\zeta$. Put $z=\mathcal V_0/\mathcal V_\infty$. Since $1-\zeta=\zeta^{-1}$, this says
+\[
+|z-1|=1,\qquad|z-\zeta^{-1}|=1,\qquad|z|=\sqrt3 .
+\]
+The two circles meet only in $0$ and $1+\zeta^{-1}$. So $z=1+\zeta^{-1}=\zeta^{-1}\xi$. We use this four times and replace the type $0$ by the type $\infty$ in one insertion after the other. The result is
+\[
+\tr(S_\beta)(\zeta)=(\zeta^{-1}\xi)^4\cdot\tr(X_1X_2X_3X_4S_\beta)(\zeta).
+\]
+
+\emph{Step 3: the value at $t=-1$.} The element $\tr(X_1X_2X_3X_4S_\beta)$ lies in $\Z[t^{\pm1}]$, and $\zeta\equiv-1$ modulo $\xi$. So its value at $\zeta$ is congruent modulo $\xi$ to its value $m$ at $t=-1$. At $t=-1$ we have $S_\beta=\Lambda(B)$ and $\Gamma_i=w_i\wedge\iota_{\langle w_i,\cdot\rangle}$, hence $X_j=v_j\wedge\iota_{\psi_j}$ with $\psi_j=\langle v_j,\cdot\rangle$. The product $X_1X_2X_3X_4$ is $v_1v_2v_3v_4\,\iota_{\psi_4}\iota_{\psi_3}\iota_{\psi_2}\iota_{\psi_1}$ plus terms with fewer than four pairs. We apply Lemma~\ref{lem:lowest}(c) for $q=3$. Since $\langle v_i,f_0\rangle=0$, it gives
+\[
+m\equiv \mathcal D\cdot\det\bigl(\langle k_j,v_i\rangle\bigr)\cdot\det\bigl(\langle v_i,k_j\rangle\bigr)=\mathcal D\cdot\det\bigl(\langle v_i,k_j\rangle\bigr)^2\equiv \mathcal D\pmod3 .
+\]
+Here the two determinants are equal, because a determinant of size $4$ does not change if all entries change their sign. They are not $0$ in $\F_3$, because the functionals are independent.
+
+\emph{Conclusion.} We get $\tr(S_\beta)(\zeta)\equiv\zeta^{-4}\xi^4\mathcal D\equiv \mathcal D\xi^4$ modulo $\xi^5$. By the proof of Proposition~\ref{prop:rho} it is also $\alpha\xi^4$ modulo $\xi^5$. Since $\Z[\zeta]/(\xi)=\F_3$, we have $\alpha=\mathcal D$.
+\end{proof}
+
+\subsection{Conclusion, and a formula for \texorpdfstring{$\lambda$}{lambda}}\label{sec:formula}
+\begin{proof}[Proof of Theorem~\ref{thm:P}]
+Let $d(L)=4$, and let $L$ be the closure of the braid $\beta$ on an odd number of strands. Let $\beta'$ be the braid of Lemma~\ref{lem:lift} and $L'$ its closure. By Proposition~\ref{prop:rho}, $\rho(L)=\rho(L')$. Let $k_1,\dots,k_4$ be a basis of $\mathcal K_9$ for $\beta'$, and $\lambda'=Q_{\beta'}(k_1,k_2;k_3,k_4)$ modulo $3$. The element $\mathcal D$ for $q=9$ and this basis is mapped to the element $\mathcal D$ for $q=3$ and the reduced basis. So Lemmas~\ref{lem:c2} and~\ref{lem:alphaD} for $\beta'$ give $\alpha'=c_2/3=-\mathcal D\lambda'^2$ and $\alpha=\mathcal D$ in $\F_3$. Hence
+\begin{equation}\label{eq:rholambda}
+\rho(L)=\rho(L')=-\lambda'^2 .
+\end{equation}
+The squares in $\F_3$ are $0$ and $1$. So $\rho(L)$ is $0$ or $-1$.
+
+\emph{The formula for $\beta$ itself.} Let $\beta'=\beta\gamma$, and let $\gamma_1=g\sigma_i^{3\varepsilon}g^{-1}$ be one of the factors of $\gamma$. By \eqref{eq:cocycle} and $b_i^0\pi_i=\pi_i$ we have $Q_{\sigma_i^{3\varepsilon}}=3\varepsilon\pi_i$ and
+\[
+Q_{\gamma_1}=Q_g+3\varepsilon\,b^0(g)\pi_i-b^0(\gamma_1)Q_g .
+\]
+This is $0$ modulo $3$, because $b^0(\gamma_1)\equiv1$ modulo $3$. So $Q_{\beta'}\equiv Q_\beta$ modulo $3$. The space $\mathcal K_3$ is the same for $\beta$ and $\beta'$. So $\lambda'$ is the element $\lambda$ of \eqref{eq:lambda} for $\beta$ and the reduced basis, and $\rho(L)=-\lambda^2$. Another basis with determinant $\theta$ replaces $\lambda$ by $\theta\lambda$, that is, by $\pm\lambda$.
+\end{proof}
+
+We write the formula out. Let $\beta$ be a braid word on an odd number of strands whose closure $L$ has $d(L)=4$. Choose a basis $k_1,\dots,k_4$ of the space of the $3$-colourings of the closed braid whose alternating sum at the bottom is $0$. At each crossing, let $r$ and $r+1$ be the numbers of its two strands. Let $k_j(r)$ and $k_j(r+1)$ be the colours of these strands in the colouring $k_j$, at a level next to the crossing. Let $a_j(0)=0$ and $a_j(l)=k_j(l)-a_j(l-1)$ be the region coordinates \eqref{eq:region} of $k_j$ at this level. Then
+\begin{equation}\label{eq:explicit}
+\lambda=\sum_{\text{crossings}}\pm
+\det\begin{pmatrix}a_1(r-1)-a_1(r)&a_1(r)-a_1(r+1)\\a_2(r-1)-a_2(r)&a_2(r)-a_2(r+1)\end{pmatrix}
+\cdot\det\begin{pmatrix}k_3(r)&k_3(r+1)\\k_4(r)&k_4(r+1)\end{pmatrix}\in\F_3,
+\end{equation}
+with the sign $+$ for a letter $\sigma_r$ and $-$ for a letter $\sigma_r^{-1}$. This is $Q_\beta(k_1,k_2;k_3,k_4)$ by \eqref{eq:pi}, \eqref{eq:region} and \eqref{eq:cocycle}. At each letter the arguments are the images of the $k_j$ under the inverse of the part of the word to the left of it, and these images are the colours next to the crossing. Since $b_i^0\pi_i=\pi_i$, it does not matter whether we read the colours on the one side or on the other side of the crossing.
+
+\subsection{What the proof uses, and two remarks}\label{sec:rests}
+The proof of Theorem~\ref{thm:P} rests on Theorem~\ref{thm:F} for $d\le4$ and so on Theorem~\ref{thm:A}, Proposition~\ref{prop:E}, Lemmas~\ref{lem:skein} and~\ref{lem:dmove} and the absolute value in the theorem of Lickorish and Millett (Proposition~\ref{prop:absolute}). It also uses Lemmas~\ref{lem:colourings-H}, \ref{lem:factor}, \ref{lem:trace} and~\ref{lem:symbol}, Corollary~\ref{cor:threemoves} for $d=4$, the classical equation $|c_0|=|H|$ (with $0$ for infinite $H$), and the theorem of Alexander. No step uses a computer.
+
+\begin{remark}\label{rem:ell}
+This remark is only a sketch. An earlier proof, which used a computer, gave a formula $\rho(L)=-\ell^2$ with another element $\ell$ of $\F_3$, namely a determinant that belongs to a presentation of $L$ as a plat (Section~\ref{sec:confirmation}). By the two theorems $\lambda^2=\ell^2$, where both are defined. One can expect $\lambda=\pm\ell$ in a direct way. By \eqref{eq:Qc}, for a conjugate of the braid $\mathsf c$ of Section~\ref{sec:trivial} the tensor is congruent modulo $3$ to $8$ times the Pfaffian of the products $\langle k_i,k_j\rangle$ of the components in the block of rank $4$. This congruence holds only modulo $3$, because $Q_{\mathsf c}$ itself is not alternating. We have not written out the comparison, and nothing in this paper depends on it.
+\end{remark}
+
+\begin{remark}\label{rem:nullity}
+The formula in this remark is proved in the companion paper \cite[Theorems~A and~A$'$]{PaperG}. Here we only sketch the idea, and nothing in this paper depends on it. The proof of Lemma~\ref{lem:lowest} should also work over $\Z$ for every link $L$ of nullity $2j$, where the nullity is the rank of $H$. Let $\beta$ be a braid on an odd number of strands with closure $L$. In the proof one takes matrices $\mathsf U$ and $\mathsf V$ that are invertible over $\Z$, and not only over $\Q$; then $\det C'$ is, up to sign, the order of the torsion subgroup of $H$. This would give $c_0=\dots=c_{j-1}=0$ and
+\[
+c_j=\pm|\mathrm{Tors}\,H|\cdot\bigl(\text{the top coefficient of }Q_\beta^j/j!\text{ on }\ker(B-1\,|\,W)\bigr),
+\]
+where $Q_\beta$ is an algebraic curvature tensor on $\ker(B-1\,|\,W)$ by Lemma~\ref{lem:curvature}. For products of conjugates of $\mathsf c$ this is Proposition~\ref{prop:top}. Our own tests of the formula are only for nullity $2$ (Section~\ref{sec:testsP}).
+\end{remark}

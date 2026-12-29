@@ -1,0 +1,5 @@
+$ U2_check thm4
+K_5: K [1, 5, 5, 5] N[0,1]=222 mod p 2 (claimed 2), c_1 mod p 2
+K_7: K [1, 7, 7, 7, 7, 7] N[0,1]=68295 mod p 3 (claimed 3), c_1 mod p 3
+K_11: K [1, 11, 11, 11, 11, 11, 11, 11, 11, 11] N[0,1]=25201854045 mod p 5 (claimed 5), c_1 mod p 5
+exit 0

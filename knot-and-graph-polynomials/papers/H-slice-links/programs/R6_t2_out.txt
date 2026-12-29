@@ -1,0 +1,101 @@
+== bash run-capped.sh 4 900s R6_t2_many 21 1 100000
+seed 21 family 1 trials 100000: links 75648, distinct 93, failures 0
+ W(-1)-prod not 0 mod 64: 328; Theorem 4 sides differ: 18, not 0 mod 256: 11; W(-1) not 1 mod 8: 0
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 5: 348
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 6: 69
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 7: 14
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 8: 3
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 9: 2
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): zero: 257792
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 7: 11
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 8: 5
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 9: 2
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): zero: 130788
+   |S| or mu = 4  2-adic valuation of (Y_S-Y'_S)(-1): zero: 26344
+exit 0
+== bash run-capped.sh 4 900s R6_t2_many 22 2 40000
+seed 22 family 2 trials 40000: links 32416, distinct 282, failures 0
+ W(-1)-prod not 0 mod 64: 454; Theorem 4 sides differ: 21, not 0 mod 256: 12; W(-1) not 1 mod 8: 0
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 5: 478
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 6: 89
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 7: 31
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 8: 3
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 9: 5
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): zero: 101391
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 7: 12
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 8: 9
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): zero: 47368
+   |S| or mu = 4  2-adic valuation of (Y_S-Y'_S)(-1): zero: 8399
+exit 0
+== bash run-capped.sh 4 900s R6_t2_many 23 3 6000
+seed 23 family 3 trials 6000: links 5998, distinct 196, failures 0
+ W(-1)-prod not 0 mod 64: 582; Theorem 4 sides differ: 191, not 0 mod 256: 132; W(-1) not 1 mod 8: 351
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 5: 960
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 6: 37
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 7: 35
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 8: 3
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 9: 2
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): zero: 18937
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 12: 2
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 7: 314
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 8: 5
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 9: 13
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): zero: 9660
+   |S| or mu = 4  2-adic valuation of (Y_S-Y'_S)(-1): 10: 14
+   |S| or mu = 4  2-adic valuation of (Y_S-Y'_S)(-1): 13: 1
+   |S| or mu = 4  2-adic valuation of (Y_S-Y'_S)(-1): 9: 33
+   |S| or mu = 4  2-adic valuation of (Y_S-Y'_S)(-1): zero: 1956
+exit 0
+== bash run-capped.sh 4 900s R6_t2_many 24 4 1500
+seed 24 family 4 trials 1500: links 1018, distinct 49, failures 0
+ W(-1)-prod not 0 mod 64: 160; Theorem 4 sides differ: 97, not 0 mod 256: 0; W(-1) not 1 mod 8: 25
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 5: 504
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 6: 59
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 7: 4
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): zero: 2321
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 7: 344
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 8: 40
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 9: 4
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): zero: 1108
+   |S| or mu = 4  2-adic valuation of (Y_S-Y'_S)(-1): zero: 374
+exit 0
+== bash run-capped.sh 4 900s R6_t2_many 25 5 30000
+seed 25 family 5 trials 30000: links 14656, distinct 373, failures 0
+ W(-1)-prod not 0 mod 64: 1481; Theorem 4 sides differ: 436, not 0 mod 256: 411; W(-1) not 1 mod 8: 1759
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 5: 2025
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 6: 105
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 7: 51
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 8: 9
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): 9: 3
+   |S| or mu = 2  2-adic valuation of (Y_S-Y'_S)(-1): zero: 27527
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 10: 3
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 11: 1
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 12: 2
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 7: 411
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 8: 13
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): 9: 6
+   |S| or mu = 3  2-adic valuation of (Y_S-Y'_S)(-1): zero: 7096
+exit 0
+== bash run-capped.sh 4 900s R6_t2_many 26 9 3000000
+seed 26 family 9 trials 3000000: links 92686, distinct 93, failures 0
+ W(-1)-prod not 0 mod 64: 0; Theorem 4 sides differ: 0, not 0 mod 256: 0; W(-1) not 1 mod 8: 0
+   |S| or mu = 3  sum a3 = -4: 5
+   |S| or mu = 3  sum a3 = 0: 83731
+   |S| or mu = 3  sum a3 = 4: 6
+   |S| or mu = 4  sum a3 = 0: 8944
+exit 0
+== bash run-capped.sh 4 900s R6_t2_many 27 10 100000
+seed 27 family 10 trials 100000: links 38121, distinct 849, failures 0
+ W(-1)-prod not 0 mod 64: 0; Theorem 4 sides differ: 0, not 0 mod 256: 0; W(-1) not 1 mod 8: 0
+   |S| or mu = 3  sum a3 = -12: 1
+   |S| or mu = 3  sum a3 = -4: 9661
+   |S| or mu = 3  sum a3 = -8: 7
+   |S| or mu = 3  sum a3 = 0: 5708
+   |S| or mu = 3  sum a3 = 12: 1
+   |S| or mu = 3  sum a3 = 24: 1
+   |S| or mu = 3  sum a3 = 4: 9620
+   |S| or mu = 3  sum a3 = 8: 6
+   |S| or mu = 4  sum a3 = -4: 6219
+   |S| or mu = 4  sum a3 = 0: 805
+   |S| or mu = 4  sum a3 = 4: 6092
+exit 0

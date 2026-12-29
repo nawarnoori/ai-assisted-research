@@ -1,0 +1,5 @@
+$ U5_check recipe
+Theorem 5 recipe, n=5: 1 connected non-planar graphs, violation as predicted for 1 (via K_5 1, via K_3,3 0)
+Theorem 5 recipe, n=6: 13 connected non-planar graphs, violation as predicted for 13 (via K_5 3, via K_3,3 10)
+Theorem 5 recipe, n=7: 207 connected non-planar graphs, violation as predicted for 207 (via K_5 54, via K_3,3 153)
+exit 0

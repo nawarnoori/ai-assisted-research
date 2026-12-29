@@ -1,0 +1,1 @@
+40 random 3-braids: G0 integral and regular; failures of the generating-function identities: 0

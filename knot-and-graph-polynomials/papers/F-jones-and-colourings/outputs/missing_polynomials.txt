@@ -1,0 +1,24 @@
+every polynomial in the tables is allowed: True
+
+realised by prime knots with at most 19 crossings and connected sums
+  width 7: 170 of 180; for a = 0, ..., 17: 9 10 10 10 10 10 10 10 10 10 10 9 10 9 7 7 9 10
+  width 8: 515 of 540; for a = 0, ..., 17: 28 30 30 29 30 30 30 29 30 30 28 29 29 26 23 26 29 29
+  width 9: 1558 of 1620; for a = 0, ..., 17: 88 89 88 89 88 88 89 88 89 88 88 86 84 79 79 84 86 88
+  width 10: 4709 of 4860; for a = 0, ..., 17: 265 265 265 266 264 266 265 265 265 265 264 259 254 239 254 259 264 265
+  not realised, up to t^18 and mirror image: 52  numbers: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+
+realised by the same and the additional families
+  width 7: 176 of 180; for a = 0, ..., 17: 9 10 10 10 10 10 10 10 10 10 10 9 10 10 9 9 10 10
+  width 8: 529 of 540; for a = 0, ..., 17: 28 30 30 29 30 30 30 29 30 30 28 29 30 29 29 29 30 29
+  width 9: 1590 of 1620; for a = 0, ..., 17: 88 89 88 89 88 88 89 88 89 88 88 88 88 89 89 88 88 88
+  width 10: 4781 of 4860; for a = 0, ..., 17: 265 265 266 266 264 266 266 265 265 265 266 265 267 267 267 265 266 265
+  not realised, up to t^18 and mirror image: 26  numbers: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+
+realised by the same and the knots found by our searches
+  width 7: 178 of 180; for a = 0, ..., 17: 9 10 10 10 10 10 10 10 10 10 10 9 10 10 10 10 10 10
+  width 8: 536 of 540; for a = 0, ..., 17: 29 30 30 30 30 30 30 30 30 30 29 29 30 30 30 30 30 29
+  width 9: 1610 of 1620; for a = 0, ..., 17: 89 90 89 90 90 90 90 89 90 89 89 89 89 90 90 89 89 89
+  width 10: 4836 of 4860; for a = 0, ..., 17: 269 269 268 269 270 269 268 269 269 268 269 267 269 270 269 267 269 268
+  not realised, up to t^18 and mirror image: 7  numbers: [2, 6, 10, 16, 17, 20, 23]
+
+the list in ../data/missing_polynomials.txt is exactly what the tables leave open: True

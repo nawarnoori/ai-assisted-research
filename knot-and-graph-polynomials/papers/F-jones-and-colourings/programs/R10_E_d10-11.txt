@@ -1,0 +1,9 @@
+d=10 all j from f(d)=7 to 11 value 0: 17
+d=10 groups: 17
+d=10 j=6 value 1: 17
+d=11 all j from f(d)=8 to 11 value 0: 13
+d=11 groups: 13
+d=11 j=6 value 1: 13
+d=11 j=7 value 1: 13
+even d: second exponent a needed: 2
+failures 0

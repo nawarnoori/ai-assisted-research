@@ -1,0 +1,24 @@
+r10-16-16-t48: 1 parts finished, 0 graphs found; r=10 classes 16,16 t=48: bound for f1 21, so |f(G2)| >= 27; 4111 graphs in the lists, 0 cores with classes
+r10-16-17-t48: 1 parts finished, 0 graphs found; r=10 classes 16,17 t=48: bound for f1 21, so |f(G2)| >= 27; 4111 graphs in the lists, 7 cores with classes
+r10-16-18-t48: 1 parts finished, 0 graphs found; r=10 classes 16,18 t=48: bound for f1 21, so |f(G2)| >= 27; 4111 graphs in the lists, 7 cores with classes
+r10-16-19-t48: 1 parts finished, 0 graphs found; r=10 classes 16,19 t=48: bound for f1 21, so |f(G2)| >= 27; 4111 graphs in the lists, 7 cores with classes
+r10-17-17-t59: 1 parts finished, 0 graphs found; r=10 classes 17,17 t=59: bound for f1 26, so |f(G2)| >= 33; 477 graphs in the lists, 24 cores with classes
+r10-17-18-t59: 1 parts finished, 0 graphs found; r=10 classes 17,18 t=59: bound for f1 26, so |f(G2)| >= 33; 477 graphs in the lists, 30 cores with classes
+r10-17-19-t59: 1 parts finished, 0 graphs found; r=10 classes 17,19 t=59: bound for f1 26, so |f(G2)| >= 33; 477 graphs in the lists, 30 cores with classes
+r10-18-18-t69-from-G1: 14 parts finished, 0 graphs found; r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+r10-18-18-t73: 1 parts finished, 0 graphs found; r=10 classes 18,18 t=73: bound for f1 34, so |f(G2)| >= 39; 113 graphs in the lists, 3 cores with classes
+r10-18-19-t69-from-G1: 14 parts finished, 0 graphs found; r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+r10-18-19-t73: 1 parts finished, 0 graphs found; r=10 classes 18,19 t=73: bound for f1 34, so |f(G2)| >= 39; 113 graphs in the lists, 3 cores with classes
+r10-19-19-t73: 1 parts finished, 11 graphs found; r=10 classes 19,19 t=73: bound for f1 34, so |f(G2)| >= 39; 113 graphs in the lists, 110 cores with classes
+r11-19-19-t95-from-G1: 1 parts finished, 0 graphs found; r=11 classes 19,19 t=95: bound for f1 42, so |f(G2)| >= 53; 146 graphs in the lists, 141 cores with classes
+r11-19-20-t95-from-G2: 14 parts finished, 0 graphs found; r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+r11-19-21-t95-from-G2: 56 parts finished, 0 graphs found; r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+r11-20-20-t117-from-G1: 14 parts finished, 0 graphs found; r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+r11-20-21-t117-from-G1: 14 parts finished, 0 graphs found; r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+r12-22-22-t189-from-G1: 14 parts finished, 0 graphs found; r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+r12-22-23-t189-from-G1: 14 parts finished, 0 graphs found; r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+r8-14-14-t27: 1 parts finished, 0 graphs found; r=8 classes 14,14 t=27: bound for f1 13, so |f(G2)| >= 14; 45 graphs in the lists, 4 cores with classes
+r8-14-15-t27: 1 parts finished, 0 graphs found; r=8 classes 14,15 t=27: bound for f1 13, so |f(G2)| >= 14; 45 graphs in the lists, 4 cores with classes
+r9-16-16-t45: 1 parts finished, 0 graphs found; r=9 classes 16,16 t=45: bound for f1 21, so |f(G2)| >= 24; 91 graphs in the lists, 4 cores with classes
+r9-16-17-t45: 1 parts finished, 0 graphs found; r=9 classes 16,17 t=45: bound for f1 21, so |f(G2)| >= 24; 91 graphs in the lists, 4 cores with classes
+finished

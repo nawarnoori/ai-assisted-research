@@ -1,0 +1,85 @@
+\section{The Alexander polynomial of the double branched cover}\label{sec:alexander}
+
+In this section $L=K_1\cup K_2$ has two components, and $V_L(-1)=0$. We translate Theorem~\ref{thm:mu} into a statement on the double cover $\Sigma$ of $S^3$ branched along $L$. No other section uses the result. It is known that $H_1(\Sigma;\F_2)$ has the dimension $1$, and that $|V_L(-1)|$ is the order of $H_1(\Sigma;\Z)$, or $0$ if this group is infinite. So $b_1(\Sigma)=1$, and the torsion subgroup of $H_1(\Sigma;\Z)$ has odd order. Let $\Delta(T)$ be the Alexander polynomial of $\Sigma$, that is, the order of the first homology of the infinite cyclic cover of $\Sigma$. We normalise it such that $\Delta(T)=\Delta(T^{-1})$ and $\Delta(1)=|\Tors H_1(\Sigma;\Z)|>0$.
+
+\begin{proposition}\label{prop:criterion}
+Let $L$ have two components and the linking number $4k$, let $V_L(-1)=0$, and let $\lambda$ be the invariant \eqref{eq:lambda}. Then
+\[
+\Delta(1)-\Delta(i)\equiv\pm(\lambda-k+2k^2)\pmod8 .
+\]
+If the linking number is $0$, then $\Delta(1)-\Delta(i)\equiv\bar\mu(1122)$ modulo $8$. If $L$ satisfies \eqref{eq:M}, then $\Delta(1)\equiv\Delta(i)$ modulo $8$.
+\end{proposition}
+
+We use the following theorems.
+\begin{enumerate}
+\item[(Ga)] Garoufalidis \cite[Theorem~1]{Garoufalidis}; read. For every oriented link $L$ in $S^3$,
+\[
+i^{\sigma(L)+\nu(L)}\lambda_{\mathrm{Ga}}(\Sigma)=\frac{J_L'(-1)}6+\frac{J_L(-1)\,\sigma(L)}4 .
+\]
+Here $\sigma(L)$ is the signature, $\nu(L)=b_1(\Sigma)$, and here $J_L(t)=(-1)^{\mu-1}V_L(t^{-1})$ by Remark~2.2 there. The invariant $\lambda_{\mathrm{Ga}}$ is Garoufalidis' normalisation of the Casson--Walker--Lescop invariant.
+\item[(Le)] Lescop \cite[property~T5.1, p.~13]{Lescop}; the statement was read on the page, and the proof in Section~5.1 there was not checked. If $b_1(M)=1$, then Lescop's invariant $\lambda_{\mathrm{Le}}$ of the closed oriented $3$-manifold $M$ is $\Delta''(1)/2-|\Tors H_1(M)|/12$, with $\Delta$ normalised as above. The formula is also quoted by Kerler \cite[proof of Lemma~2]{Kerler}.
+\item[(Tu)] Turaev \cite[Theorems~1.1.1 and~1.1.2]{Turaev}, in the clearest form Massuyeau \cite[Theorem~5.4]{Massuyeau}; both read. For a closed oriented $3$-manifold $M$ with $b_1(M)=1$ the torsion of the infinite cyclic cover is $\pm\Delta(T)/(T-1)^2$, up to powers of $T$.
+\end{enumerate}
+
+\begin{lemma}\label{lem:CWL}
+$W_L(-1)=\pm\bigl(\Delta(1)-6\Delta''(1)\bigr)$.
+\end{lemma}
+\begin{proof}
+\emph{The constant.} Garoufalidis \cite[Section~4.1]{Garoufalidis} defines $\lambda_{\mathrm{Ga}}$ as the invariant of Lescop, by the surgery formula of \cite[Section~1.4]{Lescop}, in a normalisation for which no factor is stated. So $\lambda_{\mathrm{Ga}}=c\,\lambda_{\mathrm{Le}}$ with a constant $c$. We find $c$ from the trivial link with two components. Here $\Sigma=S^1\times S^2$, $\Delta=1$ and $J_L(t)=s+s^{-1}$, where the derivative with respect to $t$ at $s=i$ is $-i$. So (Ga) says $i\,\lambda_{\mathrm{Ga}}(\Sigma)=-i/6$, and (Le) says $\lambda_{\mathrm{Le}}(\Sigma)=-1/12$. Hence $c=2$. This agrees with the terms that contain the signature of the linking matrix, which have the factor $1/4$ in \cite{Garoufalidis} and $1/8$ in \cite{Lescop}; \cite[Section~4.1]{Garoufalidis} does not write out the term $\zeta$, and Section~S3 of the supplement compares all terms. By (Le) we have $\lambda_{\mathrm{Ga}}(\Sigma)=\Delta''(1)-\Delta(1)/6$ in (Ga).
+
+\emph{The formula.} From $V_L=-(s+s^{-1})W_L$ we get $J_L(t)=(s+s^{-1})\,W_L(t^{-1})$. The derivative of $s+s^{-1}$ with respect to $t$ at $s=i$ is $-i$. So $J_L(-1)=0$ and $J'_L(-1)=-i\,W_L(-1)$. Now (Ga) with $\nu(L)=1$ gives
+\[
+-i\,W_L(-1)=i^{\sigma(L)+1}\bigl(6\Delta''(1)-\Delta(1)\bigr).
+\]
+Since $W_L(-1)$ is a real number different from $0$, this is the claim up to the sign.
+\end{proof}
+
+
+\begin{lemma}\label{lem:minusone}
+$\Delta(-1)$ is odd, and $|\Delta(-1)|=|V_{K_1}(-1)\,V_{K_2}(-1)|$.
+\end{lemma}
+\begin{proof}
+The polynomial $\Delta$ has integer coefficients, so $\Delta(-1)\equiv\Delta(1)$ modulo $2$, and $\Delta(1)$ is odd.
+
+\emph{The cover of degree $4$.} The covering involution of $\Sigma\to S^3$ acts by $-1$ on $H_1(\Sigma;\Q)=\Q$, because the quotient $S^3$ has no rational first homology. So the map from $H_1(\Sigma)$ onto its free part $\Z$ extends to a homomorphism of $\pi_1(S^3\setminus L)$ onto the infinite dihedral group
+\[
+D_\infty=\langle T,r\mid r^2=1,\ rTr=T^{-1}\rangle .
+\]
+It sends meridians to reflections $T^ar$, and $\Sigma$ belongs to the subgroup $\langle T\rangle$. The abelianisation of $D_\infty$ is $(\Z/2)^2$, and $H_1(S^3\setminus L)=\Z^2$ maps onto it. So the meridians $x_1$ and $x_2$ of the two components go to generators. Hence the double cover $\Sigma_2\to\Sigma$ that is given by $T$ modulo $2$ is the cover of $S^3$ with the group $G=(\Z/2)^2=\langle x_1,x_2\rangle$, branched along $L$, and $T$ acts on it as $x_1x_2$.
+
+\emph{Characters.} Over $\Z[1/2]$ the group $H_1(\Sigma_2)$ is the direct sum of its parts for the four characters of $G$. Let $\Z_-$ be $\Z$ with $T$ acting by $-1$, and let $\Z[1/2]_-$ be defined in the same way. The part $H_1(\Sigma;\Z[1/2]_-)$ belongs to $x_1x_2=-1$, that is, to the two characters with $x_1=1$, $x_2=-1$ and with $x_1=-1$, $x_2=1$. They are the parts of the first homology of $\Sigma_2/x_1$ and $\Sigma_2/x_2$ on which the covering involution is $-1$. These quotients are the double branched covers of $K_2$ and $K_1$. Their first homology is finite of the odd orders $|V_{K_2}(-1)|$ and $|V_{K_1}(-1)|$, and the involution acts on it by $-1$. So $H_1(\Sigma;\Z_-)$ is finite, and the odd part of its order is $|V_{K_1}(-1)V_{K_2}(-1)|$.
+
+\emph{Torsion.} We have $H_0(\Sigma;\Z_-)=\Z/2$, $H_3(\Sigma;\Z_-)\cong H^0(\Sigma;\Z_-)=0$, and
+\[
+H_2(\Sigma;\Z_-)\cong H^1(\Sigma;\Z_-)\cong\Ext(H_0(\Sigma;\Z_-),\Z)=\Z/2 .
+\]
+So the chain complex is acyclic over $\Q$ at $T=-1$. Then it is acyclic over the local ring of $\Q[T]$ at $T=-1$, and the torsion in (Tu) can be evaluated there: it is $\pm\Delta(-1)/4$. It is also the alternating product of the orders of the homology groups, up to sign. Hence $|\Delta(-1)|/4=|H_1(\Sigma;\Z_-)|/(2\cdot2)$. So $|H_1(\Sigma;\Z_-)|=|\Delta(-1)|$, which is odd, and the claim follows.
+\end{proof}
+
+
+\begin{lemma}\label{lem:arithmetic}
+Let $\Delta\in\Z[T,T^{-1}]$ be symmetric, that is, $\Delta(T)=\Delta(T^{-1})$. Then $\Delta(1)-\Delta(i)$ is an even integer, and
+\[
+\Delta(1)-6\Delta''(1)\equiv\Delta(-1)-4\bigl(\Delta(1)-\Delta(i)\bigr)\pmod{32}.
+\]
+\end{lemma}
+\begin{proof}
+Everything is linear in $\Delta$. For $\Delta=1$ both sides are $1$. Let $\Delta=T^j+T^{-j}$ with $j\ge1$. Then $\Delta(1)=2$ and $\Delta''(1)=2j^2$, and the left side minus $\Delta(-1)$ is $2-2(-1)^j-12j^2$.
+\begin{itemize}
+\item If $j$ is odd, this is $4-12j^2\equiv-8$, because $j^2\equiv1$ modulo $8$. Here $\Delta(i)=0$.
+\item If $j\equiv2$ modulo $4$, this is $-12j^2\equiv-48\equiv-16$. Here $\Delta(i)=-2$.
+\item If $4$ divides $j$, this is $\equiv0$. Here $\Delta(i)=2$.
+\end{itemize}
+In each case it is $-4(2-\Delta(i))$, and $2-\Delta(i)$ is $2$, $4$ or $0$.
+\end{proof}
+
+
+\begin{proof}[Proof of Proposition~\ref{prop:criterion}]
+Put $v=V_{K_1}(-1)V_{K_2}(-1)$, which is odd, and $\delta=\Delta(1)-\Delta(i)$, which is even. By Lemmas~\ref{lem:CWL} and~\ref{lem:arithmetic} there is a sign $\varepsilon$ with $W_L(-1)\equiv\varepsilon(\Delta(-1)-4\delta)$ modulo $32$. By Lemma~\ref{lem:minusone}, $\Delta(-1)=\varepsilon'v$ with a sign $\varepsilon'$. So $W_L(-1)\equiv\varepsilon\varepsilon'v$ modulo $8$. By Theorem~\ref{thm:mu}, $W_L(-1)\equiv v$ modulo $8$. Since $v$ is odd, $\varepsilon\varepsilon'=1$, and $W_L(-1)-v\equiv-4\varepsilon\delta$ modulo $32$. Now \eqref{eq:rule} gives the first statement. For the linking number $0$ the right side is $\pm\bar\mu(1122)$, and the sign does not matter because $4$ divides this number. Under \eqref{eq:M} it is $0$.
+\end{proof}
+
+\emph{A check.} Lemma~\ref{lem:CWL} was compared with the diagrams for the pretzel links $P(2,-3,-6)$, where $\Delta=T-1+T^{-1}$ and $W_L(-1)=-11=1-12$; for $P(2,-2,3,-3)$, where $\Delta=(T-1+T^{-1})^2$ and $W_L(-1)=-23=1-24$; and for $P(6,-6,3,-3)$, where $\Delta=(T^2+1+T^{-2})^2$ and $W_L(-1)=-279=9-288$.
+
+\begin{remark}\label{rem:oldproof}
+Our first proof of Theorem~\ref{thm:slice} went in the other direction. If $L$ is slice, then the argument of Fox and Milnor, in the form of Cochran, Orr and Teichner \cite{COT}, gives $\Delta(T^m)=c\,F(T)^2$ with an odd number $m$, an integer $c$ and a symmetric polynomial $F$ with integer coefficients. This implies $\Delta(1)\equiv\Delta(i)$ modulo $8$. That proof, and our first proofs of Theorem~\ref{thm:milnor} and of \eqref{eq:rulezero}, which use the classification of string links up to $C_5$-concordance by Meilhan and Yasuhara \cite{MeilhanYasuhara}, are written out in the file \texttt{supplement-old-proofs.pdf}. They are independent of Section~\ref{sec:values}.
+\end{remark}

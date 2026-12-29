@@ -1,0 +1,2 @@
+(1) relations checked: 1724
+(2) random sweeps checked: 1500 of 6688 drawn; {'edges>=5': 1004, 'vertices>=4': 84, 'determinant formula': 381, 'sign as predicted': 381}

@@ -1,0 +1,507 @@
+ok  TauCeti.Logic.Function.Update 1s
+ok  TauCeti.LinearAlgebra.Matrix.ExtendLast 1s
+ok  TauCeti.Data.Int.Cast.Basic 1s
+ok  TauCeti.GroupTheory.GroupAction.Closure 1s
+ok  TauCeti.Algebra.TemperleyLieb.Basic 2s
+ok  TauCeti.GroupTheory.Coxeter.Basic 1s
+ok  TauCeti.Algebra.TemperleyLieb.Tower 2s
+ok  TauCeti.GroupTheory.Perm.Basic 2s
+ok  TauCeti.GroupTheory.Coxeter.Artin 1s
+ok  JonesFitting.Minors 4s
+ok  TauCeti.Algebra.TemperleyLieb.Trace.Basic 1s
+ok  TauCeti.GroupTheory.Perm.Cycle.Reversal 1s
+ok  TauCeti.GroupTheory.Coxeter.Matrix 1s
+ok  TauCeti.GroupTheory.Perm.Partition 2s
+ok  TauCeti.Algebra.Group.NormalizerQuotient.Basic 1s
+ok  TauCeti.Data.Setoid.Basic 1s
+ok  TauCeti.GroupTheory.Perm.OrbitCount.Basic 1s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Basic 2s
+ok  TauCeti.Algebra.TemperleyLieb.MarkovTrace 4s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Word 2s
+ok  TauCeti.Algebra.GroupAction.OrbitRelQuotient 3s
+ok  TauCeti.KnotTheory.Markov.Basic 1s
+ok  TauCeti.Data.Fin.Basic 3s
+ok  TauCeti.Algebra.Group.Action.End 1s
+ok  TauCeti.KnotTheory.Burau.Basic 3s
+ok  TauCeti.GroupTheory.Perm.SwapFactors 2s
+ok  TauCeti.GroupTheory.GroupAction.Free 1s
+ok  TauCeti.KnotTheory.TemperleyLieb 3s
+ok  TauCeti.GroupTheory.Perm.Centralizer 1s
+ok  TauCeti.GroupTheory.Perm.WreathProduct.Basic 3s
+ok  TauCeti.Combinatorics.Enumerative.PerfectMatching 3s
+ok  TauCeti.GroupTheory.Perm.SumCongr 4s
+ok  JonesFitting.CutTrace 5s
+ok  TauCeti.KnotTheory.PDCode.Basic 4s
+ok  TauCeti.Data.Finsupp.Multiset 1s
+ok  TauCeti.Combinatorics.PermutationTriple.Basic 3s
+ok  TauCeti.KnotTheory.PDCode.Components 2s
+ok  JonesFitting.Fock 9s
+ok  TauCeti.KnotTheory.BraidWord.PDCode 4s
+ok  TauCeti.Data.Sym.Basic 1s
+ok  TauCeti.Data.Finset.Iterate 1s
+ok  TauCeti.GroupTheory.GroupAction.Orbit.Closure 1s
+ok  TauCeti.GroupTheory.Perm.SigmaCongr 1s
+ok  TauCeti.GroupTheory.Perm.OrbitCount.FinRotate 1s
+ok  TauCeti.GroupTheory.GroupAction.Orbit.Finset 1s
+ok  TauCeti.Algebra.Polynomial.Laurent.Basic 2s
+ok  TauCeti.GroupTheory.Perm.ComputedCycleType 1s
+ok  TauCeti.KnotTheory.PDCode.Kauffman 2s
+ok  TauCeti.Combinatorics.PermutationTriple.CycleData 1s
+ok  TauCeti.KnotTheory.PDCode.Circle 1s
+ok  JonesFitting.Expansion 6s
+ok  TauCeti.Combinatorics.PermutationTriple.DisjointSum 1s
+ok  TauCeti.KnotTheory.PDCode.DisjointUnion.Basic 2s
+ok  TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic 1s
+ok  TauCeti.Combinatorics.PermutationTriple.OrbitDecomposition.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.One.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Oriented.DisjointUnion 1s
+ok  TauCeti.KnotTheory.PDCode.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Basic 1s
+ok  TauCeti.Logic.Equiv.Fin.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Circle 2s
+ok  TauCeti.KnotTheory.BraidWord.ClosingArcs 2s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.DisjointUnion.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Two.Basic 3s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Two.Circles 3s
+ok  TauCeti.Algebra.BigOperators.Finset.PartialSum 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Circles 1s
+ok  TauCeti.Algebra.BigOperators.Fin 2s
+ok  TauCeti.KnotTheory.PDCode.RotateCrossing 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Basic 18s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Local 1s
+ok  TauCeti.KnotTheory.PDCode.CrossingInsertion 6s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reconnect 1s
+ok  TauCeti.KnotTheory.PDCode.Trefoil 9s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Kauffman 6s
+ok  TauCeti.KnotTheory.PDCode.Oriented.CrossingInsertion 2s
+ok  TauCeti.Data.List.Rotate 1s
+ok  TauCeti.KnotTheory.BraidWord.Components 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Basic 1s
+ok  TauCeti.KnotTheory.BraidWord.Relabel 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Basic 1s
+ok  TauCeti.Data.List.Swap 2s
+ok  TauCeti.KnotTheory.BraidWord.CrossinglessComponents 1s
+ok  TauCeti.KnotTheory.BraidWord.DoubleCrossing.Basic 2s
+ok  TauCeti.LinearAlgebra.QuadraticForm.Basic 1s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.HeckeSkein 2s
+ok  TauCeti.KnotTheory.BraidWord.DoubleCrossing.ExternalArcs 1s
+ok  TauCeti.LinearAlgebra.Determinant.Prod 2s
+ok  TauCeti.KnotTheory.Markov.Skein 2s
+ok  TauCeti.LinearAlgebra.Multilinear.Span 1s
+ok  TauCeti.LinearAlgebra.BilinearMap.Multilinear 1s
+ok  TauCeti.LinearAlgebra.BilinearForm.Basic 2s
+ok  TauCeti.LinearAlgebra.Matrix.Congruence 2s
+ok  TauCeti.KnotTheory.Alexander 3s
+ok  TauCeti.KnotTheory.PDCode.ClaspInsertion.Basic 29s
+ok  TauCeti.LinearAlgebra.Determinant.Basic 2s
+ok  TauCeti.LinearAlgebra.Matrix.CornerMinor 2s
+ok  TauCeti.KnotTheory.PDCode.ClaspInsertion.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.ClaspInsertion 2s
+ok  TauCeti.KnotTheory.Burau.Alexander 2s
+ok  TauCeti.RingTheory.FittingIdeal.Basic 3s
+ok  JonesFitting.Level 4s
+ok  TauCeti.KnotTheory.PDCode.Jones.Basic 2s
+ok  TauCeti.RingTheory.FittingIdeal.Generators 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence 1s
+ok  TauCeti.KnotTheory.PDCode.Jones.Skein 1s
+ok  TauCeti.RingTheory.FittingIdeal.SmithNormalForm 1s
+ok  TauCeti.KnotTheory.BraidWord.Cyclic 1s
+ok  TauCeti.KnotTheory.BraidWord.StrandIncl 1s
+ok  JonesFitting.Schur 4s
+ok  TauCeti.KnotTheory.BraidWord.CrossingInsertion 2s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Orientation 1s
+ok  TauCeti.KnotTheory.BraidWord.Commute 2s
+ok  TauCeti.KnotTheory.BraidWord.Stabilization 2s
+ok  TauCeti.KnotTheory.BraidWord.BraidRelation 5s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Clasp 3s
+ok  TauCeti.KnotTheory.BraidWord.ArtinEquivalence 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Face 1s
+ok  TauCeti.KnotTheory.BraidWord.Equivalence 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Closure 1s
+ok  TauCeti.KnotTheory.Markov.Closure 1s
+ok  TauCeti.KnotTheory.BraidWord.Jones 1s
+ok  JonesFitting.Braid 5s
+ok  JonesFitting.Coefficients 5s
+ok  JonesFitting.Main 5s
+/proj/src/JonesFitting/Main.lean:156:22: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+      (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+        (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+
+ok  JonesFitting.Weil 5s
+/proj/src/JonesFitting/Weil.lean:305:15: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_true, add_neg_cancel_right, ← chi_neg, neg_neg, om_neg_left, om_add_right, om_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  JonesFitting.Exists 6s
+ok  JonesFitting.LickorishMillett 7s
+/proj/src/JonesFitting/LickorishMillett.lean:363:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+/proj/src/JonesFitting/LickorishMillett.lean:367:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+
+ok  JonesFitting.Tests 8s
+(1, [-2, 2, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+(2, [3, -5, 4, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+(9, [0, -12, 40, -66, 64, -38, 13, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+[(2, 1), (6, 1), (8, -1)]
+
+ok  JonesFitting.Check 4s
+@coeff_mem_minorIdeal : ∀ {n : ℕ} (w : BraidWord (n + 1)) (m : ℤ) (c : Polynomial ℤ),
+  w.closure.jonesPolynomial =
+      LaurentPolynomial.T m * Polynomial.eval₂ LaurentPolynomial.C (LaurentPolynomial.T 2 + 1) c →
+    ∀ (j : ℕ), c.coeff j ∈ minorIdeal (1 - burauInt w) (n - 2 * j)
+@coeff_mem_fittingIdeal : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [inst_1 : Module.Finite ℤ H]
+  (w : BraidWord (n + 1)) (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) (m : ℤ) (c : Polynomial ℤ),
+  IsExpansion w.closure.jonesPolynomial m c → ∀ (j : ℕ), c.coeff j ∈ fittingIdeal ℤ H (2 * j)
+@prod_invariantFactors_dvd_coeff : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H]
+  (w : BraidWord (n + 1)) (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) {r : ℕ} (h : Fin r → ℤ),
+  (∀ (i j : Fin r), i ≤ j → h i ∣ h j) →
+    ∀ (eH : H ≃ₗ[ℤ] (i : Fin r) → ℤ ⧸ Ideal.span {h i}) (m : ℤ) (c : Polynomial ℤ),
+      IsExpansion w.closure.jonesPolynomial m c → ∀ (j : ℕ), ∏ i with ↑i < r - 2 * j, h i ∣ c.coeff j
+@prime_pow_dvd_coeff : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H] (w : BraidWord (n + 1))
+  (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) (p : ℕ) [inst_2 : Fact (Nat.Prime p)] (m : ℤ) (c : Polynomial ℤ),
+  IsExpansion w.closure.jonesPolynomial m c →
+    ∀ (j : ℕ), ↑p ^ (finrank (ZMod p) (TensorProduct ℤ (ZMod p) H) - 2 * j) ∣ c.coeff j
+@X_pow_dvd_mod_prime : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H] (w : BraidWord (n + 1))
+  (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) (p : ℕ) [inst_2 : Fact (Nat.Prime p)] (m : ℤ) (c : Polynomial ℤ),
+  IsExpansion w.closure.jonesPolynomial m c →
+    Polynomial.X ^ ((finrank (ZMod p) (TensorProduct ℤ (ZMod p) H) + 1) / 2) ∣
+      Polynomial.map (Int.castRingHom (ZMod p)) c
+@X_pow_dvd_of_rank : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H] (w : BraidWord (n + 1))
+  (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) (m : ℤ) (c : Polynomial ℤ),
+  IsExpansion w.closure.jonesPolynomial m c → Polynomial.X ^ ((finrank ℤ H + 1) / 2) ∣ c
+'JonesFitting.coeff_mem_minorIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.coeff_mem_fittingIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.prod_invariantFactors_dvd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.prime_pow_dvd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.X_pow_dvd_mod_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.X_pow_dvd_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.homologyModelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.exists_isExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.jones_hopf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.jones_trefoil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.trefoil_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.torus44_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ok  JonesFitting.Moves 7s
+/proj/src/JonesFitting/Moves.lean:94:84: warning: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_add, add_mul, smul_mul_smul_comm, mul_one, one_mul, he, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  JonesFitting.Reach 5s
+/proj/src/JonesFitting/Reach.lean:29:33: warning: This simp argument is unused:
+  smul_mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_add, add_mul, mul_one, one_mul, smul_mul_assoc, mul_smul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Reach.lean:93:13: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+
+ok  JonesFitting.PrimeThree 6s
+ok  JonesFitting.Final 6s
+/proj/src/JonesFitting/Final.lean:33:22: warning: This simp argument is unused:
+  Matrix.sub_mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, f, hb, Matrix.one_apply, Pi.single_apply, eq_comm, Matrix.mulVec, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Final.lean:33:41: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, f, hb, Matrix.sub_mulVec, Pi.single_apply, eq_comm, Matrix.mulVec, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'JonesFitting.prime_three_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ok  JonesFitting.Families 4s
+ok  JonesFitting.Curvature 5s
+/proj/src/JonesFitting/Curvature.lean:159:15: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ZA, GG, ZA_turn_le i e a₁ a₂ a₃ a₄ i le_rfl, gg2_turn_self, gg2_turn_succ,
+    GG_turn_le i e _ _ i le_rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Curvature.lean:257:15: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ZB, ZB_turn_le i e a₁ a₂ a₃ i le_rfl, gg2_turn_self, gg2_turn_succ, turn_at,
+    turn_ne (show i ≠ i + 1 by omega), turn_ne (show i + 1 + 1 ≠ i + 1 by omega)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  JonesFitting.Pairing 4s
+ok  JonesFitting.Chen 9s
+ok  JonesFitting.Perturb 6s
+/proj/src/JonesFitting/Perturb.lean:90:38: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+ok  JonesFitting.Sharp 4s
+/proj/src/JonesFitting/Sharp.lean:28:62: warning: This simp argument is unused:
+  Polynomial.coeff_ofNat_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cTrefoil, Polynomial.coeff_X, Polynomial.coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Sharp.lean:31:62: warning: This simp argument is unused:
+  Polynomial.coeff_ofNat_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cTrefoil, Polynomial.coeff_X, Polynomial.coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Sharp.lean:145:8: warning: Unused tactic linter: `exact attained_two_trefoils 0` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+ok  JonesFitting.Crossings 4s
+/proj/src/JonesFitting/Crossings.lean:80:67: warning: Variable name `w` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/proj/src/JonesFitting/Crossings.lean:153:43: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/proj/src/JonesFitting/Crossings.lean:153:47: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+ok  JonesFitting.SharpLevel 5s
+/proj/src/JonesFitting/SharpLevel.lean:58:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/proj/src/JonesFitting/SharpLevel.lean:92:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+
+ok  JonesFitting.StateSum 7s
+/proj/src/JonesFitting/StateSum.lean:66:24: warning: This simp argument is unused:
+  hr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [RingHom.mapMatrix_apply, map_apply, Matrix.add_apply, diagonal_mul, map_add, map_mul,
+    Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/StateSum.lean:357:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/proj/src/JonesFitting/StateSum.lean:360:44: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/proj/src/JonesFitting/StateSum.lean:361:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/proj/src/JonesFitting/StateSum.lean:356:35: warning: Unused tactic linter: `ring1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/proj/src/JonesFitting/StateSum.lean:357:8: warning: Unused tactic linter: `(push_cast; linear_combination -ht)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/proj/src/JonesFitting/StateSum.lean:360:44: warning: Unused tactic linter: `(push_cast; linear_combination ht)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/proj/src/JonesFitting/StateSum.lean:361:8: warning: Unused tactic linter: `(push_cast; linear_combination -ht)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+ok  JonesFitting.CheckThree 3s
+'JonesFitting.prime_three_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.jones_mem_JJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_ee_dvd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_dvd_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_dvd_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_dvd_coeff_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_dvd_coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.lickorish_millett' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.three_pow_ee_dvd_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.chen_coeff_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.attained_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.attained_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.attained_of_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.exact_of_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.exact_series_of_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.level_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.level_of_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ok  JonesFitting.Words 4s
+/proj/src/JonesFitting/Words.lean:186:24: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sgn, vv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  JonesFitting.Frames 4s
+ok  JonesFitting.Transitive 4s
+/proj/src/JonesFitting/Transitive.lean:252:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+
+ok  JonesFitting.Bridge 4s
+ok  JonesFitting.Zeta 4s
+ok  JonesFitting.Vanish 5s
+ok  JonesFitting.Lift 4s
+ok  JonesFitting.Divide 5s
+/proj/src/JonesFitting/Divide.lean:50:31: warning: This simp argument is unused:
+  Polynomial.aeval_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, map_mul, Polynomial.aeval_X, algebraMap_int_eq, eq_intCast, map_intCast] at h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Divide.lean:50:71: warning: This simp argument is unused:
+  algebraMap_int_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, map_mul, Polynomial.aeval_C, Polynomial.aeval_X, eq_intCast, map_intCast] at h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/JonesFitting/Divide.lean:149:6: warning: This simp argument is unused:
+  show 4 - 3 = 1 from rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_range_succ, Finset.sum_range_zero, Nat.sub_zero, Nat.sub_self, show 2 - 1 = 1 from rfl,
+    show 4 - 1 = 3 from rfl, show 4 - 2 = 2 from rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  JonesFitting.Residue 4s
+ok  JonesFitting.TheoremP 5s
+ok  JonesFitting.CheckP 3s
+'JonesFitting.theorem_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.theorem_P_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.theorem_P_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.rho_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.lamP_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.exists_paperBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.residue_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.rhoRes_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.raised_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.coeff_two_raised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.Fw_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.vanish_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.vanish_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.QQ_symm' depends on axioms: [propext, Quot.sound]
+'JonesFitting.QQ_bianchi' depends on axioms: [propext, Quot.sound]
+'JonesFitting.QQ_one' depends on axioms: [propext, Quot.sound]
+'JonesFitting.exists_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.det_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.rho_chen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.rho_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+@theorem_P : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H] (w : TauCeti.BraidWord (n + 1))
+  (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w),
+  d3 H = 4 →
+    ∀ {f : PowerSeries ℤ},
+      IsSeries w.closure.jonesPolynomial f →
+        3 ∣ (PowerSeries.coeff 2) f ∧
+          alpha f ≠ 0 ∧
+            (∃ l, rhoRes f = -l ^ 2) ∧
+              (rhoRes f = 0 ∨ rhoRes f = -1) ∧
+                rhoRes f ≠ 1 ∧
+                  (9 ∣ (PowerSeries.coeff 2) f ∧ ¬3 ∣ (PowerSeries.coeff 4) f ∨
+                    3 ∣ (PowerSeries.coeff 4) f ∧ ¬9 ∣ (PowerSeries.coeff 2) f)
+@theorem_P_explicit : ∀ {n : ℕ} (H : Type u_1) [inst : AddCommGroup H] [Module.Finite ℤ H],
+  Even n →
+    ∀ (w : TauCeti.BraidWord (n + 1)) (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w),
+      d3 H = 4 →
+        ∀ (k : Fin 4 → Fin (n + 1) → ZMod 3),
+          PaperBasis w k → ∀ {f : PowerSeries ℤ}, IsSeries w.closure.jonesPolynomial f → rhoRes f = -lamP w k ^ 2
+structure JonesFitting.PaperBasis {n : ℕ} (w : TauCeti.BraidWord (n + 1)) (k : Fin 4 → Fin (n + 1) → ZMod 3) : Prop
+number of parameters: 3
+fields:
+  JonesFitting.PaperBasis.fixed : ∀ (j : Fin 4), (b3 w.toBraid).mulVec (k j) = k j
+  JonesFitting.PaperBasis.alt : ∀ (j : Fin 4), ∑ i, (-1) ^ ↑i * k j i = 0
+  JonesFitting.PaperBasis.indep : LinearIndependent (ZMod 3) k
+constructor:
+  JonesFitting.PaperBasis.mk {n : ℕ} {w : TauCeti.BraidWord (n + 1)} {k : Fin 4 → Fin (n + 1) → ZMod 3}
+    (fixed : ∀ (j : Fin 4), (b3 w.toBraid).mulVec (k j) = k j) (alt : ∀ (j : Fin 4), ∑ i, (-1) ^ ↑i * k j i = 0)
+    (indep : LinearIndependent (ZMod 3) k) : PaperBasis w k
+def JonesFitting.lamP : {n : ℕ} → TauCeti.BraidWord (n + 1) → (Fin 4 → Fin (n + 1) → ZMod 3) → ZMod 3 :=
+fun {n} w k =>
+  ∑ m,
+    let i := ↑(List.get w m).1;
+    have a := fun j => region (level w (k j) ↑m);
+    have left := ⟨i, ⋯⟩;
+    have right := ⟨i + 1, ⋯⟩;
+    ↑↑(List.get w m).2 *
+      (!![a 0 i - a 0 (i + 1), a 0 (i + 1) - a 0 (i + 2); a 1 i - a 1 (i + 1), a 1 (i + 1) - a 1 (i + 2)].det *
+        !![level w (k 2) (↑m) left, level w (k 2) (↑m) right; level w (k 3) (↑m) left, level w (k 3) (↑m) right].det)
+def JonesFitting.region : {n : ℕ} → (Fin (n + 1) → ZMod 3) → ℕ → ZMod 3 :=
+fun {n} y x => Nat.brecOn x (region._f y)
+def JonesFitting.level : {n : ℕ} → TauCeti.BraidWord (n + 1) → (Fin (n + 1) → ZMod 3) → ℕ → Fin (n + 1) → ZMod 3 :=
+fun {n} w y m => (b3 (TauCeti.BraidWord.toBraid (List.take m w))⁻¹).mulVec y
+def JonesFitting.alpha : PowerSeries ℤ → ZMod 3 :=
+fun f => ↑((PowerSeries.coeff 4) f - (PowerSeries.coeff 2) f / 3)
+def JonesFitting.alpha' : PowerSeries ℤ → ZMod 3 :=
+fun f => ↑((PowerSeries.coeff 2) f / 3)
+def JonesFitting.rhoRes : PowerSeries ℤ → ZMod 3 :=
+fun f => alpha' f * (alpha f)⁻¹
+def JonesFitting.IsSeries : LaurentPolynomial ℤ → PowerSeries ℤ → Prop :=
+fun V f => ∃ m c k, IsExpansion V m c ∧ f * (PowerSeries.X - 1) ^ k = ↑c
+def JonesFitting.IsExpansion : LaurentPolynomial ℤ → ℤ → Polynomial ℤ → Prop :=
+fun V m c => V = LaurentPolynomial.T m * Polynomial.eval₂ LaurentPolynomial.C (LaurentPolynomial.T 2 + 1) c
+@[reducible] def JonesFitting.colouringModule : {n : ℕ} → TauCeti.BraidWord (n + 1) → Type :=
+fun {n} w => (Fin (n + 1) → ℤ) ⧸ (burauInt w - 1).mulVecLin.range
+
+ALL OK 157 of 157
+exit=0

@@ -1,0 +1,1 @@
+2 4 {'links': 3259, 'distinct W': 487, 'W!=prod': 2932, 'W-prod=32 mod 64': 1836, 'W != 1 mod 8': 1269, 'sides of Thm 4 differ': 2288, 'sides differ mod 256': 1295, "Y_S-Y'_S != 0 for |S|=3+": 6420}

@@ -1,0 +1,16 @@
+p 2 K 2 number of braids by d: [(0, 18), (1, 42), (2, 41), (3, 28), (4, 40), (5, 31), (6, 28), (7, 13), (8, 9)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 2 K 3 number of braids by d: [(0, 15), (1, 39), (2, 43), (3, 32), (4, 30), (5, 35), (6, 26), (7, 15), (8, 15)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 2 K 5 number of braids by d: [(0, 15), (1, 42), (2, 39), (3, 34), (4, 39), (5, 31), (6, 31), (7, 13), (8, 6)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 2 K 6 number of braids by d: [(0, 16), (1, 39), (2, 45), (3, 32), (4, 32), (5, 30), (6, 31), (7, 17), (8, 8)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 3 K 2 number of braids by d: [(0, 25), (1, 71), (2, 46), (3, 31), (4, 23), (5, 24), (6, 18), (7, 10), (8, 2)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 3 K 3 number of braids by d: [(0, 39), (1, 41), (2, 46), (3, 45), (4, 37), (5, 18), (6, 17), (7, 5), (8, 2)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 3 K 5 number of braids by d: [(0, 33), (1, 39), (2, 44), (3, 40), (4, 31), (5, 27), (6, 19), (7, 10), (8, 7)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 3 K 6 number of braids by d: [(0, 37), (1, 44), (2, 34), (3, 37), (4, 35), (5, 27), (6, 16), (7, 18), (8, 2)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 5 K 2 number of braids by d: [(0, 57), (1, 44), (2, 38), (3, 41), (4, 22), (5, 20), (6, 21), (7, 6), (8, 1)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 5 K 3 number of braids by d: [(0, 50), (1, 44), (2, 50), (3, 38), (4, 19), (5, 24), (6, 14), (7, 10), (8, 1)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 5 K 5 number of braids by d: [(0, 32), (1, 63), (2, 35), (3, 40), (4, 33), (5, 23), (6, 8), (7, 13), (8, 3)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 5 K 6 number of braids by d: [(0, 39), (1, 60), (2, 29), (3, 40), (4, 34), (5, 26), (6, 11), (7, 8), (8, 3)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 7 K 2 number of braids by d: [(0, 48), (1, 60), (2, 37), (3, 28), (4, 22), (5, 27), (6, 12), (7, 14), (8, 2)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 7 K 3 number of braids by d: [(0, 46), (1, 44), (2, 46), (3, 48), (4, 28), (5, 15), (6, 13), (7, 6), (8, 4)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 7 K 5 number of braids by d: [(0, 46), (1, 42), (2, 41), (3, 28), (4, 30), (5, 32), (6, 16), (7, 9), (8, 6)] all d factors made divisible by p^K, and the matrix modulo p unchanged
+p 7 K 6 number of braids by d: [(0, 56), (1, 44), (2, 33), (3, 43), (4, 30), (5, 19), (6, 14), (7, 8), (8, 3)] all d factors made divisible by p^K, and the matrix modulo p unchanged

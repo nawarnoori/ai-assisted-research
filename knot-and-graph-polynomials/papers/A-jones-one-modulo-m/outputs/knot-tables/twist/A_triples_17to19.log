@@ -1,0 +1,53 @@
+1 seeds, 342720 twisted knots, 0 seconds; g=0: 108, g=2: 1007
+2 seeds, 685440 twisted knots, 0 seconds; g=0: 792, g=2: 1378
+4 seeds, 1370880 twisted knots, 0 seconds; g=0: 2227, g=2: 2963
+8 seeds, 2741760 twisted knots, 0 seconds; g=0: 13807, g=2: 11292, g=3: 24
+16 seeds, 5483520 twisted knots, 0 seconds; g=0: 21545, g=2: 17481, g=3: 28
+32 seeds, 10967040 twisted knots, 0 seconds; g=0: 43465, g=2: 36441, g=3: 314
+64 seeds, 21934080 twisted knots, 1 seconds; g=0: 70667, g=2: 89404, g=3: 2502, g=4: 60
+128 seeds, 43868160 twisted knots, 1 seconds; g=0: 116830, g=2: 143475, g=3: 9554, g=4: 60
+256 seeds, 87736320 twisted knots, 2 seconds; g=0: 243233, g=2: 323463, g=3: 11244, g=4: 232
+512 seeds, 175472640 twisted knots, 4 seconds; g=0: 441650, g=2: 657602, g=3: 15292, g=4: 544
+1024 seeds, 350945280 twisted knots, 8 seconds; g=0: 879051, g=2: 1248245, g=3: 33142, g=4: 1005
+2048 seeds, 701890560 twisted knots, 17 seconds; g=0: 1747301, g=2: 2449272, g=3: 61711, g=4: 1246, g=5: 480
+4048 seeds, 1419820416 twisted knots, 35 seconds; g=0: 3169640, g=2: 4284905, g=3: 158229, g=4: 6727, g=5: 484
+6048 seeds, 2242348416 twisted knots, 57 seconds; g=0: 4572294, g=2: 6750601, g=3: 246518, g=4: 12686, g=5: 484
+8048 seeds, 3064876416 twisted knots, 81 seconds; g=0: 5926294, g=2: 9396555, g=3: 304056, g=4: 16339, g=5: 484
+10048 seeds, 3887404416 twisted knots, 105 seconds; g=0: 7147439, g=2: 11905723, g=3: 375296, g=4: 18093, g=5: 485
+12048 seeds, 4709932416 twisted knots, 129 seconds; g=0: 8279638, g=2: 14045784, g=3: 460161, g=4: 19286, g=5: 494
+14048 seeds, 5532460416 twisted knots, 153 seconds; g=0: 9484172, g=2: 15956732, g=3: 526455, g=4: 21536, g=5: 494
+16048 seeds, 6354988416 twisted knots, 177 seconds; g=0: 10510974, g=2: 17718317, g=3: 577931, g=4: 25335, g=5: 496
+18048 seeds, 7177516416 twisted knots, 203 seconds; g=0: 11373858, g=2: 19075371, g=3: 636437, g=4: 25795, g=5: 496
+20048 seeds, 8128975680 twisted knots, 232 seconds; g=0: 12581246, g=2: 21741076, g=3: 687497, g=4: 27698, g=5: 498
+22048 seeds, 9105727680 twisted knots, 264 seconds; g=0: 13696862, g=2: 24360238, g=3: 768694, g=4: 31328, g=5: 506
+24048 seeds, 10082479680 twisted knots, 295 seconds; g=0: 14887678, g=2: 27192674, g=3: 832421, g=4: 33711, g=5: 506
+26048 seeds, 11059231680 twisted knots, 326 seconds; g=0: 16070339, g=2: 29934344, g=3: 886343, g=4: 38641, g=5: 514
+28048 seeds, 12035983680 twisted knots, 358 seconds; g=0: 17083499, g=2: 32532578, g=3: 928040, g=4: 41198, g=5: 514
+30048 seeds, 13012735680 twisted knots, 390 seconds; g=0: 18056384, g=2: 35361090, g=3: 999061, g=4: 48505, g=5: 514
+32048 seeds, 13989487680 twisted knots, 421 seconds; g=0: 19053601, g=2: 38081461, g=3: 1068614, g=4: 54687, g=5: 922
+34048 seeds, 14966239680 twisted knots, 453 seconds; g=0: 20008495, g=2: 40590359, g=3: 1156256, g=4: 61147, g=5: 922
+36048 seeds, 15942991680 twisted knots, 485 seconds; g=0: 21016933, g=2: 43102930, g=3: 1257581, g=4: 68700, g=5: 938
+38048 seeds, 16919743680 twisted knots, 516 seconds; g=0: 21943744, g=2: 45430374, g=3: 1344018, g=4: 70629, g=5: 938
+40048 seeds, 17896495680 twisted knots, 548 seconds; g=0: 22965108, g=2: 47800329, g=3: 1416989, g=4: 73363, g=5: 946
+42048 seeds, 18873247680 twisted knots, 580 seconds; g=0: 23924658, g=2: 50200924, g=3: 1480800, g=4: 76569, g=5: 946
+44048 seeds, 19849999680 twisted knots, 612 seconds; g=0: 24942745, g=2: 52550634, g=3: 1583095, g=4: 80760, g=5: 1238
+46048 seeds, 20826751680 twisted knots, 644 seconds; g=0: 25851152, g=2: 54883279, g=3: 1656069, g=4: 87357, g=5: 1256
+48048 seeds, 21803503680 twisted knots, 676 seconds; g=0: 26776066, g=2: 57171437, g=3: 1733132, g=4: 91332, g=5: 1700
+50048 seeds, 22780255680 twisted knots, 708 seconds; g=0: 27667674, g=2: 59256686, g=3: 1810077, g=4: 94681, g=5: 1700
+52048 seeds, 23757007680 twisted knots, 741 seconds; g=0: 28476227, g=2: 61469545, g=3: 1872355, g=4: 96332, g=5: 1712
+54048 seeds, 24733759680 twisted knots, 773 seconds; g=0: 29356451, g=2: 63681494, g=3: 1923813, g=4: 99024, g=5: 3076
+56048 seeds, 25710511680 twisted knots, 806 seconds; g=0: 30247415, g=2: 65795319, g=3: 1986229, g=4: 99319, g=5: 3076
+58048 seeds, 26687263680 twisted knots, 839 seconds; g=0: 31086090, g=2: 67792025, g=3: 2034121, g=4: 103252, g=5: 3076
+60048 seeds, 27664015680 twisted knots, 871 seconds; g=0: 31965796, g=2: 69700570, g=3: 2099608, g=4: 103440, g=5: 3080
+62048 seeds, 28640767680 twisted knots, 905 seconds; g=0: 32777675, g=2: 71606247, g=3: 2173455, g=4: 104896, g=5: 3084
+64048 seeds, 29617519680 twisted knots, 937 seconds; g=0: 33518216, g=2: 73436092, g=3: 2232737, g=4: 107417, g=5: 3084
+66048 seeds, 30594271680 twisted knots, 970 seconds; g=0: 34326495, g=2: 75268208, g=3: 2287392, g=4: 108980, g=5: 3084
+68048 seeds, 31571023680 twisted knots, 1003 seconds; g=0: 35158713, g=2: 77120296, g=3: 2339114, g=4: 109099, g=5: 3084
+70048 seeds, 32547775680 twisted knots, 1036 seconds; g=0: 35980848, g=2: 78941540, g=3: 2409193, g=4: 110263, g=5: 3090
+72048 seeds, 33524527680 twisted knots, 1069 seconds; g=0: 36731847, g=2: 80525843, g=3: 2480684, g=4: 112611, g=5: 3095
+74048 seeds, 34501279680 twisted knots, 1103 seconds; g=0: 37431820, g=2: 82078108, g=3: 2534832, g=4: 115805, g=5: 3095
+76048 seeds, 35478031680 twisted knots, 1136 seconds; g=0: 38067460, g=2: 83503012, g=3: 2569010, g=4: 116258, g=5: 3095
+78048 seeds, 36454783680 twisted knots, 1169 seconds; g=0: 38746075, g=2: 85087076, g=3: 2606245, g=4: 119303, g=5: 3103
+80048 seeds, 37431535680 twisted knots, 1203 seconds; g=0: 39334462, g=2: 86360883, g=3: 2652745, g=4: 120673, g=5: 3256
+81671 seeds, 38224169928 twisted knots, 1231 seconds; g=0: 39782918, g=2: 87151271, g=3: 2674269, g=4: 121239, g=5: 3274
+done (g=0 means the polynomial is exactly 1)

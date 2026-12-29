@@ -1,0 +1,107 @@
+\section{Slice links and the tensor \texorpdfstring{$R$}{R}}\label{sec:slice}
+
+This section contains what the tensor $R$ says on slice links. For slice links the result is weaker than Theorem~\ref{thm:H}, which is proved in \cite{PaperH}, but it holds for all links with $R=0$. The proof in \cite{PaperH} does not use this section.
+
+\begin{definition}\label{def:slice}
+A link with $\mu$ components is \emph{slice} if it bounds $\mu$ disjoint, properly embedded, locally flat discs in the $4$-ball. Links that bound disjoint smooth discs are a special case.
+\end{definition}
+
+\begin{lemma}\label{lem:slice}
+Let $L$ be a slice link with $\mu$ components. Then $\nu=\mu-1$, and the tensor $R$ of $\Sigma$ is $0$.
+\end{lemma}
+\begin{proof}
+Let $D_1,\dots,D_\mu\subset D^4$ be the discs. We choose an interior point of each $D_i$ and a small ball around it that meets $D_i$ in a standard disc and no other disc; this is possible because $D_i$ is locally flat. The complement of the discs in the interior of $D^4$ is connected, because discs of codimension $2$ do not separate. So we can join the small balls one after the other by thin tubes that miss the discs. We get a ball $\mathcal B$ that meets the discs in $\mu$ standard discs, and its boundary meets them in the trivial link with $\mu$ components. Let $Y$ be $D^4$ without the interior of $\mathcal B$. By excision $H_*(Y,\partial\mathcal B;\Z)=0$, and the remaining parts of the discs are locally flat annuli. So Lemma~\ref{lem:cover} applies to $Y$, and Proposition~\ref{prop:cobordism} applies to its double branched cover: the nullity and the tensor $R$ of $L$ are those of the trivial link. The double cover of $S^3$ branched along the trivial link is a connected sum of $\mu-1$ copies of $S^1\times S^2$. It has first Betti number $\mu-1$, and its tensor $R$ is $0$, because the spheres that are dual to a basis of $H^1$ can be chosen disjoint.
+\end{proof}
+
+The statement on the nullity is known; Eisermann gives it as \cite[Remark~3.6]{Eisermann}, after Murasugi \cite{Murasugi}.
+
+\begin{proposition}\label{prop:twothirds}
+Let $L$ be a link of nullity $\nu$ for which $R=0$ on $H^1(\Sigma)$. Then $V_L$ vanishes at $t=-1$ at least to the order $\lceil2\nu/3\rceil$.
+\end{proposition}
+\begin{proof}
+We present $L$ as the closure of a braid with an odd number $n$ of strands. This is no restriction, because a letter $\sigma_n$ can be added. By Theorem~\ref{thm:C}, $Q=0$ on $\K$.
+
+\emph{Restriction before the expansion.} The equation $Q=0$ on $\K$ does not mean that $Q$ is $0$ as an element of $\Lambda^2M\otimes\Lambda^2M^*$. So we first restrict to the arguments that matter. Let $\res$ be the homomorphism of rings from $\Lambda(M\oplus M^*)$ to the exterior algebra on $2\nu$ generators $u_1,\dots,u_\nu,v_1,\dots,v_\nu$ that is induced by the linear map
+\[
+f\mapsto\sum_i\kappa_i(\pr f)\,u_i\quad(f\in M),\qquad\psi\mapsto\sum_i\psi(y_i)\,v_i\quad(\psi\in M^*).
+\]
+By \eqref{eq:Top}, $\Top(Z)$ depends only on $\res(Z)$: up to a fixed sign it is the coefficient of $\res(Z)$ at the product of all generators. Since $\res$ is a homomorphism of rings, $\res(\exp\Psi)=\exp(\res\Psi)$. So in \eqref{eq:Psi} we may replace $\Psi$ by $\res\Psi$ \emph{before} the exponential is expanded.
+
+\emph{The parts of $\res\Psi$.} The forms $\kappa_i\pr$ and the vectors $y_j$ differ from forms $\bracket{k,\cdot}$ and vectors $k'$ with $k,k'\in\K$ by multiples of $\alt$ and of $f_0$. By (P7)(c) these multiples contribute $0$ to the values of $Q$. So $Q=0$ on $\K$ gives $\res(Q)=0$, and all terms of $\res(\Psi_1)$ have at most one pair. Terms that arise from contractions of $Q$ with itself or with other terms can remain in $\Psi_k$ for $k\ge2$, for example terms of order $2$ with three pairs. For these we use only the general bound $k+1$ of Lemma~\ref{lem:Psi}. So a term of $\res\Psi$ of order $k$ with $l$ pairs satisfies
+\[
+l\le1\ \text{ if }k=1,\qquad l\le k+1\ \text{ if }k\ge2 .
+\]
+In both cases $l\le\frac32k$.
+
+\emph{Conclusion.} A product of terms of orders $k_i$ with $l_i$ pairs contributes to $\Top$ only if $\sum l_i=\nu$. So its order $\sum k_i$ is at least $\frac23\nu$.
+\end{proof}
+
+By Lemma~\ref{lem:slice} this applies to slice links with $\mu$ components and gives the order $\lceil2(\mu-1)/3\rceil$. For $\mu\le3$ this is $\mu-1$, so for slice links with at most three components we have here a second proof of the lower bound in Theorem~\ref{thm:H}, by a different method. For $\mu\ge4$ Theorem~\ref{thm:H} gives more: the exact order for links with vanishing Milnor invariants is $\mu-1$. The number $\lceil2\nu/3\rceil$ is also the case $m=1$ of the bounds in \cite[Proposition~7.1]{PaperH}.
+
+\begin{remark}\label{rem:sharp}
+The condition $R=0$ alone cannot give more than $\lceil2\nu/3\rceil$: Proposition~\ref{prop:sharp} below gives a link for every nullity for which this order is attained. Also among the links with $Q=0$ on $\K$ that we tested by computer, this bound is attained for every $\nu$ from $2$ to $6$ (Section~\ref{sec:computations}). These links need not be slice. If the order is smaller than $\nu$, they are not slice, and they have Milnor invariants that are not $0$ \cite[Remark~7.5]{PaperH}.
+\end{remark}
+
+\begin{remark}
+Cochran and Melvin \cite[Theorem~4.3]{CochranMelvin} prove bounds of the same shape for another invariant, the quantum $SO(3)$ invariant of a $3$-manifold at a prime, by counting the legs of tree diagrams. Their bound has the factor $(d-1)/(d+1)$, where $d$ is the Milnor degree. This is $\frac12$ for $d=3$ and $\frac23$ for $d=5$. The count above is of the same kind.
+\end{remark}
+
+\subsection*{The bound is attained for every nullity}
+\begin{lemma}\label{lem:sum}
+Let $L\cs L'$ be a connected sum of two links, along any of their components. The nullity and the order of $V$ at $t=-1$ are additive. The tensor $R$ is the direct sum of the two tensors on $H^1(\Sigma)\oplus H^1(\Sigma')$, that is, it restricts to the tensors of the two links, and it is $0$ if the arguments do not all come from the same summand.
+\end{lemma}
+\begin{proof}
+The Jones polynomial is multiplicative, and the double branched cover is $\Sigma\cs\Sigma'$. The classes of the two summands have closed representatives with disjoint supports, away from the connecting sphere. If $a$ comes from $\Sigma$ and $b$ from $\Sigma'$, then $a\wedge b=0$, and we take $\eta_{ab}=0$. If $a$ and $b$ come from $\Sigma$, then $\eta_{ab}$ is closed near the sphere, so it is $d$ of a function there, and we can choose it to be $0$ on the part of $\Sigma'$. So all mixed values of $\ell$ are $0$.
+\end{proof}
+
+\begin{lemma}\label{lem:E}
+Let $n=5$, $z=(\sigma_1\sigma_2)^6$ and $z'=\sigma_2^{-1}(\sigma_3\sigma_4)^6\sigma_2$, and let $L_E$ be the closure of
+\[
+\beta=z\,z'\,z^{-1}\,z'^{-1}\,\sigma_3^{-1}.
+\]
+Then $\nu=3$, $|\Tors|=1$, $R=0$, $c_0=c_1=0$ and $|c_2|=288$. So the order is $2=\lceil2\nu/3\rceil$.
+\end{lemma}
+\begin{proof}
+\emph{The nullity and $R$.} The braids $z$ and $z'$ are conjugates of $z_1$, so $\bu(z)=\bu(z')=1$ (for $(\sigma_3\sigma_4)^6$ this is the same computation as for $z_1$). Hence $\bu(\beta)=\bu(\sigma_3)^{-1}$. This is also the matrix of the closure of $\sigma_3^{-1}$ on $5$ strands, the trivial link with four components. So $\nu=3$, $|\Tors|=1$ and $\K=\{k\in W:\bracket{w_3,k}=0\}$. By \eqref{eq:cocycle} the tensor of $zz'z^{-1}z'^{-1}$ is $Q_z+Q_{z'}-Q_z-Q_{z'}=0$. So $Q_\beta=Q_{\sigma_3^{-1}}$, and this is $0$ on $\K$, because the two colours at the crossing are equal. By Theorem~\ref{thm:C}, $R=0$.
+
+\emph{The coefficient $c_2$.} We write $S_z=1+xY+O(x^2)$ and $S_{z'}=1+xY'+O(x^2)$. Then
+\[
+S_{zz'z^{-1}z'^{-1}}=1+x^2\,(YY'-Y'Y)+O(x^3).
+\]
+For the trivial link with four components the order of $V$ is $3$, so $\mathcal V(\sigma_3^{-1})$ is a multiple of $x^3$. By \eqref{eq:trace} we get $c_0=c_1=0$ and $c_2=\mathcal T_0(YY'-Y'Y)$, where $\mathcal T_0$ is taken for $B=\bu(\sigma_3)^{-1}$. By (P4) the operators $Y$ and $Y'$ have at most two pairs. In the full symbol of $YY'-Y'Y$ (Section~\ref{sec:odd}) the terms without a contraction cancel. So it has at most three pairs, and the part $Z$ with three pairs comes from one contraction between the parts of $Y$ and $Y'$ with two pairs. These parts are $Q_z$ and $Q_{z'}$, by (P6). By Lemma~\ref{lem:det} with $\nu=3$ only $Z$ contributes, and $c_2=-D\cdot\Top(Z)$ with $|D|=1$.
+
+\emph{The tensors.} By Lemma~\ref{lem:zh} for $h=1$ we have
+\[
+Q_z=12\,(a_1\alpha_1)(a_2\alpha_2),\qquad Q_{z'}=12\,(d_1\delta_1)(d_2\delta_2),
+\]
+with
+\begin{align*}
+a_1&=w_1,&a_2&=w_2,&\alpha_1&=-\bracket{w_2,\cdot},&\alpha_2&=\bracket{w_1,\cdot},\\
+d_1&=\bu(\sigma_2)^{-1}w_3=w_2+w_3,&d_2&=w_4,&\delta_1&=-\bracket{w_4,\cdot},&\delta_2&=\bracket{w_2+w_3,\cdot}.
+\end{align*}
+Here $\bracket{w_i,w_{i+1}}=1$, and the $\alpha_i$ and $\delta_i$ are dual to the $a_i$ and $d_i$. The values that we need are
+\begin{gather*}
+\alpha_1(d_1)=-1,\quad\alpha_2(d_1)=1,\quad\alpha_1(d_2)=\alpha_2(d_2)=0,\\
+\delta_1(a_1)=\delta_1(a_2)=0,\quad\delta_2(a_1)=\delta_2(a_2)=-1 .
+\end{gather*}
+In the product $YY'$ the contraction of $\alpha_i$ with $d_k$ gives $\alpha_i(d_k)\,(a_i\delta_k)$ times the two pairs that are left, and the product $Y'Y$ is treated in the same way. So
+\[
+\tfrac1{144}Z=-(a_1\delta_1)(a_2\alpha_2)(d_2\delta_2)+(a_2\delta_1)(a_1\alpha_1)(d_2\delta_2)+(d_2\alpha_1)(d_1\delta_1)(a_2\alpha_2)+(d_2\alpha_2)(d_1\delta_1)(a_1\alpha_1).
+\]
+
+\emph{The map $\Top$.} The vector $w_3$ and the form $\bracket{w_3,\cdot}$ give $0$ on $\K$. So $\Top$ depends only on the vectors modulo $w_3$ and on the forms modulo $\bracket{w_3,\cdot}$, and $d_1$ can be replaced by $w_2$. Let $[u,v,w]$ be the determinant in the basis $w_1,w_2,w_4$ of $W/\Z w_3$. The form on $W$ identifies $W/\Z w_3$ with the dual lattice of $\K$. So, up to one sign for all terms, $\Top$ of a product of three pairs is the product of the two determinants of the vectors and of the forms, where $\bracket{v,\cdot}$ is replaced by $v$. The four terms give
+\begin{align*}
+-[w_1,w_2,w_4]\cdot[-w_4,w_1,w_2]&=1,&[w_2,w_1,w_4]\cdot[-w_4,-w_2,w_2]&=0,\\
+[w_4,w_2,w_2]\cdot[-w_2,-w_4,w_1]&=0,&[w_4,w_2,w_1]\cdot[w_1,-w_4,-w_2]&=(-1)(-1)=1 .
+\end{align*}
+So $\Top(Z)=\pm2\cdot144=\pm288$.
+\end{proof}
+
+\begin{proposition}\label{prop:sharp}
+For every $\nu\ge0$ there is a link of nullity $\nu$ with $R=0$ whose Jones polynomial has at $t=-1$ exactly the order $\lceil2\nu/3\rceil$.
+\end{proposition}
+\begin{proof}
+The trivial link with $m$ components has the nullity $m-1$, the order $m-1$ and $R=0$. Write $\nu=3a+b$ with $b\in\{0,1,2\}$. By Lemma~\ref{lem:sum} the connected sum of $a$ copies of $L_E$ and of the trivial link with $b+1$ components has nullity $\nu$, $R=0$ and the order $2a+b=\lceil2\nu/3\rceil$.
+\end{proof}
+
+For $\nu\ge3$ these links are not slice, by Theorem~\ref{thm:H}.

@@ -1,0 +1,1 @@
+bdry 4000 seed 11 {'links': 4000, 'W odd': 4000, 'nontrivial': 2158, 'distinct (W,prod)': 1724, 'diff exactly 32 mod 64': 815, 'FAIL mod16': 0, 'FAIL mod32': 0, 'W=1 mod 8': 2352}

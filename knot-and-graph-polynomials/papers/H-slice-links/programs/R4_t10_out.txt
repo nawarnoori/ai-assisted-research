@@ -1,0 +1,11 @@
+P (2, -3, -6) mu 2 lk {(0, 1): 4} W(-1) -11
+P (2, -2, 3, -3) mu 2 lk {(0, 1): 0} W(-1) -23
+P (6, -6, 3, -3) mu 2 lk {(0, 1): 0} W(-1) -279
+(13.1) mu 2 {(0, 1): 0} {(): 1, (0,): 9, (1,): 1, (0, 1): -23}
+annulus along 3_1 -23
+annulus along 4_1 25
+annulus along 5_1 -71
+annulus along 5_2 -47
+annulus along 6_2 25
+annulus along 6_3 -23
+annulus along 7_1 -143

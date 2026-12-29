@@ -1,0 +1,10 @@
+length 52 exponent sum 0
+k -2 permutation [1, 2, 3, 4] crossing sums by pair {(1, 2): 0, (1, 3): 0, (1, 4): 4, (2, 3): -4, (2, 4): 0, (3, 4): 0} | writhe: antiparallel (+-+-) 0 ; parallel (+-++) 8
+k -1 permutation [1, 2, 3, 4] crossing sums by pair {(1, 2): 0, (1, 3): -4, (1, 4): 0, (2, 3): 0, (2, 4): 4, (3, 4): 0} | writhe: antiparallel (+-+-) 0 ; parallel (+-++) -8
+k 0 permutation [1, 2, 3, 4] crossing sums by pair {(1, 2): 0, (1, 3): 0, (1, 4): 4, (2, 3): -4, (2, 4): 0, (3, 4): 0} | writhe: antiparallel (+-+-) 0 ; parallel (+-++) 8
+k 1 permutation [1, 2, 3, 4] crossing sums by pair {(1, 2): 0, (1, 3): -4, (1, 4): 0, (2, 3): 0, (2, 4): 4, (3, 4): 0} | writhe: antiparallel (+-+-) 0 ; parallel (+-++) -8
+k 2 permutation [1, 2, 3, 4] crossing sums by pair {(1, 2): 0, (1, 3): 0, (1, 4): 4, (2, 3): -4, (2, 4): 0, (3, 4): 0} | writhe: antiparallel (+-+-) 0 ; parallel (+-++) 8
+A(u)-1 = s^-8 + s^-6 + s^-4 + 1 + s^2 + s^4 ; equals t^-4(1+t)^4(1+t+t^2): True
+A(s1^k u s1^-k)-1 = t^k (A(u)-1) and B = (1-A)/d for k=-6..6: True
+additivity for 12 random products of up to 6 conjugates, any order: True
+u and its conjugates act trivially on M0: True

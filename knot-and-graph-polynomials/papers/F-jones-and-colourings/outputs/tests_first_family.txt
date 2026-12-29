@@ -1,0 +1,17 @@
+links read: 22476
+   first Betti number 1 and c_1 not 0 : 1562
+   first Betti number 2 and c_1 not 0 : 63
+   links with first Betti number >= 3 (c_1 = 0 expected) : 17337
+   repeated (same type, length, polynomial start) : 13465
+d = 0: 4 or more components: 16, determinant not 0: 134, knots: 58, links: 134, smallest level: 0
+d = 1: 4 or more components: 18, determinant 0: 47, determinant not 0: 69, knots: 44, links: 116, smallest level: 1
+d = 2: 4 or more components: 42, c_1 not 0: 99, determinant 0: 101, determinant not 0: 40, knots: 31, links: 141, smallest level: 2, v3(c_1) = d - 1 exactly: 75
+d = 3: 4 or more components: 42, c_1 not 0: 29, determinant 0: 55, determinant not 0: 4, knots: 1, links: 59, smallest level: 3, v3(c_1) = d - 1 exactly: 17
+d = 4: 4 or more components: 3200, c_1 not 0: 1046, determinant 0: 3254, determinant not 0: 500, knots: 47, links: 3754, smallest level: 4, v3(c_1) = d - 1 exactly: 602
+d = 5: 4 or more components: 12869, c_1 not 0: 938, determinant 0: 13383, determinant not 0: 402, knots: 31, links: 13785, smallest level: 5, v3(c_1) = d - 1 exactly: 555
+d = 6: 4 or more components: 2851, c_1 not 0: 428, determinant 0: 2896, determinant not 0: 155, k < d: 628, knots: 15, level < d: 628, links: 3051, smallest level: 5, v3(c_1) = d - 1 exactly: 233
+d = 7: 4 or more components: 1234, c_1 not 0: 157, determinant 0: 1283, determinant not 0: 37, k < d: 381, knots: 5, level < d: 381, links: 1320, smallest level: 6, v3(c_1) = d - 1 exactly: 75
+d = 8: 4 or more components: 116, determinant 0: 116, links: 116, smallest level: 8
+v3(c_1) - d, for links with d >= 2 and c_1 not 0, as (d, difference): count
+   (2, -1): 75, (2, 0): 20, (2, 1): 4, (3, -1): 17, (3, 0): 7, (3, 1): 3, (3, 2): 2, (4, -1): 602, (4, 0): 189, (4, 1): 125, (4, 2): 81, (4, 3): 35, (4, 4): 10, (4, 5): 1, (4, 6): 2, (4, 9): 1, (5, -1): 555, (5, 0): 161, (5, 1): 88, (5, 2): 45, (5, 3): 52, (5, 4): 26, (5, 5): 7, (5, 6): 3, (5, 7): 1, (6, -1): 233, (6, 0): 66, (6, 1): 43, (6, 2): 12, (6, 3): 22, (6, 4): 39, (6, 5): 7, (6, 6): 4, (6, 7): 2, (7, -1): 75, (7, 0): 32, (7, 1): 13, (7, 2): 1, (7, 3): 3, (7, 4): 7, (7, 5): 24, (7, 7): 2
+failures: 0

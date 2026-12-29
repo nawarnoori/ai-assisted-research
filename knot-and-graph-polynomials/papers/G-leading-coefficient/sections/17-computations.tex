@@ -1,0 +1,34 @@
+\section{Numerical tests}\label{sec:computations}
+
+No proof depends on the tests in this section. One result uses exact computations: the statements in Proposition~\ref{prop:values}(2) that are marked there. The theorems were tested with two sets of programs that were written separately; the second set shares no code with the first one, and it was written in order to find an error. The programs, their outputs, the numbers of links for each nullity and the exact commands are in the subfolder \texttt{programs} of the folder \repositoryfolder{} of the public repository \repositoryaddress{} and in the file \texttt{README.md} there. There was no exception in any test.
+
+\subsection{Theorems \ref{thm:A}, A\texorpdfstring{$'$}{'} and \ref{thm:B}}\label{sec:testAB}
+The first set of programs computes $V_L$ from the trace formula \eqref{eq:trace}. It compared Theorems~\ref{thm:A} and~\ref{thm:B}, including the number $D$ with its sign, for $12{,}939$ closed braids on $2$ to $9$ strands with $0\le\nu\le6$, and Theorem~A$'$ for the $2{,}505$ of them with even $\nu$ and a coefficient that is not $0$. The second set computes $V_L$ from the Kauffman states of the diagram. So it also checks the trace formula and the unit in \eqref{eq:unit}. It compared Theorems~A$'$ and~\ref{thm:B} for $4{,}377$ closed braids with $1\le\nu\le6$. The values $c_j$ are compared modulo the prime $2147483629$. For $\nu=6$ only $103$ of the links in the two sets have $c_3\ne0$.
+
+\subsection{Theorem \ref{thm:C}}\label{sec:testC}
+A program that does not use the open book of Section~\ref{sec:openbook} triangulates $\Sigma$, computes $H^1(\Sigma;\Z)$, solves $d\eta_{ab}=a\wedge b$ exactly over $\Q$ with piecewise linear forms, and integrates $\eta_{ab}\wedge c\wedge d$. For $107$ closed braids on $5$ and $7$ strands with $2\le\nu\le6$, among them $70$ with torsion and $39$ with linking numbers that are not integers, all $924$ entries of $Q$ that are not $0$ satisfy $Q=-12\,R_{\mathrm{prog}}$, where $R_{\mathrm{prog}}$ is the tensor in the orientation of the program, and the entries of $Q$ and $R_{\mathrm{prog}}$ vanish at the same places. The program draws the letter $\sigma_i$ as a negative crossing. So its orientation of $\Sigma$ is the opposite of the one in Theorem~\ref{thm:C}, and $R_{\mathrm{prog}}=-R$, in agreement with the theorem. Only one triangulation program was used for this test.
+
+\subsection{Lemma \ref{lem:radical} and the consequences}\label{sec:testcons}
+\begin{itemize}
+\item Lemma~\ref{lem:radical}: $200$ random closed braids on $2$ to $7$ strands, exact.
+\item Proposition~\ref{prop:values}: the greatest common divisor $12$ was computed exactly by two programs. The parity and divisibility of $Q$ that follow from \eqref{eq:Qint} were tested on $5{,}556$ links with $\nu=2,4,6$.
+\item Proposition~\ref{prop:torus}: both formulas were compared with the closed formula of Rosso and Jones for the Jones polynomials of torus links, for $k,h\le8$ and $m\le6$.
+\item Corollary~\ref{cor:concordance}, first test: $9{,}354$ random ribbon concordances with $\nu=2$ or $4$ and $c_j\ne0$. The number $|\Tors|$ changed in only $58$ of them.
+\item Proposition~\ref{prop:twothirds}: $12{,}468$ closed braids with $Q=0$ on $\K$ and $2\le\nu\le6$. The bound $\lceil2\nu/3\rceil$ is attained for every $\nu$ from $2$ to $6$.
+\item Lemma~\ref{lem:E}: the Kauffman states give $c_0=c_1=0$, $c_2=288$ and $c_3=-145$ for the braid word in the lemma.
+\item Lemma~\ref{lem:slice}: $35{,}295$ random ribbon links with $3$, $4$ or $5$ components. All have $\nu=\mu-1$, $Q=0$ on $\K$ and the order exactly $\mu-1$, as Eisermann proved.
+\end{itemize}
+
+\subsection{The formulas with signs, concordance and divisibility}\label{sec:testsigns}
+A third set of programs was written for an independent check of the results with signs, of Theorems~\ref{thm:concordance} and~\ref{thm:gcd} and of the new proof of Theorem~\ref{thm:C}. It computes $V_L$ from the Kauffman states with exact integers, the signature from a Seifert matrix, and $R$ from the fundamental group of $\Sigma$ by triple Massey products. There was no exception.
+\begin{itemize}
+\item \emph{Theorems~A$'$ and~\ref{thm:B} and Corollary~\ref{cor:C1} with signs:} $33{,}560$ links with $1\le\nu\le6$, and $2{,}512$ further links with $\nu=5$ or $6$, most of them with a limit that is not $0$. The mirror image of each link was tested too, and each link with one component reversed.
+\item \emph{Theorem~\ref{thm:C}:} all entries for $21{,}311$ links with $2\le\nu\le6$, with $R$ from Massey products.
+\item \emph{Remark~\ref{rem:nu1}:} $66{,}133$ links with $\nu=1$, with $\Delta$ computed from the fundamental group; $\Delta''(1)\ne0$ for $647$ of them.
+\item \emph{Lemma~\ref{lem:insertion}:} $351$ insertions of a letter.
+\item \emph{Theorem~\ref{thm:concordance}:} pairs of links that are concordant by construction, namely $211{,}420$ pairs with $\nu=2$ ($106{,}590$ with limits that are not $0$), $91{,}730$ with $\nu=4$ ($86{,}440$) and $83{,}700$ with $\nu=6$ ($83{,}150$). For odd nullity the statement fails: the quotient of the limits is not the square of a quotient of odd integers for $8{,}914$ pairs with $\nu=1$ and for $916$ pairs with $\nu=3$.
+\item \emph{Corollary~\ref{cor:mirror}:} $61{,}367$ links with $\nu=2$ and $2{,}021$ links with $\nu=6$ that are concordant to a mirror image by construction. The coefficient $c_{\nu/2}$ is $0$ for all of them. For $\nu=4$, where the corollary says nothing, it is not $0$ for $4{,}349$ of $14{,}265$ links of this kind.
+\item \emph{Theorem~\ref{thm:gcd}:} $146{,}920$ links with $\nu=2,4,6$, of which $24{,}748$ have $c_{\nu/2}\ne0$. For $j=3,4,5$ a link of nullity $2j$ was tested that is the closure of a braid on $2j+1$ strands with $154$, $228$ and $310$ letters. The braids are from \F{Section~22.3}, and these links are not the ones in the proof of \F{Proposition~13.2}. The values are $|c_3|=422779200$, $|c_4|=5219831009280$ and $|c_5|=846802372780032$. They are divisible by $3$ and not by $9$.
+\item \emph{Remark~\ref{rem:oddconc}:} the polynomials, nullity and torsion of $M$ and $M'$, and of a second pair of this kind, were computed by several programs that were written separately. The numbers $\Delta''(1)$ were computed from the fundamental group of $\Sigma$.
+\end{itemize}
+We did not test links that are concordant only by locally flat annuli and not by smooth ones, and for $\nu\ge8$ we tested only the special links in the last item and in Proposition~\ref{prop:torus}.

@@ -1,0 +1,11 @@
+$ U2_check rand 3000
+random planar unsigned: tried 58393, with Fitt_2!=Z 3000, Fitt_4!=Z 46, disconnected 778, with loops 976, with bridges 1981, failures 0
+  prime 3 bounds: 626 graphs with d>=2, failures of 1.6 form 0, of 1.7 form 0
+random planar signed: tried 57183, with Fitt_2!=Z 3000, Fitt_4!=Z 45, disconnected 771, with loops 1036, with bridges 1991, failures 0
+random planar weights prime to 5, 5-local: tried 1626102, with Fitt_2!=Z 3000, Fitt_4!=Z 3, disconnected 934, with loops 1058, with bridges 2186, failures 0
+random planar any weights -6..6 except 0: tried 4956, with Fitt_2!=Z 3000, Fitt_4!=Z 1042, disconnected 735, with loops 978, with bridges 2116, failures 0
+
+real	0m19.014s
+user	0m19.003s
+sys	0m0.007s
+exit 0

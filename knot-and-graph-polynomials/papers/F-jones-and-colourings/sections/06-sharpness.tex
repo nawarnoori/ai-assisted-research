@@ -1,0 +1,132 @@
+\section{Sharpness}\label{sec:sharpness}
+
+\subsection{Full twists and torus links}
+We need $H$ and $V$ for a few torus links. Let $\Delta_n^2=(\sigma_1\cdots\sigma_{n-1})^n$ be the full twist on $n$ strands. The closure of $(\Delta_n^2)^k$ is $T(n,kn)$. Let the strands have the colours $y_1,\dots,y_n$ in an abelian group $B$. In the group $G$ of the proof of Lemma~\ref{lem:colourings-H} the strands correspond to the elements $(y_i,-1)$, and the full twist conjugates all of them by the product $(y_1,-1)\cdots(y_n,-1)$ or by its inverse. Put $\alpha=y_1-y_2+y_3-\cdots\pm y_n$.
+
+\begin{lemma}\label{lem:torusH}
+\textup{(a)} For $k\ge1$ the group $H$ of $T(2k,2k)$ is isomorphic to $\Z^{2k-2}\oplus\Z/2$.
+\textup{(b)} The group $H$ of $T(3,6)$ is isomorphic to $\Z^2$.
+\textup{(c)} The group $H$ of $T(2,q)$ is isomorphic to $\Z/q$ for $q\ge1$.
+\end{lemma}
+\begin{proof}
+A colouring of a closed braid is a list of colours $(y_1,\dots,y_n)$ that the braid does not change. We determine the group of colourings and use Lemma~\ref{lem:colourings-H} together with the last paragraph of Section~\ref{sec:fitting}.
+
+(a) For $n=2k$ the product of the $(y_i,-1)$ is $(\alpha,1)$, and
+\[
+(\alpha,1)(y,-1)(\alpha,1)^{-1}=(y+2\alpha,-1).
+\]
+So the full twist adds $2\alpha$ or $-2\alpha$ to each colour, and the colourings are given by $2\alpha=0$. We can use $\alpha,y_2,\dots,y_n$ as coordinates of $B^n$. So the group of colourings is isomorphic to $\{b\in B\mid2b=0\}\oplus B^{2k-1}=\Hom(\Z/2\oplus\Z^{2k-1},B)$.
+
+(b) For $n=3$ the product is $(\alpha,-1)$, and conjugation with it maps $(y,-1)$ to $(2\alpha-y,-1)$. The full twist does not change the product of the three elements, so the second full twist maps $2\alpha-y$ to $2\alpha-(2\alpha-y)=y$. So all lists $(y_1,y_2,y_3)$ are colourings, and the group of colourings is $\Hom(\Z^3,B)$.
+
+(c) A half twist of two strands maps the colours $(a,b)$ to $(2a-b,a)$, that is, it adds $a-b$ to both places, and it does not change the difference $a-b$. So $q$ half twists add $q(a-b)$ to both places. The colourings are given by $q(a-b)=0$.
+\end{proof}
+
+Part (a) and part (b) are also special cases of a statement of Sakuma \cite[p.~106]{Sakuma} on parallel links; see the end of this section.
+
+For the polynomials we use a well-known formula for torus links with full twists. For torus knots a formula of this kind is due to Jones \cite[Theorem~9.7 and Proposition~11.9]{Jones87}, who remarks at both places that one can also write down a formula for torus links. We have not found the formula for torus links stated in the form that we need, so we include a proof. We write $\dot=$ for equality up to a factor $\pm A^i$. Then
+\begin{equation}\label{eq:torus}
+(1+t)\,V_{T(n,kn)}\;\dot=\sum_{\substack{0\le q\le n\\q\equiv n\,(2)}}\left[\binom n{\frac{n-q}2}-\binom n{\frac{n-q}2-1}\right]A^{kq(q+2)}\sum_{l=0}^{q}A^{2q-4l}.
+\end{equation}
+Here $\binom n{-1}=0$, and the variable $t$ stands for $A^4$ or $A^{-4}$, depending on the direction of the twist. This choice does not matter below, because the mirror image of a link has the polynomial $V_L(t^{-1})$, and $t^{-1}+1=t^{-1}x$.
+
+\begin{proof}[Proof of \eqref{eq:torus}]
+We work over the field $\Q(A)$. Let $\mathrm{TL}_n$ be the Temperley--Lieb algebra on $n$ strands. It has a basis that consists of the planar diagrams without closed loops that join $n$ lower and $n$ upper points.
+
+\emph{The idempotents.} Put $\delta_0=1$, $\delta_1=\delta$ and $\delta_{q+1}=\delta\,\delta_q-\delta_{q-1}$. By induction $\delta_q=(-1)^q\sum_{l=0}^qA^{2q-4l}$, and this is not $0$. So for each $q\ge0$ there is the well-known idempotent $\mathsf f_q\in\mathrm{TL}_q$ of Jones and Wenzl. It has the following properties, see \cite[Lemma~13.2]{Lickorish}: $\mathsf f_q-1$ is a combination of diagrams that contain a turn-back, that is, an arc that joins two lower points or two upper points; the product of $\mathsf f_q$ with such a diagram, on either side, is $0$; and the closure of $\mathsf f_q$ has the bracket $\delta_q$.
+
+\emph{Half diagrams.} Let $0\le q\le n$ with $q\equiv n$ modulo $2$, and put $m=(n-q)/2$. Let $\mathcal U_q$ be the set of the planar diagrams without closed loops from $q$ lower points to $n$ upper points in which no arc joins two lower points. Such a diagram has $m$ arcs that join two upper points. It is determined by the set of the right ends of these arcs, and a set of $m$ upper points occurs if and only if, for every $i$, it contains at most half of the first $i$ points. By the reflection principle the number of these sets is $\binom nm-\binom n{m-1}$. For $u\in\mathcal U_q$ let $u^*$ be the mirror image, a diagram from $n$ to $q$ points. Every basis diagram of $\mathrm{TL}_n$ is equal to $uv^*$ for exactly one $q$ and exactly one pair $u,v\in\mathcal U_q$.
+
+\emph{A second basis.} The elements $u\,\mathsf f_q\,v^*$, for all $q$ and all $u,v\in\mathcal U_q$, also form a basis of $\mathrm{TL}_n$, because $u\,\mathsf f_q\,v^*-uv^*$ is a combination of basis diagrams with fewer than $q$ strands from the bottom to the top. For $u,v\in\mathcal U_q$ the element $v^*u$ of $\mathrm{TL}_q$ is a scalar times a diagram. So $\mathsf f_q\,v^*u\,\mathsf f_q=(v,u)\,\mathsf f_q$ with a scalar $(v,u)$. For $u'\in\mathcal U_{q'}$ with $q'\ne q$ we have $\mathsf f_q\,v^*u'\,\mathsf f_{q'}=0$, because $v^*u'$ contains a turn-back at the side with more points.
+
+\emph{A formula for the closure.} Let $\mathcal W_q$ be the vector space with the basis $u\,\mathsf f_q$, $u\in\mathcal U_q$, in the space of the diagrams from $q$ to $n$ points. The algebra $\mathrm{TL}_n$ maps $\mathcal W_q$ to itself, because a diagram from $q$ to $n$ points with an arc between two lower points is annihilated by $\mathsf f_q$. Let $y\in\mathrm{TL}_n$ and write $y=\sum_q\sum_{u,v}y^{(q)}_{uv}\,u\,\mathsf f_q\,v^*$. Then $y$ maps $w\,\mathsf f_q$ to $\sum_{u,v}y^{(q)}_{uv}(v,w)\,u\,\mathsf f_q$. So the trace of $y$ on $\mathcal W_q$ is $\sum_{u,v}y^{(q)}_{uv}(v,u)$. On the other hand, the bracket of a closure does not change if we exchange two factors, so the closure of $u\,\mathsf f_q\,v^*$ has the same bracket as the closure of $\mathsf f_q\,v^*u\,\mathsf f_q$, and this is $(v,u)\,\delta_q$. Hence
+\[
+\text{the bracket of the closure of }y\text{ is }\sum_q\delta_q\cdot(\text{trace of }y\text{ on }\mathcal W_q).
+\]
+
+\emph{The full twist acts on $\mathcal W_q$ by the scalar $A^{q(q+2)-3n}$.} First let $n=q$. The full twist $\Delta_q^2$ is a product of $q(q-1)$ generators $\sigma_i=A+A^{-1}e_i^{\mathrm{TL}}$, and $\sigma_i\mathsf f_q=A\,\mathsf f_q$. So $\Delta_q^2\,\mathsf f_q=A^{q(q-1)}\mathsf f_q$. Now let $q<n$. Then $u\in\mathcal U_q$ contains an arc that joins two neighbouring points $i$ and $i+1$. So $u=\cap_iu'$, where the diagram $\cap_i$ from $n-2$ to $n$ points inserts this arc, and $u'$ is a half diagram for $n-2$. We claim
+\[
+\Delta_n^2\,\cap_i=A^{-6}\,\cap_i\,\Delta_{n-2}^2 .
+\]
+For $i=n-1$ the full twist is the product of $\sigma_{n-1}^2$, of the full twist of the first $n-2$ strands, and of a braid in which the last two strands run in parallel once around the other strands. The arc can be pulled out of this last braid by Reidemeister moves of the second and the third kind, which do not change the bracket. Moreover $\sigma_{n-1}\cap_{n-1}=(A+A^{-1}\delta)\cap_{n-1}=-A^{-3}\cap_{n-1}$. This proves the claim for $i=n-1$. For the other $i$ let $g$ be a braid that moves the last two strands in parallel, over the other strands, to the places $i$ and $i+1$. Then $\cap_i=g\,\cap_{n-1}$, again by moves of the second and the third kind, and the claim follows because $\Delta_n^2$ commutes with $g$. We use the claim $m$ times. So the scalar on $\mathcal W_q$ is $A^{-6m+q(q-1)}$, and $-6m+q(q-1)=q(q+2)-3n$.
+
+\emph{Conclusion.} So the closure of $(\Delta_n^2)^k$ has the bracket $A^{-3nk}\sum_q\bigl[\binom nm-\binom n{m-1}\bigr]A^{kq(q+2)}\delta_q$. All $\delta_q$ have the same sign $(-1)^n$, because $q\equiv n$ modulo $2$. By \eqref{eq:VL} the bracket is $\delta\,V_{T(n,kn)}$ up to a factor $\pm A^i$, and $\delta=-s^{-1}(1+t)$. This is \eqref{eq:torus} for $t=A^{-4}$. The mirror image has the polynomial $V_L(t^{-1})$, so for the other direction of the twist the formula holds with $t=A^4$.
+\end{proof}
+
+For $n=4$, $k=1$ the right side of \eqref{eq:torus} is, with $T=A^4$,
+\[
+2+3(T+T^2+T^3)+(T^4+T^5+T^6+T^7+T^8)=(1+T)(2+T+2T^2+T^3+T^5+T^7).
+\]
+For $n=3$, $k=2$ it is $A^4$ times $2(1+T)+T^5(1+T+T^2+T^3)=(1+T)(2+T^5+T^7)$. So, up to units and mirror images,
+\begin{equation}\label{eq:T44}
+\begin{aligned}
+V_{T(4,4)}&\;\dot=\;2+t+2t^2+t^3+t^5+t^7=12x-32x^2+46x^3-40x^4+22x^5-\cdots,\\
+V_{T(3,6)}&\;\dot=\;2+t^5+t^7=12x-31x^2+45x^3-40x^4+\cdots .
+\end{aligned}
+\end{equation}
+Both have $c_0=0$ and $c_1=\pm12$. The formula \eqref{eq:torus} and the polynomials \eqref{eq:T44} were also compared with a direct computation of the state sum (Section~\ref{sec:computations}).
+
+\subsection{Proof of Proposition~\ref{prop:C}}
+The group $H$ is additive under connected sum, and so are $d_p$ and $\nu$. The polynomials multiply. So the order of $V$ at $t=-1$ is additive, the order modulo $p$ is additive, and the first non-zero coefficients multiply. A split trivial component multiplies $V$ by $\delta=-s^{-1}x$ and adds a summand $\Z$ to $H$: the trivial component adds one summand $B$ to the group of colourings.
+
+Let $p\ge5$. By Lemma~\ref{lem:torusH} the link $T(4,4)$ has $\nu=2$ and $d_p=2$. The link $T(2,p)$ has $\nu=0$, $d_p=1$ and $c_0=\pm p$.
+
+(1) Let $L$ be the connected sum of $j$ copies of $T(4,4)$ and $d-2j$ copies of $T(2,p)$. Then $d_p(L)=d$, $c_0=\dots=c_{j-1}=0$ and
+\[
+c_j=\pm12^j\,p^{\,d-2j}.
+\]
+Since $p$ does not divide $12$, we get $v_p(c_j)=d-2j$.
+
+(2) For even $d$ take the connected sum of $d/2$ copies of $T(4,4)$; for $d=0$ this is the trivial knot. It has $d_p=d$ and order $d/2$ modulo $p$, since $p$ does not divide $12$. For odd $d$ take the link for $d-1$ with an additional split trivial component. It has $d_p=d$ and order $(d-1)/2+1=\lceil d/2\rceil$.
+
+(3) The links in (2) have $\nu=d$, and their order over $\Z$ is the same number $\lceil d/2\rceil$.\qed
+
+\begin{remark}\label{rem:even-torus}
+There are also examples that are not connected sums. The link $T(2k,2k)$ has $\nu=2k-2$ by Lemma~\ref{lem:torusH}. For every $k\ge1$ the order of its polynomial at $t=-1$ is exactly $k-1$, and the first non-zero coefficient is $\pm(2k)!/k!$, that is, $2,12,120,1680,30240,\dots$. This is the case $m=1$ of Proposition~\ref{prop:toruslinks} below, and it is a special case of a theorem of Sakuma, as we explain there.
+\end{remark}
+
+\begin{remark}\label{rem:weights}
+\begin{enumerate}
+\item For $p\ge5$ one can also give the prime $p$ the weight $p-1$ and $x$ the weight $1$, as is natural at the point $e^{i\pi/p}$. Corollary~\ref{cor:B} shows that $V_L$ lies in the ideal generated by the $p^ix^j$ with $(p-1)i+j\ge\lceil d/2\rceil$. By part (2) of Proposition~\ref{prop:C} this number cannot be replaced by a larger one.
+\item For $p\ge5$ the trivial link with three components and $T(4,4)$ both have $d_p=2$. At $\zeta=e^{i\pi/p}$ the polynomial of the first one is $(1+\zeta)^2$ times a unit. For the second one the value is $1+\zeta$ times a unit at the prime $1+\zeta$, because $c_0=0$ and $p\nmid c_1$. So for $p\ge5$ there is no formula like \eqref{eq:LM} in terms of $d_p$ alone.
+\end{enumerate}
+\end{remark}
+
+\subsection{The torus links \texorpdfstring{$T(2k,2km)$}{T(2k,2km)}}
+The formula \eqref{eq:torus} gives the first coefficient for all links $T(2k,2km)$, the closures of the $m$-th power of the full twist on $2k$ strands.
+
+\begin{proposition}\label{prop:toruslinks}
+Let $k,m\ge1$. The order of the polynomial of $T(2k,2km)$ at $t=-1$ is exactly $k-1$, and
+\[
+|c_{k-1}|=m^k\,\frac{(2k)!}{k!} .
+\]
+\end{proposition}
+\begin{proof}
+Let $\mathcal Y$ be the right side of \eqref{eq:torus} for $n=2k$ and with $m$ full twists. We write $T=A^4$ and $q=2i$, and we put $\eta_i=\binom{2k}{k-i}$ for $|i|\le k$ and $\eta_i=0$ for all other integers $i$. So $\eta_{-i}=\eta_i$. The number in brackets in \eqref{eq:torus} is $\eta_i-\eta_{i+1}$, the first power of $A$ is $T^{mi(i+1)}$, and the inner sum is $\sum_{l=-i}^iT^l=(T^{i+1}-T^{-i})/(T-1)$. So
+\[
+(T-1)\,\mathcal Y=\sum_{i\ge0}(\eta_i-\eta_{i+1})\bigl(T^{mi(i+1)+i+1}-T^{mi(i+1)-i}\bigr).
+\]
+If we replace $i$ by $-1-i$, then $i(i+1)$ does not change, $\eta_i-\eta_{i+1}$ changes its sign, and $i+1$ becomes $-i$. So the second terms are the first terms for the negative indices, and
+\[
+(T-1)\,\mathcal Y=\sum_{i\in\Z}(\eta_i-\eta_{i+1})\,T^{mi(i+1)+i+1}=\sum_{i\in\Z}\eta_i\bigl(T^{mi^2+(m+1)i+1}-T^{mi^2+(1-m)i}\bigr) ;
+\]
+in the part with $\eta_{i+1}$ we have replaced $i$ by $i-1$. Now let $z$ be a variable and put $T=-e^z$. Since $i^2\equiv i$ modulo $2$, the exponent $mi^2+(m+1)i+1$ has the parity of $i+1$, and $mi^2+(1-m)i$ has the parity of $i$. Hence
+\[
+(T-1)\,\mathcal Y=-\sum_{i=-k}^k(-1)^i\binom{2k}{k-i}\Bigl(e^{z(mi^2+(m+1)i+1)}+e^{z(mi^2+(1-m)i)}\Bigr).
+\]
+The coefficient of $z^l$ is $-\frac1{l!}\sum_i(-1)^i\binom{2k}{k-i}\,p_l(i)$, where $p_l$ is a polynomial of degree $2l$ with the leading coefficient $2m^l$. The sum $\sum_i(-1)^i\binom{2k}{k-i}\,p(i)$ is, up to sign, the $2k$-th difference of the polynomial $p$. It is $0$ if the degree of $p$ is less than $2k$, and it is $\pm(2k)!$ times the leading coefficient if the degree is $2k$. So the coefficients of $z^l$ for $l<k$ are $0$, and the coefficient of $z^k$ is $\pm2m^k(2k)!/k!$. Since $T-1$ has the value $-2$ at $z=0$, we get
+\[
+\mathcal Y=\pm m^k\,\frac{(2k)!}{k!}\,z^k+(\text{higher powers of }z).
+\]
+In \eqref{eq:torus} the variable $t$ is $T$ or $T^{-1}$, so $x=1+t=1-e^{\pm z}=\mp z+\cdots$. We compare the first coefficients in $x\,V=\pm A^i\,\mathcal Y$, with an integer $i$, as power series in $z$ with complex coefficients; here $A$ is $e^{z/4}$ times a fourth root of $-1$. A power of $A$ or of $s$ is a root of unity times a real power of $e^z$, so its constant term has the absolute value $1$. So $x\,V$ has the order $k$ in $z$, and $V=s^a(c_0+c_1x+\cdots)$ has the order $k-1$, with $|c_{k-1}|=m^k(2k)!/k!$.
+\end{proof}
+
+\emph{Relation to Sakuma's theorem.} The proposition is not new. It is a special case of the theorem of Sakuma \cite[Theorem~2]{Sakuma} that we quote in Section~\ref{sec:known}. The full twist on $2k$ strands is the full twist on $k$ bands, where each band has one full twist itself. So $T(2k,2km)$ arises from the link $T(k,km)$ with $k$ components, whose linking numbers are all $m$, if we replace each component by the boundary of a band with $2m$ half twists. All entries of the matrix $\mathsf G$ are $2m$. Since $\sum_\sigma z^{|\sigma|}=z(z+1)\cdots(z+k-1)$, Sakuma's formula gives
+\[
+|c_{k-1}|=(4m)^k\sum_\sigma2^{-|\sigma|}=(4m)^k\cdot\tfrac12\cdot\tfrac32\cdots\tfrac{2k-1}2=m^k\,\frac{(2k)!}{k!} ,
+\]
+and $H\cong\Z^{k-1}\oplus\coker\mathsf G\cong\Z^{2k-2}\oplus\Z/2m$. The links $T(2h+1,4h+2)$ are of this kind too. Their components are orbits of the action $(z_1,z_2)\mapsto(\zeta z_1,\zeta^2z_2)$ of the unit circle on $S^3$. One of them can be moved close to the orbit $z_1=0$, and it is then the boundary of a band around this orbit with one half twist. The other $2h$ components form $h$ pairs, and two neighbouring orbits bound a band with four half twists. The orbit $z_1=0$ has linking number $1$ with every other orbit, and any two other orbits have linking number $2$. So $\mathsf G=vv^\T$ with $v=(1,2,\dots,2)$, a vector with $h+1$ entries. The sum of $2^{\,h+1-|\sigma|}$ over the permutations $\sigma$ of $h+1$ elements is $1\cdot3\cdots(2h+1)$. This gives $H\cong\Z^{2h}$ and $|c_h|=4^h\cdot1\cdot3\cdots(2h+1)$, which is $12$ for $T(3,6)$ and $240$ for $T(5,10)$. In particular $T(4,4)=K(2,2)$ and $T(3,6)=K(1,4)$ in the notation of Section~\ref{sec:known}.
+
+We keep the proof above because it uses only \eqref{eq:torus}. What this section adds to Sakuma's results is a proof of the well-known formula \eqref{eq:torus}, which gives all coefficients of $V_{T(n,kn)}$ and not only the first one, and the statement of Proposition~\ref{prop:C} for all $p\ge5$, $d$, $j$ and $\nu$. The step from the link $T(4,4)$ to that proposition is a simple connected sum.
+
+The companion paper has the same formula, as \cite[Proposition~7.2(1)]{PaperG}, by another route: it uses the Seifert fibration of $\Sigma$. For $m=1$ and $k\le16$ we also computed the coefficient with \eqref{eq:torus}. For $k=2$ and $m=1$ the proposition gives $c_1=\pm12$ for $T(4,4)$, as in \eqref{eq:T44}.

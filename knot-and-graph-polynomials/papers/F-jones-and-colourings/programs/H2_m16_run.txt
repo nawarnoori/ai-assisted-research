@@ -1,0 +1,6 @@
+braid 10       links    1196  lambda=0     949  lambda=+-1     247  own V and alpha=D checked       0  failures 0
+braid 6        links   40090  lambda=0   18011  lambda=+-1   22079  own V and alpha=D checked   40090  failures 0
+braid 7        links   40214  lambda=0   22116  lambda=+-1   18098  own V and alpha=D checked   40214  failures 0
+braid 8        links   16632  lambda=0   10650  lambda=+-1    5982  own V and alpha=D checked   16632  failures 0
+braid 9        links    5329  lambda=0    3800  lambda=+-1    1529  own V and alpha=D checked    5329  failures 0
+TOTAL FAILURES 0

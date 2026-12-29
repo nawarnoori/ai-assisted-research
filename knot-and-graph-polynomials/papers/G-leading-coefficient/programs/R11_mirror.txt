@@ -1,0 +1,3 @@
+links concordant to their mirror image: {('L#mirror', 2): 24759, ('L#mirror', 4): 9984, ('L#mirror', 4, 'nonzero'): 1934, ('L#mirror', 6): 2021, ('ribbon of w tau(w)', 2): 6013, ('ribbon of w tau(w)', 4): 528, ('ribbon of w tau(w)', 4, 'nonzero'): 280, ('w tau(w)', 2): 30595, ('w tau(w)', 4): 3753, ('w tau(w)', 4, 'nonzero'): 2135} wrongly excluded: {}
+{'nu=2': 34087, 'nu=2, sigma=0, all lk=0': 32982}
+shortest example None

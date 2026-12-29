@@ -1,0 +1,21 @@
+d=0 groups: 401
+d=1 groups: 378
+d=2 groups: 368
+d=3 groups: 378
+d=3 j=2 value 1: 378
+d=4 groups: 386
+d=4 j=3 value 1: 386
+d=5 groups: 360
+d=5 j=3 value 1: 360
+d=5 j=4 value 1: 360
+d=6 all j from f(d)=5 to 11 value 0: 387
+d=6 groups: 387
+d=6 j=4 value 1: 387
+d=7 all j from f(d)=6 to 11 value 0: 342
+d=7 groups: 342
+d=7 j=4 value 1: 342
+d=7 j=5 value 1: 342
+even d: second exponent a needed: 149
+odd d: only one sign works: 176
+whole link also computed as one closed braid: 2874
+failures 0

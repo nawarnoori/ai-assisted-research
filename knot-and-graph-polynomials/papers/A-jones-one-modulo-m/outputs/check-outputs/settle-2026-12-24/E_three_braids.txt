@@ -1,0 +1,2 @@
+words of length 1..14: 9565936, knot closures: 4781216, with V = 1: 345912, of these not the unknot: 0, unknots with V != 1: 0, knots with g >= 2: 0
+533 words compared with SageMath, disagreements: 0 ; equal only after t -> 1/t: 0

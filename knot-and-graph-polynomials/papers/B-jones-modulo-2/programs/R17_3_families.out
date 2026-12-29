@@ -1,0 +1,11 @@
+V(J0) mod 2 = {12: 1} ; crossings 174 ; determinant 20665
+V(J) from the diagram of the sum = product: True ; mod 2 = {0: 1} ; V(J)=1 over Z: False ; exponents -51 51
+O reference polynomial right: True ; diagram of K#J agrees with the product: True ; different among ten: 10
+3_1 reference polynomial right: True ; diagram of K#J agrees with the product: True ; different among ten: 10
+5_1 reference polynomial right: True ; diagram of K#J agrees with the product: True ; different among ten: 10
+5_2 reference polynomial right: True ; diagram of K#J agrees with the product: True ; different among ten: 10
+8_21 reference polynomial right: True ; diagram of K#J agrees with the product: True ; different among ten: 10
+9_43 reference polynomial right: True ; diagram of K#J agrees with the product: True ; different among ten: 10
+10_140 reference polynomial right: True ; diagram of K#J agrees with the product: True ; different among ten: 10
+10_160 reference polynomial right: True ; diagram of K#J agrees with the product: True ; different among ten: 10
+different polynomials over Z in all: 80 of 80

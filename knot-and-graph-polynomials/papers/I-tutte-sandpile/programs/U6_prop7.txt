@@ -1,0 +1,1 @@
+Proposition 7: tested 40000, overflow 0, failures 0; p | Fitt_(2j) for j=0..3 in [39089, 30938, 11569, 2886]; bound attained exactly in [37199, 1763, 9, 0]

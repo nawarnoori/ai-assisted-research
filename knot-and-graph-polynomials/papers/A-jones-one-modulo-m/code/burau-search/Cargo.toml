@@ -1,0 +1,15 @@
+[package]
+name = "burau-search"
+version = "0.1.0"
+edition = "2021"
+description = "Search for four-strand braids whose Burau matrix is trivial modulo a prime."
+
+# No outside packages are used, so the program builds without network access
+# and nothing but this code runs on the machines it is copied to.
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

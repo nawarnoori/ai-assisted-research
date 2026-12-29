@@ -1,0 +1,261 @@
+ok  TauCeti.LinearAlgebra.Matrix.ExtendLast 1s
+ok  TauCeti.Logic.Function.Update 1s
+ok  TauCeti.Algebra.TemperleyLieb.Basic 2s
+ok  TauCeti.Data.Int.Cast.Basic 0s
+ok  TauCeti.Algebra.TemperleyLieb.Tower 1s
+ok  JonesFitting.Minors 4s
+ok  TauCeti.GroupTheory.GroupAction.Closure 1s
+ok  TauCeti.Algebra.TemperleyLieb.Trace.Basic 1s
+ok  TauCeti.GroupTheory.Perm.Basic 2s
+ok  TauCeti.GroupTheory.Coxeter.Basic 1s
+ok  TauCeti.GroupTheory.Perm.Partition 2s
+ok  TauCeti.GroupTheory.Coxeter.Artin 1s
+ok  TauCeti.GroupTheory.Coxeter.Matrix 1s
+ok  TauCeti.GroupTheory.Perm.OrbitCount.Basic 1s
+ok  TauCeti.Algebra.TemperleyLieb.MarkovTrace 3s
+ok  TauCeti.GroupTheory.Perm.Cycle.Reversal 1s
+ok  TauCeti.Algebra.Group.NormalizerQuotient.Basic 1s
+ok  TauCeti.Data.Setoid.Basic 1s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Basic 2s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Word 1s
+ok  TauCeti.Data.Fin.Basic 3s
+ok  TauCeti.Algebra.GroupAction.OrbitRelQuotient 3s
+ok  TauCeti.KnotTheory.Markov.Basic 1s
+ok  TauCeti.GroupTheory.Perm.SwapFactors 2s
+ok  TauCeti.KnotTheory.Burau.Basic 2s
+ok  TauCeti.KnotTheory.TemperleyLieb 2s
+ok  TauCeti.Algebra.Group.Action.End 1s
+ok  TauCeti.Combinatorics.Enumerative.PerfectMatching 2s
+ok  JonesFitting.CutTrace 4s
+ok  TauCeti.KnotTheory.PDCode.Basic 3s
+ok  JonesFitting.Fock 6s
+ok  TauCeti.GroupTheory.Perm.WreathProduct.Basic 2s
+ok  TauCeti.KnotTheory.BraidWord.PDCode 2s
+ok  TauCeti.GroupTheory.GroupAction.Free 1s
+ok  TauCeti.GroupTheory.Perm.Centralizer 1s
+ok  TauCeti.GroupTheory.Perm.SumCongr 3s
+ok  TauCeti.Combinatorics.PermutationTriple.Basic 2s
+ok  JonesFitting.Expansion 5s
+ok  TauCeti.Data.Finsupp.Multiset 1s
+ok  TauCeti.KnotTheory.PDCode.Components 1s
+ok  TauCeti.Data.Finset.Iterate 1s
+ok  TauCeti.GroupTheory.GroupAction.Orbit.Closure 1s
+ok  TauCeti.Data.Sym.Basic 1s
+ok  TauCeti.GroupTheory.Perm.SigmaCongr 1s
+ok  TauCeti.GroupTheory.GroupAction.Orbit.Finset 1s
+ok  TauCeti.GroupTheory.Perm.OrbitCount.FinRotate 1s
+ok  TauCeti.GroupTheory.Perm.ComputedCycleType 1s
+ok  TauCeti.Algebra.Polynomial.Laurent.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Kauffman 2s
+ok  TauCeti.Combinatorics.PermutationTriple.CycleData 1s
+ok  TauCeti.KnotTheory.PDCode.Circle 1s
+ok  TauCeti.Combinatorics.PermutationTriple.DisjointSum 1s
+ok  TauCeti.KnotTheory.PDCode.DisjointUnion.Basic 1s
+ok  TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.DisjointUnion 1s
+ok  TauCeti.Combinatorics.PermutationTriple.OrbitDecomposition.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.One.Basic 2s
+ok  TauCeti.KnotTheory.BraidWord.ClosingArcs 2s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Circle 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Two.Basic 3s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.DisjointUnion.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Basic 16s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Two.Circles 3s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Local 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Circles 1s
+ok  TauCeti.Logic.Equiv.Fin.Basic 1s
+ok  TauCeti.Algebra.BigOperators.Finset.PartialSum 1s
+ok  TauCeti.KnotTheory.PDCode.RotateCrossing 1s
+ok  TauCeti.Algebra.BigOperators.Fin 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Kauffman 5s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Trefoil 8s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reconnect 1s
+ok  TauCeti.Data.List.Rotate 1s
+ok  TauCeti.KnotTheory.BraidWord.Components 1s
+ok  TauCeti.KnotTheory.PDCode.ClaspInsertion.Basic 26s
+ok  TauCeti.KnotTheory.BraidWord.Relabel 1s
+ok  TauCeti.KnotTheory.PDCode.ClaspInsertion.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.CrossingInsertion 6s
+ok  TauCeti.Data.List.Swap 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.ClaspInsertion 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.CrossingInsertion 1s
+ok  TauCeti.KnotTheory.BraidWord.CrossinglessComponents 1s
+ok  TauCeti.KnotTheory.BraidWord.DoubleCrossing.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Jones.Basic 2s
+ok  TauCeti.KnotTheory.BraidWord.DoubleCrossing.ExternalArcs 1s
+ok  TauCeti.KnotTheory.PDCode.Jones.Skein 1s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.HeckeSkein 2s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence 1s
+ok  TauCeti.KnotTheory.Markov.Skein 1s
+ok  TauCeti.KnotTheory.BraidWord.CrossingInsertion 2s
+ok  TauCeti.KnotTheory.BraidWord.StrandIncl 1s
+ok  TauCeti.KnotTheory.BraidWord.Cyclic 1s
+ok  TauCeti.KnotTheory.BraidWord.Commute 1s
+ok  JonesFitting.Contract 4s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Orientation 1s
+ok  TauCeti.KnotTheory.BraidWord.Stabilization 2s
+ok  TauCeti.KnotTheory.BraidWord.BraidRelation 4s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Clasp 3s
+ok  TauCeti.KnotTheory.Alexander 3s
+ok  TauCeti.KnotTheory.BraidWord.ArtinEquivalence 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Face 1s
+ok  TauCeti.KnotTheory.BraidWord.Equivalence 1s
+ok  TauCeti.LinearAlgebra.Matrix.Congruence 1s
+ok  TauCeti.LinearAlgebra.QuadraticForm.Basic 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Closure 1s
+ok  TauCeti.LinearAlgebra.Matrix.CornerMinor 2s
+ok  TauCeti.KnotTheory.Markov.Closure 1s
+ok  TauCeti.LinearAlgebra.Determinant.Prod 1s
+ok  TauCeti.KnotTheory.BraidWord.Jones 1s
+ok  TauCeti.KnotTheory.Burau.Alexander 2s
+ok  TauCeti.LinearAlgebra.BilinearForm.Basic 2s
+ok  TauCeti.LinearAlgebra.Multilinear.Span 1s
+ok  TauCeti.LinearAlgebra.BilinearMap.Multilinear 1s
+ok  TauCeti.RingTheory.DiscreteValuationRing.Basic 1s
+ok  TauCeti.LinearAlgebra.Determinant.Basic 2s
+ok  JonesFitting.Braid 4s
+ok  TauCeti.LinearAlgebra.FreeModule.CardQuotient 1s
+ok  TauCeti.RingTheory.FittingIdeal.Basic 3s
+ok  TauCeti.RingTheory.FittingIdeal.Generators 1s
+ok  TauCeti.RingTheory.FittingIdeal.SmithNormalForm 1s
+ok  JonesFitting.Pairs 5s
+ok  JonesFitting.Coefficients 6s
+ok  JonesFitting.Split 4s
+ok  JonesFitting.TensorQ 4s
+ok  JonesFitting.Main 5s
+/proj/src/JonesFitting/Main.lean:156:22: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+      (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+        (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+
+ok  JonesFitting.Border 6s
+ok  JonesFitting.Exists 6s
+ok  JonesFitting.Kernels 5s
+ok  JonesFitting.Tests 8s
+(1, [-2, 2, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+(2, [3, -5, 4, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+(9, [0, -12, 40, -66, 64, -38, 13, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+[(2, 1), (6, 1), (8, -1)]
+
+ok  JonesFitting.Series 17s
+ok  JonesFitting.Even 5s
+ok  JonesFitting.Compare 5s
+ok  JonesFitting.Odd 5s
+ok  JonesFitting.TheoremA 5s
+ok  JonesFitting.OddSum 8s
+ok  JonesFitting.Forms 7s
+ok  JonesFitting.TheoremB 6s
+ok  JonesFitting.Common 6s
+/proj/src/JonesFitting/Common.lean:159:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/proj/src/JonesFitting/Common.lean:159:74: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+ok  JonesFitting.Examples 15s
+(10, [0, 12, -41, 70, -70, 42, -14, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+(9, [0, -12, 40, -66, 64, -38, 13, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+
+ok  JonesFitting.ExamplesB 4s
+ok  JonesFitting.CheckLead 4s
+@main_theoremA : ∀ {n : ℕ} (w : BraidWord (n + 1)) {j : ℕ},
+  finrank ℤ (homologyModel w) = 2 * j →
+    (∃ m c, IsExpansion w.closure.jonesPolynomial m c) ∧
+      Nonempty (Basis (Fin (2 * j)) ℤ ↥(leftKer (redMat w))) ∧
+        Nonempty (Basis (Fin (2 * j)) ℤ ↥(rightKer (redMat w))) ∧
+          ∀ (κ : Basis (Fin (2 * j)) ℤ ↥(leftKer (redMat w))) (y : Basis (Fin (2 * j)) ℤ ↥(rightKer (redMat w))) (m : ℤ)
+            (c : Polynomial ℤ),
+            IsExpansion w.closure.jonesPolynomial m c →
+              (∀ i < j, c.coeff i = 0) ∧
+                ∃ ε,
+                  ↑j.factorial * c.coeff j =
+                    ↑ε * ↑(Nat.card ↥(Submodule.torsion ℤ (homologyModel w))) *
+                      (JonesFitting.Top (ext0 fun i => ↑(κ i)) (ext0 fun i => ↑(y i))) (tensorQ w ^ j)
+@main_theoremB : ∀ {n : ℕ} (w : BraidWord (n + 1)) {k : ℕ},
+  finrank ℤ (homologyModel w) = 2 * k + 1 →
+    ∃ e U V C,
+      IsSplit (redMat w) U V e C ∧
+        IsUnit U.det ∧
+          IsUnit V.det ∧
+            C.det.natAbs = Nat.card ↥(Submodule.torsion ℤ (homologyModel w)) ∧
+              C.det ≠ 0 ∧
+                (∃ m c, IsExpansion w.closure.jonesPolynomial m c) ∧
+                  ∀ (m : ℤ) (c : Polynomial ℤ),
+                    IsExpansion w.closure.jonesPolynomial m c →
+                      (∀ i < k + 1, c.coeff i = 0) ∧
+                        ∃ ε,
+                          ↑k.factorial * c.coeff (k + 1) =
+                            ↑ε *
+                              (JonesFitting.Top (ext0 (leftVec U e)) (ext0 (rightVec V e)))
+                                (tensorQ w ^ k * PairRing.val (oddA w (greenMat U V e C) C.det) +
+                                  k • (tensorQ w ^ (k - 1) * PairRing.val (oddT w (greenMat U V e C) C.det)))
+@main_theoremA_common : ∀ {n : ℕ},
+  Even n →
+    ∀ (w : BraidWord (n + 1)),
+      finrank ℤ (homologyModel w) = 2 →
+        (∃ m c, IsExpansion w.closure.jonesPolynomial m c) ∧
+          Nonempty (Basis (Fin 2) ℤ ↥(colourings w)) ∧
+            ∀ (k : Basis (Fin 2) ℤ ↥(colourings w)) (m : ℤ) (c : Polynomial ℤ),
+              IsExpansion w.closure.jonesPolynomial m c →
+                c.coeff 0 = 0 ∧
+                  ∃ ε,
+                    c.coeff 1 =
+                      ↑ε * ↑(Nat.card ↥(Submodule.torsion ℤ (homologyModel w))) *
+                        qForm w (pairRow ↑(k 0)) (pairRow ↑(k 1)) ↑(k 0) ↑(k 1)
+@theoremA_two : ∀ {n : ℕ} {H : Type u_1} [inst : AddCommGroup H] (w : BraidWord (n + 1))
+  (e : (H × ℤ) ≃ₗ[ℤ] colouringModule w) (κ : Basis (Fin 2) ℤ ↥(leftKer (redMat w)))
+  (y : Basis (Fin 2) ℤ ↥(rightKer (redMat w))) (m : ℤ) (c : Polynomial ℤ),
+  IsExpansion w.closure.jonesPolynomial m c →
+    c.coeff 0 = 0 ∧
+      ∃ ε,
+        c.coeff 1 =
+          ↑ε * ↑(Nat.card ↥(Submodule.torsion ℤ H)) *
+            qForm w (Fin.cons 0 ↑(κ 0)) (Fin.cons 0 ↑(κ 1)) (Fin.cons 0 ↑(y 0)) (Fin.cons 0 ↑(y 1))
+'JonesFitting.main_theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.main_theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.main_theoremA_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.theoremA_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.qForm_one_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.qForm_alt_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.pairing_burau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.theoremA_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.theoremA_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.theoremB_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.theoremB_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.closedSeries_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.closedSeries_odd_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.exists_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.homologyModelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.exists_isExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.greenMat_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.tensorQ_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.top_pairsElt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.qForm_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.burauInt_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.torus36_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.torus44_coeff_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.splitTrefoil_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JonesFitting.trefoilUnknot_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ALL OK 147 of 147
+exit=0

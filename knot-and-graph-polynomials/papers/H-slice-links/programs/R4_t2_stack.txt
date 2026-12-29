@@ -1,0 +1,1 @@
+stack 2 {'links': 500, 'a3=4 mod 8': 377, 'max a3': 16, 'W!=v': 468, 'a3=0': 70, 'a3=0 mod 8, not 0': 53, 'W does not exist': 6}

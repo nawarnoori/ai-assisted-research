@@ -1,0 +1,8 @@
+n=5 extra loops/multiple edges=0: graphs 1 (via K5 1); dim=3 and predicted residue 1; violation confirmed with full Smith form 1; overflow 0
+n=5 extra loops/multiple edges=1: graphs 1 (via K5 1); dim=3 and predicted residue 1; violation confirmed with full Smith form 1; overflow 0
+n=6 extra loops/multiple edges=0: graphs 13 (via K5 3); dim=3 and predicted residue 13; violation confirmed with full Smith form 13; overflow 0
+n=6 extra loops/multiple edges=1: graphs 13 (via K5 3); dim=3 and predicted residue 13; violation confirmed with full Smith form 13; overflow 0
+n=7 extra loops/multiple edges=0: graphs 207 (via K5 63); dim=3 and predicted residue 207; violation confirmed with full Smith form 207; overflow 0
+n=7 extra loops/multiple edges=1: graphs 207 (via K5 63); dim=3 and predicted residue 207; violation confirmed with full Smith form 207; overflow 0
+n=8 extra loops/multiple edges=0: graphs 5143 (via K5 1492); dim=3 and predicted residue 5143; violation confirmed with full Smith form 5143; overflow 0
+n=8 extra loops/multiple edges=1: graphs 5143 (via K5 1492); dim=3 and predicted residue 5143; violation confirmed with full Smith form 5143; overflow 0

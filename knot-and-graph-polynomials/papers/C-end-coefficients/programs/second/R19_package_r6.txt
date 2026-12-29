@@ -1,0 +1,214 @@
+T 8 8 32 4 4
+T 8 9 156 5 5
+T 8 10 161 5 5
+T 8 11 42 3 3
+G 8 8 4 4 wedge 4:4, 96 192 3 12 52 56 145 146
+G 8 9 5 5 wedge 4:5, 96 192 3 12 52 56 145 82 146
+G 8 10 5 5 wedge 4:5, 96 192 3 12 52 56 145 82 146 84
+G 8 11 1 3 wedge 4:1,5:2, 96 160 192 3 5 6 12 56 145 52 148
+end program=homology rank=6 sizes=all parts=8 option=largest part=0 size=8 systems=2 nodes=655 graphs=391 records=8 checksum=2a08b7f2b21342fe seconds=0.000
+T 8 8 205 6 6
+T 8 9 196 6 6
+T 8 10 30 4 4
+G 8 8 6 6 wedge 4:6, 24 192 3 13 6 96 21 160
+G 8 9 6 6 wedge 4:6, 24 192 3 13 14 96 160 21 52
+G 8 10 4 4 wedge 4:4, 24 192 3 13 14 96 160 21 33 52
+end program=homology rank=6 sizes=all parts=8 option=largest part=3 size=8 systems=1 nodes=787 graphs=431 records=6 checksum=da226fc861bc4622 seconds=0.000
+T 8 8 28 4 4
+G 8 8 4 4 wedge 4:4, 192 3 6 96 176 25 12 26
+end program=homology rank=6 sizes=all parts=8 option=largest part=4 size=8 systems=1 nodes=144 graphs=28 records=2 checksum=319a62688995ab2e seconds=0.000
+T 8 8 174 6 6
+T 8 9 254 6 6
+T 8 10 181 6 6
+T 8 11 42 4 4
+G 8 8 6 6 wedge 4:6, 3 192 13 6 96 24 21 160
+G 8 9 6 6 wedge 4:6, 3 192 13 14 96 24 160 52 21
+G 8 10 6 6 wedge 4:6, 192 3 5 6 24 104 112 161 164 168
+G 8 11 0 4 wedge 4:2,5:2, 192 3 5 6 12 20 24 100 161 164 112
+end program=homology rank=6 sizes=all parts=8 option=largest part=1 size=8 systems=2 nodes=1163 graphs=651 records=8 checksum=abc0f83383aa33ad seconds=0.001
+T 8 8 41 2 2
+T 8 9 95 3 3
+T 8 10 49 4 4
+G 8 8 2 2 wedge 4:2, 3 6 96 192 9 58 60 144
+G 8 9 3 3 wedge 4:3, 3 6 96 192 9 58 60 144 90
+G 8 10 4 4 wedge 5:4, 3 5 6 96 160 192 9 48 12 144
+end program=homology rank=6 sizes=all parts=8 option=largest part=5 size=8 systems=1 nodes=321 graphs=185 records=6 checksum=aaf4b318f7a39e42 seconds=0.000
+T 8 8 187 6 6
+T 8 9 270 7 7
+T 8 10 84 4 4
+G 8 8 6 6 wedge 4:6, 3 96 24 136 176 208 5 6
+G 8 9 7 7 wedge 4:7, 3 96 56 136 80 13 6 133 176
+G 8 10 4 4 wedge 4:4, 3 96 24 13 14 132 52 208 21 176
+end program=homology rank=6 sizes=all parts=8 option=largest part=2 size=8 systems=2 nodes=1356 graphs=541 records=6 checksum=a1f97a46dc2a4e52 seconds=0.001
+T 7 7 18 2 2
+T 7 8 8 3 3
+G 7 7 0 2 wedge 3:1,4:1, 3 96 5 6 12 48 88
+G 7 8 3 3 wedge 4:3, 3 96 5 6 12 48 24 80
+end program=homology rank=6 sizes=all parts=8 option=largest part=8 size=7 systems=1 nodes=90 graphs=26 records=4 checksum=572f2be82d66a93e seconds=0.000
+T 7 7 20 1 2
+T 7 8 34 3 3
+T 7 9 8 4 4
+G 7 7 0 2 wedge 3:1,4:1, 96 3 5 6 9 56 80
+G 7 8 3 3 wedge 4:3, 96 3 5 6 9 48 24 80
+G 7 9 4 4 wedge 4:4, 96 3 5 6 9 48 24 80 12
+end program=homology rank=6 sizes=all parts=8 option=largest part=10 size=7 systems=1 nodes=176 graphs=62 records=6 checksum=b5cd5c6ee670b304 seconds=0.000
+T 8 8 77 4 4
+T 8 9 152 3 4
+T 8 10 57 2 2
+G 8 8 4 4 wedge 4:4, 192 3 12 96 20 24 177 178
+G 8 9 0 4 wedge 4:2,5:2, 192 3 5 6 9 17 24 96 160
+G 8 10 2 2 wedge 5:2, 192 3 5 6 9 17 12 96 24 160
+end program=homology rank=6 sizes=all parts=8 option=largest part=7 size=8 systems=1 nodes=503 graphs=286 records=6 checksum=8f3d2e1fd2aa67f2 seconds=0.000
+T 8 8 156 6 6
+T 8 9 160 6 6
+T 8 10 27 6 6
+G 8 8 6 6 wedge 4:6, 192 3 5 6 48 24 104 168
+G 8 9 6 6 wedge 4:6, 192 3 5 6 48 25 104 168 28
+G 8 10 6 6 wedge 4:6, 192 3 5 6 112 24 168 41 44 176
+end program=homology rank=6 sizes=all parts=8 option=largest part=6 size=8 systems=1 nodes=580 graphs=343 records=6 checksum=282210e25e237949 seconds=0.000
+T 7 7 60 5 5
+T 7 8 28 3 3
+T 7 9 4 2 2
+G 7 7 5 5 wedge 3:5, 3 96 56 13 6 88 21
+G 7 8 1 3 wedge 3:1,4:2, 3 96 24 12 5 6 52 84
+G 7 9 2 2 wedge 4:2, 3 96 24 12 5 6 48 80 20
+end program=homology rank=6 sizes=all parts=8 option=largest part=9 size=7 systems=1 nodes=276 graphs=92 records=6 checksum=6397246408bab07d seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=14 size=7 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=15 size=7 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+T 7 7 16 1 1
+T 7 8 84 3 3
+T 7 9 64 4 4
+T 7 10 8 4 4
+G 7 7 1 1 wedge 4:1, 3 5 6 48 96 25 72
+G 7 8 3 3 wedge 4:3, 3 5 6 48 80 96 24 9
+G 7 9 4 4 wedge 4:4, 3 5 6 48 80 96 24 72 9
+G 7 10 4 4 wedge 4:4, 3 5 6 48 80 96 24 72 9 12
+end program=homology rank=6 sizes=all parts=8 option=largest part=11 size=7 systems=1 nodes=295 graphs=172 records=8 checksum=012a3521e5f984ea seconds=0.000
+T 7 7 25 2 2
+T 7 8 97 3 3
+T 7 9 73 4 4
+T 7 10 10 3 3
+G 7 7 0 2 wedge 3:1,4:1, 96 3 5 6 9 56 80
+G 7 8 3 3 wedge 4:3, 96 3 5 6 9 48 80 24
+G 7 9 4 4 wedge 4:4, 96 3 5 6 9 48 80 12 24
+G 7 10 3 3 wedge 4:3, 96 3 5 6 9 48 80 12 17 24
+end program=homology rank=6 sizes=all parts=8 option=largest part=12 size=7 systems=1 nodes=404 graphs=205 records=8 checksum=1d209cc29602d61d seconds=0.000
+T 9 9 81 8 8
+G 9 9 8 8 wedge 5:8, 3 384 5 6 24 192 48 320 40
+end program=homology rank=6 sizes=all parts=8 option=largest part=17 size=9 systems=3 nodes=389 graphs=81 records=2 checksum=d5716e5d02d3e780 seconds=0.000
+T 7 7 1 1 1
+T 7 8 91 3 3
+T 7 9 245 4 4
+T 7 10 182 4 4
+T 7 11 42 3 3
+G 7 7 1 1 wedge 4:1, 65 3 12 6 24 48 96
+G 7 8 3 3 wedge 4:3, 5 6 3 12 24 48 96 80
+G 7 9 4 4 wedge 4:4, 5 6 3 12 9 24 48 96 80
+G 7 10 4 4 wedge 4:4, 5 6 3 12 9 24 48 96 72 80
+G 7 11 3 3 wedge 4:3, 5 6 3 12 9 24 48 96 65 72 80
+end program=homology rank=6 sizes=all parts=8 option=largest part=13 size=7 systems=1 nodes=859 graphs=561 records=10 checksum=db79c0402a2a5c56 seconds=0.000
+T 9 9 225 7 7
+T 9 10 200 7 7
+T 9 11 42 4 5
+G 9 9 7 7 wedge 4:7, 384 3 12 224 52 56 337 210 338
+G 9 10 7 7 wedge 4:7, 384 3 12 224 52 56 337 210 338 212
+G 9 11 1 5 wedge 4:2,5:3, 384 3 5 6 12 224 52 56 337 212 340
+end program=homology rank=6 sizes=all parts=8 option=largest part=19 size=9 systems=3 nodes=1026 graphs=467 records=6 checksum=de1daf1397a35986 seconds=0.000
+T 9 9 388 8 8
+T 9 10 60 5 5
+G 9 9 8 8 wedge 5:8, 3 48 384 5 6 24 192 40 320
+G 9 10 3 5 wedge 4:1,5:4, 3 48 384 5 6 28 196 324 232 44
+end program=homology rank=6 sizes=all parts=8 option=largest part=18 size=9 systems=3 nodes=1360 graphs=448 records=4 checksum=af8dd5d73e7ea0b0 seconds=0.001
+T 9 9 326 8 8
+T 9 10 326 6 6
+T 9 11 84 5 5
+G 9 9 8 8 wedge 5:8, 24 384 3 33 192 320 34 12 20
+G 9 10 6 6 wedge 5:6, 24 384 3 33 192 320 14 22 52 34
+G 9 11 3 5 wedge 4:1,5:4, 24 384 3 33 193 321 224 14 21 13 52
+end program=homology rank=6 sizes=all parts=8 option=largest part=16 size=9 systems=4 nodes=1585 graphs=736 records=6 checksum=e4549e8b8693437d seconds=0.001
+T 9 9 390 8 8
+T 9 10 115 8 8
+G 9 9 8 8 wedge 4:8, 3 192 13 6 352 416 120 277 280
+G 9 10 8 8 wedge 4:8, 3 192 13 14 352 416 56 276 116 53
+end program=homology rank=6 sizes=all parts=8 option=largest part=20 size=9 systems=3 nodes=1463 graphs=505 records=4 checksum=a27081da22122a04 seconds=0.001
+T 6 6 2 2 2
+G 6 6 2 2 wedge 3:2, 3 48 5 24 14 44
+end program=homology rank=6 sizes=all parts=8 option=largest part=24 size=6 systems=1 nodes=49 graphs=2 records=2 checksum=fa7981bd40d52a50 seconds=0.000
+T 6 6 2 2 2
+T 6 7 6 3 3
+G 6 6 2 2 wedge 3:2, 48 3 6 25 12 40
+G 6 7 3 3 wedge 3:3, 48 3 5 6 25 40 12
+end program=homology rank=6 sizes=all parts=8 option=largest part=25 size=6 systems=1 nodes=83 graphs=8 records=4 checksum=2fbea1f5487bbf61 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=26 size=6 systems=1 nodes=171 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=27 size=6 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=28 size=6 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=29 size=6 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=30 size=6 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=31 size=6 systems=0 nodes=0 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+T 9 9 250 8 8
+T 9 10 179 6 6
+T 9 11 42 5 5
+G 9 9 8 8 wedge 5:8, 3 192 96 24 264 5 6 272 160
+G 9 10 6 6 wedge 5:6, 3 192 96 24 13 14 261 160 264 272
+G 9 11 5 5 wedge 5:5, 3 5 6 192 320 384 112 25 28 297 304
+end program=homology rank=6 sizes=all parts=8 option=largest part=21 size=9 systems=3 nodes=1053 graphs=471 records=6 checksum=c6aa7e3b5647e9bd seconds=0.000
+T 9 9 278 8 8
+T 9 10 221 6 6
+T 9 11 42 4 5
+G 9 9 8 8 wedge 5:8, 24 384 192 3 33 320 12 34 20
+G 9 10 6 6 wedge 5:6, 24 384 192 3 33 320 14 44 52 34
+G 9 11 3 5 wedge 4:1,5:4, 384 3 6 48 41 28 224 329 42 44 352
+end program=homology rank=6 sizes=all parts=8 option=largest part=23 size=9 systems=3 nodes=1312 graphs=541 records=6 checksum=3543b724d28e3439 seconds=0.001
+T 9 9 390 8 8
+T 9 10 203 6 6
+T 9 11 42 5 5
+G 9 9 8 8 wedge 4:8, 3 384 13 14 224 52 56 340 352
+G 9 10 6 6 wedge 4:6, 3 384 13 14 96 53 56 212 340 85
+G 9 11 5 5 wedge 5:5, 192 3 5 6 112 272 176 416 28 25 265
+end program=homology rank=6 sizes=all parts=8 option=largest part=22 size=9 systems=3 nodes=1471 graphs=635 records=6 checksum=aa8a701a3a1ed745 seconds=0.001
+T 10 10 70 10 10
+G 10 10 10 10 wedge 5:10, 3 768 13 14 384 96 56 85 640 88
+end program=homology rank=6 sizes=all parts=8 option=largest part=33 size=10 systems=5 nodes=634 graphs=70 records=2 checksum=8c88320e55eb5564 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=36 size=10 systems=5 nodes=278 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+T 10 10 179 10 10
+T 10 11 42 8 8
+G 10 10 10 10 wedge 5:10, 384 3 5 6 24 704 832 552 240 560
+G 10 11 8 8 wedge 5:8, 384 3 5 6 25 704 832 240 28 553 560
+end program=homology rank=6 sizes=all parts=8 option=largest part=32 size=10 systems=6 nodes=1064 graphs=221 records=4 checksum=6c91e5baeb6fe817 seconds=0.000
+T 10 10 129 10 10
+T 10 11 42 8 8
+G 10 10 10 10 wedge 5:10, 3 96 768 56 13 14 384 85 640 88
+G 10 11 8 8 wedge 5:8, 3 96 768 56 13 14 392 645 464 88 648
+end program=homology rank=6 sizes=all parts=8 option=largest part=35 size=10 systems=5 nodes=751 graphs=171 records=4 checksum=1d50cc4a06a9ad29 seconds=0.000
+T 10 10 273 10 10
+T 10 11 84 8 8
+G 10 10 10 10 wedge 5:10, 3 48 768 384 69 640 30 88 104 70
+G 10 11 8 8 wedge 5:8, 3 384 224 14 517 56 520 560 848 518 352
+end program=homology rank=6 sizes=all parts=8 option=largest part=34 size=10 systems=5 nodes=1185 graphs=357 records=4 checksum=495a79547962b722 seconds=0.001
+T 10 10 170 10 10
+T 10 11 42 6 7
+G 10 10 10 10 wedge 5:10, 3 384 13 14 192 544 320 56 533 536
+G 10 11 5 7 wedge 4:1,5:6, 24 768 448 3 98 673 14 116 22 418 674
+end program=homology rank=6 sizes=all parts=8 option=largest part=38 size=10 systems=5 nodes=870 graphs=212 records=4 checksum=539a58cb3e5e7fe7 seconds=0.000
+T 10 10 14 10 10
+G 10 10 10 10 wedge 5:10, 96 768 3 5 6 392 56 648 464 88
+end program=homology rank=6 sizes=all parts=8 option=largest part=39 size=10 systems=5 nodes=446 graphs=14 records=2 checksum=3d48315397a19474 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=41 size=11 systems=7 nodes=302 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=42 size=11 systems=7 nodes=357 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=44 size=11 systems=7 nodes=301 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+T 11 11 42 12 12
+G 11 11 12 12 wedge 5:12, 3 768 13 14 1408 1664 480 56 1109 1112 1120
+end program=homology rank=6 sizes=all parts=8 option=largest part=40 size=11 systems=8 nodes=635 graphs=42 records=2 checksum=5ea428e01f94b04e seconds=0.000
+T 11 11 84 13 13
+G 11 11 13 13 wedge 5:13, 3 768 13 14 448 1045 120 1120 1696 1048 704
+end program=homology rank=6 sizes=all parts=8 option=largest part=43 size=11 systems=7 nodes=716 graphs=84 records=2 checksum=06993bbd17242003 seconds=0.000
+T 11 11 42 10 10
+G 11 11 10 10 wedge 5:10, 3 192 1536 13 14 120 792 1301 928 184 1304
+end program=homology rank=6 sizes=all parts=8 option=largest part=45 size=11 systems=7 nodes=501 graphs=42 records=2 checksum=a8e533af7c6b0e85 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=46 size=11 systems=7 nodes=363 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+end program=homology rank=6 sizes=all parts=8 option=largest part=47 size=11 systems=7 nodes=340 graphs=0 records=0 checksum=14650fb0739d0383 seconds=0.000
+T 10 10 265 10 10
+T 10 11 84 6 7
+G 10 10 10 10 wedge 5:10, 24 384 704 832 3 545 12 226 20 546
+G 10 11 5 7 wedge 4:1,5:6, 24 384 704 832 3 545 14 244 546 556 564
+end program=homology rank=6 sizes=all parts=8 option=largest part=37 size=10 systems=5 nodes=1264 graphs=349 records=4 checksum=d7d63c33038a179e seconds=0.001

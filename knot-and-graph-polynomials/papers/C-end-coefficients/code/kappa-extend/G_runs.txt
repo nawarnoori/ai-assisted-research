@@ -1,0 +1,926 @@
+## r8-14-14-t27
+r=8 classes 14,14 t=27: bound for f1 13, so |f(G2)| >= 14; 45 graphs in the lists, 4 cores with classes
+  4 graphs G2 (4 used), 576 pairs, 17186 tests; found 0 graphs:
+end 8 14 14 27 part 0 of 1
+## r8-14-15-t27
+r=8 classes 14,15 t=27: bound for f1 13, so |f(G2)| >= 14; 45 graphs in the lists, 4 cores with classes
+  after putting back 0 vertices: 4 graphs, 197 graphs G2 so far
+  197 graphs G2 (164 used), 7512 pairs, 180327 tests; found 0 graphs:
+end 8 14 15 27 part 0 of 1
+## r9-16-16-t45
+r=9 classes 16,16 t=45: bound for f1 21, so |f(G2)| >= 24; 91 graphs in the lists, 4 cores with classes
+  4 graphs G2 (4 used), 784 pairs, 34664 tests; found 0 graphs:
+end 9 16 16 45 part 0 of 1
+## r9-16-17-t45
+r=9 classes 16,17 t=45: bound for f1 21, so |f(G2)| >= 24; 91 graphs in the lists, 4 cores with classes
+  after putting back 0 vertices: 4 graphs, 234 graphs G2 so far
+  234 graphs G2 (203 used), 10990 pairs, 335369 tests; found 0 graphs:
+end 9 16 17 45 part 0 of 1
+## r10-16-16-t48
+r=10 classes 16,16 t=48: bound for f1 21, so |f(G2)| >= 27; 4111 graphs in the lists, 0 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 10 16 16 48 part 0 of 1
+## r10-16-17-t48
+r=10 classes 16,17 t=48: bound for f1 21, so |f(G2)| >= 27; 4111 graphs in the lists, 7 cores with classes
+  7 graphs G2 (7 used), 4284 pairs, 36668 tests; found 0 graphs:
+end 10 16 17 48 part 0 of 1
+## r10-16-18-t48
+r=10 classes 16,18 t=48: bound for f1 21, so |f(G2)| >= 27; 4111 graphs in the lists, 7 cores with classes
+  after putting back 0 vertices: 7 graphs, 141 graphs G2 so far
+  141 graphs G2 (59 used), 1960 pairs, 91880 tests; found 0 graphs:
+end 10 16 18 48 part 0 of 1
+## r10-16-19-t48
+r=10 classes 16,19 t=48: bound for f1 21, so |f(G2)| >= 27; 4111 graphs in the lists, 7 cores with classes
+  after putting back 0 vertices: 7 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 141 graphs, 1678 graphs G2 so far
+  1678 graphs G2 (192 used), 420 pairs, 760383 tests; found 0 graphs:
+end 10 16 19 48 part 0 of 1
+## r10-17-17-t59
+r=10 classes 17,17 t=59: bound for f1 26, so |f(G2)| >= 33; 477 graphs in the lists, 24 cores with classes
+  24 graphs G2 (24 used), 5400 pairs, 95688 tests; found 0 graphs:
+end 10 17 17 59 part 0 of 1
+## r10-17-18-t59
+r=10 classes 17,18 t=59: bound for f1 26, so |f(G2)| >= 33; 477 graphs in the lists, 30 cores with classes
+  after putting back 0 vertices: 24 graphs, 442 graphs G2 so far
+  442 graphs G2 (107 used), 5805 pairs, 197246 tests; found 0 graphs:
+end 10 17 18 59 part 0 of 1
+## r10-17-19-t59
+r=10 classes 17,19 t=59: bound for f1 26, so |f(G2)| >= 33; 477 graphs in the lists, 30 cores with classes
+  after putting back 0 vertices: 30 graphs, 107 graphs G2 so far
+  after putting back 1 vertices: 436 graphs, 4454 graphs G2 so far
+  4454 graphs G2 (44 used), 300 pairs, 1159757 tests; found 0 graphs:
+end 10 17 19 59 part 0 of 1
+## r10-18-18-t69-from-G1
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 121 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 26527 tests; found 0 graphs:
+end 10 18 18 69 part 0 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 121 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 26527 tests; found 0 graphs:
+end 10 18 18 69 part 1 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 123 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 27253 tests; found 0 graphs:
+end 10 18 18 69 part 2 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 123 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 27253 tests; found 0 graphs:
+end 10 18 18 69 part 3 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 122 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 26858 tests; found 0 graphs:
+end 10 18 18 69 part 4 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 122 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 26858 tests; found 0 graphs:
+end 10 18 18 69 part 5 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 64 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 15850 tests; found 0 graphs:
+end 10 18 18 69 part 6 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 124 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 27674 tests; found 0 graphs:
+end 10 18 18 69 part 7 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 124 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 27674 tests; found 0 graphs:
+end 10 18 18 69 part 8 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 122 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 26702 tests; found 0 graphs:
+end 10 18 18 69 part 9 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 67 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 17448 tests; found 0 graphs:
+end 10 18 18 69 part 10 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 67 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 17448 tests; found 0 graphs:
+end 10 18 18 69 part 11 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 124 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 27576 tests; found 0 graphs:
+end 10 18 18 69 part 12 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,18 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 44 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 11568 tests; found 0 graphs:
+end 10 18 18 69 part 13 of 14
+## r10-18-18-t73
+r=10 classes 18,18 t=73: bound for f1 34, so |f(G2)| >= 39; 113 graphs in the lists, 3 cores with classes
+  3 graphs G2 (3 used), 768 pairs, 41348 tests; found 0 graphs:
+end 10 18 18 73 part 0 of 1
+## r10-18-19-t69-from-G1
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 121 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 5825 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1151513 tests; found 0 graphs:
+end 10 18 19 69 part 0 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 121 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 5880 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1158408 tests; found 0 graphs:
+end 10 18 19 69 part 1 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 123 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 6008 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1203909 tests; found 0 graphs:
+end 10 18 19 69 part 2 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 123 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 6064 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1211486 tests; found 0 graphs:
+end 10 18 19 69 part 3 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 122 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 5945 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1181153 tests; found 0 graphs:
+end 10 18 19 69 part 4 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 122 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 5945 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1181817 tests; found 0 graphs:
+end 10 18 19 69 part 5 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 64 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 2911 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 573115 tests; found 0 graphs:
+end 10 18 19 69 part 6 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 124 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 6075 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1227601 tests; found 0 graphs:
+end 10 18 19 69 part 7 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 124 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 6184 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1242364 tests; found 0 graphs:
+end 10 18 19 69 part 8 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 122 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 5946 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1180705 tests; found 0 graphs:
+end 10 18 19 69 part 9 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 67 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 3132 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 639525 tests; found 0 graphs:
+end 10 18 19 69 part 10 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 67 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 3160 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 644176 tests; found 0 graphs:
+end 10 18 19 69 part 11 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 124 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 6129 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1233860 tests; found 0 graphs:
+end 10 18 19 69 part 12 of 14
+from G1: bound for f2 42, |f(G1)| >= 27
+r=10 classes 18,19 t=69: bound for f1 34, so |f(G2)| >= 35; 9 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 44 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 2174 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 451362 tests; found 0 graphs:
+end 10 18 19 69 part 13 of 14
+## r10-18-19-t73
+r=10 classes 18,19 t=73: bound for f1 34, so |f(G2)| >= 39; 113 graphs in the lists, 3 cores with classes
+  after putting back 0 vertices: 3 graphs, 268 graphs G2 so far
+  268 graphs G2 (242 used), 15488 pairs, 573581 tests; found 0 graphs:
+end 10 18 19 73 part 0 of 1
+## r10-19-19-t73
+r=10 classes 19,19 t=73: bound for f1 34, so |f(G2)| >= 39; 113 graphs in the lists, 110 cores with classes
+  after putting back 0 vertices: 3 graphs, 107 graphs G2 so far
+  after putting back 1 vertices: 536 graphs, 17917 graphs G2 so far
+  17917 graphs G2 (10508 used), 426415 pairs, 16669173 tests; found 11 graphs: 73:2 74:2 75:2 76:1 79:1 80:1 81:1 89:1
+10 19 19 74 262784 1280 2208 4416 8360 16720 32938 69652 5184 36885 73731 81924 10248 264736 20496 40962 98305 131712 393216
+10 19 19 74 640 263424 2208 4416 8360 16720 34826 2592 69652 279632 49157 67595 40962 10248 20496 81924 98305 132352 393216
+10 19 19 75 262784 1280 2208 4416 8360 16720 32938 69652 5184 98305 24583 10248 264736 20496 40962 73731 81924 131712 393216
+10 19 19 75 640 263424 2208 4416 8360 16720 34826 2592 69652 279632 49157 98305 24583 10248 20496 40962 81924 132352 393216
+10 19 19 73 262784 1280 2208 4416 8360 16720 34826 264736 69652 5184 49157 98305 40962 18447 10248 20496 81924 131712 393216
+10 19 19 73 262784 1280 2208 4416 8360 16720 34826 264736 81924 67595 36885 40962 5184 10248 20496 49157 98305 131712 393216
+10 19 19 76 640 263424 2208 4416 8360 16720 32938 69652 267328 49157 73731 10248 2592 20496 40962 81924 98305 132352 393216
+10 19 19 81 262784 1280 2208 4416 8360 16720 32938 69652 5184 49157 73731 10248 264736 20496 40962 81924 98305 131712 393216
+10 19 19 80 640 263424 2208 4416 8360 16720 34826 2592 69652 267328 49157 98305 24583 10248 20496 40962 81924 132352 393216
+10 19 19 79 262784 1280 2208 4416 8360 16720 34826 264736 69652 5184 49157 98305 24583 10248 20496 40962 81924 131712 393216
+10 19 19 89 640 263424 2208 4416 8360 16720 34826 2592 69652 267328 49157 73731 10248 20496 40962 81924 98305 132352 393216
+end 10 19 19 73 part 0 of 1
+## r11-19-19-t95-from-G1
+from G1: bound for f2 58, |f(G1)| >= 37
+r=11 classes 19,19 t=95: bound for f1 42, so |f(G2)| >= 53; 146 graphs in the lists, 141 cores with classes
+  after putting back 0 vertices: 5 graphs, 1 graphs G2 so far
+  after putting back 1 vertices: 1704 graphs, 49 graphs G2 so far
+  49 graphs G2 (49 used), 14161 pairs, 3946949 tests; found 0 graphs:
+end 11 19 19 95 part 0 of 1
+## r11-19-20-t95-from-G2
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 2 graphs, 51 graphs G2 so far
+  51 graphs G2 (17 used), 1190 pairs, 33587 tests; found 0 graphs:
+end 11 19 20 95 part 0 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 2 graphs, 39 graphs G2 so far
+  39 graphs G2 (6 used), 799 pairs, 29646 tests; found 0 graphs:
+end 11 19 20 95 part 1 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 3 graphs, 61 graphs G2 so far
+  61 graphs G2 (11 used), 323 pairs, 42522 tests; found 0 graphs:
+end 11 19 20 95 part 2 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 3 graphs, 65 graphs G2 so far
+  65 graphs G2 (15 used), 459 pairs, 50817 tests; found 0 graphs:
+end 11 19 20 95 part 3 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 3 graphs, 54 graphs G2 so far
+  54 graphs G2 (4 used), 102 pairs, 43714 tests; found 0 graphs:
+end 11 19 20 95 part 4 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 2 graphs, 37 graphs G2 so far
+  37 graphs G2 (3 used), 748 pairs, 31390 tests; found 0 graphs:
+end 11 19 20 95 part 5 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 3 graphs, 63 graphs G2 so far
+  63 graphs G2 (12 used), 306 pairs, 39265 tests; found 0 graphs:
+end 11 19 20 95 part 6 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 3 graphs, 66 graphs G2 so far
+  66 graphs G2 (15 used), 357 pairs, 39814 tests; found 0 graphs:
+end 11 19 20 95 part 7 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 11 graphs G2 so far
+  11 graphs G2 (2 used), 1428 pairs, 21559 tests; found 0 graphs:
+end 11 19 20 95 part 8 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  2 graphs G2 (2 used), 1428 pairs, 8110 tests; found 0 graphs:
+end 11 19 20 95 part 9 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 2 graphs, 48 graphs G2 so far
+  48 graphs G2 (14 used), 442 pairs, 20644 tests; found 0 graphs:
+end 11 19 20 95 part 10 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 2 graphs, 54 graphs G2 so far
+  54 graphs G2 (20 used), 544 pairs, 21742 tests; found 0 graphs:
+end 11 19 20 95 part 11 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  2 graphs G2 (2 used), 1428 pairs, 9198 tests; found 0 graphs:
+end 11 19 20 95 part 12 of 14
+r=11 classes 19,20 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 2 graphs, 47 graphs G2 so far
+  47 graphs G2 (13 used), 425 pairs, 26570 tests; found 0 graphs:
+end 11 19 20 95 part 13 of 14
+## r11-19-21-t95-from-G2
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 19 graphs G2 so far
+  19 graphs G2 (1 used), 0 pairs, 10534 tests; found 0 graphs:
+end 11 19 21 95 part 0 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 20 graphs, 212 graphs G2 so far
+  212 graphs G2 (3 used), 0 pairs, 64866 tests; found 0 graphs:
+end 11 19 21 95 part 1 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 20 graphs, 211 graphs G2 so far
+  211 graphs G2 (1 used), 0 pairs, 63867 tests; found 0 graphs:
+end 11 19 21 95 part 2 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 19 graphs, 192 graphs G2 so far
+  192 graphs G2 (0 used), 0 pairs, 65262 tests; found 0 graphs:
+end 11 19 21 95 part 3 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 18 graphs, 173 graphs G2 so far
+  173 graphs G2 (0 used), 0 pairs, 60415 tests; found 0 graphs:
+end 11 19 21 95 part 4 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 20 graphs G2 so far
+  20 graphs G2 (2 used), 68 pairs, 9252 tests; found 0 graphs:
+end 11 19 21 95 part 5 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 24 graphs, 287 graphs G2 so far
+  287 graphs G2 (6 used), 0 pairs, 85836 tests; found 0 graphs:
+end 11 19 21 95 part 6 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 27 graphs, 346 graphs G2 so far
+  346 graphs G2 (3 used), 0 pairs, 99676 tests; found 0 graphs:
+end 11 19 21 95 part 7 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 19 graphs G2 so far
+  19 graphs G2 (1 used), 0 pairs, 8820 tests; found 0 graphs:
+end 11 19 21 95 part 8 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 20 graphs G2 so far
+  20 graphs G2 (2 used), 68 pairs, 8354 tests; found 0 graphs:
+end 11 19 21 95 part 9 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 24 graphs, 287 graphs G2 so far
+  287 graphs G2 (6 used), 0 pairs, 83195 tests; found 0 graphs:
+end 11 19 21 95 part 10 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 27 graphs, 346 graphs G2 so far
+  346 graphs G2 (3 used), 0 pairs, 97509 tests; found 0 graphs:
+end 11 19 21 95 part 11 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 20 graphs G2 so far
+  20 graphs G2 (2 used), 68 pairs, 8974 tests; found 0 graphs:
+end 11 19 21 95 part 12 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 24 graphs, 287 graphs G2 so far
+  287 graphs G2 (6 used), 0 pairs, 85102 tests; found 0 graphs:
+end 11 19 21 95 part 13 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 27 graphs, 346 graphs G2 so far
+  346 graphs G2 (3 used), 0 pairs, 98638 tests; found 0 graphs:
+end 11 19 21 95 part 14 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 21 graphs G2 so far
+  21 graphs G2 (3 used), 136 pairs, 9171 tests; found 0 graphs:
+end 11 19 21 95 part 15 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 23 graphs, 263 graphs G2 so far
+  263 graphs G2 (0 used), 0 pairs, 83613 tests; found 0 graphs:
+end 11 19 21 95 part 16 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 23 graphs, 263 graphs G2 so far
+  263 graphs G2 (0 used), 0 pairs, 83011 tests; found 0 graphs:
+end 11 19 21 95 part 17 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 18 graphs, 171 graphs G2 so far
+  171 graphs G2 (0 used), 0 pairs, 51533 tests; found 0 graphs:
+end 11 19 21 95 part 18 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 18 graphs, 171 graphs G2 so far
+  171 graphs G2 (0 used), 0 pairs, 50860 tests; found 0 graphs:
+end 11 19 21 95 part 19 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 20 graphs, 209 graphs G2 so far
+  209 graphs G2 (0 used), 0 pairs, 59974 tests; found 0 graphs:
+end 11 19 21 95 part 20 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 19 graphs, 190 graphs G2 so far
+  190 graphs G2 (1 used), 0 pairs, 55440 tests; found 0 graphs:
+end 11 19 21 95 part 21 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 10 graphs G2 so far
+  10 graphs G2 (1 used), 0 pairs, 6510 tests; found 0 graphs:
+end 11 19 21 95 part 22 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 20 graphs G2 so far
+  20 graphs G2 (2 used), 68 pairs, 8396 tests; found 0 graphs:
+end 11 19 21 95 part 23 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 24 graphs, 287 graphs G2 so far
+  287 graphs G2 (6 used), 0 pairs, 83300 tests; found 0 graphs:
+end 11 19 21 95 part 24 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 27 graphs, 346 graphs G2 so far
+  346 graphs G2 (3 used), 0 pairs, 98166 tests; found 0 graphs:
+end 11 19 21 95 part 25 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 11 graphs G2 so far
+  11 graphs G2 (2 used), 68 pairs, 6913 tests; found 0 graphs:
+end 11 19 21 95 part 26 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 23 graphs, 263 graphs G2 so far
+  263 graphs G2 (0 used), 0 pairs, 81369 tests; found 0 graphs:
+end 11 19 21 95 part 27 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 23 graphs, 263 graphs G2 so far
+  263 graphs G2 (0 used), 0 pairs, 82011 tests; found 0 graphs:
+end 11 19 21 95 part 28 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 18 graphs, 171 graphs G2 so far
+  171 graphs G2 (0 used), 0 pairs, 53132 tests; found 0 graphs:
+end 11 19 21 95 part 29 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 18 graphs, 171 graphs G2 so far
+  171 graphs G2 (0 used), 0 pairs, 52658 tests; found 0 graphs:
+end 11 19 21 95 part 30 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 23 graphs, 263 graphs G2 so far
+  263 graphs G2 (0 used), 0 pairs, 80597 tests; found 0 graphs:
+end 11 19 21 95 part 31 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 18 graphs, 171 graphs G2 so far
+  171 graphs G2 (0 used), 0 pairs, 53282 tests; found 0 graphs:
+end 11 19 21 95 part 32 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 18 graphs, 171 graphs G2 so far
+  171 graphs G2 (0 used), 0 pairs, 52923 tests; found 0 graphs:
+end 11 19 21 95 part 33 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 19 graphs, 190 graphs G2 so far
+  190 graphs G2 (1 used), 0 pairs, 56638 tests; found 0 graphs:
+end 11 19 21 95 part 34 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 20 graphs, 209 graphs G2 so far
+  209 graphs G2 (0 used), 0 pairs, 60530 tests; found 0 graphs:
+end 11 19 21 95 part 35 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 9 graphs, 81 graphs G2 so far
+  81 graphs G2 (0 used), 0 pairs, 31350 tests; found 0 graphs:
+end 11 19 21 95 part 36 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 37 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 38 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 39 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 40 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 41 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 42 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 43 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 44 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 45 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 46 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 47 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 48 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 49 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 50 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 51 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 52 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 53 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 54 of 56
+r=11 classes 19,21 t=95: bound for f1 42, so |f(G2)| >= 53; 24 graphs in the lists, 37 cores with classes
+  0 graphs G2 (0 used), 0 pairs, 0 tests; found 0 graphs:
+end 11 19 21 95 part 55 of 56
+## r11-20-20-t117-from-G1
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 74 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 26772 tests; found 0 graphs:
+end 11 20 20 117 part 0 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 74 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 26772 tests; found 0 graphs:
+end 11 20 20 117 part 1 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 142 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 40662 tests; found 0 graphs:
+end 11 20 20 117 part 2 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 143 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 41489 tests; found 0 graphs:
+end 11 20 20 117 part 3 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 143 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 41489 tests; found 0 graphs:
+end 11 20 20 117 part 4 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 142 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 41056 tests; found 0 graphs:
+end 11 20 20 117 part 5 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 142 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 41056 tests; found 0 graphs:
+end 11 20 20 117 part 6 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 139 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 40169 tests; found 0 graphs:
+end 11 20 20 117 part 7 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 139 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 40169 tests; found 0 graphs:
+end 11 20 20 117 part 8 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 140 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 40024 tests; found 0 graphs:
+end 11 20 20 117 part 9 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 140 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 40024 tests; found 0 graphs:
+end 11 20 20 117 part 10 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 140 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 40212 tests; found 0 graphs:
+end 11 20 20 117 part 11 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 140 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 40212 tests; found 0 graphs:
+end 11 20 20 117 part 12 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,20 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 72 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 25476 tests; found 0 graphs:
+end 11 20 20 117 part 13 of 14
+## r11-20-21-t117-from-G1
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 74 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 4019 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 927813 tests; found 0 graphs:
+end 11 20 21 117 part 0 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 74 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 4019 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 928275 tests; found 0 graphs:
+end 11 20 21 117 part 1 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 142 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 7985 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1829830 tests; found 0 graphs:
+end 11 20 21 117 part 2 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 143 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 8061 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1861129 tests; found 0 graphs:
+end 11 20 21 117 part 3 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 143 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 8123 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1871864 tests; found 0 graphs:
+end 11 20 21 117 part 4 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 142 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 7983 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1829604 tests; found 0 graphs:
+end 11 20 21 117 part 5 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 142 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 7983 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1830745 tests; found 0 graphs:
+end 11 20 21 117 part 6 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 139 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 7633 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1721224 tests; found 0 graphs:
+end 11 20 21 117 part 7 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 139 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 7697 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1730450 tests; found 0 graphs:
+end 11 20 21 117 part 8 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 140 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 7772 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1758989 tests; found 0 graphs:
+end 11 20 21 117 part 9 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 140 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 7772 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1760834 tests; found 0 graphs:
+end 11 20 21 117 part 10 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 140 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 7771 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1759399 tests; found 0 graphs:
+end 11 20 21 117 part 11 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 140 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 7771 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1760682 tests; found 0 graphs:
+end 11 20 21 117 part 12 of 14
+from G1: bound for f2 72, |f(G1)| >= 45
+r=11 classes 20,21 t=117: bound for f1 55, so |f(G2)| >= 62; 8 graphs in the lists, 14 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 72 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 3807 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 857092 tests; found 0 graphs:
+end 11 20 21 117 part 13 of 14
+## r12-22-22-t189-from-G1
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 2 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 318 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 105362 tests; found 0 graphs:
+end 12 22 22 189 part 0 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 2 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 315 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 103411 tests; found 0 graphs:
+end 12 22 22 189 part 1 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 2 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 244 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 88494 tests; found 0 graphs:
+end 12 22 22 189 part 2 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 2 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 244 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 88144 tests; found 0 graphs:
+end 12 22 22 189 part 3 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 158 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 52018 tests; found 0 graphs:
+end 12 22 22 189 part 4 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 158 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 52018 tests; found 0 graphs:
+end 12 22 22 189 part 5 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 160 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 53044 tests; found 0 graphs:
+end 12 22 22 189 part 6 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 160 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 53044 tests; found 0 graphs:
+end 12 22 22 189 part 7 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 158 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 51720 tests; found 0 graphs:
+end 12 22 22 189 part 8 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 158 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 51720 tests; found 0 graphs:
+end 12 22 22 189 part 9 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 82 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 33432 tests; found 0 graphs:
+end 12 22 22 189 part 10 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 85 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 35353 tests; found 0 graphs:
+end 12 22 22 189 part 11 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 85 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 35353 tests; found 0 graphs:
+end 12 22 22 189 part 12 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,22 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 161 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 53519 tests; found 0 graphs:
+end 12 22 22 189 part 13 of 14
+## r12-22-23-t189-from-G1
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 2 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 318 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 19921 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 5084187 tests; found 0 graphs:
+end 12 22 23 189 part 0 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 2 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 315 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 19598 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 4952740 tests; found 0 graphs:
+end 12 22 23 189 part 1 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 2 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 244 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 15155 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 3894574 tests; found 0 graphs:
+end 12 22 23 189 part 2 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 2 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 244 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 15155 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 3895785 tests; found 0 graphs:
+end 12 22 23 189 part 3 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 158 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 9840 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 2495436 tests; found 0 graphs:
+end 12 22 23 189 part 4 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 158 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 9840 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 2497107 tests; found 0 graphs:
+end 12 22 23 189 part 5 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 160 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 10079 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 2583857 tests; found 0 graphs:
+end 12 22 23 189 part 6 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 160 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 10079 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 2586143 tests; found 0 graphs:
+end 12 22 23 189 part 7 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 158 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 9841 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 2494855 tests; found 0 graphs:
+end 12 22 23 189 part 8 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 158 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 9841 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 2497313 tests; found 0 graphs:
+end 12 22 23 189 part 9 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 82 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 4836 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1220687 tests; found 0 graphs:
+end 12 22 23 189 part 10 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 85 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 5121 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1330206 tests; found 0 graphs:
+end 12 22 23 189 part 11 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 85 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 5158 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 1338126 tests; found 0 graphs:
+end 12 22 23 189 part 12 of 14
+from G1: bound for f2 116, |f(G1)| >= 73
+r=12 classes 22,23 t=189: bound for f1 89, so |f(G2)| >= 100; 11 graphs in the lists, 18 cores with classes
+  after putting back 0 vertices: 1 graphs, 0 graphs G2 so far
+  after putting back 1 vertices: 161 graphs, 0 graphs G2 so far
+  after putting back 2 vertices: 10166 graphs, 0 graphs G2 so far
+  0 graphs G2 (0 used), 0 pairs, 2623962 tests; found 0 graphs:
+end 12 22 23 189 part 13 of 14

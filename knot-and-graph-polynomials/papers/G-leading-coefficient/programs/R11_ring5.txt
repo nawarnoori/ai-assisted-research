@@ -1,0 +1,1 @@
+j 5 strands 11 letters 310 nu 10 tors 1 |c_j| 846802372780032 v2,v3 13 1 gcd with 12^j and 4^j(2j+1)!!: 3072 expected 3072

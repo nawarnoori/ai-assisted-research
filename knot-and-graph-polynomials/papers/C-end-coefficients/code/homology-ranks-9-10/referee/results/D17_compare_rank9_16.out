@@ -1,0 +1,5 @@
+Rank 9, smaller class 16: search of program E (exact integral homology by D17_lib) against program C
+classes  different(E) different(C)  only E  only C  other f  max|f|E max|f|C  max b  graphs with max b  b>|f|  torsion  b=0  widest range of degrees
+16 16     628271     628271      0      0    0    42    42    42      1     259331    0     33472 3
+16 17     358015     358015      0      0    0    34    34    34      5     161154    0     16890 3
+all: 986286 986286, only E 0, only C 0, other f 0, torsion 0

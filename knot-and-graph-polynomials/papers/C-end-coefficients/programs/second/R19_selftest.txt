@@ -1,0 +1,1 @@
+400 random small diagrams: contraction against the full state sum, and number of components = nullity of Laplacian mod 2; failures: 0

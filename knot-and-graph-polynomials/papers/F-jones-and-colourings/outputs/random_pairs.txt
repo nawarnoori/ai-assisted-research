@@ -1,0 +1,68 @@
+samples: 3600  seed: 20261225
+
+by (d, d(Linf) - d, orientation of the twisted strands, V(L') = +-s^j V(L) modulo J_(d+1) and equal symbols): count
+   (0, 0, 'anti', 'yes') 24
+   (0, 0, 'parallel', 'yes') 59
+   (0, 1, 'anti', 'yes') 44
+   (0, 1, 'parallel', 'yes') 16
+   (1, -1, 'anti', 'yes') 53
+   (1, -1, 'parallel', 'yes') 99
+   (1, 0, 'anti', 'yes') 18
+   (1, 0, 'parallel', 'yes') 81
+   (1, 1, 'anti', 'yes') 59
+   (1, 1, 'parallel', 'yes') 20
+   (2, -1, 'anti', 'yes') 74
+   (2, -1, 'parallel', 'yes') 286
+   (2, 0, 'anti', 'yes') 9
+   (2, 0, 'parallel', 'yes') 42
+   (2, 1, 'anti', 'yes') 49
+   (2, 1, 'parallel', 'yes') 17
+   (3, -1, 'anti', 'yes') 110
+   (3, -1, 'parallel', 'yes') 459
+   (3, 0, 'anti', 'yes') 1
+   (3, 0, 'parallel', 'yes') 36
+   (3, 1, 'anti', 'yes') 61
+   (3, 1, 'parallel', 'yes') 13
+   (4, -1, 'anti', 'yes') 87
+   (4, -1, 'parallel', 'yes') 632
+   (4, 0, 'anti', 'yes') 2
+   (4, 0, 'parallel', 'yes') 14
+   (4, 1, 'anti', 'yes') 59
+   (4, 1, 'parallel', 'yes') 11
+   (5, -1, 'anti', 'yes') 33
+   (5, -1, 'parallel', 'yes') 717
+   (5, 0, 'parallel', 'yes') 6
+   (5, 1, 'anti', 'yes') 11
+   (5, 1, 'parallel', 'yes') 2
+   (6, -1, 'anti', 'yes') 2
+   (6, -1, 'parallel', 'yes') 392
+   (6, 1, 'anti', 'yes') 2
+
+by (orientation, change in the number of components, diagram has turn-backs): count
+   ('anti', 0, True) 552
+   ('anti', 1, True) 146
+   ('parallel', -1, False) 1095
+   ('parallel', -1, True) 820
+   ('parallel', 1, False) 705
+   ('parallel', 1, True) 282
+
+by (d, symbol of L): count
+   (0, (1,)) 143
+   (1, (1,)) 330
+   (2, (1, 0)) 477
+   (3, (1, 0)) 680
+   (4, (0, 1, 0)) 193
+   (4, (1, 0, 0)) 612
+   (5, (0, 1, 0)) 261
+   (5, (1, 0, 0)) 405
+   (5, (1, 2, 0)) 103
+   (6, (0, 1, 0, 0)) 153
+   (6, (1, 0, 0, 0)) 183
+   (6, (1, 2, 0, 0)) 60
+
+pairs in which k changed, by (d, k(L) > d): count
+   (4, True) 110
+   (5, True) 139
+   (6, True) 57
+
+samples in which some check failed: 0

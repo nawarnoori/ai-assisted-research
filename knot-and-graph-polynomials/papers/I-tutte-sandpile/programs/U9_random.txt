@@ -1,0 +1,5 @@
+drawings of connected graphs 2922071 (loops 5287847, bridges 1791532, parallel edges 6276865)
+Prop 5: 2922071  determinant formula: 292418  Prop 9: 2417897  Prop 8/1: 2417897 (coefficients with a proper ideal 1667046)
+Theorem A: graphs 2417897, pairs (c,m), c+m>=1, with a proper ideal 415667, of these N nonzero: c+m=1 72388, c+m>=2 835
+FAILURES 0
+rooted connected multigraphs with <=4 edges: 103, occurring as drawings: 103

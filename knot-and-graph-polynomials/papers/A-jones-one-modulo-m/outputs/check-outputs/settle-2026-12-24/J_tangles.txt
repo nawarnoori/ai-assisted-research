@@ -1,0 +1,5 @@
+Proposition 5.1 (rows, j = -3..4) holds in one twist direction for 150 of 150 random crossings
+372 random (knot, crossing, family) cases; 1860 diagrams with |n| up to 28 drawn and computed directly; failures of any kind: 0
+cases (with modulus 2..7) in which some n beyond the bound gives a power of A: 171 - there every n gives one
+knots with V = 1 modulo p, V != 1 found, by p: {5: 44, 7: 0} ; (family, p) with such a knot: 10 ; powers t^k, k != 0: 0 ; seconds 5
+rational tangles with at most 5 crossings: 64 ; missing from the 78 families: 0

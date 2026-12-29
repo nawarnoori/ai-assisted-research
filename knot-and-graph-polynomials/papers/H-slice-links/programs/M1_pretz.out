@@ -1,0 +1,1283 @@
+P_-1_2_2 mu 2 cr 5 states 5 lk0 1 | 0:1 1:1 01:1
+P_-2_1_-2 mu 2 cr 5 states 5 lk0 1 | 0:1 1:1 01:1
+P_-2_-2_1 mu 2 cr 5 states 5 lk0 1 | 0:1 1:1 01:1
+P_-2_3_6 mu 2 cr 11 states 5 lk0 0 | 0:1 1:-3 01:-11
+P_-2_4_4 mu 3 cr 10 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_6_3 mu 2 cr 11 states 5 lk0 0 | 0:-3 1:1 01:-11
+P_-3_4_12 mu 2 cr 19 states 5 lk0 0 | 0:-3 1:1 01:-59
+P_-3_6_6 mu 2 cr 15 states 5 lk0 1 | 0:-3 1:1 01:45
+P_-3_12_4 mu 2 cr 19 states 5 lk0 0 | 0:-3 1:1 01:-59
+P_-4_2_-4 mu 3 cr 10 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_2 mu 3 cr 10 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_5_20 mu 2 cr 29 states 5 lk0 0 | 0:1 1:5 01:-179
+P_-4_6_12 mu 3 cr 22 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_8_8 mu 3 cr 20 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_12_6 mu 3 cr 22 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_20_5 mu 2 cr 29 states 5 lk0 0 | 0:5 1:1 01:-179
+P_-5_6_30 mu 2 cr 41 states 5 lk0 0 | 0:5 1:1 01:-419
+P_-5_10_10 mu 2 cr 25 states 5 lk0 1 | 0:5 1:1 01:-235
+P_-5_30_6 mu 2 cr 41 states 5 lk0 0 | 0:5 1:1 01:-419
+P_-6_2_-3 mu 2 cr 11 states 5 lk0 0 | 0:-3 1:1 01:-11
+P_-6_3_-6 mu 2 cr 15 states 5 lk0 1 | 0:1 1:-3 01:45
+P_-6_-3_2 mu 2 cr 11 states 5 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-6_3 mu 2 cr 15 states 5 lk0 1 | 0:-3 1:1 01:45
+P_-6_8_24 mu 3 cr 38 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_9_18 mu 2 cr 33 states 5 lk0 0 | 0:1 1:9 01:465
+P_-6_10_15 mu 2 cr 31 states 5 lk0 0 | 0:-15 1:1 01:-431
+P_-6_12_12 mu 3 cr 30 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_15_10 mu 2 cr 31 states 5 lk0 0 | 0:1 1:-15 01:-431
+P_-6_18_9 mu 2 cr 33 states 5 lk0 0 | 0:9 1:1 01:465
+P_-6_24_8 mu 3 cr 38 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-7_14_14 mu 2 cr 35 states 5 lk0 1 | 0:-7 1:1 01:665
+P_-8_4_-8 mu 3 cr 20 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-8_-8_4 mu 3 cr 20 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-8_12_24 mu 3 cr 44 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-8_16_16 mu 3 cr 40 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-8_24_12 mu 3 cr 44 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-10_5_-10 mu 2 cr 25 states 5 lk0 1 | 0:1 1:5 01:-235
+P_-10_-10_5 mu 2 cr 25 states 5 lk0 1 | 0:5 1:1 01:-235
+P_-12_3_-4 mu 2 cr 19 states 5 lk0 0 | 0:1 1:-3 01:-59
+P_-12_4_-6 mu 3 cr 22 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-12_-4_3 mu 2 cr 19 states 5 lk0 0 | 0:-3 1:1 01:-59
+P_-12_6_-12 mu 3 cr 30 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-12_-6_4 mu 3 cr 22 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-12_-12_6 mu 3 cr 30 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-14_7_-14 mu 2 cr 35 states 5 lk0 1 | 0:1 1:-7 01:665
+P_-14_-14_7 mu 2 cr 35 states 5 lk0 1 | 0:-7 1:1 01:665
+P_-15_6_-10 mu 2 cr 31 states 5 lk0 0 | 0:-15 1:1 01:-431
+P_-15_-10_6 mu 2 cr 31 states 5 lk0 0 | 0:-15 1:1 01:-431
+P_-16_8_-16 mu 3 cr 40 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-16_-16_8 mu 3 cr 40 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-18_6_-9 mu 2 cr 33 states 5 lk0 0 | 0:9 1:1 01:465
+P_-18_-9_6 mu 2 cr 33 states 5 lk0 0 | 0:1 1:9 01:465
+P_-20_4_-5 mu 2 cr 29 states 5 lk0 0 | 0:5 1:1 01:-179
+P_-20_-5_4 mu 2 cr 29 states 5 lk0 0 | 0:1 1:5 01:-179
+P_-24_6_-8 mu 3 cr 38 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-24_8_-12 mu 3 cr 44 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-24_-8_6 mu 3 cr 38 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-24_-12_8 mu 3 cr 44 states 5 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-30_5_-6 mu 2 cr 41 states 5 lk0 0 | 0:1 1:5 01:-419
+P_-30_-6_5 mu 2 cr 41 states 5 lk0 0 | 0:5 1:1 01:-419
+P_-1_1_1_-1 mu 2 cr 4 states 12 lk0 1 | 0:1 1:1 01:1
+P_-1_1_-1_1 mu 2 cr 4 states 12 lk0 1 | 0:1 1:1 01:1
+P_-1_-1_1_1 mu 2 cr 4 states 12 lk0 1 | 0:1 1:1 01:1
+P_-1_2_3_6 mu 2 cr 12 states 12 lk0 0 | 0:1 1:-3 01:-11
+P_-1_2_4_4 mu 3 cr 11 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_2_6_3 mu 2 cr 12 states 12 lk0 0 | 0:-3 1:1 01:-11
+P_-1_3_2_6 mu 2 cr 12 states 12 lk0 0 | 0:-3 1:1 01:-11
+P_-1_3_3_3 mu 2 cr 10 states 12 lk0 0 | 0:1 1:1 01:9
+P_-1_3_6_2 mu 2 cr 12 states 12 lk0 0 | 0:-3 1:1 01:-11
+P_-1_4_2_4 mu 3 cr 11 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_4_4_2 mu 3 cr 11 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_6_2_3 mu 2 cr 12 states 12 lk0 0 | 0:-3 1:1 01:-11
+P_-1_6_3_2 mu 2 cr 12 states 12 lk0 0 | 0:1 1:-3 01:-11
+P_-2_1_-1_2 mu 2 cr 6 states 12 lk0 1 | 0:1 1:1 01:1
+P_-2_1_2_-1 mu 2 cr 6 states 12 lk0 1 | 0:1 1:1 01:1
+P_-2_-1_1_2 mu 2 cr 6 states 12 lk0 1 | 0:1 1:1 01:1
+P_-2_-1_2_1 mu 2 cr 6 states 12 lk0 1 | 0:1 1:1 01:1
+P_-2_2_1_-1 mu 2 cr 6 states 12 lk0 1 | 0:1 1:1 01:1
+P_-2_2_-1_1 mu 2 cr 6 states 12 lk0 1 | 0:1 1:1 01:1
+P_-2_2_2_-2 mu 4 cr 8 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_-2_2 mu 4 cr 8 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_2_2 mu 4 cr 8 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_4_8_8 mu 4 cr 22 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_5_5_10 mu 2 cr 22 states 12 lk0 0 | 0:1 1:25 01:-415
+P_-2_5_10_5 mu 2 cr 22 states 12 lk0 0 | 0:5 1:5 01:-415
+P_-2_6_6_6 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_8_4_8 mu 4 cr 22 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_8_8_4 mu 4 cr 22 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_10_5_5 mu 2 cr 22 states 12 lk0 0 | 0:25 1:1 01:-415
+P_-3_1_-1_3 mu 2 cr 8 states 12 lk0 1 | 0:1 1:1 01:1
+P_-3_1_3_-1 mu 2 cr 8 states 12 lk0 1 | 0:1 1:1 01:1
+P_-3_1_-3_-3 mu 2 cr 10 states 12 lk0 0 | 0:1 1:1 01:9
+P_-3_-1_1_3 mu 2 cr 8 states 12 lk0 1 | 0:1 1:1 01:1
+P_-3_-1_3_1 mu 2 cr 8 states 12 lk0 1 | 0:1 1:1 01:1
+P_-3_2_-2_3 mu 2 cr 10 states 12 lk0 1 | 0:9 1:1 01:-23
+P_-3_2_3_-2 mu 2 cr 10 states 12 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_2_-3_6 mu 2 cr 14 states 12 lk0 0 | 0:-3 1:-3 01:81
+P_-3_2_6_-3 mu 2 cr 14 states 12 lk0 0 | 0:9 1:1 01:81
+P_-3_-2_2_3 mu 2 cr 10 states 12 lk0 1 | 0:9 1:1 01:-23
+P_-3_-2_3_2 mu 2 cr 10 states 12 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_3_1_-1 mu 2 cr 8 states 12 lk0 1 | 0:1 1:1 01:1
+P_-3_3_-1_1 mu 2 cr 8 states 12 lk0 1 | 0:1 1:1 01:1
+P_-3_3_2_-2 mu 2 cr 10 states 12 lk0 1 | 0:9 1:1 01:-23
+P_-3_3_-2_2 mu 2 cr 10 states 12 lk0 1 | 0:9 1:1 01:-23
+P_-3_3_3_-3 mu 2 cr 12 states 12 lk0 1 | 0:1 1:1 01:-63
+P_-3_3_-3_3 mu 2 cr 12 states 12 lk0 1 | 0:1 1:1 01:-63
+P_-3_-3_1_-3 mu 2 cr 10 states 12 lk0 0 | 0:1 1:1 01:9
+P_-3_-3_2_6 mu 2 cr 14 states 12 lk0 0 | 0:9 1:1 01:81
+P_-3_-3_3_3 mu 2 cr 12 states 12 lk0 1 | 0:1 1:1 01:-63
+P_-3_-3_-3_1 mu 2 cr 10 states 12 lk0 0 | 0:1 1:1 01:9
+P_-3_-3_6_2 mu 2 cr 14 states 12 lk0 0 | 0:9 1:1 01:81
+P_-3_6_2_-3 mu 2 cr 14 states 12 lk0 0 | 0:9 1:1 01:81
+P_-3_6_-3_2 mu 2 cr 14 states 12 lk0 0 | 0:-3 1:-3 01:81
+P_-3_9_9_9 mu 2 cr 30 states 12 lk0 0 | 0:1 1:1 01:2025
+P_-4_1_-1_4 mu 2 cr 10 states 12 lk0 1 | 0:1 1:1 01:1
+P_-4_1_-2_-4 mu 3 cr 11 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_1_4_-1 mu 2 cr 10 states 12 lk0 1 | 0:1 1:1 01:1
+P_-4_1_-4_-2 mu 3 cr 11 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-1_1_4 mu 2 cr 10 states 12 lk0 1 | 0:1 1:1 01:1
+P_-4_-1_4_1 mu 2 cr 10 states 12 lk0 1 | 0:1 1:1 01:1
+P_-4_2_-2_4 mu 4 cr 12 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_2_4_-2 mu 4 cr 12 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_1_-4 mu 3 cr 11 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-2_2_4 mu 4 cr 12 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_4_2 mu 4 cr 12 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_-4_1 mu 3 cr 11 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_3_-3_4 mu 2 cr 14 states 12 lk0 1 | 0:1 1:9 01:-119
+P_-4_3_4_-3 mu 2 cr 14 states 12 lk0 1 | 0:-3 1:-3 01:-119
+P_-4_3_-4_6 mu 3 cr 17 states 12 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_3_6_-4 mu 3 cr 17 states 12 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-3_3_4 mu 2 cr 14 states 12 lk0 1 | 0:1 1:9 01:-119
+P_-4_-3_4_3 mu 2 cr 14 states 12 lk0 1 | 0:-3 1:-3 01:-119
+P_-4_4_1_-1 mu 2 cr 10 states 12 lk0 1 | 0:1 1:1 01:1
+P_-4_4_-1_1 mu 2 cr 10 states 12 lk0 1 | 0:1 1:1 01:1
+P_-4_4_2_-2 mu 4 cr 12 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_-2_2 mu 4 cr 12 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_3_-3 mu 2 cr 14 states 12 lk0 1 | 0:9 1:1 01:-119
+P_-4_4_-3_3 mu 2 cr 14 states 12 lk0 1 | 0:9 1:1 01:-119
+P_-4_4_4_-4 mu 4 cr 16 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_-4_4 mu 4 cr 16 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-4_1_-2 mu 3 cr 11 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_-2_1 mu 3 cr 11 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_3_6 mu 3 cr 17 states 12 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_-4_4_4 mu 4 cr 16 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-4_6_3 mu 3 cr 17 states 12 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_6_3_-4 mu 3 cr 17 states 12 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_6_-4_3 mu 3 cr 17 states 12 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_1_-1_5 mu 2 cr 12 states 12 lk0 1 | 0:1 1:1 01:1
+P_-5_1_5_-1 mu 2 cr 12 states 12 lk0 1 | 0:1 1:1 01:1
+P_-5_-1_1_5 mu 2 cr 12 states 12 lk0 1 | 0:1 1:1 01:1
+P_-5_-1_5_1 mu 2 cr 12 states 12 lk0 1 | 0:1 1:1 01:1
+P_-5_2_-2_5 mu 2 cr 14 states 12 lk0 1 | 0:25 1:1 01:-71
+P_-5_2_5_-2 mu 2 cr 14 states 12 lk0 1 | 0:5 1:5 01:-71
+P_-5_-2_2_5 mu 2 cr 14 states 12 lk0 1 | 0:25 1:1 01:-71
+P_-5_-2_5_2 mu 2 cr 14 states 12 lk0 1 | 0:5 1:5 01:-71
+P_-5_3_-3_5 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:-191
+P_-5_3_5_-3 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:-191
+P_-5_-3_3_5 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:-191
+P_-5_-3_5_3 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:-191
+P_-5_4_-4_5 mu 2 cr 18 states 12 lk0 1 | 0:25 1:1 01:-359
+P_-5_4_5_-4 mu 2 cr 18 states 12 lk0 1 | 0:5 1:5 01:-359
+P_-5_-4_4_5 mu 2 cr 18 states 12 lk0 1 | 0:25 1:1 01:-359
+P_-5_-4_5_4 mu 2 cr 18 states 12 lk0 1 | 0:5 1:5 01:-359
+P_-5_5_1_-1 mu 2 cr 12 states 12 lk0 1 | 0:1 1:1 01:1
+P_-5_5_-1_1 mu 2 cr 12 states 12 lk0 1 | 0:1 1:1 01:1
+P_-5_5_2_-2 mu 2 cr 14 states 12 lk0 1 | 0:25 1:1 01:-71
+P_-5_5_-2_2 mu 2 cr 14 states 12 lk0 1 | 0:25 1:1 01:-71
+P_-5_5_3_-3 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:-191
+P_-5_5_-3_3 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:-191
+P_-5_5_4_-4 mu 2 cr 18 states 12 lk0 1 | 0:25 1:1 01:-359
+P_-5_5_-4_4 mu 2 cr 18 states 12 lk0 1 | 0:25 1:1 01:-359
+P_-5_5_5_-5 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:-575
+P_-5_5_-5_5 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:-575
+P_-5_-5_5_5 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:-575
+P_-6_1_-1_6 mu 2 cr 14 states 12 lk0 1 | 0:1 1:1 01:1
+P_-6_1_-2_-3 mu 2 cr 12 states 12 lk0 0 | 0:-3 1:1 01:-11
+P_-6_1_-3_-2 mu 2 cr 12 states 12 lk0 0 | 0:1 1:-3 01:-11
+P_-6_1_6_-1 mu 2 cr 14 states 12 lk0 1 | 0:1 1:1 01:1
+P_-6_-1_1_6 mu 2 cr 14 states 12 lk0 1 | 0:1 1:1 01:1
+P_-6_-1_6_1 mu 2 cr 14 states 12 lk0 1 | 0:1 1:1 01:1
+P_-6_2_-2_6 mu 4 cr 16 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_6_-2 mu 4 cr 16 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-6_-6 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_1_-3 mu 2 cr 12 states 12 lk0 0 | 0:-3 1:1 01:-11
+P_-6_-2_2_6 mu 4 cr 16 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_3_3 mu 2 cr 14 states 12 lk0 0 | 0:9 1:1 01:81
+P_-6_-2_-3_1 mu 2 cr 12 states 12 lk0 0 | 0:-3 1:1 01:-11
+P_-6_-2_6_2 mu 4 cr 16 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-2_3 mu 2 cr 14 states 12 lk0 0 | 0:-3 1:-3 01:81
+P_-6_3_3_-2 mu 2 cr 14 states 12 lk0 0 | 0:1 1:9 01:81
+P_-6_3_-3_6 mu 2 cr 18 states 12 lk0 1 | 0:1 1:9 01:-279
+P_-6_3_6_-3 mu 2 cr 18 states 12 lk0 1 | 0:-3 1:-3 01:-279
+P_-6_-3_1_-2 mu 2 cr 12 states 12 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-3_-2_1 mu 2 cr 12 states 12 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-3_3_6 mu 2 cr 18 states 12 lk0 1 | 0:1 1:9 01:-279
+P_-6_-3_4_4 mu 3 cr 17 states 12 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_-3_6_3 mu 2 cr 18 states 12 lk0 1 | 0:-3 1:-3 01:-279
+P_-6_4_-3_4 mu 3 cr 17 states 12 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-6_4_4_-3 mu 3 cr 17 states 12 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_4_-4_6 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_6_-4 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_4_6 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_6_4 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_5_-5_6 mu 2 cr 22 states 12 lk0 1 | 0:1 1:25 01:-839
+P_-6_5_6_-5 mu 2 cr 22 states 12 lk0 1 | 0:5 1:5 01:-839
+P_-6_-5_5_6 mu 2 cr 22 states 12 lk0 1 | 0:1 1:25 01:-839
+P_-6_-5_6_5 mu 2 cr 22 states 12 lk0 1 | 0:5 1:5 01:-839
+P_-6_6_1_-1 mu 2 cr 14 states 12 lk0 1 | 0:1 1:1 01:1
+P_-6_6_-1_1 mu 2 cr 14 states 12 lk0 1 | 0:1 1:1 01:1
+P_-6_6_2_-2 mu 4 cr 16 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-2_2 mu 4 cr 16 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_3_-3 mu 2 cr 18 states 12 lk0 1 | 0:9 1:1 01:-279
+P_-6_6_-3_3 mu 2 cr 18 states 12 lk0 1 | 0:9 1:1 01:-279
+P_-6_6_4_-4 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-4_4 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_5_-5 mu 2 cr 22 states 12 lk0 1 | 0:25 1:1 01:-839
+P_-6_6_-5_5 mu 2 cr 22 states 12 lk0 1 | 0:25 1:1 01:-839
+P_-6_6_6_-6 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-6_6 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_2_-6 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_6_6 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-6_2 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-7_1_-1_7 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:1
+P_-7_1_7_-1 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:1
+P_-7_-1_1_7 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:1
+P_-7_-1_7_1 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:1
+P_-7_2_-2_7 mu 2 cr 18 states 12 lk0 1 | 0:49 1:1 01:-143
+P_-7_2_7_-2 mu 2 cr 18 states 12 lk0 1 | 0:-7 1:-7 01:-143
+P_-7_-2_2_7 mu 2 cr 18 states 12 lk0 1 | 0:49 1:1 01:-143
+P_-7_-2_7_2 mu 2 cr 18 states 12 lk0 1 | 0:-7 1:-7 01:-143
+P_-7_3_-3_7 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:-383
+P_-7_3_7_-3 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:-383
+P_-7_-3_3_7 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:-383
+P_-7_-3_7_3 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:-383
+P_-7_4_-4_7 mu 2 cr 22 states 12 lk0 1 | 0:49 1:1 01:-719
+P_-7_4_7_-4 mu 2 cr 22 states 12 lk0 1 | 0:-7 1:-7 01:-719
+P_-7_-4_4_7 mu 2 cr 22 states 12 lk0 1 | 0:49 1:1 01:-719
+P_-7_-4_7_4 mu 2 cr 22 states 12 lk0 1 | 0:-7 1:-7 01:-719
+P_-7_5_-5_7 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-1151
+P_-7_5_7_-5 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-1151
+P_-7_-5_5_7 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-1151
+P_-7_-5_7_5 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-1151
+P_-7_6_-6_7 mu 2 cr 26 states 12 lk0 1 | 0:49 1:1 01:-1679
+P_-7_6_7_-6 mu 2 cr 26 states 12 lk0 1 | 0:-7 1:-7 01:-1679
+P_-7_-6_6_7 mu 2 cr 26 states 12 lk0 1 | 0:49 1:1 01:-1679
+P_-7_-6_7_6 mu 2 cr 26 states 12 lk0 1 | 0:-7 1:-7 01:-1679
+P_-7_7_1_-1 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:1
+P_-7_7_-1_1 mu 2 cr 16 states 12 lk0 1 | 0:1 1:1 01:1
+P_-7_7_2_-2 mu 2 cr 18 states 12 lk0 1 | 0:49 1:1 01:-143
+P_-7_7_-2_2 mu 2 cr 18 states 12 lk0 1 | 0:49 1:1 01:-143
+P_-7_7_3_-3 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:-383
+P_-7_7_-3_3 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:-383
+P_-7_7_4_-4 mu 2 cr 22 states 12 lk0 1 | 0:49 1:1 01:-719
+P_-7_7_-4_4 mu 2 cr 22 states 12 lk0 1 | 0:49 1:1 01:-719
+P_-7_7_5_-5 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-1151
+P_-7_7_-5_5 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-1151
+P_-7_7_6_-6 mu 2 cr 26 states 12 lk0 1 | 0:49 1:1 01:-1679
+P_-7_7_-6_6 mu 2 cr 26 states 12 lk0 1 | 0:49 1:1 01:-1679
+P_-7_7_7_-7 mu 2 cr 28 states 12 lk0 1 | 0:1 1:1 01:-2303
+P_-7_7_-7_7 mu 2 cr 28 states 12 lk0 1 | 0:1 1:1 01:-2303
+P_-7_-7_7_7 mu 2 cr 28 states 12 lk0 1 | 0:1 1:1 01:-2303
+P_-8_1_-1_8 mu 2 cr 18 states 12 lk0 1 | 0:1 1:1 01:1
+P_-8_1_8_-1 mu 2 cr 18 states 12 lk0 1 | 0:1 1:1 01:1
+P_-8_-1_1_8 mu 2 cr 18 states 12 lk0 1 | 0:1 1:1 01:1
+P_-8_-1_8_1 mu 2 cr 18 states 12 lk0 1 | 0:1 1:1 01:1
+P_-8_2_-2_8 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_2_-4_-8 mu 4 cr 22 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_2_8_-2 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_2_-8_-4 mu 4 cr 22 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-2_2_8 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-2_8_2 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_3_-3_8 mu 2 cr 22 states 12 lk0 1 | 0:1 1:9 01:-503
+P_-8_3_8_-3 mu 2 cr 22 states 12 lk0 1 | 0:-3 1:-3 01:-503
+P_-8_-3_3_8 mu 2 cr 22 states 12 lk0 1 | 0:1 1:9 01:-503
+P_-8_-3_8_3 mu 2 cr 22 states 12 lk0 1 | 0:-3 1:-3 01:-503
+P_-8_4_-4_8 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_4_8_-4 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-4_2_-8 mu 4 cr 22 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-4_4_8 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-4_8_4 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-4_-8_2 mu 4 cr 22 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_5_-5_8 mu 2 cr 26 states 12 lk0 1 | 0:1 1:25 01:-1511
+P_-8_5_8_-5 mu 2 cr 26 states 12 lk0 1 | 0:5 1:5 01:-1511
+P_-8_-5_5_8 mu 2 cr 26 states 12 lk0 1 | 0:1 1:25 01:-1511
+P_-8_-5_8_5 mu 2 cr 26 states 12 lk0 1 | 0:5 1:5 01:-1511
+P_-8_6_-6_8 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_6_8_-6 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-6_6_8 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-6_8_6 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_7_-7_8 mu 2 cr 30 states 12 lk0 1 | 0:1 1:49 01:-3023
+P_-8_7_8_-7 mu 2 cr 30 states 12 lk0 1 | 0:-7 1:-7 01:-3023
+P_-8_-7_7_8 mu 2 cr 30 states 12 lk0 1 | 0:1 1:49 01:-3023
+P_-8_-7_8_7 mu 2 cr 30 states 12 lk0 1 | 0:-7 1:-7 01:-3023
+P_-8_8_1_-1 mu 2 cr 18 states 12 lk0 1 | 0:1 1:1 01:1
+P_-8_8_-1_1 mu 2 cr 18 states 12 lk0 1 | 0:1 1:1 01:1
+P_-8_8_2_-2 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_8_-2_2 mu 4 cr 20 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_8_3_-3 mu 2 cr 22 states 12 lk0 1 | 0:9 1:1 01:-503
+P_-8_8_-3_3 mu 2 cr 22 states 12 lk0 1 | 0:9 1:1 01:-503
+P_-8_8_4_-4 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_8_-4_4 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_8_5_-5 mu 2 cr 26 states 12 lk0 1 | 0:25 1:1 01:-1511
+P_-8_8_-5_5 mu 2 cr 26 states 12 lk0 1 | 0:25 1:1 01:-1511
+P_-8_8_6_-6 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_8_-6_6 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_8_7_-7 mu 2 cr 30 states 12 lk0 1 | 0:49 1:1 01:-3023
+P_-8_8_-7_7 mu 2 cr 30 states 12 lk0 1 | 0:49 1:1 01:-3023
+P_-8_8_8_-8 mu 4 cr 32 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_8_-8_8 mu 4 cr 32 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-8_2_-4 mu 4 cr 22 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-8_-4_2 mu 4 cr 22 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-8_-8_8_8 mu 4 cr 32 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-9_1_-1_9 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:1
+P_-9_1_9_-1 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:1
+P_-9_-1_1_9 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:1
+P_-9_-1_9_1 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:1
+P_-9_2_-2_9 mu 2 cr 22 states 12 lk0 1 | 0:81 1:1 01:-239
+P_-9_2_9_-2 mu 2 cr 22 states 12 lk0 1 | 0:9 1:9 01:-239
+P_-9_-2_2_9 mu 2 cr 22 states 12 lk0 1 | 0:81 1:1 01:-239
+P_-9_-2_9_2 mu 2 cr 22 states 12 lk0 1 | 0:9 1:9 01:-239
+P_-9_3_-3_9 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-639
+P_-9_3_9_-3 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-639
+P_-9_3_-9_-9 mu 2 cr 30 states 12 lk0 0 | 0:1 1:1 01:2025
+P_-9_-3_3_9 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-639
+P_-9_-3_9_3 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-639
+P_-9_4_-4_9 mu 2 cr 26 states 12 lk0 1 | 0:81 1:1 01:-1199
+P_-9_4_9_-4 mu 2 cr 26 states 12 lk0 1 | 0:9 1:9 01:-1199
+P_-9_-4_4_9 mu 2 cr 26 states 12 lk0 1 | 0:81 1:1 01:-1199
+P_-9_-4_9_4 mu 2 cr 26 states 12 lk0 1 | 0:9 1:9 01:-1199
+P_-9_5_-5_9 mu 2 cr 28 states 12 lk0 1 | 0:1 1:1 01:-1919
+P_-9_5_9_-5 mu 2 cr 28 states 12 lk0 1 | 0:1 1:1 01:-1919
+P_-9_-5_5_9 mu 2 cr 28 states 12 lk0 1 | 0:1 1:1 01:-1919
+P_-9_-5_9_5 mu 2 cr 28 states 12 lk0 1 | 0:1 1:1 01:-1919
+P_-9_6_-6_9 mu 2 cr 30 states 12 lk0 1 | 0:81 1:1 01:-2799
+P_-9_6_9_-6 mu 2 cr 30 states 12 lk0 1 | 0:9 1:9 01:-2799
+P_-9_-6_6_9 mu 2 cr 30 states 12 lk0 1 | 0:81 1:1 01:-2799
+P_-9_-6_9_6 mu 2 cr 30 states 12 lk0 1 | 0:9 1:9 01:-2799
+P_-9_7_-7_9 mu 2 cr 32 states 12 lk0 1 | 0:1 1:1 01:-3839
+P_-9_7_9_-7 mu 2 cr 32 states 12 lk0 1 | 0:1 1:1 01:-3839
+P_-9_-7_7_9 mu 2 cr 32 states 12 lk0 1 | 0:1 1:1 01:-3839
+P_-9_-7_9_7 mu 2 cr 32 states 12 lk0 1 | 0:1 1:1 01:-3839
+P_-9_8_-8_9 mu 2 cr 34 states 12 lk0 1 | 0:81 1:1 01:-5039
+P_-9_8_9_-8 mu 2 cr 34 states 12 lk0 1 | 0:9 1:9 01:-5039
+P_-9_-8_8_9 mu 2 cr 34 states 12 lk0 1 | 0:81 1:1 01:-5039
+P_-9_-8_9_8 mu 2 cr 34 states 12 lk0 1 | 0:9 1:9 01:-5039
+P_-9_9_1_-1 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:1
+P_-9_9_-1_1 mu 2 cr 20 states 12 lk0 1 | 0:1 1:1 01:1
+P_-9_9_2_-2 mu 2 cr 22 states 12 lk0 1 | 0:81 1:1 01:-239
+P_-9_9_-2_2 mu 2 cr 22 states 12 lk0 1 | 0:81 1:1 01:-239
+P_-9_9_3_-3 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-639
+P_-9_9_-3_3 mu 2 cr 24 states 12 lk0 1 | 0:1 1:1 01:-639
+P_-9_9_4_-4 mu 2 cr 26 states 12 lk0 1 | 0:81 1:1 01:-1199
+P_-9_9_-4_4 mu 2 cr 26 states 12 lk0 1 | 0:81 1:1 01:-1199
+P_-9_9_5_-5 mu 2 cr 28 states 12 lk0 1 | 0:1 1:1 01:-1919
+P_-9_9_-5_5 mu 2 cr 28 states 12 lk0 1 | 0:1 1:1 01:-1919
+P_-9_9_6_-6 mu 2 cr 30 states 12 lk0 1 | 0:81 1:1 01:-2799
+P_-9_9_-6_6 mu 2 cr 30 states 12 lk0 1 | 0:81 1:1 01:-2799
+P_-9_9_7_-7 mu 2 cr 32 states 12 lk0 1 | 0:1 1:1 01:-3839
+P_-9_9_-7_7 mu 2 cr 32 states 12 lk0 1 | 0:1 1:1 01:-3839
+P_-9_9_8_-8 mu 2 cr 34 states 12 lk0 1 | 0:81 1:1 01:-5039
+P_-9_9_-8_8 mu 2 cr 34 states 12 lk0 1 | 0:81 1:1 01:-5039
+P_-9_9_9_-9 mu 2 cr 36 states 12 lk0 1 | 0:1 1:1 01:-6399
+P_-9_9_-9_9 mu 2 cr 36 states 12 lk0 1 | 0:1 1:1 01:-6399
+P_-9_-9_3_-9 mu 2 cr 30 states 12 lk0 0 | 0:1 1:1 01:2025
+P_-9_-9_9_9 mu 2 cr 36 states 12 lk0 1 | 0:1 1:1 01:-6399
+P_-9_-9_-9_3 mu 2 cr 30 states 12 lk0 0 | 0:1 1:1 01:2025
+P_-10_1_-1_10 mu 2 cr 22 states 12 lk0 1 | 0:1 1:1 01:1
+P_-10_1_10_-1 mu 2 cr 22 states 12 lk0 1 | 0:1 1:1 01:1
+P_-10_-1_1_10 mu 2 cr 22 states 12 lk0 1 | 0:1 1:1 01:1
+P_-10_-1_10_1 mu 2 cr 22 states 12 lk0 1 | 0:1 1:1 01:1
+P_-10_2_-2_10 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_2_-5_-5 mu 2 cr 22 states 12 lk0 0 | 0:25 1:1 01:-415
+P_-10_2_10_-2 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_-2_2_10 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_-2_10_2 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_3_-3_10 mu 2 cr 26 states 12 lk0 1 | 0:1 1:9 01:-791
+P_-10_3_10_-3 mu 2 cr 26 states 12 lk0 1 | 0:-3 1:-3 01:-791
+P_-10_-3_3_10 mu 2 cr 26 states 12 lk0 1 | 0:1 1:9 01:-791
+P_-10_-3_10_3 mu 2 cr 26 states 12 lk0 1 | 0:-3 1:-3 01:-791
+P_-10_4_-4_10 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_4_10_-4 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_-4_4_10 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_-4_10_4 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_5_-5_10 mu 2 cr 30 states 12 lk0 1 | 0:1 1:25 01:-2375
+P_-10_5_10_-5 mu 2 cr 30 states 12 lk0 1 | 0:5 1:5 01:-2375
+P_-10_-5_2_-5 mu 2 cr 22 states 12 lk0 0 | 0:5 1:5 01:-415
+P_-10_-5_5_10 mu 2 cr 30 states 12 lk0 1 | 0:1 1:25 01:-2375
+P_-10_-5_-5_2 mu 2 cr 22 states 12 lk0 0 | 0:1 1:25 01:-415
+P_-10_-5_10_5 mu 2 cr 30 states 12 lk0 1 | 0:5 1:5 01:-2375
+P_-10_6_-6_10 mu 4 cr 32 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_6_10_-6 mu 4 cr 32 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_-6_6_10 mu 4 cr 32 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_-6_10_6 mu 4 cr 32 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_7_-7_10 mu 2 cr 34 states 12 lk0 1 | 0:1 1:49 01:-4751
+P_-10_7_10_-7 mu 2 cr 34 states 12 lk0 1 | 0:-7 1:-7 01:-4751
+P_-10_-7_7_10 mu 2 cr 34 states 12 lk0 1 | 0:1 1:49 01:-4751
+P_-10_-7_10_7 mu 2 cr 34 states 12 lk0 1 | 0:-7 1:-7 01:-4751
+P_-10_8_-8_10 mu 4 cr 36 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_8_10_-8 mu 4 cr 36 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_-8_8_10 mu 4 cr 36 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_-8_10_8 mu 4 cr 36 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_9_-9_10 mu 2 cr 38 states 12 lk0 1 | 0:1 1:81 01:-7919
+P_-10_9_10_-9 mu 2 cr 38 states 12 lk0 1 | 0:9 1:9 01:-7919
+P_-10_-9_9_10 mu 2 cr 38 states 12 lk0 1 | 0:1 1:81 01:-7919
+P_-10_-9_10_9 mu 2 cr 38 states 12 lk0 1 | 0:9 1:9 01:-7919
+P_-10_10_1_-1 mu 2 cr 22 states 12 lk0 1 | 0:1 1:1 01:1
+P_-10_10_-1_1 mu 2 cr 22 states 12 lk0 1 | 0:1 1:1 01:1
+P_-10_10_2_-2 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_10_-2_2 mu 4 cr 24 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_10_3_-3 mu 2 cr 26 states 12 lk0 1 | 0:9 1:1 01:-791
+P_-10_10_-3_3 mu 2 cr 26 states 12 lk0 1 | 0:9 1:1 01:-791
+P_-10_10_4_-4 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_10_-4_4 mu 4 cr 28 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_10_5_-5 mu 2 cr 30 states 12 lk0 1 | 0:25 1:1 01:-2375
+P_-10_10_-5_5 mu 2 cr 30 states 12 lk0 1 | 0:25 1:1 01:-2375
+P_-10_10_6_-6 mu 4 cr 32 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_10_-6_6 mu 4 cr 32 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_10_7_-7 mu 2 cr 34 states 12 lk0 1 | 0:49 1:1 01:-4751
+P_-10_10_-7_7 mu 2 cr 34 states 12 lk0 1 | 0:49 1:1 01:-4751
+P_-10_10_8_-8 mu 4 cr 36 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_10_-8_8 mu 4 cr 36 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_10_9_-9 mu 2 cr 38 states 12 lk0 1 | 0:81 1:1 01:-7919
+P_-10_10_-9_9 mu 2 cr 38 states 12 lk0 1 | 0:81 1:1 01:-7919
+P_-10_10_10_-10 mu 4 cr 40 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_10_-10_10 mu 4 cr 40 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-10_-10_10_10 mu 4 cr 40 states 12 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-1_1_-1_2_2 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_1_2_-1_2 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_1_2_2_-1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_-1_1_2_2 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_-1_2_1_2 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_-1_2_2_1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_2_1_-1_2 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_2_1_2_-1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_2_-1_1_2 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_2_-1_2_1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_2_2_1_-1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_2_2_-1_1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-1_2_6_6_6 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-1_3_3_6_6 mu 2 cr 19 states 27 lk0 1 | 0:9 1:1 01:-279
+P_-1_3_4_4_6 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_3_4_6_4 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_3_6_3_6 mu 2 cr 19 states 27 lk0 1 | 0:-3 1:-3 01:-279
+P_-1_3_6_4_4 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_3_6_6_3 mu 2 cr 19 states 27 lk0 1 | 0:9 1:1 01:-279
+P_-1_4_3_4_6 mu 3 cr 18 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_4_3_6_4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_4_4_3_6 mu 3 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-1_4_4_4_4 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-1_4_4_6_3 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_4_6_3_4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-1_4_6_4_3 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_6_2_6_6 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-1_6_3_3_6 mu 2 cr 19 states 27 lk0 1 | 0:1 1:9 01:-279
+P_-1_6_3_4_4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_6_3_6_3 mu 2 cr 19 states 27 lk0 1 | 0:-3 1:-3 01:-279
+P_-1_6_4_3_4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-1_6_4_4_3 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-1_6_6_2_6 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-1_6_6_3_3 mu 2 cr 19 states 27 lk0 1 | 0:9 1:1 01:-279
+P_-1_6_6_6_2 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_1_1_-1_-2 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_1_1_-2_-1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_1_-1_1_-2 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_1_-1_-2_1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_1_-1_3_6 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_1_-1_4_4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_1_-1_6_3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_1_2_-2_-2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_1_-2_1_-1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_1_-2_-1_1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_1_-2_2_-2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_1_-2_-2_2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_1_3_-1_6 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_1_3_6_-1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_1_4_-1_4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_1_4_4_-1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_1_6_-1_3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_1_6_3_-1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_-1_1_1_-2 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_-1_1_-2_1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_-1_1_3_6 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_-1_1_4_4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_-1_1_6_3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_-1_2_2_2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-1_-2_1_1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_-1_3_1_6 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_-1_3_6_1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_-1_4_1_4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_-1_4_4_1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_-1_6_1_3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_-1_6_3_1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_2_1_-2_-2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_-1_2_2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_2_-1_2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_2_2_-1 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_-2_1_-2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_-2_-2_1 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_-2_3_6 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_-2_4_4 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_2_-2_6_3 mu 4 cr 15 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_3_-2_6 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_3_6_-2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_4_-2_4 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_2_4_4_-2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_2_6_-2_3 mu 4 cr 15 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_2_6_3_-2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_1_1_-1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_-2_1_-1_1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_-2_1_2_-2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_1_-2_2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_-1_1_1 mu 2 cr 7 states 27 lk0 1 | 0:1 1:1 01:1
+P_-2_-2_2_1_-2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_2_-2_1 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_2_3_6 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_2_4_4 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_-2_2_6_3 mu 4 cr 15 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_-2_1_2 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_-2_2_1 mu 4 cr 9 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_3_2_6 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_3_3_3 mu 2 cr 13 states 27 lk0 1 | 0:-27 1:1 01:117
+P_-2_-2_3_6_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_4_2_4 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_-2_4_4_2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_-2_6_2_3 mu 4 cr 15 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_-2_6_3_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_3_1_-1_6 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_3_1_6_-1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_3_-1_1_6 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_3_-1_6_1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_3_2_-2_6 mu 4 cr 15 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_3_2_6_-2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_3_-2_2_6 mu 4 cr 15 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_3_-2_3_3 mu 2 cr 13 states 27 lk0 1 | 0:9 1:-3 01:117
+P_-2_3_-2_6_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_3_3_-2_3 mu 2 cr 13 states 27 lk0 1 | 0:-3 1:9 01:117
+P_-2_3_3_3_-2 mu 2 cr 13 states 27 lk0 1 | 0:1 1:-27 01:117
+P_-2_3_6_1_-1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_3_6_-1_1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-2_3_6_2_-2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_3_6_-2_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_4_1_-1_4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_4_1_4_-1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_4_-1_1_4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_4_-1_4_1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_4_2_-2_4 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_4_2_4_-2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_4_-2_2_4 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_4_-2_4_2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_4_4_1_-1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_4_4_-1_1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-2_4_4_2_-2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_4_4_-2_2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-2_6_1_-1_3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_6_1_3_-1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_6_-1_1_3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_6_-1_3_1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_6_2_-2_3 mu 4 cr 15 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_6_2_3_-2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_6_-2_2_3 mu 4 cr 15 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_6_-2_3_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_6_3_1_-1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_6_3_-1_1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-2_6_3_2_-2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-2_6_3_-2_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_1_-1_6_6 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_1_-2_-2_3 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_1_-2_3_-2 mu 2 cr 11 states 27 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_1_-2_-3_6 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-3_1_-2_6_-3 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_1_3_-2_-2 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_1_-3_-2_6 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_1_-3_6_-2 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_1_6_-1_6 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_1_6_-2_-3 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_1_6_-3_-2 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-3_1_6_6_-1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_-1_1_6_6 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_-1_2_2_3 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_-1_2_3_2 mu 2 cr 11 states 27 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_-1_3_2_2 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_-1_6_1_6 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_-1_6_6_1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_2_-1_2_3 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_2_-1_3_2 mu 2 cr 11 states 27 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_2_2_-1_3 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_2_2_3_-1 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_2_2_-3_-3 mu 2 cr 13 states 27 lk0 1 | 0:-27 1:1 01:117
+P_-3_2_-2_6_6 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_2_3_-1_2 mu 2 cr 11 states 27 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_2_3_2_-1 mu 2 cr 11 states 27 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_2_-3_2_-3 mu 2 cr 13 states 27 lk0 1 | 0:9 1:-3 01:117
+P_-3_2_-3_-3_2 mu 2 cr 13 states 27 lk0 1 | 0:-3 1:9 01:117
+P_-3_2_6_-2_6 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_2_6_6_-2 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_-2_1_-2_3 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_-2_1_3_-2 mu 2 cr 11 states 27 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_-2_1_-3_6 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-3_-2_1_6_-3 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_-2_2_6_6 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_-2_-2_1_3 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_-2_-2_3_1 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_-2_3_1_-2 mu 2 cr 11 states 27 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_-2_3_-2_1 mu 2 cr 11 states 27 lk0 1 | 0:-3 1:-3 01:-23
+P_-3_-2_3_3_6 mu 2 cr 17 states 27 lk0 0 | 0:-3 1:9 01:-387
+P_-3_-2_3_4_4 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_-2_3_6_3 mu 2 cr 17 states 27 lk0 0 | 0:9 1:-3 01:-387
+P_-3_-2_-3_1_6 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-3_-2_-3_6_1 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-3_-2_4_3_4 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-3_-2_4_4_3 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_-2_6_1_-3 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_-2_6_2_6 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_-2_6_3_3 mu 2 cr 17 states 27 lk0 0 | 0:-27 1:1 01:-387
+P_-3_-2_6_-3_1 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_-2_6_6_2 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_3_1_-2_-2 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_3_-1_2_2 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_3_2_-1_2 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_3_2_2_-1 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_3_-2_1_-2 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_3_-2_-2_1 mu 2 cr 11 states 27 lk0 1 | 0:9 1:1 01:-23
+P_-3_3_-2_3_6 mu 2 cr 17 states 27 lk0 0 | 0:9 1:-3 01:-387
+P_-3_3_-2_4_4 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_3_-2_6_3 mu 2 cr 17 states 27 lk0 0 | 0:-27 1:1 01:-387
+P_-3_3_3_-2_6 mu 2 cr 17 states 27 lk0 0 | 0:-27 1:1 01:-387
+P_-3_3_3_6_-2 mu 2 cr 17 states 27 lk0 0 | 0:-27 1:1 01:-387
+P_-3_3_-3_6_6 mu 2 cr 21 states 27 lk0 1 | 0:-27 1:1 01:1269
+P_-3_3_4_-2_4 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_3_4_4_-2 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_3_6_-2_3 mu 2 cr 17 states 27 lk0 0 | 0:-27 1:1 01:-387
+P_-3_3_6_3_-2 mu 2 cr 17 states 27 lk0 0 | 0:9 1:-3 01:-387
+P_-3_3_6_-3_6 mu 2 cr 21 states 27 lk0 1 | 0:9 1:-3 01:1269
+P_-3_3_6_6_-3 mu 2 cr 21 states 27 lk0 1 | 0:-27 1:1 01:1269
+P_-3_-3_1_-2_6 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_-3_1_6_-2 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_-3_2_2_-3 mu 2 cr 13 states 27 lk0 1 | 0:-27 1:1 01:117
+P_-3_-3_2_-3_2 mu 2 cr 13 states 27 lk0 1 | 0:9 1:-3 01:117
+P_-3_-3_-2_1_6 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_-3_-2_6_1 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_-3_3_6_6 mu 2 cr 21 states 27 lk0 1 | 0:-27 1:1 01:1269
+P_-3_-3_-3_2_2 mu 2 cr 13 states 27 lk0 1 | 0:-27 1:1 01:117
+P_-3_-3_4_4_6 mu 3 cr 20 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_-3_4_6_4 mu 3 cr 20 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_-3_6_1_-2 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_-3_6_-2_1 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_-3_6_3_6 mu 2 cr 21 states 27 lk0 1 | 0:9 1:-3 01:1269
+P_-3_-3_6_4_4 mu 3 cr 20 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_-3_6_6_3 mu 2 cr 21 states 27 lk0 1 | 0:-27 1:1 01:1269
+P_-3_4_-2_3_4 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-3_4_-2_4_3 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_4_3_-2_4 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_4_3_4_-2 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_4_-3_4_6 mu 3 cr 20 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_4_-3_6_4 mu 3 cr 20 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_4_4_-2_3 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_4_4_3_-2 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-3_4_4_-3_6 mu 3 cr 20 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-3_4_4_6_-3 mu 3 cr 20 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_4_6_-3_4 mu 3 cr 20 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-3_4_6_4_-3 mu 3 cr 20 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_6_1_-1_6 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_6_1_-2_-3 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_6_1_-3_-2 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-3_6_1_6_-1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_6_-1_1_6 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_6_-1_6_1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_6_2_-2_6 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_6_2_6_-2 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_6_-2_1_-3 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_6_-2_2_6 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_6_-2_3_3 mu 2 cr 17 states 27 lk0 0 | 0:-27 1:1 01:-387
+P_-3_6_-2_-3_1 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-3_6_-2_6_2 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_6_3_-2_3 mu 2 cr 17 states 27 lk0 0 | 0:9 1:-3 01:-387
+P_-3_6_3_3_-2 mu 2 cr 17 states 27 lk0 0 | 0:-3 1:9 01:-387
+P_-3_6_3_-3_6 mu 2 cr 21 states 27 lk0 1 | 0:-3 1:9 01:1269
+P_-3_6_3_6_-3 mu 2 cr 21 states 27 lk0 1 | 0:9 1:-3 01:1269
+P_-3_6_-3_1_-2 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-3_6_-3_-2_1 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-3_6_-3_3_6 mu 2 cr 21 states 27 lk0 1 | 0:-3 1:9 01:1269
+P_-3_6_-3_4_4 mu 3 cr 20 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_6_-3_6_3 mu 2 cr 21 states 27 lk0 1 | 0:9 1:-3 01:1269
+P_-3_6_4_-3_4 mu 3 cr 20 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-3_6_4_4_-3 mu 3 cr 20 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-3_6_6_1_-1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_6_6_-1_1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-3_6_6_2_-2 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_6_6_-2_2 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-3_6_6_3_-3 mu 2 cr 21 states 27 lk0 1 | 0:-27 1:1 01:1269
+P_-3_6_6_-3_3 mu 2 cr 21 states 27 lk0 1 | 0:-27 1:1 01:1269
+P_-4_1_-1_2_-4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_1_-1_-4_2 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_1_2_-1_-4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_1_2_-4_-1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_1_-2_-2_4 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_1_-2_4_-2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_1_4_-2_-2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_1_-4_-1_2 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_1_-4_2_-1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_1_-4_-4_-4 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-1_1_2_-4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-1_1_-4_2 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-1_2_1_-4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-1_2_2_4 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-1_2_4_2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-1_2_-4_1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-1_4_2_2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-1_-4_1_2 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-1_-4_2_1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_2_1_-1_-4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_2_1_-4_-1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_2_-1_1_-4 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_2_-1_2_4 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_2_-1_4_2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_2_-1_-4_1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_2_2_-1_4 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_2_2_-2_-4 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_2_2_4_-1 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_2_2_-4_-2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_2_-2_2_-4 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_2_-2_-4_2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_2_3_-3_-4 mu 3 cr 16 states 27 lk0 0 | 0:1 1:1 01:pole1 2:9 02:pole1 12:pole1 012:pole1
+P_-4_2_3_-4_-3 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_2_-3_3_-4 mu 3 cr 16 states 27 lk0 0 | 0:1 1:1 01:pole1 2:9 02:pole1 12:pole1 012:pole1
+P_-4_2_-3_-4_3 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_2_4_-1_2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_2_4_2_-1 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_2_4_-4_-4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_2_-4_1_-1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_2_-4_-1_1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_2_-4_2_-2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_2_-4_-2_2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_2_-4_3_-3 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_2_-4_-3_3 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_2_-4_4_-4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_2_-4_-4_4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-2_1_-2_4 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_1_4_-2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_2_2_-4 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-2_2_-4_2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-2_-2_1_4 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_-2_4_1 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_3_4_6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_3_6_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_4_1_-2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_4_-2_1 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_4_3_6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_4_4_4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-2_4_6_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_-4_2_2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-2_6_3_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-2_6_4_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_3_2_-3_-4 mu 3 cr 16 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_3_2_-4_-3 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_3_-2_4_6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_3_-2_6_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_3_-3_2_-4 mu 3 cr 16 states 27 lk0 0 | 0:1 1:9 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_3_-3_-4_2 mu 3 cr 16 states 27 lk0 0 | 0:1 1:9 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_3_4_-2_6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_3_4_6_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_3_-4_2_-3 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_3_-4_-3_2 mu 3 cr 16 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_3_6_-2_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_3_6_4_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-3_2_3_-4 mu 3 cr 16 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_-3_2_-4_3 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-3_3_2_-4 mu 3 cr 16 states 27 lk0 0 | 0:1 1:9 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-3_3_-4_2 mu 3 cr 16 states 27 lk0 0 | 0:1 1:9 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-3_4_6_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-3_-4_2_3 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-3_-4_3_2 mu 3 cr 16 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_-3_6_4_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-3_6_6_4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_1_-2_-2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_-1_2_2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_2_-1_2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_2_2_-1 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_2_-4_-4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_4_-2_1_-2 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_-2_-2_1 mu 4 cr 13 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_-2_3_6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_-2_4_4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_4_-2_6_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_3_-2_6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_3_6_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_-3_6_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_4_-2_4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_4_4_4_-2 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_4_-4_2_-4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_4_-4_-4_2 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_4_6_-2_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_6_3_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_6_-3_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_4_6_6_-3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-4_1_-1_2 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_1_2_-1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_1_-4_-4 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-4_-1_1_2 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_-1_2_1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_2_1_-1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_2_-1_1 mu 3 cr 12 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_2_2_-2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-4_2_-2_2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-4_2_3_-3 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_2_-3_3 mu 3 cr 16 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-4_-4_2_4_-4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-4_2_-4_4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-4_-2_2_2 mu 5 cr 14 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-4_3_2_-3 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_-4_3_-3_2 mu 3 cr 16 states 27 lk0 0 | 0:1 1:1 01:pole1 2:9 02:pole1 12:pole1 012:pole1
+P_-4_-4_-3_2_3 mu 3 cr 16 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-4_-4_-3_3_2 mu 3 cr 16 states 27 lk0 0 | 0:1 1:1 01:pole1 2:9 02:pole1 12:pole1 012:pole1
+P_-4_-4_4_2_-4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-4_4_-4_2 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-4_-4_1_-4 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-4_-4_2_4 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-4_-4_4_2 mu 5 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_-4_-4_-4_1 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_-4_6_6_6 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_6_-2_3_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_-2_4_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_3_-2_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_3_4_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_-3_4_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_-3_6_4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_4_-2_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_4_3_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_4_-3_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_4_6_-3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_-4_6_6 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_6_6_-3_4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_6_4_-3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-4_6_6_-4_6 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-4_6_6_6_-4 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-5_1_-2_-2_5 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_1_-2_5_-2 mu 2 cr 15 states 27 lk0 1 | 0:5 1:5 01:-71
+P_-5_1_5_-2_-2 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_-1_2_2_5 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_-1_2_5_2 mu 2 cr 15 states 27 lk0 1 | 0:5 1:5 01:-71
+P_-5_-1_5_2_2 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_2_-1_2_5 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_2_-1_5_2 mu 2 cr 15 states 27 lk0 1 | 0:5 1:5 01:-71
+P_-5_2_2_-1_5 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_2_2_5_-1 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_2_-4_-4_5 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_2_-4_5_-4 mu 3 cr 20 states 27 lk0 0 | 0:5 1:1 01:pole1 2:5 02:pole1 12:pole1 012:pole1
+P_-5_2_5_-1_2 mu 2 cr 15 states 27 lk0 1 | 0:5 1:5 01:-71
+P_-5_2_5_2_-1 mu 2 cr 15 states 27 lk0 1 | 0:5 1:5 01:-71
+P_-5_2_5_-4_-4 mu 3 cr 20 states 27 lk0 0 | 0:5 1:5 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_-2_1_-2_5 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_-2_1_5_-2 mu 2 cr 15 states 27 lk0 1 | 0:5 1:5 01:-71
+P_-5_-2_-2_1_5 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_-2_-2_5_1 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_-2_3_5_6 mu 2 cr 21 states 27 lk0 0 | 0:5 1:-15 01:-1139
+P_-5_-2_3_6_5 mu 2 cr 21 states 27 lk0 0 | 0:25 1:-3 01:-1139
+P_-5_-2_4_4_5 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_-2_4_5_4 mu 3 cr 20 states 27 lk0 0 | 0:5 1:1 01:pole1 2:5 02:pole1 12:pole1 012:pole1
+P_-5_-2_5_1_-2 mu 2 cr 15 states 27 lk0 1 | 0:5 1:5 01:-71
+P_-5_-2_5_-2_1 mu 2 cr 15 states 27 lk0 1 | 0:5 1:5 01:-71
+P_-5_-2_5_3_6 mu 2 cr 21 states 27 lk0 0 | 0:5 1:-15 01:-1139
+P_-5_-2_5_4_4 mu 3 cr 20 states 27 lk0 0 | 0:5 1:5 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_-2_5_6_3 mu 2 cr 21 states 27 lk0 0 | 0:-15 1:5 01:-1139
+P_-5_-2_6_3_5 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_-2_6_5_3 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_3_-2_5_6 mu 2 cr 21 states 27 lk0 0 | 0:-15 1:5 01:-1139
+P_-5_3_-2_6_5 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_3_5_-2_6 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_3_5_6_-2 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_3_6_-2_5 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_3_6_5_-2 mu 2 cr 21 states 27 lk0 0 | 0:-15 1:5 01:-1139
+P_-5_-3_5_6_6 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-5_-3_6_5_6 mu 2 cr 25 states 27 lk0 1 | 0:-15 1:5 01:3717
+P_-5_-3_6_6_5 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-5_4_-2_4_5 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_4_-2_5_4 mu 3 cr 20 states 27 lk0 0 | 0:5 1:1 01:pole1 2:5 02:pole1 12:pole1 012:pole1
+P_-5_4_4_-2_5 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_4_4_5_-2 mu 3 cr 20 states 27 lk0 0 | 0:5 1:1 01:pole1 2:5 02:pole1 12:pole1 012:pole1
+P_-5_4_5_-2_4 mu 3 cr 20 states 27 lk0 0 | 0:5 1:5 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_4_5_4_-2 mu 3 cr 20 states 27 lk0 0 | 0:5 1:5 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_-4_2_-4_5 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_-4_2_5_-4 mu 3 cr 20 states 27 lk0 0 | 0:5 1:1 01:pole1 2:5 02:pole1 12:pole1 012:pole1
+P_-5_-4_-4_2_5 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_-4_-4_5_2 mu 3 cr 20 states 27 lk0 0 | 0:5 1:1 01:pole1 2:5 02:pole1 12:pole1 012:pole1
+P_-5_-4_5_2_-4 mu 3 cr 20 states 27 lk0 0 | 0:5 1:5 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_-4_5_-4_2 mu 3 cr 20 states 27 lk0 0 | 0:5 1:5 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_5_1_-2_-2 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_5_-1_2_2 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_5_2_-1_2 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_5_2_2_-1 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_5_2_-4_-4 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_5_-2_1_-2 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_5_-2_-2_1 mu 2 cr 15 states 27 lk0 1 | 0:25 1:1 01:-71
+P_-5_5_-2_3_6 mu 2 cr 21 states 27 lk0 0 | 0:25 1:-3 01:-1139
+P_-5_5_-2_4_4 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_5_-2_6_3 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_5_3_-2_6 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_5_3_6_-2 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_5_-3_6_6 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-5_5_4_-2_4 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_5_4_4_-2 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_5_-4_2_-4 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_5_-4_-4_2 mu 3 cr 20 states 27 lk0 0 | 0:25 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-5_5_6_-2_3 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_5_6_3_-2 mu 2 cr 21 states 27 lk0 0 | 0:25 1:-3 01:-1139
+P_-5_5_6_-3_6 mu 2 cr 25 states 27 lk0 1 | 0:25 1:-3 01:3717
+P_-5_5_6_6_-3 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-5_6_-2_3_5 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_6_-2_5_3 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-5_6_3_-2_5 mu 2 cr 21 states 27 lk0 0 | 0:25 1:-3 01:-1139
+P_-5_6_3_5_-2 mu 2 cr 21 states 27 lk0 0 | 0:5 1:-15 01:-1139
+P_-5_6_-3_5_6 mu 2 cr 25 states 27 lk0 1 | 0:5 1:-15 01:3717
+P_-5_6_-3_6_5 mu 2 cr 25 states 27 lk0 1 | 0:25 1:-3 01:3717
+P_-5_6_5_-2_3 mu 2 cr 21 states 27 lk0 0 | 0:-15 1:5 01:-1139
+P_-5_6_5_3_-2 mu 2 cr 21 states 27 lk0 0 | 0:5 1:-15 01:-1139
+P_-5_6_5_-3_6 mu 2 cr 25 states 27 lk0 1 | 0:5 1:-15 01:3717
+P_-5_6_5_6_-3 mu 2 cr 25 states 27 lk0 1 | 0:-15 1:5 01:3717
+P_-5_6_6_-3_5 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-5_6_6_5_-3 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-6_1_-1_2_-3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_1_-1_3_-6 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_1_-1_-3_2 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_1_-1_-6_3 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_1_2_-1_-3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_1_2_-3_-1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_1_-2_-2_6 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_1_-2_6_-2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_1_-2_-6_-6 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_1_3_-1_-6 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_1_3_-6_-1 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_1_-3_-1_2 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_1_-3_2_-1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_1_-3_-3_-6 mu 2 cr 19 states 27 lk0 1 | 0:1 1:9 01:-279
+P_-6_1_-3_-4_-4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_1_-3_-6_-3 mu 2 cr 19 states 27 lk0 1 | 0:-3 1:-3 01:-279
+P_-6_1_-4_-3_-4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-6_1_-4_-4_-3 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_1_6_-2_-2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_1_-6_-1_3 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_1_-6_-2_-6 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_1_-6_3_-1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_1_-6_-3_-3 mu 2 cr 19 states 27 lk0 1 | 0:9 1:1 01:-279
+P_-6_1_-6_-6_-2 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-1_1_2_-3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_-1_1_3_-6 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_-1_1_-3_2 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-1_1_-6_3 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_-1_2_1_-3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_-1_2_2_6 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-1_2_3_3 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-6_-1_2_-3_1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_-1_2_6_2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-1_3_1_-6 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_-1_3_2_3 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-6_-1_3_3_2 mu 2 cr 15 states 27 lk0 0 | 0:1 1:9 01:81
+P_-6_-1_3_-6_1 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_-1_-3_1_2 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-1_-3_2_1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-1_6_2_2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-1_-6_1_3 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_-1_-6_3_1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_2_1_-1_-3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_2_1_-3_-1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_2_-1_1_-3 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_2_-1_2_6 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-1_3_3 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-6_2_-1_-3_1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_2_-1_6_2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_2_-1_6 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_2_-2_-3 mu 4 cr 15 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_2_-3_-2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_2_6_-1 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-2_2_-3 mu 4 cr 15 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-2_3_-6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-2_-3_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-2_-6_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_3_-1_3 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-6_2_3_-2_-6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_3_3_-1 mu 2 cr 15 states 27 lk0 0 | 0:9 1:1 01:81
+P_-6_2_3_-3_-3 mu 2 cr 17 states 27 lk0 0 | 0:-27 1:1 01:-387
+P_-6_2_3_-6_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-3_1_-1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_2_-3_-1_1 mu 2 cr 13 states 27 lk0 0 | 0:-3 1:1 01:-11
+P_-6_2_-3_2_-2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-3_-2_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-3_3_-3 mu 2 cr 17 states 27 lk0 0 | 0:-27 1:1 01:-387
+P_-6_2_-3_-3_3 mu 2 cr 17 states 27 lk0 0 | 0:-27 1:1 01:-387
+P_-6_2_-3_4_-4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-3_-4_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-3_5_-5 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-6_2_-3_-5_5 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-6_2_-3_6_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-3_-6_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_4_-3_-4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_4_-4_-3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-4_-3_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-4_4_-3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-4_-4_6 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_2_-4_6_-4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_2_5_-3_-5 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-6_2_5_-5_-3 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-6_2_-5_-3_5 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-6_2_-5_5_-3 mu 2 cr 21 states 27 lk0 0 | 0:-75 1:1 01:-1139
+P_-6_2_6_-1_2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_6_2_-1 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_6_-3_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_6_-4_-4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_2_6_-6_-3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-6_-2_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-6_3_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-6_-3_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_2_-6_6_-3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_1_-2_6 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_1_6_-2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_1_-6_-6 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_2_2_-3 mu 4 cr 15 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_2_3_-6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_2_-3_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_2_-6_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_-2_1_6 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_-2_6_1 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_3_2_-6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_3_6_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_3_-6_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_-3_2_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_4_4_6 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-2_4_6_4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-2_6_1_-2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_6_-2_1 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_6_3_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_6_4_4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-2_6_6_3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_-6_1_-6 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_-6_2_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_-6_3_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-2_-6_-6_1 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_1_-1_-6 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_3_1_-6_-1 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_3_-1_1_-6 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_3_-1_2_3 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-6_3_-1_3_2 mu 2 cr 15 states 27 lk0 0 | 0:1 1:9 01:81
+P_-6_3_-1_-6_1 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_3_2_-1_3 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-6_3_2_-2_-6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_2_3_-1 mu 2 cr 15 states 27 lk0 0 | 0:-3 1:-3 01:81
+P_-6_3_2_-3_-3 mu 2 cr 17 states 27 lk0 0 | 0:9 1:-3 01:-387
+P_-6_3_2_-6_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-2_2_-6 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-2_6_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-2_-6_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_3_-1_2 mu 2 cr 15 states 27 lk0 0 | 0:1 1:9 01:81
+P_-6_3_3_2_-1 mu 2 cr 15 states 27 lk0 0 | 0:1 1:9 01:81
+P_-6_3_3_-3_-6 mu 2 cr 21 states 27 lk0 1 | 0:1 1:-27 01:1269
+P_-6_3_3_-4_-4 mu 3 cr 20 states 27 lk0 0 | 0:1 1:9 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_3_3_-6_-3 mu 2 cr 21 states 27 lk0 1 | 0:-3 1:9 01:1269
+P_-6_3_-3_2_-3 mu 2 cr 17 states 27 lk0 0 | 0:-3 1:9 01:-387
+P_-6_3_-3_3_-6 mu 2 cr 21 states 27 lk0 1 | 0:1 1:-27 01:1269
+P_-6_3_-3_-3_2 mu 2 cr 17 states 27 lk0 0 | 0:1 1:-27 01:-387
+P_-6_3_-3_-6_3 mu 2 cr 21 states 27 lk0 1 | 0:-3 1:9 01:1269
+P_-6_3_4_-4_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_4_-6_-4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-4_3_-4 mu 3 cr 20 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-6_3_-4_4_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-4_-4_3 mu 3 cr 20 states 27 lk0 0 | 0:-3 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_3_-4_-6_4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_5_-5_-6 mu 2 cr 25 states 27 lk0 1 | 0:1 1:-75 01:3717
+P_-6_3_5_-6_-5 mu 2 cr 25 states 27 lk0 1 | 0:5 1:-15 01:3717
+P_-6_3_-5_5_-6 mu 2 cr 25 states 27 lk0 1 | 0:1 1:-75 01:3717
+P_-6_3_-5_-6_5 mu 2 cr 25 states 27 lk0 1 | 0:5 1:-15 01:3717
+P_-6_3_6_-2_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_6_6_-2 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_6_-6_-6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-6_1_-1 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_3_-6_-1_1 mu 2 cr 17 states 27 lk0 1 | 0:1 1:-3 01:45
+P_-6_3_-6_2_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-6_-2_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-6_3_-3 mu 2 cr 21 states 27 lk0 1 | 0:9 1:-3 01:1269
+P_-6_3_-6_-3_3 mu 2 cr 21 states 27 lk0 1 | 0:9 1:-3 01:1269
+P_-6_3_-6_4_-4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-6_-4_4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-6_5_-5 mu 2 cr 25 states 27 lk0 1 | 0:25 1:-3 01:3717
+P_-6_3_-6_-5_5 mu 2 cr 25 states 27 lk0 1 | 0:25 1:-3 01:3717
+P_-6_3_-6_6_-6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_3_-6_-6_6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_1_-1_2 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-3_1_2_-1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-3_1_-3_-6 mu 2 cr 19 states 27 lk0 1 | 0:1 1:9 01:-279
+P_-6_-3_1_-4_-4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_-3_1_-6_-3 mu 2 cr 19 states 27 lk0 1 | 0:-3 1:-3 01:-279
+P_-6_-3_-1_1_2 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-3_-1_2_1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-3_2_1_-1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-3_2_-1_1 mu 2 cr 13 states 27 lk0 0 | 0:1 1:-3 01:-11
+P_-6_-3_2_2_-2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_2_-2_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_2_3_-3 mu 2 cr 17 states 27 lk0 0 | 0:9 1:-3 01:-387
+P_-6_-3_2_-3_3 mu 2 cr 17 states 27 lk0 0 | 0:9 1:-3 01:-387
+P_-6_-3_2_4_-4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_2_-4_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_2_5_-5 mu 2 cr 21 states 27 lk0 0 | 0:25 1:-3 01:-1139
+P_-6_-3_2_-5_5 mu 2 cr 21 states 27 lk0 0 | 0:25 1:-3 01:-1139
+P_-6_-3_2_6_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_2_-6_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_-2_2_2 mu 4 cr 15 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_3_2_-3 mu 2 cr 17 states 27 lk0 0 | 0:-3 1:9 01:-387
+P_-6_-3_3_3_-6 mu 2 cr 21 states 27 lk0 1 | 0:1 1:-27 01:1269
+P_-6_-3_3_-3_2 mu 2 cr 17 states 27 lk0 0 | 0:1 1:-27 01:-387
+P_-6_-3_3_-6_3 mu 2 cr 21 states 27 lk0 1 | 0:-3 1:9 01:1269
+P_-6_-3_-3_1_-6 mu 2 cr 19 states 27 lk0 1 | 0:1 1:9 01:-279
+P_-6_-3_-3_2_3 mu 2 cr 17 states 27 lk0 0 | 0:-3 1:9 01:-387
+P_-6_-3_-3_3_2 mu 2 cr 17 states 27 lk0 0 | 0:1 1:-27 01:-387
+P_-6_-3_-3_-6_1 mu 2 cr 19 states 27 lk0 1 | 0:1 1:9 01:-279
+P_-6_-3_4_2_-4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_4_-4_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_-4_1_-4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_-3_-4_2_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_-4_4_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_-4_-4_1 mu 3 cr 18 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_-3_5_2_-5 mu 2 cr 21 states 27 lk0 0 | 0:5 1:-15 01:-1139
+P_-6_-3_5_-5_2 mu 2 cr 21 states 27 lk0 0 | 0:1 1:-75 01:-1139
+P_-6_-3_-5_2_5 mu 2 cr 21 states 27 lk0 0 | 0:5 1:-15 01:-1139
+P_-6_-3_-5_5_2 mu 2 cr 21 states 27 lk0 0 | 0:1 1:-75 01:-1139
+P_-6_-3_6_2_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_6_6_6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_6_-6_2 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_-6_1_-3 mu 2 cr 19 states 27 lk0 1 | 0:-3 1:-3 01:-279
+P_-6_-3_-6_2_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-3_-6_3_3 mu 2 cr 21 states 27 lk0 1 | 0:9 1:-3 01:1269
+P_-6_-3_-6_-3_1 mu 2 cr 19 states 27 lk0 1 | 0:-3 1:-3 01:-279
+P_-6_-3_-6_6_2 mu 4 cr 23 states 27 lk0 0 | 0:1 1:-3 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_2_-3_-4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_2_-4_-3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_-2_4_6 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_4_-2_6_4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_4_3_-4_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_3_-6_-4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_-3_2_-4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_-3_-4_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_4_-2_6 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_4_4_6_-2 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_4_4_-6_-6 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_4_-4_2_-3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_-4_3_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_-4_-3_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_-4_-6_3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_6_-2_4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_4_6_4_-2 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_4_-6_3_-4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_-6_4_-6 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_4_-6_-4_3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_4_-6_-6_4 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-4_1_-3_-4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-6_-4_1_-4_-3 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_-4_2_-3_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_2_4_-3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_2_-4_6 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-4_2_6_-4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-4_3_3_-4 mu 3 cr 20 states 27 lk0 0 | 0:1 1:1 01:pole1 2:9 02:pole1 12:pole1 012:pole1
+P_-6_-4_3_4_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_3_-4_3 mu 3 cr 20 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-6_-4_3_-6_4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_-3_1_-4 mu 3 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-6_-4_-3_2_4 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_-3_4_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_-3_-4_1 mu 3 cr 18 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:pole1 12:pole1 012:pole1
+P_-6_-4_4_2_-3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_4_3_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_4_-3_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_4_-6_3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_-4_1_-3 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_-4_-4_2_6 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-4_-4_3_3 mu 3 cr 20 states 27 lk0 0 | 0:9 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_-4_-4_-3_1 mu 3 cr 18 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:pole1 12:pole1 012:pole1
+P_-6_-4_-4_6_2 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-4_6_2_-4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-4_6_-4_2 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-4_-6_3_4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-4_-6_4_3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_5_2_-3_-5 mu 2 cr 21 states 27 lk0 0 | 0:-15 1:5 01:-1139
+P_-6_5_2_-5_-3 mu 2 cr 21 states 27 lk0 0 | 0:-15 1:5 01:-1139
+P_-6_5_3_-5_-6 mu 2 cr 25 states 27 lk0 1 | 0:1 1:-75 01:3717
+P_-6_5_3_-6_-5 mu 2 cr 25 states 27 lk0 1 | 0:5 1:-15 01:3717
+P_-6_5_-3_2_-5 mu 2 cr 21 states 27 lk0 0 | 0:5 1:-15 01:-1139
+P_-6_5_-3_-5_2 mu 2 cr 21 states 27 lk0 0 | 0:1 1:-75 01:-1139
+P_-6_5_-5_2_-3 mu 2 cr 21 states 27 lk0 0 | 0:-3 1:25 01:-1139
+P_-6_5_-5_3_-6 mu 2 cr 25 states 27 lk0 1 | 0:1 1:-75 01:3717
+P_-6_5_-5_-3_2 mu 2 cr 21 states 27 lk0 0 | 0:1 1:-75 01:-1139
+P_-6_5_-5_-6_3 mu 2 cr 25 states 27 lk0 1 | 0:-3 1:25 01:3717
+P_-6_5_-6_3_-5 mu 2 cr 25 states 27 lk0 1 | 0:-15 1:5 01:3717
+P_-6_5_-6_-5_3 mu 2 cr 25 states 27 lk0 1 | 0:-15 1:5 01:3717
+P_-6_-5_2_-3_5 mu 2 cr 21 states 27 lk0 0 | 0:-15 1:5 01:-1139
+P_-6_-5_2_5_-3 mu 2 cr 21 states 27 lk0 0 | 0:-15 1:5 01:-1139
+P_-6_-5_3_5_-6 mu 2 cr 25 states 27 lk0 1 | 0:1 1:-75 01:3717
+P_-6_-5_3_-6_5 mu 2 cr 25 states 27 lk0 1 | 0:5 1:-15 01:3717
+P_-6_-5_-3_2_5 mu 2 cr 21 states 27 lk0 0 | 0:5 1:-15 01:-1139
+P_-6_-5_-3_5_2 mu 2 cr 21 states 27 lk0 0 | 0:1 1:-75 01:-1139
+P_-6_-5_5_2_-3 mu 2 cr 21 states 27 lk0 0 | 0:-3 1:25 01:-1139
+P_-6_-5_5_3_-6 mu 2 cr 25 states 27 lk0 1 | 0:1 1:-75 01:3717
+P_-6_-5_5_-3_2 mu 2 cr 21 states 27 lk0 0 | 0:1 1:-75 01:-1139
+P_-6_-5_5_-6_3 mu 2 cr 25 states 27 lk0 1 | 0:-3 1:25 01:3717
+P_-6_-5_-6_3_5 mu 2 cr 25 states 27 lk0 1 | 0:-15 1:5 01:3717
+P_-6_-5_-6_5_3 mu 2 cr 25 states 27 lk0 1 | 0:-15 1:5 01:3717
+P_-6_6_1_-2_-2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-1_2_2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_2_-1_2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_2_2_-1 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_2_-3_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_2_-4_-4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_6_2_-6_-3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-2_1_-2 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-2_-2_1 mu 4 cr 17 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-2_3_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-2_4_4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_6_-2_6_3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_3_-2_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_3_6_-2 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_3_-6_-6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-3_2_-6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-3_6_6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-3_-6_2 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_4_-2_4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_6_4_4_-2 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_6_-4_2_-4 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_6_-4_-4_2 mu 5 cr 22 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_6_6_-2_3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_6_3_-2 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_6_-3_6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_6_6_-3 mu 4 cr 27 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-6_2_-3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-6_3_-6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-6_-3_2 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_6_-6_-6_3 mu 4 cr 27 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_1_-1_3 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_-6_1_-2_-6 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_1_3_-1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_-6_1_-3_-3 mu 2 cr 19 states 27 lk0 1 | 0:9 1:1 01:-279
+P_-6_-6_1_-6_-2 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-1_1_3 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_-6_-1_3_1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_-6_2_-2_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_2_3_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_2_-3_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_2_6_-3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-2_1_-6 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-2_2_3 mu 4 cr 19 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-2_3_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-2_-6_1 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_3_1_-1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_-6_3_-1_1 mu 2 cr 17 states 27 lk0 1 | 0:-3 1:1 01:45
+P_-6_-6_3_2_-2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_3_-2_2 mu 4 cr 19 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_3_3_-3 mu 2 cr 21 states 27 lk0 1 | 0:-27 1:1 01:1269
+P_-6_-6_3_-3_3 mu 2 cr 21 states 27 lk0 1 | 0:-27 1:1 01:1269
+P_-6_-6_3_4_-4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_3_-4_4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_3_5_-5 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-6_-6_3_-5_5 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-6_-6_3_6_-6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_3_-6_6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-3_1_-3 mu 2 cr 19 states 27 lk0 1 | 0:9 1:1 01:-279
+P_-6_-6_-3_2_6 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-3_3_3 mu 2 cr 21 states 27 lk0 1 | 0:-27 1:1 01:1269
+P_-6_-6_-3_-3_1 mu 2 cr 19 states 27 lk0 1 | 0:9 1:1 01:-279
+P_-6_-6_-3_6_2 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:-3 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_4_3_-4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_4_4_-6 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-6_4_-4_3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_4_-6_4 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-6_-4_3_4 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-4_4_3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_5_3_-5 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-6_-6_5_-5_3 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-6_-6_-5_3_5 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-6_-6_-5_5_3 mu 2 cr 25 states 27 lk0 1 | 0:-75 1:1 01:3717
+P_-6_-6_6_2_-3 mu 4 cr 23 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_6_3_-6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_6_-3_2 mu 4 cr 23 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_6_-6_3 mu 4 cr 27 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-6_1_-2 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-6_-2_1 mu 4 cr 21 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-6_3_6 mu 4 cr 27 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:-3 03:pole1 13:-3 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2
+P_-6_-6_-6_4_4 mu 5 cr 26 states 27 lk0 0 | 0:1 1:1 01:pole1 2:1 02:1 12:pole1 012:pole2 3:1 03:1 13:1 013:pole1 23:pole1 023:pole1 123:pole2 4:1 04:pole1 14:1 014:pole2 24:1 024:pole1 124:pole1 34:pole1 034:pole2 134:pole1 234:pole2 01234:pole3
+P_-6_-6_-6_6_3 mu 4 cr 27 states 27 lk0 0 | 0:-3 1:1 01:pole1 2:1 02:-3 12:pole1 012:pole2 3:1 03:pole1 13:1 013:pole2 23:pole1 023:pole2 123:pole2 0123:pole2

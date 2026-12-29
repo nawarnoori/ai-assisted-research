@@ -1,0 +1,12 @@
+M1_pretz {'lk != 0': 215, 'lk 0, V(-1)=0': 433, 'W != v': 349, 'mu computed': 433, 'mu != 0': 133, 'mu = 4 mod 8': 112}
+   mu mod 16 = 0, W-v mod 128 = 0 168
+   mu mod 16 = 0, W-v mod 128 = 32 42
+   mu mod 16 = 0, W-v mod 128 = 64 48
+   mu mod 16 = 0, W-v mod 128 = 96 60
+   mu mod 16 = 12, W-v mod 128 = 16 19
+   mu mod 16 = 12, W-v mod 128 = 48 13
+   mu mod 16 = 12, W-v mod 128 = 80 12
+   mu mod 16 = 4, W-v mod 128 = 16 18
+   mu mod 16 = 4, W-v mod 128 = 48 26
+   mu mod 16 = 4, W-v mod 128 = 80 24
+   mu mod 16 = 8, W-v mod 128 = 32 3

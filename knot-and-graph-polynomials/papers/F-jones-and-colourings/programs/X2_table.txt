@@ -1,0 +1,18 @@
+1. j: c_j mod 9 and +-3*8^j mod 9: {3: (6, [3, 6]), 4: (3, [3, 6]), 5: (6, [3, 6]), 6: (3, [3, 6]), 7: (6, [3, 6])}
+2. d= 0 level 0 f(d)=0 minima [0, 0, 0, 0, 0, 0, 0, 0, 0, 20] differs, Theorem X: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2. d= 1 level 1 f(d)=1 minima [1, 0, 0, 0, 0, 0, 0, 0, 0, 0] = Theorem X
+2. d= 2 level 2 f(d)=2 minima [2, 1, 0, 0, 0, 0, 0, 0, 0, 0] = Theorem X
+2. d= 3 level 3 f(d)=3 minima [3, 2, 1, 0, 0, 0, 0, 0, 0, 0] = Theorem X
+2. d= 4 level 4 f(d)=4 minima [4, 3, 1, 1, 0, 0, 0, 0, 0, 0] = Theorem X
+2. d= 5 level 5 f(d)=5 minima [5, 4, 2, 1, 1, 0, 0, 0, 0, 0] = Theorem X
+2. d= 6 level 5 f(d)=5 minima [6, 5, 3, 1, 1, 0, 0, 0, 0, 0] = Theorem X
+2. d= 7 level 6 f(d)=6 minima [7, 6, 4, 2, 1, 1, 0, 0, 0, 0] = Theorem X
+2. d= 8 level 6 f(d)=6 minima [8, 7, 5, 3, 1, 1, 0, 0, 0, 0] = Theorem X
+2. d= 9 level 7 f(d)=7 minima [9, 8, 6, 4, 2, 1, 1, 0, 0, 0] = Theorem X
+2. d=10 level 7 f(d)=7 minima [10, 9, 7, 5, 3, 1, 1, 0, 0, 0] = Theorem X
+2. d=11 level 8 f(d)=8 minima [11, 10, 8, 6, 4, 2, 1, 1, 0, 0] = Theorem X
+2. d=12 level 8 f(d)=8 minima [12, 11, 9, 7, 5, 3, 1, 1, 0, 0] = Theorem X
+2. d=13 level 9 f(d)=9 minima [13, 12, 10, 8, 6, 4, 2, 1, 1, 0] = Theorem X
+2. d=14 level 9 f(d)=9 minima [14, 13, 11, 9, 7, 5, 3, 1, 1, 0] = Theorem X
+   values below Theorem X: 0
+3. T(2k,2k), k<=40: first coefficient +-(2k)!/k! at j=k-1, no violation of Theorem 2: True; levels of T(8,8), T(26,26), T(80,80): 5 22 75

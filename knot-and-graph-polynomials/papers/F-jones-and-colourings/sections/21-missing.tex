@@ -1,0 +1,86 @@
+\section{Jones polynomials modulo \texorpdfstring{$3$}{3} that are missing from the tables}\label{sec:missing}
+
+Our interest in $V_L$ modulo $3$ came from the work of Aiello, Baader and Ferretti \cite{ABF}. They described a condition that the Jones polynomial of every knot satisfies modulo a prime. Put $F=(t^2-t+1)(t^3-1)(t-1)(t^2+1)$. By \cite[Theorem~2]{ABF} the Jones polynomial of every knot lies modulo $F$ in one of four explicit families with one integer parameter each. We call a Laurent polynomial over $\F_3$ \emph{allowed} if it is congruent modulo $(3,F)$ to a member of these families. For $w\ge7$ and every $a$ there are $10\cdot3^{w-7}$ allowed polynomials with all exponents in $[a,a+w]$. Multiplication by $t^{18}$ maps allowed polynomials to allowed polynomials, and so does $t\mapsto t^{-1}$, which corresponds to the mirror image. The authors of \cite{ABF} ask whether, modulo $2$, every degree range of width at least $7$ contains as many Jones polynomials as their bound allows \cite[Question~2]{ABF}. We consider the same question modulo $3$.
+
+We say that a knot $K$ \emph{realises} a Laurent polynomial $P$ over $\F_3$ if $V_K\equiv P$ modulo $3$, with equal powers of $t$. If $K$ realises $P$, then the mirror image of $K$ realises $P(t^{-1})$, and connected sums realise products. The next lemma shows that powers of $t$ matter only modulo $18$.
+
+\begin{lemma}\label{lem:power18}
+Let $E$ be the knot with $18$ crossings that is called \texttt{18nh\_00594481} in Burton's tables \cite{Burton}. It is the closure of the braid
+\[
+1\,2\,3\,\bar4\,3\,\bar5\,4\,\bar3\,\bar6\,5\,4\,3\,3\,\bar2\,\bar1\,3\,\bar4\,\bar3\,\bar5\,\bar4\,3\,3\,2\,3\,3\,3\,3\,2\,6\,5\,4\,3\,3\,2
+\]
+on seven strands, where $i$ stands for $\sigma_i$ and $\bar\imath$ for $\sigma_i^{-1}$. Then
+\begin{align*}
+V_E={}&3t^5-6t^6+12t^7-15t^8+15t^9-12t^{10}+6t^{11}-6t^{13}+9t^{14}-9t^{15}+6t^{16}-3t^{17}+t^{18}\\
+\equiv{}&t^{18}\pmod3 .
+\end{align*}
+Hence, if a knot realises $P$, then for every $j\in\Z$ there is a knot that realises $t^{18j}P$.
+\end{lemma}
+\begin{proof}
+The polynomial was computed (Section~\ref{sec:computations}). For the last statement take the connected sum with $|j|$ copies of $E$ or of its mirror image.
+\end{proof}
+
+In particular the connected sum of $E$ with itself has the polynomial $t^{36}$ modulo $3$. This answers Question~1 of \cite{ABF} for $p=3$; the question is whether for an odd prime $p$ there is a knot whose Jones polynomial is $t^{12p}$ modulo $p$. The companion paper \cite[Section~5]{PaperA} gives the same answer with the knot \texttt{18nh\_00594480}. This is not another name of $E$: in Burton's tables the two names belong to two different knots with $18$ crossings, which have the same Jones polynomial. (We compared the complements with SnapPy \cite{SnapPy}; the program is \texttt{R12\_two\_knots.py} in the subfolder \texttt{programs} of the folder \repositoryfolder{} of the public repository \repositoryaddress{}. The complement of the closed braid above is isometric to that of \texttt{18nh\_00594481}, and the complements of the two knots have different canonical triangulations. The second statement is the result of a numerical computation, not of a verified one.)
+
+We compared the allowed polynomials of width $w\le10$ with the reductions modulo $3$ of the Jones polynomials of three kinds of knots: the prime knots with at most $19$ crossings; the knots that arise from prime knots with at most $17$ crossings when one crossing is replaced by a row of $2j-1$ crossings with anti-parallel strands, $|j|\le10$; and the mirror images and connected sums of all these. Up to multiplication by powers of $t^{18}$ and mirror image, exactly $26$ allowed polynomials are not realised in this way. All of them have a zero of order at least $4$ at $t=-1$. They are listed in the file \texttt{data/missing\_polynomials.txt}, and we use its numbering.
+
+\begin{proposition}\label{prop:knots}
+The $19$ knots in Tables~\ref{tab:knots} and~\ref{tab:later} have $d=4$, and they realise the polynomials given there. So for $19$ of the $26$ polynomials $P$, all polynomials $t^{18j}P(t)$ and $t^{18j}P(t^{-1})$ with $j\in\Z$ are realised by knots. The $13$ knots with $\ord_3\ge5$ are not $3$-move equivalent to trivial links, and each of them has at least $20$ crossings. The six knots with $\ord_3=4$ are $3$-move equivalent to the trivial link with five components.
+\end{proposition}
+\begin{proof}
+The polynomials were computed with two programs (Section~\ref{sec:computations}). In the tables the lowest power is that of the knot; it agrees modulo $18$ with the one in the list. Now use Lemma~\ref{lem:power18}. If $\ord_3\ge5>d$, then Corollary~\ref{cor:chen} applies, and the statement on crossings follows from \cite[Theorem~1.1]{Bakshi}. If $\ord_3=4=d$, apply Corollary~\ref{cor:five-strands}.
+\end{proof}
+
+\begin{table}[ht]
+\caption{Knots with $d=4$ that realise missing polynomials. A letter $i$ stands for $\sigma_i$ and $\bar\imath$ for $\sigma_i^{-1}$, on five strands. The coefficients modulo $3$ are listed from the lowest power $t^a$ upwards.}\label{tab:knots}
+\small
+\begin{tabular}{rlrlrr}
+\toprule
+no. & braid word & $a$ & coefficients & $\ord_3$ & $|V(-1)|$\\
+\midrule
+1 & $1\,1\,1\,1\,2\,1\,\bar3\,\bar2\,1\,\bar2\,4\,\bar3\,2\,\bar1\,\bar1\,\bar3\,\bar2\,1\,4\,3\,\bar2\,1\,3\,\bar2\,4\,\bar3$ & $-3$ & 1002001 & 6 & 405\\
+4 & $1\,1\,2\,1\,1\,\bar3\,2\,\bar1\,\bar3\,\bar4\,\bar3\,\bar2\,\bar2\,\bar1\,\bar3\,\bar2\,\bar2\,\bar1\,\bar3\,\bar4\,\bar3\,2\,\bar3\,\bar4$ & $-11$ & 210002122 & 5 & 243\\
+9 & $1\,1\,2\,1\,1\,\bar3\,2\,\bar1\,\bar3\,\bar4\,\bar3\,2\,\bar3\,\bar2\,1\,\bar2\,1\,\bar2\,\bar3\,\bar4\,\bar3\,2\,\bar3\,\bar4$ & $-7$ & 2102201101 & 7 & 1215\\
+11 & $1\,1\,1\,\bar2\,1\,\bar2\,1\,\bar3\,\bar2\,1\,\bar4\,3\,\bar2\,\bar1\,\bar1\,\bar2\,3\,\bar4\,\bar3\,2\,\bar1\,2\,\bar3\,\bar2\,4\,\bar3$ & $-10$ & 20021012011 & 6 & 2997\\
+12 & $1\,2\,\bar3\,4\,\bar3\,2\,2\,1\,\bar2\,1\,\bar3\,2\,3\,3\,\bar4\,\bar4\,3\,\bar2\,1\,3\,2\,2\,3\,3\,4\,\bar3$ & $8$ & 10220022112 & 5 & 1053\\
+14 & $1\,1\,2\,\bar1\,\bar1\,\bar3\,\bar2\,\bar4\,\bar4\,\bar3\,\bar2\,1\,\bar2\,\bar2\,\bar3\,4\,\bar3\,2\,\bar1\,\bar3\,2\,\bar3\,4\,\bar3$ & $-11$ & 12021221212 & 5 & 3159\\
+19 & $1\,1\,2\,\bar1\,3\,\bar2\,\bar2\,\bar1\,4\,\bar3\,\bar2\,4\,\bar3\,\bar3\,\bar2\,1\,\bar2\,\bar3\,4\,\bar3\,\bar2\,\bar2\,\bar3\,\bar4$ & $-9$ & 10202010121 & 5 & 243\\
+21 & $1\,1\,2\,1\,1\,3\,\bar2\,\bar1\,3\,4\,\bar3\,\bar2\,\bar2\,\bar1\,\bar3\,2\,\bar1\,\bar3\,\bar4\,\bar4\,\bar3\,2\,\bar3\,4$ & $-9$ & 22211001112 & 5 & 567\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Eleven more knots, in the notation of Table~\ref{tab:knots}. They were found by the searches of Remark~\ref{rem:search}; the knots themselves are verified by two programs.}\label{tab:later}
+\footnotesize
+\begin{tabular}{rlrlrr}
+\toprule
+no. & braid word & $a$ & coefficients & $\ord_3$ & $|V(-1)|$\\
+\midrule
+3 & $1\,1\,1\,2\,2\,\bar1\,2\,3\,\bar2\,3\,3\,\bar2\,1\,3\,\bar2\,\bar4\,\bar3\,\bar3\,\bar3\,\bar2\,\bar4\,\bar4$ & $-8$ & 221002111 & 4 & 2025\\
+5 & $1\,1\,1\,2\,2\,2\,\bar3\,2\,\bar1\,\bar1\,\bar1\,\bar4\,\bar4\,\bar3\,\bar3\,\bar3\,\bar2\,\bar4\,3\,\bar4\,\bar4\,\bar4$ & $-10$ & 2022201211 & 4 & 729\\
+7 & $1\,1\,1\,2\,2\,3\,\bar4\,3\,2\,1\,2\,\bar3\,2\,1\,4\,\bar3\,2\,\bar1\,4\,\bar3\,2\,1\,\bar3\,4\,4\,4\,4\,3$ & $4$ & 1102022221 & 5 & 10935\\
+8 & $1\,\bar2\,\bar1\,\bar1\,\bar2\,\bar2\,\bar1\,\bar1\,3\,3\,3\,\bar2\,1\,\bar4\,\bar3\,\bar2\,\bar2\,\bar2\,\bar3\,\bar3\,\bar4\,\bar4$ & $-14$ & 2122021201 & 4 & 81\\
+13 & $1\,1\,1\,\bar3\,\bar3\,\bar4\,\bar4\,\bar3\,\bar2\,\bar2\,\bar3\,2\,1\,\bar3\,\bar2\,1\,\bar2\,1\,\bar2\,1\,\bar3\,2\,\bar4\,\bar3$ & $-11$ & 11001222202 & 4 & 243\\
+15 & $1\,1\,1\,\bar3\,\bar3\,2\,4\,3\,3\,\bar2\,1\,2\,2\,3\,4\,3\,\bar2\,1\,\bar2\,\bar3\,2\,1\,4\,\bar3\,2\,1\,\bar3\,\bar3$ & $6$ & 12201011122 & 5 & 4779\\
+18 & $1\,1\,1\,2\,2\,\bar3\,\bar2\,\bar4\,3\,4\,\bar3\,\bar2\,\bar2\,\bar1\,\bar1\,\bar1\,\bar3\,\bar3\,\bar2\,\bar4\,3\,3\,\bar4\,\bar3$ & $-14$ & 11221222012 & 4 & 1215\\
+22 & $1\,2\,\bar3\,\bar2\,4\,3\,\bar2\,\bar1\,\bar3\,\bar2\,\bar2\,4\,3\,\bar2\,3\,\bar2\,\bar2\,\bar1\,4\,\bar3\,2\,4\,3\,\bar2\,3\,2\,1\,4$ & $-8$ & 22001211202 & 5 & 5427\\
+24 & $1\,3\,\bar2\,\bar1\,\bar4\,3\,\bar2\,\bar2\,\bar4\,3\,2\,\bar1\,2\,4\,3\,\bar2\,3\,\bar2\,4\,\bar3\,4\,3\,\bar2\,1\,3\,\bar2\,3\,\bar4$ & $-6$ & 20212000111 & 5 & 18225\\
+25 & $1\,\bar2\,\bar3\,\bar3\,\bar3\,2\,\bar3\,4\,\bar3\,2\,\bar1\,\bar3\,\bar2\,\bar2\,\bar1\,\bar4\,3\,\bar2\,\bar2\,\bar1\,\bar4\,3\,2\,\bar1\,\bar4\,\bar3\,\bar2\,\bar2$ & $-23$ & 12112221121 & 6 & 4779\\
+26 & $1\,1\,1\,\bar2\,1\,1\,3\,2\,2\,1\,4\,3\,3\,3\,\bar2\,\bar2\,1\,4\,4\,3\,2\,2\,3\,3$ & $13$ & 20101210102 & 4 & 6561\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The knot in the first line of Table~\ref{tab:knots} has the polynomial $t^{-3}-1+t^3=t^{-3}(1+t)^6$ modulo $3$, which is also the reduction, up to sign and a power of $t$, of the polynomial of the trivial link with seven components.
+
+\begin{corollary}\label{cor:widths}
+For every $a\in\Z$ there are ten allowed polynomials with all exponents in $[a,a+7]$. If $a\not\equiv0,11$ modulo $18$, then all ten are realised by knots. If $a\equiv0$ or $a\equiv11$, then at least nine are realised, and the only one that may fail is $t^{a}(2+t+2t^3+2t^7)$ for $a\equiv0$, and $t^{a}(2+2t^4+t^6+2t^7)$ for $a\equiv11$.
+\end{corollary}
+
+So $178$ of the $180$ polynomials that belong to the $18$ residues of $a$ are realised. For width $8$, $9$ and $10$ the corresponding numbers are $536$ of $540$, $1610$ of $1620$ and $4836$ of $4860$. The seven polynomials for which we know no knot have the numbers $2$, $6$, $10$, $16$, $17$, $20$ and $23$. Number $2$ has width $7$, numbers $6$ and $10$ have width $9$, and the other four have width $10$. All of them have $\ord_3=4$. So by Corollary~\ref{cor:five-strands} a closed braid with five strands that realises one of them must be $3$-move equivalent to a trivial link.
+
+\begin{remark}\label{rem:search}
+The knots were found by a search over closed braids with five strands. The quotient of the braid group by the cubes of the generators is finite and has $155\,520$ elements \cite{Coxeter}. We considered braids that act trivially on $3$-colourings. If the exponent sum is not divisible by $3$, the closure is $3$-move equivalent to the Chen link or its mirror image. Here we searched all words with $24$ and $26$ letters, and random parts of the words with $28$ letters. If the exponent sum is divisible by $3$, the closure is $3$-move equivalent to a trivial link. Here we searched all words with $22$ letters, which close to $8\,426\,290\,302$ knots counted with repetition, and random parts of the words with $24$ letters. A newer program then made complete searches in the same class for every even number of letters from $6$ to $24$. (The closure of a braid with five strands and an odd number of letters is not a knot.) From words that differ by rotation, mirror image, reversal or turning the braid over it leaves out most, and it can leave out a class that contains a word with two cancelling letters; such closures also occur with fewer letters. With $24$ letters it visited $202\,709\,369\,396$ words, of which $46\,952\,366\,100$ close to knots. It found the knot number $26$. The polynomials with the numbers $2$, $6$, $10$, $16$, $17$, $20$ and $23$, multiplied by any power of $t^{18}$, and their mirror images are not realised by closures of braids with five strands and at most $24$ letters in this class. This negative statement rests on the newer program alone. The program was validated by the complete search with $22$ letters, where it found the same $7$ polynomials of width at most $10$ as the older program. The runs with $20$ and $24$ letters used a faster copy of the program, whose output was equal to that of the original program on the complete search with $18$ letters, on one part of the search with $22$ letters and on one part of the search with $24$ letters. For the other searches, that no word was missed has not been checked independently. Nothing above depends on the completeness of any search.
+\end{remark}
+

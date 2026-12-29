@@ -1,0 +1,12 @@
+E: letters 53 nu 3 tors 1 components 4 order 2 limit c_2 (0, 288) sigma 0
+   R all zero True ; Q on K zero True
+   (nu, order) for aE # U: [(0, 0), (1, 1), (2, 2), (3, 2), (4, 3), (5, 4), (6, 4), (7, 5), (8, 6), (9, 6), (10, 7), (11, 8), (12, 8), (13, 9), (14, 10)] all equal ceil(2nu/3): True
+nu 2 dim S^2(L^2) 1 Bianchi conditions 0 curvature tensors 1 formula 1 rank of planes 1 planes+Bianchi 1
+nu 3 dim S^2(L^2) 6 Bianchi conditions 0 curvature tensors 6 formula 6 rank of planes 6 planes+Bianchi 6
+nu 4 dim S^2(L^2) 21 Bianchi conditions 1 curvature tensors 20 formula 20 rank of planes 20 planes+Bianchi 21
+nu 5 dim S^2(L^2) 55 Bianchi conditions 5 curvature tensors 50 formula 50 rank of planes 50 planes+Bianchi 55
+nu 6 dim S^2(L^2) 120 Bianchi conditions 15 curvature tensors 105 formula 105 rank of planes 105 planes+Bianchi 120
+j 2 forms 40 gcd of Top(alpha^j/j!) 3 formula of Lemma 7.4 holds 40
+j 3 forms 40 gcd of Top(alpha^j/j!) 6 formula of Lemma 7.4 holds 40
+j 4 forms 15 gcd of Top(alpha^j/j!) 9  
+j 5 forms 4 gcd of Top(alpha^j/j!) 6  

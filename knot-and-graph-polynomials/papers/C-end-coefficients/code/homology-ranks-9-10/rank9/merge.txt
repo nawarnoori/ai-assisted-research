@@ -1,0 +1,96 @@
+rank9 sizes all: 2304 of 2304 parts are present, 0 missing, 0 more than once, 0 unknown
+nodes of the search: 868729736; processor time: 0.826 core-hours, longest part 9.7 s
+core-seconds by size of the smaller class: 9: 0, 10: 1, 11: 10, 12: 46, 13: 111, 14: 155, 15: 223, 16: 459, 17: 1965
+classes        graphs       max|f|        max b        b>|f|  max b there  sev.degrees most degrees contractible     not free    not wedge         wide
+  9   9            416            5            5           49            3           49            2           27            0            0            0
+  9  10           2893            5            5          431            4          431            2           93            0            0            0
+  9  11           4668            7            7          368            4          454            2          196            0            0           86
+  9  12           2625            6            6          807            4          807            2          211            0            0            0
+  9  13            602            4            4          212            4          212            2           58            0            0            0
+ 10  10          38953            8            8         5277            5         5457            2         1680            0            0          180
+ 10  11         142333           10           10        40824            5        40863            3         8300            0            0           78
+ 10  12         203350            9            9        52034            7        54540            3        13665            0            0         2952
+ 10  13         166670            8            8        28247            7        31073            3        12462            0            0         4308
+ 10  14          96441            8            8        17084            5        18091            3         8556            0            0         1490
+ 10  15          41920            8            8        10332            5        10405            3         4363            0            0          114
+ 10  16          11297            6            6         3372            4         3394            2         1210            0            0           22
+ 10  17           1430            4            4          470            4          480            2          140            0            0           10
+ 11  11         769949           13           13       170347            7       177290            3        34508            0            0         7568
+ 11  12        1634555           12           12       360522           10       376964            3        85280            0            0        25808
+ 11  13        1633084           14           14       416136           10       428919            3       109178            0            0        25151
+ 11  14         910046           14           14       254039           10       261532            3        67941            0            0        16645
+ 11  15         307841           12           12        92626            8        94578            3        24637            0            0         4320
+ 11  16          58880            9            9        19129            8        19625            3         5158            0            0          808
+ 11  17           5720            7            7         2004            7         2073            3          542            0            0          145
+ 12  12        4669917           16           16      1170853           11      1201091            3       229281            4            4        53033
+ 12  13        6504330           18           18      1870359           14      1910827            3       357030            0            0        80018
+ 12  14        4575907           18           18      1480855           13      1512621            3       287992            0            0        80519
+ 12  15        1757325           16           16       601958           12       617992            4       119257            0            0        36169
+ 12  16         360539           16           16       119943           12       124835            3        27613            0            0         9701
+ 12  17          37180           12           14        11693           14        12370            3         2884            0            0         1404
+ 13  13       12288345           21           21      3710395           17      3790910            3       621432            0            0       177472
+ 13  14       11608903           22           22      3872824           18      3953940            4       642867            0            0       176094
+ 13  15        5619953           21           21      2005659           20      2059257            4       333556            0            0       131148
+ 13  16        1374180           20           20       488933           17       509091            3        90811            0            0        50242
+ 13  17         155870           19           19        52108           18        55280            3        10597            0            0         8596
+ 14  14       14329657           26           26      4745766           20      4858954            4       717046            0            0       257570
+ 14  15        9140048           29           29      3264337           24      3352870            3       490949            0            0       215624
+ 14  16        2830556           26           26      1072430           22      1110548            3       164889            0            0       111025
+ 14  17         378950           25           25       138338           23       145437            3        22336            0            0        23954
+ 15  15        7842824           34           34      2868178           29      2951397            3       399547            2            2       234848
+ 15  16        3196814           34           34      1275174           28      1316622            3       170277            0            0       138798
+ 15  17         530530           29           29       218669           26       227700            3        27779            0            0        36858
+ 16  16        1724297           42           42       710927           30       732948            3        84624            0            0        87998
+ 16  17         370370           34           34       166705           34       171944            3        17339            0            0        25819
+ 17  17         117260           55           55        57114           40        58543            3         4913            0            0         8083
+all          95447428           55           55     31377528           40     32202414            4      5201224            6            6      2034658
+F_10 = 55; largest b if the smaller class has at most s vertices: s=9: 7, s=10: 10, s=11: 14, s=12: 18, s=13: 22, s=14: 29, s=15: 34, s=16: 42, s=17: 55
+example of largest b, classes 9 9 (1 printed, repeats possible): 9 9 f=5 b=5 wedge H=4:5, rows 3 48 384 13 6 216 104 324 197
+example of largest b, classes 9 10 (20 printed, repeats possible): 9 10 f=5 b=5 wedge H=5:5, rows 192 3 5 6 48 24 352 160 264 105
+example of largest b, classes 9 11 (1 printed, repeats possible): 9 11 f=7 b=7 wedge H=5:7, rows 384 3 5 6 48 24 40 192 332 73 352
+example of largest b, classes 9 12 (6 printed, repeats possible): 9 12 f=6 b=6 wedge H=5:6, rows 3 5 6 192 320 384 48 24 41 44 104 288
+example of largest b, classes 9 13 (8 printed, repeats possible): 9 13 f=0 b=4 wedge H=5:2,6:2, rows 192 320 384 3 5 6 12 20 24 33 292 304 96
+example of largest b, classes 10 10 (23 printed, repeats possible): 10 10 f=8 b=8 wedge H=5:8, rows 24 384 704 320 3 13 6 544 21 225
+example of largest b, classes 10 11 (28 printed, repeats possible): 10 11 f=10 b=10 wedge H=5:10, rows 24 384 704 832 3 225 545 14 20 98 44
+example of largest b, classes 10 12 (8 printed, repeats possible): 10 12 f=9 b=9 wedge H=5:9, rows 24 384 704 832 3 21 12 22 544 97 100 224
+example of largest b, classes 10 13 (64 printed, repeats possible): 10 13 f=8 b=8 wedge H=6:8, rows 3 5 6 192 320 384 48 24 528 521 96 524 288
+example of largest b, classes 10 14 (26 printed, repeats possible): 10 14 f=8 b=8 wedge H=6:8, rows 3 5 6 192 320 384 48 24 544 520 41 44 104 296
+example of largest b, classes 10 15 (3 printed, repeats possible): 10 15 f=8 b=8 wedge H=6:8, rows 3 5 6 9 24 48 96 72 136 384 768 520 12 80 640
+example of largest b, classes 10 16 (2 printed, repeats possible): 10 16 f=6 b=6 wedge H=6:6, rows 3 5 6 9 24 48 96 72 136 192 384 768 520 12 80 640
+example of largest b, classes 10 17 (5 printed, repeats possible): 10 17 f=0 b=4 wedge H=6:2,7:2, rows 3 5 6 9 24 48 96 72 129 257 513 768 136 12 80 192 384
+example of largest b, classes 11 11 (17 printed, repeats possible): 11 11 f=13 b=13 wedge H=5:13, rows 3 1536 13 14 896 53 56 224 1344 212 848
+example of largest b, classes 11 12 (174 printed, repeats possible): 11 12 f=12 b=12 wedge H=5:12, rows 3 768 13 14 1408 1664 96 53 56 1104 213 468
+example of largest b, classes 11 13 (8 printed, repeats possible): 11 13 f=14 b=14 wedge H=6:14, rows 24 768 3 448 1088 640 33 14 20 1058 98 44 1408
+example of largest b, classes 11 14 (2 printed, repeats possible): 11 14 f=14 b=14 wedge H=6:14, rows 768 3 5 6 24 448 1088 640 112 1064 41 44 1072 1408
+example of largest b, classes 11 15 (5 printed, repeats possible): 11 15 f=12 b=12 wedge H=6:12, rows 1536 3 5 6 24 40 48 192 832 896 1281 1284 1288 1312 1344
+example of largest b, classes 11 16 (2 printed, repeats possible): 11 16 f=9 b=9 wedge H=6:9, rows 1536 3 5 6 12 24 40 48 192 832 896 1281 1284 1288 1312 1344
+example of largest b, classes 11 17 (4 printed, repeats possible): 11 17 f=5 b=7 wedge H=6:1,7:6, rows 1536 3 5 6 12 24 48 96 144 80 192 772 1281 1284 776 784 896
+example of largest b, classes 12 12 (124 printed, repeats possible): 12 12 f=16 b=16 wedge H=6:16, rows 1536 3 5 6 24 2816 1280 2240 104 112 896 2216
+example of largest b, classes 12 13 (12 printed, repeats possible): 12 13 f=18 b=18 wedge H=6:18, rows 3 1536 896 13 6 2053 56 224 1280 2056 2096 848 208
+example of largest b, classes 12 14 (1 printed, repeats possible): 12 14 f=18 b=18 wedge H=6:18, rows 3 768 1408 1664 13 6 2053 224 56 1104 2056 2096 2256 464
+example of largest b, classes 12 15 (32 printed, repeats possible): 12 15 f=16 b=16 wedge H=6:16, rows 1536 3 5 6 24 2816 3328 448 104 112 2208 417 420 424 928
+example of largest b, classes 12 16 (1 printed, repeats possible): 12 16 f=16 b=16 wedge H=7:16, rows 1536 2560 3072 896 3 5 6 24 40 48 200 321 324 2376 224 2432
+example of largest b, classes 12 17 (1 printed, repeats possible): 12 17 f=12 b=14 wedge H=6:1,7:13, rows 48 3072 3 5 6 192 320 384 25 1600 41 2561 28 104 2600 2624 1792
+example of largest b, classes 13 13 (36 printed, repeats possible): 13 13 f=21 b=21 wedge H=6:21, rows 3 1536 13 14 2816 3328 53 56 4480 6272 480 4192 4176
+example of largest b, classes 13 14 (27 printed, repeats possible): 13 14 f=22 b=22 wedge H=7:22, rows 1536 3 5 6 24 2816 3328 2240 896 4160 48 4136 104 6272
+example of largest b, classes 13 15 (1 printed, repeats possible): 13 15 f=21 b=21 wedge H=6:21, rows 3 1536 13 14 2816 3328 53 56 4992 6272 224 4176 213 468 976
+example of largest b, classes 13 16 (21 printed, repeats possible): 13 16 f=20 b=20 wedge H=7:20, rows 1536 2560 3072 3 5 6 24 4864 448 104 112 4257 932 4260 424 6400
+example of largest b, classes 13 17 (1 printed, repeats possible): 13 17 f=19 b=19 wedge H=7:19, rows 48 768 6144 3 5 6 448 104 25 3136 704 3712 5121 41 28 5160 5184
+example of largest b, classes 14 14 (345 printed, repeats possible): 14 14 f=26 b=26 wedge H=7:26, rows 12288 3 5 6 24 7168 1792 104 112 448 11008 2688 424 11264
+example of largest b, classes 14 15 (2 printed, repeats possible): 14 15 f=29 b=29 wedge H=7:29, rows 3 3072 1792 13 6 8197 56 4480 2816 6784 480 8200 4192 4176 8240
+example of largest b, classes 14 16 (34 printed, repeats possible): 14 16 f=26 b=26 wedge H=7:26, rows 12288 3 5 6 24 7168 1792 104 112 448 10920 2721 2724 424 11008 11264
+example of largest b, classes 14 17 (6 printed, repeats possible): 14 17 f=25 b=25 wedge H=7:25, rows 24 192 6144 11264 13312 3 268 116 416 8705 14 3586 8706 3596 276 352 3840
+example of largest b, classes 15 15 (30 printed, repeats possible): 15 15 f=34 b=34 wedge H=7:34, rows 3 12288 13 14 7168 53 56 224 17920 11264 27136 1920 16736 336 16768
+example of largest b, classes 15 16 (5 printed, repeats possible): 15 16 f=34 b=34 wedge H=7:34, rows 3 6144 13 14 11264 13312 1792 16405 120 448 8832 16480 16800 16408 18080 3712
+example of largest b, classes 15 17 (3 printed, repeats possible): 15 17 f=29 b=29 wedge H=7:29, rows 3 1536 24576 896 224 14 2053 14336 20485 56 1365 214 1366 216 1408 3408 22528
+example of largest b, classes 16 16 (17 printed, repeats possible): 16 16 f=42 b=42 wedge H=8:42, rows 12288 3 5 6 24 22528 26624 7680 33536 17920 50432 960 104 112 32936 32960
+example of largest b, classes 16 17 (5 printed, repeats possible): 16 17 f=30 b=34 wedge H=7:2,8:32, rows 3 96 24576 45056 53248 15360 1792 13 14 392 56 88 464 35461 1672 35464 35840
+example of largest b, classes 17 17 (1 printed, repeats possible): 17 17 f=55 b=55 wedge H=8:55, rows 3 12288 13 14 22528 26624 7680 65557 120 33536 17920 50432 960 65632 98464 65560 32960
+graphs not certified as contractible or a wedge of spheres: 6 different lines
+  not certified: 12 12 f=1 b=5 open H=5:2,6:3, rows 3 48 384 3072 2565 28 232 46 360 1600 2566 2880
+  not certified: 12 12 f=1 b=5 open H=5:2,6:3, rows 3 48 384 3072 29 14 216 232 1541 2565 832 1728
+  not certified: 12 12 f=1 b=5 open H=5:2,6:3, rows 3 48 384 3072 29 30 216 104 1541 2564 1856 1728
+  not certified: 12 12 f=1 b=5 open H=5:2,6:3, rows 3 48 384 3072 517 30 200 46 1856 2566 360 2880
+  not certified: 15 15 f=5 b=11 open H=6:3,7:8, rows 3 24576 13 14 14336 53 56 213 224 3584 853 896 21840 3413 13648
+  not certified: 15 15 f=5 b=11 open H=6:3,7:8, rows 3 24576 14 14336 56 3584 896 224 1365 21848 1366 21856 21888 22016 22528
+COMPLETE: every part appears exactly once and with these arguments, and all printed graphs pass the checks

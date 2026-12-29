@@ -1,0 +1,5 @@
+family wh seed 15 limit 80: made 644268, two components with linking number 0: 311523, of these V(-1)=0: 179410, different (W,mu,v1,v2): 2301
+  counterexamples 0  (mu not divisible by 4: 0)  W-v not 0 mod 32: 694  a knotted component with V(-1)!=1: 2240  a_3 and Delta(-1)=0 confirmed by the Alexander matrix: 1921  largest |mu| 16
+  mu=0: 1520  mu=4 mod 8: 694  mu=0 mod 8, not 0: 87
+  classes (mu/4 mod 2, eps1 mod 2, eps2 mod 2, mu=0): {(0, 0, 0, false): 87, (0, 0, 0, true): 1520, (1, 0, 1, false): 347, (1, 1, 0, false): 347}
+  |mu| histogram: {0: 1520, 4: 694, 16: 87}

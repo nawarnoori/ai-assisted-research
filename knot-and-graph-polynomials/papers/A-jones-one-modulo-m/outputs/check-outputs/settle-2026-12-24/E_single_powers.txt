@@ -1,0 +1,9 @@
+2977 knots, Jones polynomials computed
+2977 of them compared with the project table (up to mirror image), disagreements: 0
+single powers: (m, k): number of knots {(2, -12): 1, (2, 0): 4, (2, 12): 1, (3, 0): 1}
+knots that are single powers modulo 2 and modulo 3: {}
+ordered pairs of knots up to 9 crossings with V = t^k V' modulo m, V != V': {(2, -12): 2, (2, 0): 12, (2, 12): 2}
+
+real	0m4.773s
+user	0m4.549s
+sys	0m0.036s

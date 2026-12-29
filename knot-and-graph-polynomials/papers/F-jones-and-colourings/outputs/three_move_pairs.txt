@@ -1,0 +1,18 @@
+((5, 'anti'), 'number of components changes') 228
+((5, 'anti'), 'pairs') 614
+((5, 'par'), 'number of components changes') 614
+((5, 'par'), 'pairs') 614
+((6, 'anti'), 'number of components changes') 187
+((6, 'anti'), 'pairs') 580
+((6, 'anti'), 'pairs where L has level < d') 150
+((6, 'par'), 'number of components changes') 580
+((6, 'par'), 'pairs') 580
+((6, 'par'), 'pairs where L has level < d') 150
+((7, 'anti'), 'not equal modulo J_(d+1)') 2
+((7, 'anti'), 'number of components changes') 114
+((7, 'anti'), 'pairs') 406
+((7, 'anti'), 'pairs where L has level < d') 8
+((7, 'par'), 'number of components changes') 406
+((7, 'par'), 'pairs') 406
+((7, 'par'), 'pairs where L has level < d') 8
+failures: 0

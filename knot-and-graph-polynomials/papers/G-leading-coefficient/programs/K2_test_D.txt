@@ -1,0 +1,15 @@
+discs with bands: (components, nu, order, Q, |Tors| a square): number
+   (3, 2, 2, 'Q=0', True) 15524
+   (4, 3, 3, 'Q=0', True) 11315
+   (5, 4, 4, 'Q=0', True) 8456
+links with Q=0: (nu, bound of Theorem D, order): number
+   (2, 2, 2) 2187
+   (3, 2, '>') 2845
+   (3, 2, 2) 419
+   (4, 3, '>') 3281
+   (4, 3, 3) 269
+   (5, 4, '>') 2231
+   (5, 4, 4) 117
+   (6, 4, '>') 1111
+   (6, 4, 4) 8
+ribbon concordances with c_j not 0: 9354 with different |Tors|: 58 failures 0

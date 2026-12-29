@@ -1,0 +1,6 @@
+d=3 knots 557526 different 313998 different up to mirror image 274940
+d=4 knots 6979 different 4067 different up to mirror image 3648
+d=5 knots 30 different 18 different up to mirror image 16
+d=6 knots 0 different 0 different up to mirror image 0
+d>=3 up to 17 crossings: polynomials (up to mirror image, with multiplicity) in the project's own tables and in the Dartmouth table:
+identical

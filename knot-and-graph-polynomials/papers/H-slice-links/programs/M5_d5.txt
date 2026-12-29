@@ -1,0 +1,8 @@
+degree 2 dim L 1 rank D 0
+degree 3 dim L 2 rank D 1
+  S_2 -1 112 in B 1 122 in A 1
+  common denominator 1 generators 1
+degree 4 dim L 3 rank D 0
+degree 5 dim L 6 rank D 3
+  common denominator 2 generators 6
+  S_4 = eps1+eps2 mod 2 on all of them: True  values (S_4,eps1,eps2) mod 2: [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)]

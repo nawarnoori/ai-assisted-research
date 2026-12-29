@@ -1,0 +1,8 @@
+T (3, 6) nu 2 tors 1 c_j (-12, 0)
+T (5, 10) nu 4 tors 1 c_j (240, 0)
+T (4, 4) nu 2 tors 2 c_j (0, -12)
+T (6, 6) nu 4 tors 2 c_j (0, -120)
+T (8, 8) nu 6 tors 2 c_j (0, -1680)
+T (7, 14) nu 6 tors 1 c_j (-6720, 0)
+{(2, 'even'): 68632, (2, 'even', 'nonzero'): 17157, (2, 'odd'): 9022, (2, 'odd', 'nonzero'): 4459, (4, 'even'): 37228, (4, 'even', 'nonzero'): 1145, (4, 'odd'): 21594, (4, 'odd', 'nonzero'): 1760, (6, 'odd'): 10444, (6, 'odd', 'nonzero'): 227}
+gcd all {2: 12, 4: 48, 6: 576} gcd odd Tors {4: 48, 2: 12, 6: 576} smallest nonzero (nu,odd) {(2, 0): 12, (2, 1): 12, (4, 0): 48, (4, 1): 48, (6, 1): 1152}

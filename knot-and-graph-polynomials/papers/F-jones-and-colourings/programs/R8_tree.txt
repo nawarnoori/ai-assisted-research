@@ -1,0 +1,14 @@
+failures 0 | c_0 against |H| at 3 wrong: 0
+d3>=4 9398
+d3>=4 and three factors divisible by 9 7587
+infinite H 873
+j=1 pairs 23905
+j=1 stronger than 1.7 9270
+j=1 stronger, attained 0
+j=2 pairs 9398
+j=2 stronger than 1.7 2743
+j=2 stronger, attained 0
+j=3 pairs 3463
+j=3 stronger than 1.7 335
+j=3 stronger, attained 0
+j=4 pairs 450

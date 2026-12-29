@@ -1,0 +1,10 @@
+two circles, one above the other: bracket {2: -1, -2: -1} all-A circles 1
+  parallel n = 1 crossings 2 all-A circles 1 top exponent allowed 2 true top exponent 2 coefficient -1
+  parallel n = 2 crossings 8 all-A circles 2 top exponent allowed 10 true top exponent 6 coefficient 0
+  parallel n = 3 crossings 18 all-A circles 3 top exponent allowed 22 true top exponent 10 coefficient 0
+non-alternating table knots, at most 11 crossings: (size for D, size for double) -> sides {(0, 0): 176, (1, 1): 254, (1, 0): 34, (2, 0): 12}
+first differences [('10nh_04', 'A', 1, 0), ('10nh_06', 'A', 1, 0), ('10nh_24', 'B', 1, 0), ('10nh_27', 'A', -1, 0), ('10nh_36', 'A', -1, 0), ('11nh_010', 'A', -1, 0)]
+
+real	0m44.801s
+user	0m43.044s
+sys	0m0.030s

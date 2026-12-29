@@ -1,0 +1,13 @@
+FAIL: rank 6, stored as 8,10, |f| = 4, used for classes 11,11, |f| >= 8: 0 cores with classes; graphs found 0, by W_extend 0
+FAIL: rank 7, stored as 10,12, |f| = 4, used for classes 13,13, |f| >= 12: 0 cores with classes; graphs found 0, by W_extend 0
+FAIL: rank 7, stored as 10,12, |f| = 4, used for classes 13,13, |f| >= 12: 0 cores with classes; graphs found 0, by W_extend 0
+FAIL: rank 7, stored as 10,12, |f| = 6, used for classes 13,13, |f| >= 14: 0 cores with classes; graphs found 0, by W_extend 0
+FAIL: rank 7, stored as 10,12, |f| = 6, used for classes 13,13, |f| >= 14: 0 cores with classes; graphs found 0, by W_extend 0
+FAIL: rank 7, stored as 10,12, |f| = 4, used for classes 13,13, |f| >= 12: 0 cores with classes; graphs found 0, by W_extend 0
+FAIL: rank 7, stored as 10,12, |f| = 4, used for classes 13,13, |f| >= 12: 0 cores with classes; graphs found 0, by W_extend 0
+FAIL: rank 7, stored as 10,12, |f| = 6, used for classes 13,13, |f| >= 14: 0 cores with classes; graphs found 0, by W_extend 0
+FAIL: rank 7, stored as 10,12, |f| = 4, used for classes 13,13, |f| >= 12: 0 cores with classes; graphs found 0, by W_extend 0
+FAIL: rank 7, stored as 10,12, |f| = 4, used for classes 13,13, |f| >= 12: 0 cores with classes; graphs found 0, by W_extend 0
+10 starting graphs, 10 failures
+
+real	0m1.606s

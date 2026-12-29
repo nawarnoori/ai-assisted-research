@@ -1,0 +1,12 @@
+(a) j 2 forms 50 top not 0 50 gcd of the tops 3
+(a) j 3 forms 100 top not 0 92 gcd of the tops 6
+(a) j 4 forms 60 top not 0 42 gcd of the tops 9
+(a) j 5 forms 25 top not 0 7 gcd of the tops 12
+(a) j 6 forms 12 top not 0 0 gcd of the tops 0
+(b) nu=8, |Tors|=1: (v2,v3) of c_4: {(8, 2): 1, (8, 3): 3, (8, 5): 1, (9, 2): 5, (9, 3): 2, (10, 2): 3, (10, 3): 2, (11, 5): 1, (13, 2): 2, (13, 3): 1, (13, 4): 1, (14, 2): 1, (15, 2): 1, (15, 3): 2, (16, 4): 1} gcd 2304 predicted exact gcd 768
+(c) j 1 T(2j+1,4j+2): 12 v2 2 ; T(3,6)^#j: 12 ; T(2j+2,2j+2): 12 v2 2 lower bounds 12 12
+(c) j 2 T(2j+1,4j+2): 240 v2 4 ; T(3,6)^#j: 144 ; T(2j+2,2j+2): 120 v2 3 lower bounds 24 48
+(c) j 3 T(2j+1,4j+2): 6720 v2 6 ; T(3,6)^#j: 1728 ; T(2j+2,2j+2): 1680 v2 4 lower bounds 48 192
+(c) j 4 T(2j+1,4j+2): 241920 v2 8 ; T(3,6)^#j: 20736 ; T(2j+2,2j+2): 30240 v2 5 lower bounds 96 768
+(c) j 5 T(2j+1,4j+2): 10644480 v2 10 ; T(3,6)^#j: 248832 ; T(2j+2,2j+2): 665280 v2 6 lower bounds 192 3072
+(c) j 6 T(2j+1,4j+2): 553512960 v2 12 ; T(3,6)^#j: 2985984 ; T(2j+2,2j+2): 17297280 v2 7 lower bounds 384 12288

@@ -1,0 +1,16 @@
+distinct cases with b>=3: 22105; orders of R_G and of its diagonal differ (both cut at b): 1
+b=3 TheoremB-fails=false LV-fails=false curve-fails=false: 12978
+b=4 TheoremB-fails=false LV-fails=false curve-fails=false: 5462
+b=4 TheoremB-fails=true LV-fails=true curve-fails=true: 710
+b=5 TheoremB-fails=false LV-fails=false curve-fails=false: 1978
+b=5 TheoremB-fails=true LV-fails=false curve-fails=true: 1
+b=5 TheoremB-fails=true LV-fails=true curve-fails=false: 28
+b=5 TheoremB-fails=true LV-fails=true curve-fails=true: 224
+b=6 TheoremB-fails=false LV-fails=false curve-fails=false: 551
+b=6 TheoremB-fails=true LV-fails=true curve-fails=false: 3
+b=6 TheoremB-fails=true LV-fails=true curve-fails=true: 23
+b=7 TheoremB-fails=false LV-fails=false curve-fails=false: 130
+b=8 TheoremB-fails=false LV-fails=false curve-fails=false: 16
+b=9 TheoremB-fails=false LV-fails=false curve-fails=false: 1
+LV holds, Theorem B fails: 1
+  30 edges: b=5 order 4, diagonal 5, curve 4: first failure Some((2, 1)) Graph { n: 11, e: [(6, 5), (3, 5), (1, 2), (8, 6), (5, 7), (1, 10), (4, 5), (6, 0), (1, 4), (2, 10), (4, 8), (10, 3), (4, 0), (5, 9), (8, 7), (6, 2), (8, 2), (4, 2), (8, 9), (3, 4), (6, 3), (1, 6), (7, 2), (8, 3), (9, 0), (1, 0), (10, 7), (7, 9), (7, 6), (2, 5)] }

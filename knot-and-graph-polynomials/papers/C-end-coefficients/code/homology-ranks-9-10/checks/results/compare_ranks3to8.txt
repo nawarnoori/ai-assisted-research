@@ -1,0 +1,12 @@
+test 1, rank 8: 32 pairs of class sizes, 17687832 graphs with repeats; equal to D9: True ; equal to D11: True
+test 3, rank 3: 3 different graphs from betti9, 3 from program C, same set: True; invariants shared by two entries: 0
+test 2, rank 3: 3 pairs of class sizes and 3 graphs in D9; pairs with a difference in number, largest |f|, largest b, number and largest b of the graphs with b > |f|, number contractible: 0
+test 3, rank 4: 15 different graphs from betti9, 15 from program C, same set: True; invariants shared by two entries: 0
+test 2, rank 4: 6 pairs of class sizes and 15 graphs in D9; pairs with a difference in number, largest |f|, largest b, number and largest b of the graphs with b > |f|, number contractible: 0
+test 3, rank 5: 145 different graphs from betti9, 145 from program C, same set: True; invariants shared by two entries: 1
+test 2, rank 5: 11 pairs of class sizes and 145 graphs in D9; pairs with a difference in number, largest |f|, largest b, number and largest b of the graphs with b > |f|, number contractible: 0
+test 3, rank 6: 2146 different graphs from betti9, 2146 from program C, same set: True; invariants shared by two entries: 2
+test 2, rank 6: 17 pairs of class sizes and 2145 graphs in D9; pairs with a difference in number, largest |f|, largest b, number and largest b of the graphs with b > |f|, number contractible: 1
+test 3, rank 7: 43037 different graphs from betti9, 43037 from program C, same set: True; invariants shared by two entries: 25
+test 2, rank 7: 24 pairs of class sizes and 43032 graphs in D9; pairs with a difference in number, largest |f|, largest b, number and largest b of the graphs with b > |f|, number contractible: 4
+test 3, rank 8: 989802 different graphs from betti9, 989802 from program C, same set: True; invariants shared by two entries: 136

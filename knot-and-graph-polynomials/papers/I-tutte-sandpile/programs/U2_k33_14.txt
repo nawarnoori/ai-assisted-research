@@ -1,0 +1,10 @@
+$ python3 U2_k33_14.py
+(a),(e) moves checked on 200 weighted graphs
+(b) operator identity ok
+(c) trace identity with explicit sign (-1)^(n-1+S-r) on 300 closed braids; (d) cokernels equal on the same, more than one factor in 51
+vertices 7 edges 14 K [1, 1, 1, 5, 5, 25] trees 625 N[0,1] 1576
+
+real	0m1.602s
+user	0m1.590s
+sys	0m0.012s
+exit 0

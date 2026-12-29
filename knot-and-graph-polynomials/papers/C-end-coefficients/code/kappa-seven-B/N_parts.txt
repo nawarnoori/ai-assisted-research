@@ -1,0 +1,8 @@
+rank 5: 99 connected planar graphs, 60 invariants; listed graphs 60, 60 invariants; same set: True
+rank 6: 646 connected planar graphs, 345 invariants; listed graphs 345, 345 invariants; same set: True
+rank 7: 2910 listed graphs, 2910 different, 2910 different invariants of the cut space
+number of parts: 9041
+result files: 9041 lines, each part exactly once: True
+
+[exited with code 0]
+rank 7: 5974 connected planar graphs, 2910 invariants; listed graphs 2910, 2910 invariants; same set: True

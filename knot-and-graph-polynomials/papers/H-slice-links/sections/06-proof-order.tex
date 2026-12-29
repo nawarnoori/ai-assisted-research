@@ -1,0 +1,36 @@
+\section{Proof of Theorem \ref{thm:order}}\label{sec:prooforder}
+
+Let $L$ satisfy \eqref{eq:M}, and let $L$ be the closure of the braid word $\beta$ on $n$ strands.
+
+\subsection{An integral formula}
+We evaluate the sum $\mathcal V(\beta)$ in \eqref{eq:trace}. Only the diagonal coefficients of the monomials without $a_1$ and $c_1$ contribute. For one index $i$, the operator $\alpha+\alpha' a_ic_i$ has the weighted trace $\alpha(1+t)+\alpha' t$, where $1$ has the weight $1$ and $e_i$ has the weight $t$. This is $t$ times the coefficient of $a_ic_i$ in $\exp\bigl((x/t)a_ic_i\bigr)(\alpha+\alpha' a_ic_i)$. Monomials that are not products of pairs $a_ic_i$ contribute $0$ on both sides. So by Lemma~\ref{lem:trace} and Lemma~\ref{lem:exponential}, $V_L$ is, up to a unit $\pm s^j$, the coefficient of $\prod_{i\ge2}a_ic_i$ in
+\[
+\exp\Bigl(\frac xt\sum_{i\ge2}a_ic_i\Bigr)\cdot\exp(x^{-1}\Omega)\Big|_{A_1=C_1=0}=\exp(x^{-1}\Omega_0'+\Omega_+).
+\]
+Here $\Omega_0'$ is $\Omega_0$ with $A_1=C_1=0$, and $\Omega_+$ contains the rest. It is regular at $x=0$, because $(x/t)a_ic_i=t^{-1}A_iC_i$. There are $2(n-1)$ odd variables, and $\prod_{i\ge2}A_iC_i=x^{n-1}\prod_{i\ge2}a_ic_i$. Hence, up to a unit,
+\begin{equation}\label{eq:integral}
+V_L=x^{n-1}\cdot\Bigl(\text{coefficient of }\prod_{i\ge2}A_iC_i\text{ in }\exp(x^{-1}\Omega_0'+\Omega_+)\Bigr).
+\end{equation}
+This formula holds for every link.
+
+\subsection{The order is at least \texorpdfstring{$\mu-1$}{mu-1}}
+\emph{New variables.} We work over the field $\Q_2$. Let $z$ be the point of Lemma~\ref{lem:colourings}. It has $A_1=C_1=0$, and by Lemma~\ref{lem:critical}(b) all partial derivatives of $\Omega_0'$ vanish at it. The values of the $A_i,C_i$ with $i\ge2$ at $z$ are odd elements of the Grassmann algebra on the $2(\mu-1)$ generators $\omega_j,\omega_j'$. Their linear parts have the rank $2(\mu-1)$. Indeed, by Lemma~\ref{lem:quandle} the linear parts of the $\xi_i,\eta_i$ are linear combinations of them, and the linear parts of some of the $\xi_i,\eta_i$ are the generators themselves. So there are linear coordinates $(y,v)$ on the space of the $2(n-1)$ odd variables, with $2(\mu-1)$ coordinates $y$ and $2(n-\mu)$ coordinates $v$, such that the coordinates $y(z)$ are the generators plus terms of higher degree. We use the elements $y(z)$ as new generators of $\mathcal E\otimes\Q_2$. Then $z$ has the coordinates $(y,v_{\mathrm c}(y))$, where $v_{\mathrm c}(y)$ is odd. We substitute $v=v'+v_{\mathrm c}(y)$. The coefficient of the product of all variables changes only by a constant factor that is not $0$. For the substitution $v=v'+v_{\mathrm c}(y)$ this is the invariance of this coefficient under translations, and it holds also when $v_{\mathrm c}$ has linear terms.
+
+\emph{The count.} At $v'=0$ all partial derivatives of $\Omega_0'$ vanish. So $\Omega_0'(y,v_{\mathrm c}(y))$ has the derivative $0$ in all $y$, by the chain rule, and it is a constant. The constant is $0$: $\Omega_0$ has no constant term by Lemma~\ref{lem:exponential}, and the substitution has none, because $v_{\mathrm c}(y)$ is odd. The derivatives in the direction of $v'$ at $v'=0$ are $0$ as well. So every monomial of $\Omega_0'$ contains at least two of the variables $v'$. A monomial that is not $0$ contains at most $2(n-\mu)$ of them. So at most the power $x^{-(n-\mu)}$ occurs in $\exp(x^{-1}\Omega_0'+\Omega_+)$. By \eqref{eq:integral}, the Laurent polynomial $\mathcal V(\beta)=\pm s^jV_L$ in $t$ is divisible by $x^{n-1-(n-\mu)}=x^{\mu-1}$ in $\Q_2[[x]]$. So the order of $V_L$ at $t=-1$ is at least $\mu-1$.
+
+\subsection{The quotient}
+Let $O_\mu$ be the trivial link with $\mu$ components. Then
+\[
+V_{O_\mu}=(-s-s^{-1})^{\mu-1}=(-1)^{\mu-1}s^{-(\mu-1)}(1+t)^{\mu-1}.
+\]
+For a link with $\mu$ components, $s^{\mu-1}V_L$ lies in $\Z[t,t^{-1}]$, because $V_L$ has integral powers of $t$ for odd $\mu$ and half-integral powers for even $\mu$ \cite{Jones85}. By what we have proved, $s^{\mu-1}V_L$ has a zero of order at least $\mu-1$ at $t=-1$. The polynomial $t+1$ has the leading coefficient $1$, so division with remainder is possible over $\Z$. Hence
+\[
+s^{\mu-1}V_L=(1+t)^{\mu-1}\,W_0,\qquad V_L=V_{O_\mu}\cdot W_L,\qquad W_0\in\Z[t,t^{-1}],\quad W_L=(-1)^{\mu-1}W_0 .
+\]
+
+\subsection{Equality}
+The classical value at $t=1$, that is, at $s=1$, is $V_L(1)=(-2)^{\mu-1}$ for every link with $\mu$ components \cite{Jones85}. So $V_L(1)=V_{O_\mu}(1)\ne0$, and $W_L(1)=1$. For a Laurent polynomial $W_L=\sum_ka_kt^k$ with integer coefficients the number $W_L(1)-W_L(-1)=2\sum_{k\text{ odd}}a_k$ is even. So $W_L(-1)$ is odd, and it is not $0$. The order of $V_L$ at $t=-1$ is exactly $\mu-1$. This proves Theorem~\ref{thm:order}, including \eqref{eq:Wvalues}. \qed
+
+\begin{remark}\label{rem:rests}
+The proof rests on Section~\ref{sec:operators} and on four classical facts: the theorem of Alexander, the presentation of the group of a closed braid with meridians as generators, the value of $V_L$ at $t=1$, and the exponents of $V_L$. No step uses a computer.
+\end{remark}

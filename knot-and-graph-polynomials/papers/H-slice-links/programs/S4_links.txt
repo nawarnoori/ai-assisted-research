@@ -1,0 +1,5 @@
+f294_author_letters_+- components 4 crossings 38 all linking numbers 0: True | order 2 |leading coefficient| 12288 | nullity at random points [3, 3, 3]
+BDbor components 6 crossings 36 all linking numbers 0: True | order 3 |leading coefficient| 24576 | nullity at random points [5, 5, 5]
+BDwhitehead components 4 crossings 30 all linking numbers 0: True | order 2 |leading coefficient| 1536 | nullity at random points [3, 3, 3]
+fuse3Bor46 components 3 crossings 40 all linking numbers 0: True | order 1 |leading coefficient| 768 | nullity at random points [2, 2, 2]
+fuse3Wh10 components 3 crossings 30 all linking numbers 0: True | order 1 |leading coefficient| 384 | nullity at random points [2, 2, 2]

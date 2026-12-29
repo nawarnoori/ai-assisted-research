@@ -1,0 +1,81 @@
+\section{Comparison with the literature}\label{sec:literature}
+
+\subsection{Las Vergnas' conjecture and the theorem of Noble and Royle}\label{sec:NR}
+Let $b=\dim K\otimes\F_2$, which Noble and Royle denote by $b(G)$. Las Vergnas \cite{LasVergnas} conjectured in 1988 for binary matroids that for $k\le b$ the $k$-th derivative of the polynomial $T(z,z)$ at $z=-1$ is a multiple of $2^{b-k}$. We did not see that paper and quote the conjecture from Noble and Royle \cite[Conjecture~1]{NobleRoyle}. Royle \cite{RoyleBlog} found that the graph $K_8$ is a counterexample, as Brijder and Hoogeboom \cite{BrijderHoogeboom} report; they themselves give binary matroids with $24$ and $18$ elements that disprove a weaker conjecture from the same paper of Las Vergnas. According to Noble and Royle the smallest binary matroid that violates the conjecture has rank $5$ and $15$ elements. In 2008 Las Vergnas \cite{LasVergnasPlanar} reported that the conjecture had been restricted to planar graphs in an exchange with Royle, and that Royle had checked it for planar graphs with at most $11$ vertices and for planar triangulations with at most $14$ vertices. This note does not print the statement of the conjecture.
+
+Noble and Royle \cite{NobleRoyle} proved the conjecture for planar graphs, in a stronger form. Write
+\[
+T_G(z,z)=\sum_kb_k(G)(z+1)^k=\sum_kf_k(G)(z-1)^k .
+\]
+They say that $G$ has the \emph{LV property} if $2^{b(G)-k}$ divides $b_k(G)$ for all $k\le b(G)$. Their statements are as follows.
+\begin{itemize}
+\item \cite[Theorem~15]{NobleRoyle}: ``If $G$ is a graph with bicycle dimension $b(G)$ then with the notation above, a graph has the LV property if and only if $2^{b(G)-k}\mid f_k(G)$ for all $k\leqslant b(G)$.''
+\item \cite[Theorem~23]{NobleRoyle}: ``Every $\Delta Y$-reducible graph has the LV property.''
+\item \cite[Corollary~24]{NobleRoyle}: ``Every planar graph has the LV property and hence satisfies Las Vergnas' conjecture (Conjecture~1).''
+\end{itemize}
+In their definition of $\Delta Y$-reducible graphs the inverse moves are allowed as well; by their Lemma~5, which is due to Noble and Welsh \cite[Lemma~3.2]{NobleWelsh}, this gives the same class of graphs. Their proof is an induction on the number of edges. In place of the series and parallel reductions it uses the moves of Noble and Welsh in which both edges of a parallel pair are deleted, or both edges of a series pair are contracted; see Section~\ref{sec:credit}.
+
+They also give a combinatorial meaning to $f_k$: it is the number of edge sets $A$ at distance $k$ from the maximal spanning forests, that is, for which the least size of a symmetric difference of $A$ and a maximal spanning forest is $k$. This distance is $c(A)+m(A)$. So $f_k=\sum_{c+m=k}N[c,m]$, and for planar graphs their theorem is the statement \eqref{eq:NR}. Table~\ref{tab:NR} compares it with Theorem~\ref{thm:planar}.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{5cm}>{\raggedright\arraybackslash}p{6cm}@{}}
+\toprule
+& Noble and Royle & Theorem~\ref{thm:planar}\\
+\midrule
+primes & $2$ & all\\
+\addlinespace[2pt]
+quantity & the sum over $c+m=k$ & each $N[c,m]$\\
+\addlinespace[2pt]
+divisor & $2^{\,b-k}$; only the number of even invariant factors matters & the product of all invariant factors except the $2k$ largest\\
+\addlinespace[2pt]
+graphs & planar graphs and all other $\Delta Y$-reducible graphs & planar graphs\\
+\addlinespace[2pt]
+weights & $1$ & in any commutative ring\\
+\bottomrule
+\end{tabular}
+\caption{Two divisibility theorems. Theorem~\ref{thm:two} extends the column in the middle.}\label{tab:NR}
+\end{table}
+
+Neither theorem contains the other.
+\begin{itemize}
+\item \emph{For the sum, their exponent is better at the prime $2$.} For $K_4$ we have $K\cong(\Z/4)^2$ and $N[1,0]=N[0,1]=15$. Since $\Fitt_2(K)=\Z$, Theorem~\ref{thm:planar} says nothing for $c+m=1$. But \eqref{eq:NR} says that $2$ divides $f_1=30$. This cannot hold for the two summands separately.
+\item \emph{Theorem~\ref{thm:planar} is stronger if the invariant factors contain higher powers of $2$.} For two copies of $K_4$ with a common vertex, $K\cong(\Z/4)^4$. Theorem~\ref{thm:planar} says that $16$ divides $N[1,0]=480$ and $N[0,1]=480$. The statement \eqref{eq:NR} says that $8$ divides $f_1=960$.
+\item \emph{The exponent $b-k$ is special to the prime $2$.} For every odd prime the corresponding statement fails for a planar graph (Proposition~\ref{prop:oddprimes}).
+\item \emph{Their class of graphs is too large for Theorem~\ref{thm:planar}.} The graph $K_5$ is $\Delta Y$-reducible: exchange a triangle for a star, and then the star at one vertex of this triangle for a triangle. This gives a pair of parallel edges. If we remove one of them, we get $K_5$ without an edge, which is planar. But $K_5$ violates \eqref{eq:D} at the prime $5$.
+\end{itemize}
+
+\emph{Why their induction does not give Theorem~\ref{thm:planar} without further use of planarity.} An induction of this kind that never uses planarity proves its statement for all $\Delta Y$-reducible graphs. By the last item it cannot prove Theorem~\ref{thm:planar} at the prime $5$. An induction inside the class of planar graphs, with triangles that bound faces, is not excluded by this. One obstacle is that the exchange of a triangle and a star with weights $1$ preserves $\dim K\otimes\F_2$, but not $\dim K\otimes\F_p$ for odd $p$: the triangle has $K\cong\Z/3$ and the star has $K=0$, and one exchange in $K_5$ leads from the invariant factors $5,5,5$ to $3,45$. With suitable weights the exchange preserves $K$, as in the theory of electrical networks. From a star to a triangle one divides by the sum of the three weights. From a triangle with the weights $w_1,w_2,w_3$ to a star one divides by each of them, and $K$ is preserved if $w_1w_2+w_2w_3+w_3w_1$ is a unit as well. We do not know how the $N[c,m]$ behave under such changes.
+
+\emph{Graphs that are not planar.} Noble and Royle report that the smallest graphs without the LV property have $15$ edges and are the seven graphs of the Petersen family, which contains $K_6$ and the Petersen graph. They also show a graph that can be embedded in space without linked cycles and that does not have the LV property. For comparison, \eqref{eq:D} fails already for $K_5$, with $10$ edges.
+
+\emph{Matroids.} By \cite[Remark~26]{NobleRoyle} the LV property holds for all $\Delta Y$-reducible binary matroids. These include the cycle matroids and the cocycle matroids of all $\Delta Y$-reducible graphs. Noble and Royle also state that the regular matroid $R_{10}$ is not $\Delta Y$-reducible but has the LV property. For \eqref{eq:D} the situation is different: it fails for $R_{10}$ and for the cocycle matroid of $K_5$ (Section~\ref{sec:matroids}).
+
+\emph{The numbers $\gamma_j$ at the prime $2$.} For $\Delta Y$-reducible graphs $2^{\,b-j}$ divides $\gamma_j$ by Corollary~\ref{cor:two}. For $j=1$ this is equivalent to \eqref{eq:NR} for $k=1$, because $\gamma_1=f_1-2N[1,0]$, and $2^{\,b-2}$ divides $N[1,0]$ by Theorem~\ref{thm:forests}. For $j=2$ see Example~\ref{ex:lists}.
+
+\emph{Graphs on surfaces.} In Section~6 of their paper, Noble and Royle show that the natural extension of their theorem to orientable ribbon graphs, that is, to graphs on orientable surfaces, is false. Their counterexample has one vertex and $10$ edges, and they report that a computer search found none with fewer edges. Example~\ref{ex:torus} is a similar failure for \eqref{eq:D}.
+
+\subsection{Forests and duality}\label{sec:forestlit}
+The sources for the forest formula are given in Section~\ref{sec:forests}. That the minors of the Laplacian generate the products of the invariant factors is also standard \cite{Lorenzini}; a later paper of Lorenzini \cite{LorenziniSmith} is about the Smith normal form of Laplacians. Corrales and Valencia \cite{CorralesValencia} study the \emph{critical ideals} of a graph. According to the review in zbMATH these are the ideals of minors of the matrix that arises from the Laplacian if the degrees are replaced by variables, and they determine the sandpile group. So they are related to the Fitting ideals that we use. (We did not read the last two papers.) So Theorem~\ref{thm:forests} follows from two known facts. We did not find the statement itself in the literature. The matrix-tree theorem for all minors is due to Chaiken \cite{Chaiken}; see also Moon \cite{Moon}.
+
+The formula of Liu and Chow is also stated by Tang and Zhang \cite[Part~II, Section~2.2.1]{TangZhang}, where we read it. The duality between forests of a planar graph and connected spanning subgraphs of its dual is due to Liu and Chow \cite{LiuChowPlanar}, as far as we know. It is used by Myrvold \cite{Myrvold}, as quoted in Section~\ref{sec:duality}, and by Kassel, Kenyon and Wu \cite{KasselKenyonWu}, who also mention derivatives of the Tutte polynomial at $(1,1)$. We found no statement on divisibility there. Chow \cite{ChowCyclomatic} counts the spanning subgraphs of a general graph with a given number of independent cycles. Kassel and L\'evy \cite{KasselLevy} study random subgraphs from the same two families, the spanning forests with a given number of components and the connected spanning subgraphs with a given number of independent cycles, and show how the two families are dual to each other. We know this only from the summary, which does not mention divisibility.
+
+\subsection{Characterisations of planar graphs}\label{sec:planarlit}
+The classical algebraic characterisation is Whitney's \cite{Whitney}: a graph is planar if and only if the dual of its cycle matroid is the cycle matroid of a graph. A well-known later one is due to Colin de Verdi\`ere \cite{ColindeVerdiere}. We did not read the paper and state the criterion from memory: a graph is planar if and only if its invariant $\mu(G)$, which is defined by multiplicities of eigenvalues of certain symmetric matrices, is at most $3$. We mention three others that are about abstract graphs, as Theorem~\ref{thm:planarity} is.
+\begin{itemize}
+\item Smith, Traldi and Watkins \cite[Theorem~3]{SmithTraldiWatkins} consider the \emph{dual Laplacian matrices} of a graph $G$ with $m$ edges and $b$ bridges. The reduced ones are Gram matrices of the lattice of integral flows, so their cokernel is isomorphic to $K(G)$. They prove: ``The trace of an unreduced dual Laplacian matrix of $G$ is an even integer, greater than or equal to $2(m-b)$'', and ``$G$ is planar if and only if $G$ has an unreduced dual Laplacian matrix whose trace is equal to $2(m-b)$.'' They explain how this is related to MacLane's criterion \cite{MacLane}: a graph is planar if and only if its cycle space over $\F_2$ has a basis in which each edge occurs at most twice.
+\item Archdeacon, Bonnington and Little \cite{ArchdeaconBonningtonLittle} characterise planar graphs by families of closed walks that cover each edge twice, in terms of the cycle, cocycle and bicycle spaces over $\F_2$. (We know this only from the abstract.)
+\item Bu and Pan \cite[Theorem~1.2]{BuPan} consider a connected graph $G$ with $m$ edges and square matrices $[M\,|\,N]$ of size $m$. Here $M$ is the incidence matrix of $G$ for some orientation, with one row for each edge, without one column. The matrix $N$ is any matrix in which each row has at most one entry $1$, at most one entry $-1$, and otherwise zeros. The \emph{excess} $\varepsilon(G)$ is the number of spanning trees minus the largest determinant of such a matrix; for a graph that is not connected one adds the excesses of the components. They prove: ``Let $G$ be a graph. Then $\varepsilon(G)=0$, if $G$ is planar, $\ge18$, otherwise.'' The value $18$ is attained by $K_{3,3}$. For a connected plane graph they take for $N$ the incidence matrix of the dual graph without one column \cite[Lemma~4.1]{BuPan}; they remark that this case also follows from a theorem of Maurer \cite{Maurer} and MacLane's criterion.
+
+For a connected plane graph and this choice of $N$ the cokernel of $[M\,|\,N]$ is isomorphic to $K(G)$. Indeed, the transposed matrix $M^{\mathsf T}$ maps $\Z^E$ onto $\Z^r$, and its kernel is the group of integral cycles. This group is generated by the boundaries of the faces, so it is the image of $N$. Hence $M^{\mathsf T}$ induces an isomorphism from $\Z^E/(\operatorname{im}M+\operatorname{im}N)$ to $\Z^r/M^{\mathsf T}M\Z^r$, and $M^{\mathsf T}M$ is the reduced Laplacian.
+\end{itemize}
+Other characterisations with the sandpile group are about \emph{ribbon graphs}, that is, graphs with a cyclic order of the edges at each vertex.
+\begin{itemize}
+\item Chan, Church and Grochow \cite[Theorem~2]{ChanChurchGrochow}: the action of the sandpile group on the spanning trees of a connected ribbon graph by rotor-routing does not depend on the base vertex if and only if the ribbon graph is planar.
+\item Baker and Wang \cite{BakerWang}: the same holds for the Bernardi action, and for planar ribbon graphs the two actions agree. (We quote this from \cite{Ding}.)
+\item Ding \cite[Theorem~1.2]{Ding}: for a connected ribbon graph without loops and multiple edges that is not planar, the two actions do not agree for some vertex. Ding reports that Shokrieh and Wright \cite{ShokriehWright} proved the same conjecture independently.
+\item Merino, Moffatt and Noble \cite[Corollary~6.5]{MerinoMoffattNoble}: the critical group of a connected map is isomorphic to the critical group of its underlying graph if and only if the map is plane.
+\end{itemize}
+Theorem~\ref{thm:planarity} differs from all of these in two ways. It uses a divisibility between a number of subgraphs and invariant factors. And it is a condition on a family of graphs $G'$ and not on $G$ alone; this is necessary, because $K_{3,3}$ satisfies the divisibility. The criterion of Bu and Pan is closest in form, because it also uses a number of subgraphs. But it is an inequality between integers for $G$ alone, and it detects $K_{3,3}$ directly. We do not see how to derive one of the two criteria from the other. Both proofs use Wagner's theorem to reduce to $K_5$ and $K_{3,3}$.
+
+\subsection{Other results at special points}
+Kirchhoff's theorem \cite{Kirchhoff} is the case $(0,0)$ of \eqref{eq:D}. Berman \cite{Berman} proved that the number of bicycles divides the number of spanning trees, which is the case $k=0$ of \eqref{eq:NR} for all graphs. Rosenstiehl and Read \cite{RosenstiehlRead} showed that $T_G(-1,-1)=\pm2^b$. For the prime $3$ see Section~\ref{sec:three}. Merino's theorem \cite{Merino} is used in Remark~\ref{rem:merino}; the relation between chip-firing and the critical group is due to Biggs \cite{BiggsChip,BiggsGrowth}. Clancy, Leake and Payne \cite{ClancyLeakePayne} give examples which show that the Tutte polynomial does not determine the group $K$, and that $K$ does not determine the Tutte polynomial. So \eqref{eq:D} is a relation between two invariants that do not determine each other.

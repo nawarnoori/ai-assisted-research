@@ -1,0 +1,79 @@
+\section{Closed braids that act trivially at \texorpdfstring{$t=-1$}{t=-1}}\label{sec:trivial}
+
+To prove that the bounds of Theorem~\ref{thm:X} are attained we need links with infinite $H$ for which we can compute the first coefficient that is not forced to be $0$. In this section we compute it for the closures of certain braids. We keep the notation of Sections~\ref{sec:symbols} and~\ref{sec:tensor}, with $n=2j+1$ strands.
+
+\subsection{Two full twists on five strands}
+Let $\mathsf c=(\sigma_1\sigma_2\sigma_3\sigma_4)^{10}$. This is the square of the full twist on five strands. The maps \eqref{eq:transvection} are the rules for Fox colourings (Section~\ref{sec:action}). By the computation in the proof of Lemma~\ref{lem:torusH}(b), which holds for every odd number of strands, $\mathsf c$ does not change any list of five colours. So $b^0(\mathsf c)=1$, and $S_{\mathsf c}=F_{\mathsf c}\in\mathcal F$ by Lemma~\ref{lem:symbol}(c).
+
+\begin{lemma}\label{lem:block}
+Let $n=5$, and let $W_5=W$ be the module of rank $4$ with the basis $w_1,\dots,w_4$. Then $Q_{\mathsf c}=\Theta_{W_5}$, that is,
+\begin{equation}\label{eq:Qc}
+Q_{\mathsf c}(v,v';y,y')=4\bigl(\langle v,y\rangle\langle v',y'\rangle-\langle v,y'\rangle\langle v',y\rangle\bigr)+8\,\langle v,v'\rangle\langle y,y'\rangle\qquad(v,v',y,y'\in W),
+\end{equation}
+and $Q_{\mathsf c}$ is $0$ if one of its first two arguments is $\alt$ or one of its last two arguments is $f_0$. Consequently
+\[
+\symb(S_{\mathsf c})=1+x\,\Theta_{W_5}+\tfrac12x^2\,\Theta_{W_5}^2 .
+\]
+\end{lemma}
+\begin{proof}
+Since $b^0(\mathsf c)=1$, we have $S_{\mathsf c}=F_{\mathsf c}$ and $\symb(S_{\mathsf c})=\exp(x\,Q_{\mathsf c})$ by Lemma~\ref{lem:Q}. So the last statement follows from $Q_{\mathsf c}=\Theta_{W_5}$ and $\Theta_{W_5}^3=0$.
+
+\emph{Step 1: $Q_{\mathsf c}$ is invariant under $b^0(\beta)$ for every braid $\beta$ on five strands.} The braid $\mathsf c$ is central, and $Q$ depends only on the braid and not on the word (see the text after Lemma~\ref{lem:Q}). So \eqref{eq:cocycle} gives $Q_{\mathsf c}+Q_\beta=Q_{\mathsf c\beta}=Q_{\beta\mathsf c}=Q_\beta+b^0(\beta)Q_{\mathsf c}$.
+
+\emph{Step 2: $Q_{\mathsf c}$ lives on $W$.} All vectors are fixed by $b^0(\mathsf c)=1$. So Lemma~\ref{lem:curvature}(c), over $\Q$, says that $Q_{\mathsf c}$ is $0$ if one of the first two arguments is $\alt$ or one of the last two is $f_0$. Since $M=W\oplus\Z f_0$ and every form in $M^*$ is $\langle v,\cdot\rangle+k\,\alt$ with $v\in W$ and $k\in\Z$, the element $Q_{\mathsf c}$ is determined by its values for $v,v',y,y'\in W$. So we can regard it as an element of $\Lambda^2W\otimes\Lambda^2W^*$.
+
+\emph{Step 3: the invariants.} We work over $\Q$. By Step~1, $Q_{\mathsf c}$ is fixed by the $k$-th powers of the maps $b_i^0$ for all integers $k$. The $k$-th power is $y\mapsto y-k\langle w_i,y\rangle w_i$, so this is a condition that is polynomial in $k$. Hence $Q_{\mathsf c}$ is annihilated by the operators $y\mapsto\langle w_i,y\rangle w_i$, that is, by the elements $w_i^2$ of the Lie algebra $\mathfrak{sp}(W)$. Here we identify $\mathfrak{sp}(W)$ with the symmetric square $S^2(W)$, whose bracket is
+\[
+\{ab,a'b'\}=\langle a,a'\rangle bb'+\langle a,b'\rangle ba'+\langle b,a'\rangle ab'+\langle b,b'\rangle aa'
+\]
+up to a constant factor. So $\{w_i^2,w_{i+1}^2\}$ is a non-zero multiple of $w_iw_{i+1}$, and $\{w_iw_k,w_{k+1}^2\}$ is a non-zero multiple of $w_iw_{k+1}$ for $i<k$. So the $w_i^2$ generate $\mathfrak{sp}(W)=\mathfrak{sp}_4$, and $Q_{\mathsf c}$ is invariant under $\mathfrak{sp}_4$. The representation $\Lambda^2W$ of $\mathfrak{sp}_4$ is the sum of the trivial representation and an irreducible one of dimension $5$. So the invariants in $\Lambda^2W\otimes\Lambda^2W^*$ have dimension $2$. The two functions
+\[
+\langle v,y\rangle\langle v',y'\rangle-\langle v,y'\rangle\langle v',y\rangle\qquad\text{and}\qquad\langle v,v'\rangle\langle y,y'\rangle
+\]
+are invariant and linearly independent. So $Q_{\mathsf c}$ is $q_1$ times the first one plus $q_2$ times the second one, with numbers $q_1$ and $q_2$.
+
+\emph{Step 4: the identity of Bianchi.} We apply Lemma~\ref{lem:curvature}(b) to a symplectic basis $k_1,k_2,k_3,k_4$ of $W$ with $\langle k_1,k_2\rangle=\langle k_3,k_4\rangle=1$, for which the other products are $0$. We have
+\[
+Q_{\mathsf c}(k_1,k_2;k_3,k_4)=q_2,\qquad Q_{\mathsf c}(k_2,k_3;k_1,k_4)=-q_1,\qquad Q_{\mathsf c}(k_3,k_1;k_2,k_4)=-q_1 .
+\]
+The second value comes from $\langle k_2,k_1\rangle\langle k_3,k_4\rangle=-1$, and the third one from $-\langle k_3,k_4\rangle\langle k_1,k_2\rangle=-1$. The sum of the three values is $0$. So $q_2=2q_1$.
+
+\emph{Step 5: the trace.} An element of $\Lambda^2M\otimes\Lambda^2M^*$ is an operator on $\Lambda^2M$. The operator that belongs to $\pi_i$ maps $e_i\wedge e_{i+1}$ to itself and all other products of two basis vectors to $0$. So its trace is $1$, and the trace does not change under the action of $b^0(\beta)$. The word $\mathsf c$ has $40$ letters, all of them positive. So by \eqref{eq:cocycle} the trace of $Q_{\mathsf c}$ is $40$. On the other hand, the first function above belongs to the identity of $\Lambda^2W$, which has the trace $6$. For the second one let $a_1,b_1,a_2,b_2$ be a symplectic basis. It belongs to $e_Uf_U$ for $U=W$, and its trace is the number of pairs $(a_i,b_i)$, that is, $2$. So $6q_1+2q_2=40$. With $q_2=2q_1$ this gives $q_1=4$ and $q_2=8$, which is \eqref{eq:Qc}.
+
+\emph{Step 6: comparison.} Write $\vartheta_W=\sum_if_if_i^*$ with the basis $f_1,\dots,f_4=a_1,b_1,a_2,b_2$ and its dual basis. Then $\vartheta_W^2=\sum_{i,k}f_if_kf_k^*f_i^*$. By \eqref{eq:function} and the formula of Cauchy and Binet, $\vartheta_W^2$ is the function $2\bigl(\langle v,y\rangle\langle v',y'\rangle-\langle v,y'\rangle\langle v',y\rangle\bigr)$; the factor $2$ arises because each pair $\{i,k\}$ occurs twice. In the same way $e_Wf_W=\sum_{i,k}a_ib_i\,b_k^*a_k^*$ is the function $\langle v,v'\rangle\langle y,y'\rangle$, because $\sum_i(\langle v,a_i\rangle\langle v',b_i\rangle-\langle v,b_i\rangle\langle v',a_i\rangle)=\langle v,v'\rangle$ and $\sum_k(a_k^*(y)b_k^*(y')-b_k^*(y)a_k^*(y'))=\langle y,y'\rangle$. So $Q_{\mathsf c}=2\vartheta_W^2+8e_Wf_W=\Theta_{W_5}$.
+\end{proof}
+
+This lemma was first found and checked by computer. The checks are now only a confirmation (Section~\ref{sec:testsX}).
+
+Since $\Theta_{W_5}^3=0$, the right side is $\exp(x\,\Theta_{W_5})$. For $n>5$ we use $\mathsf c$ on five neighbouring strands $l,\dots,l+4$. Then $S_{\mathsf c}$ involves only $e_l,\dots,e_{l+4}$, and $\symb(S_{\mathsf c})=\exp(x\,\Theta_{U})$, where $U$ is the span of $w_l,\dots,w_{l+3}$. (The forms $a_i^*$ and $b_i^*$ are combinations of $\langle w_l,\cdot\rangle,\dots,\langle w_{l+3},\cdot\rangle$, so they are the same for five strands and for $n$ strands.)
+
+\subsection{The first coefficient}
+Let $\Lambda^{2j}(W)$ be the $2j$-th exterior power. It is isomorphic to $\Z$; let $\omega$ be a generator. Let $M^\perp\subset M^*$ be the module of the forms that vanish on $f_0$, and let $\omega^*$ be a generator of $\Lambda^{2j}(M^\perp)\cong\Z$. For symplectic submodules $U$ the element $\Theta_U$ lies in the subalgebra generated by $W$ and $M^\perp$. In this subalgebra the part of degree $2j$ in $W$ and in $M^\perp$ is $\Z\,\omega\omega^*$. For an element $Z$ of the subalgebra we call the integer $q$ for which this part of $Z$ is $q\,\omega\omega^*$ the \emph{top coefficient} of $Z$. It is defined up to a sign that does not depend on $Z$.
+
+\begin{proposition}\label{prop:top}
+Let $j\ge2$ and $n=2j+1$. Let $\beta=\prod_{\mu}g_\mu\,\mathsf c_\mu^{\varepsilon_\mu}\,g_\mu^{-1}$ be a finite product, where the $g_\mu$ are braids on $n$ strands, $\varepsilon_\mu\in\{1,-1\}$, and $\mathsf c_\mu$ is the braid $\mathsf c$ on five neighbouring strands, with the module $U_\mu$. Put $W_\mu=b^0(g_\mu)(U_\mu)$. Let $L$ be the closure of $\beta$. Then $H\cong\Z^{2j}$, so $d_p(L)=2j$ for every prime $p$. Moreover $c_0=\dots=c_{j-1}=0$, and $c_j$ is, up to sign, the top coefficient of
+\[
+\exp\Bigl(\sum_\mu\varepsilon_\mu\,\Theta_{W_\mu}\Bigr).
+\]
+\end{proposition}
+\begin{proof}
+We have $b^0(\beta)=1$. So every list of $n$ colours is a Fox colouring of the closure of $\beta$, and Lemma~\ref{lem:colourings-H} gives $\Hom(H\oplus\Z,B)\cong B^n$ for every abelian group $B$. Hence $H\cong\Z^{n-1}$.
+
+By Lemma~\ref{lem:symbol}(c), $S_{g_\mu}=F\,\Lambda(g)$ with $g=b^0(g_\mu)$ and $F,F^{-1}\in\mathcal F$. So
+\[
+S_{g_\mu}S_{\mathsf c_\mu}^{\varepsilon_\mu}S_{g_\mu}^{-1}=F\cdot\Lambda(g)S_{\mathsf c_\mu}^{\varepsilon_\mu}\Lambda(g)^{-1}\cdot F^{-1}.
+\]
+Since the symbols commute, $F$ and $F^{-1}$ do not change the symbol. By Lemma~\ref{lem:block} the symbol of $S_{\mathsf c_\mu}^{\varepsilon_\mu}$ is $\exp(\varepsilon_\mu x\,\Theta_{U_\mu})$; for $\varepsilon_\mu=-1$ note that $S_{\mathsf c_\mu}^{-1}\in\mathcal F$ and that $\symb$ is a homomorphism. The map $g$ changes $\Theta_{U_\mu}$ into $\Theta_{W_\mu}$. So $S_\beta\in\mathcal F$ and
+\begin{equation}\label{eq:sigmabeta}
+\symb(S_\beta)=\exp\Bigl(x\sum_\mu\varepsilon_\mu\,\Theta_{W_\mu}\Bigr).
+\end{equation}
+
+Now we use Lemma~\ref{lem:trace}. Let $I,J\subset\{1,\dots,n\}$ and $\Omega\subset\{2,\dots,n\}$. The coefficient of $e_\Omega$ in $e_I\wedge\iota_J(e_\Omega)$ is $1$ if $I=J\subset\Omega$, and it is $0$ in all other cases. So
+\begin{equation}\label{eq:traceP}
+\sum_{\Omega\subset\{2,\dots,n\}}t^{|\Omega|}\,\plat\Omega{e_I\iota_J|\Omega}=
+\begin{cases}t^{|I|}\,x^{2j-|I|}&\text{if }I=J\subset\{2,\dots,n\},\\0&\text{otherwise,}\end{cases}
+\end{equation}
+because $\sum_{\Omega\supset I}t^{|\Omega|}=t^{|I|}(1+t)^{2j-|I|}$. A term $x^k\,e_I\iota_I$ of $S_\beta$ has $|I|\le\min(2k,2j)$. So it contributes to the sum in Lemma~\ref{lem:trace} only in degrees at least $k+2j-\min(2k,2j)$ in $x$. This number is $2j-k$ for $k\le j$ and $k$ for $k\ge j$. So it is at least $j$, with equality only for $k=j$, and then a contribution to $x^j$ needs $|I|=2j$, that is, $I=\{2,\dots,n\}$. By Lemma~\ref{lem:trace} the series $\sum_ic_ix^i$ is equal to this sum up to a factor $\pm t^i$. So $c_0=\dots=c_{j-1}=0$, and $c_j$ is, up to sign, the coefficient of $x^j\,e_I\iota_I$ in $S_\beta$ for $I=\{2,\dots,n\}$, because $t^{2j}=1$ at $x=0$. This operator has $2j$ pairs, so by \eqref{eq:sigmabeta} its coefficient is the coefficient of $e_I\iota_I$ in the part $q\,\omega\omega^*$ of $\exp(\sum_\mu\varepsilon_\mu\Theta_{W_\mu})$, where $q$ is the top coefficient.
+
+It remains to see that the coefficient of $e_2\wedge\dots\wedge e_n$ in $\omega$ and the coefficient of $e_2^*\wedge\dots\wedge e_n^*$ in $\omega^*$ are $\pm1$. The first one is $\pm1$ because $M=W\oplus\Z e_1$, as $e_1$ has the alternating sum $1$; so the projection along $e_1$ maps $W$ isomorphically to the span of $e_2,\dots,e_n$. The second one is $\pm1$ because $M=\Z f_0\oplus\Z e_2\oplus\dots\oplus\Z e_n$, as the first coordinate of $f_0$ is $1$; so the restriction maps $M^\perp$ isomorphically to the dual module of the span of $e_2,\dots,e_n$.
+\end{proof}

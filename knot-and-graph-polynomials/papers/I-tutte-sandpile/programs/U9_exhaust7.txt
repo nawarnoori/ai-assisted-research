@@ -1,0 +1,11 @@
+words of length <= 7: 37433
+drawings of connected graphs 19510 (loops 14728, bridges 6062, parallel edges 1098)
+Prop 5: 19510  determinant formula: 6036  Prop 9: 9755  Prop 8/1: 9755 (coefficients with a proper ideal 2092)
+Theorem A: graphs 9755, pairs (c,m), c+m>=1, with a proper ideal 0, of these N nonzero: c+m=1 0, c+m>=2 0
+FAILURES 0
+rooted connected multigraphs with <=4 edges: 103, occurring as drawings: 21
+  not met: (3, [(0, 0), (0, 0), (0, 1), (1, 2)])
+  not met: (3, [(0, 0), (0, 1), (0, 2)])
+  not met: (4, [(0, 1), (0, 2), (1, 1), (1, 3)])
+  not met: (4, [(0, 1), (1, 2), (1, 3), (2, 3)])
+  not met: (2, [(0, 0), (0, 1), (1, 1), (1, 1)])

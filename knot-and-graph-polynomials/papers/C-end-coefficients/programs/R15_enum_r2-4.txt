@@ -1,0 +1,36 @@
+r=2 n=2 mode=0 mindeg=2 Ysystems=1 nodes=2 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=2 n=3 mode=0 mindeg=2 Ysystems=2 nodes=16 sets=1 iso=1 max|f|=2 graphs_at_max=1 max|X|=3 by|X|(sets,max)=[(3, (1, 2))] t=0.0s
+r=2 n=4 mode=0 mindeg=2 Ysystems=3 nodes=92 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=2 n=5 mode=0 mindeg=2 Ysystems=6 nodes=607 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+TOTAL r=2 different graphs=1 max|f|=2
+r=3 n=3 mode=0 mindeg=2 Ysystems=2 nodes=16 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=3 n=4 mode=0 mindeg=2 Ysystems=3 nodes=130 sets=3 iso=2 max|f|=2 graphs_at_max=1 max|X|=5 by|X|(sets,max)=[(4, (1, 1)), (5, (2, 2))] t=0.0s
+r=3 n=5 mode=0 mindeg=2 Ysystems=6 nodes=1311 sets=2 iso=1 max|f|=3 graphs_at_max=1 max|X|=5 by|X|(sets,max)=[(5, (2, 3))] t=0.0s
+r=3 n=6 mode=0 mindeg=2 Ysystems=12 nodes=11111 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=3 n=7 mode=0 mindeg=2 Ysystems=27 nodes=85947 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+TOTAL r=3 different graphs=3 max|f|=3
+r=4 n=4 mode=0 mindeg=2 Ysystems=3 nodes=130 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=4 n=5 mode=0 mindeg=2 Ysystems=6 nodes=1672 sets=22 iso=5 max|f|=3 graphs_at_max=1 max|X|=7 by|X|(sets,max)=[(5, (5, 3)), (6, (12, 0)), (7, (5, 1))] t=0.0s
+r=4 n=6 mode=0 mindeg=2 Ysystems=12 nodes=19636 sets=25 iso=7 max|f|=4 graphs_at_max=1 max|X|=7 by|X|(sets,max)=[(6, (20, 4)), (7, (5, 3))] t=0.0s
+r=4 n=7 mode=0 mindeg=2 Ysystems=27 nodes=220536 sets=5 iso=3 max|f|=5 graphs_at_max=1 max|X|=7 by|X|(sets,max)=[(7, (5, 5))] t=0.0s
+r=4 n=8 mode=0 mindeg=2 Ysystems=65 nodes=2218617 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=4 n=9 mode=0 mindeg=2 Ysystems=175 nodes=20971219 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.5s
+TOTAL r=4 different graphs=15 max|f|=5
+r=2 n=2 mode=1 mindeg=2 Ysystems=1 nodes=1 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=2 n=3 mode=1 mindeg=2 Ysystems=2 nodes=8 sets=1 iso=1 max|f|=2 graphs_at_max=1 max|X|=3 by|X|(sets,max)=[(3, (1, 2))] t=0.0s
+r=2 n=4 mode=1 mindeg=2 Ysystems=3 nodes=11 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=2 n=5 mode=1 mindeg=2 Ysystems=6 nodes=22 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+TOTAL r=2 different graphs=1 max|f|=2
+r=3 n=3 mode=1 mindeg=2 Ysystems=2 nodes=8 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=3 n=4 mode=1 mindeg=2 Ysystems=3 nodes=22 sets=3 iso=2 max|f|=2 graphs_at_max=1 max|X|=5 by|X|(sets,max)=[(4, (1, 1)), (5, (2, 2))] t=0.0s
+r=3 n=5 mode=1 mindeg=2 Ysystems=6 nodes=49 sets=2 iso=1 max|f|=3 graphs_at_max=1 max|X|=5 by|X|(sets,max)=[(5, (2, 3))] t=0.0s
+r=3 n=6 mode=1 mindeg=2 Ysystems=12 nodes=72 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=3 n=7 mode=1 mindeg=2 Ysystems=27 nodes=149 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+TOTAL r=3 different graphs=3 max|f|=3
+r=4 n=4 mode=1 mindeg=2 Ysystems=3 nodes=22 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=4 n=5 mode=1 mindeg=2 Ysystems=6 nodes=121 sets=22 iso=5 max|f|=3 graphs_at_max=1 max|X|=7 by|X|(sets,max)=[(5, (5, 3)), (6, (12, 0)), (7, (5, 1))] t=0.0s
+r=4 n=6 mode=1 mindeg=2 Ysystems=12 nodes=219 sets=25 iso=7 max|f|=4 graphs_at_max=1 max|X|=7 by|X|(sets,max)=[(6, (20, 4)), (7, (5, 3))] t=0.0s
+r=4 n=7 mode=1 mindeg=2 Ysystems=27 nodes=332 sets=5 iso=3 max|f|=5 graphs_at_max=1 max|X|=7 by|X|(sets,max)=[(7, (5, 5))] t=0.0s
+r=4 n=8 mode=1 mindeg=2 Ysystems=65 nodes=643 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+r=4 n=9 mode=1 mindeg=2 Ysystems=175 nodes=1457 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.0s
+TOTAL r=4 different graphs=15 max|f|=5

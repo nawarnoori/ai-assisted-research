@@ -1,0 +1,767 @@
+ok  TauCeti.Data.Int.Cast.Basic 2s
+ok  TauCeti.Data.Setoid.Basic 2s
+ok  TauCeti.GroupTheory.GroupAction.Closure 2s
+ok  TauCeti.Algebra.Group.Action.End 2s
+ok  TauCeti.Algebra.Group.NormalizerQuotient.Basic 3s
+ok  TauCeti.GroupTheory.GroupAction.Free 1s
+ok  TauCeti.Data.Finsupp.Multiset 1s
+ok  TauCeti.GroupTheory.Perm.Centralizer 1s
+ok  TauCeti.Data.Sym.Basic 1s
+ok  TauCeti.GroupTheory.Perm.Basic 3s
+ok  TauCeti.GroupTheory.Perm.WreathProduct.Basic 3s
+ok  TauCeti.Data.Finset.Iterate 1s
+ok  TauCeti.Data.Fin.Basic 6s
+ok  TauCeti.GroupTheory.GroupAction.Orbit.Closure 1s
+ok  TauCeti.GroupTheory.Perm.Cycle.Reversal 1s
+ok  TauCeti.Algebra.GroupAction.OrbitRelQuotient 4s
+ok  TauCeti.GroupTheory.GroupAction.Orbit.Finset 1s
+ok  TauCeti.GroupTheory.Perm.Partition 2s
+ok  TauCeti.LinearAlgebra.Matrix.ExtendLast 1s
+ok  TauCeti.Logic.Function.Update 1s
+ok  TauCeti.Combinatorics.PermutationTriple.Basic 2s
+ok  TauCeti.Algebra.TemperleyLieb.Basic 3s
+ok  TauCeti.GroupTheory.Coxeter.Basic 1s
+ok  TauCeti.Logic.Relation 1s
+ok  TauCeti.GroupTheory.Perm.ComputedCycleType 1s
+ok  TauCeti.GroupTheory.Coxeter.Matrix 1s
+ok  TauCeti.GroupTheory.Perm.OrbitCount.Basic 2s
+ok  TauCeti.GroupTheory.Coxeter.Artin 1s
+ok  TauCeti.Algebra.TemperleyLieb.Tower 2s
+ok  TauCeti.Algebra.BigOperators.Finset.PartialSum 1s
+ok  TauCeti.Logic.Equiv.Fin.Basic 1s
+ok  TauCeti.Algebra.Polynomial.Laurent.Basic 2s
+ok  TauCeti.Combinatorics.PermutationTriple.CycleData 1s
+ok  TauCeti.GroupTheory.Perm.SigmaCongr 1s
+ok  TauCeti.GroupTheory.Perm.OrbitCount.FinRotate 1s
+ok  TauCeti.Algebra.TemperleyLieb.Trace.Basic 1s
+ok  TauCeti.GroupTheory.Perm.SwapFactors 3s
+ok  TauCeti.Data.List.Rotate 1s
+ok  TauCeti.Data.List.Swap 2s
+ok  TauCeti.Algebra.BigOperators.Fin 2s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Basic 2s
+ok  TauCeti.Algebra.Polynomial.Laurent.Coeff 1s
+ok  TauCeti.Combinatorics.Enumerative.PerfectMatching 3s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.Word 2s
+ok  TauCeti.GroupTheory.SpecificGroups.Braid.HeckeSkein 2s
+ok  TauCeti.Algebra.TemperleyLieb.MarkovTrace 4s
+ok  TauCeti.GroupTheory.Perm.SumCongr 4s
+ok  TauCeti.KnotTheory.Markov.Basic 1s
+ok  TauCeti.Combinatorics.Enumerative.PerfectMatching.ExteriorPairing 1s
+ok  TauCeti.Combinatorics.PermutationTriple.DisjointSum 1s
+ok  TauCeti.KnotTheory.PDCode.Basic 3s
+ok  TauCeti.KnotTheory.Markov.Skein 2s
+ok  TauCeti.KnotTheory.PDCode.SmoothingPairing 1s
+ok  TauCeti.Combinatorics.PermutationTriple.OrbitDecomposition.Basic 1s
+ok  TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic 1s
+ok  TauCeti.KnotTheory.PDCode.Components 2s
+ok  TauCeti.KnotTheory.TemperleyLieb 3s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reconnect 1s
+ok  TauCeti.KnotTheory.PDCode.Planar 1s
+ok  TauCeti.KnotTheory.BraidWord.PDCode 3s
+ok  TauCeti.KnotTheory.PDCode.Kauffman 2s
+ok  TauCeti.KnotTheory.BraidWord.Components 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Basic 1s
+ok  TauCeti.KnotTheory.BraidWord.Relabel 1s
+ok  TauCeti.KnotTheory.PDCode.ResolvedCircle.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.Circle 1s
+ok  TauCeti.KnotTheory.PDCode.RotateCrossing 1s
+ok  TauCeti.KnotTheory.BraidWord.ClosingArcs 2s
+ok  TauCeti.KnotTheory.PDCode.ResolvedCircle.Adjacent 2s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Circle 2s
+ok  TauCeti.KnotTheory.PDCode.ChangeCrossing 2s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.DisjointUnion.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Two.Basic 4s
+ok  TauCeti.KnotTheory.PDCode.ResolvedCircle.Saddle 4s
+ok  TauCeti.KnotTheory.PDCode.DisjointUnion.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.One.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Oriented.DisjointUnion 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Two.Circles 4s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Circles 2s
+ok  TauCeti.KnotTheory.PDCode.VertexResolution 6s
+ok  TauCeti.KnotTheory.BraidWord.DoubleCrossing.Basic 2s
+ok  TauCeti.KnotTheory.BraidWord.DoubleCrossing.ExternalArcs 1s
+ok  TauCeti.KnotTheory.PDCode.CrossingInsertion 7s
+ok  TauCeti.KnotTheory.BraidWord.CrossinglessComponents 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Basic 19s
+ok  TauCeti.KnotTheory.PDCode.Oriented.CrossingInsertion 1s
+ok  TauCeti.KnotTheory.PDCode.Trefoil 10s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Local 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.One.Planar 3s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Reidemeister.Three.Kauffman 5s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Basic 1s
+ok  TauCeti.KnotTheory.PDCode.ClaspInsertion.Basic 29s
+ok  TauCeti.KnotTheory.PDCode.ClaspInsertion.Planar 1s
+ok  TauCeti.KnotTheory.PDCode.Oriented.ClaspInsertion 2s
+ok  TauCeti.KnotTheory.PDCode.Jones.Basic 2s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence 1s
+ok  TauCeti.KnotTheory.PDCode.Jones.Skein 1s
+ok  TauCeti.KnotTheory.BraidWord.Cyclic 1s
+ok  TauCeti.KnotTheory.BraidWord.StrandIncl 2s
+ok  TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Orientation 2s
+ok  TauCeti.KnotTheory.BraidWord.Commute 2s
+ok  TauCeti.KnotTheory.BraidWord.CrossingInsertion 2s
+ok  TauCeti.KnotTheory.BraidWord.Stabilization 3s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Clasp 4s
+ok  TauCeti.KnotTheory.BraidWord.BraidRelation 5s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Face 1s
+ok  TauCeti.KnotTheory.BraidWord.ArtinEquivalence 1s
+ok  TauCeti.KnotTheory.BraidWord.Equivalence 1s
+ok  TauCeti.KnotTheory.BraidWord.FreeCancellation.Closure 1s
+ok  TauCeti.KnotTheory.Markov.Closure 1s
+ok  TauCeti.KnotTheory.BraidWord.Jones 1s
+ok  PaperB.Resolve 41s
+ok  PaperB.Tangle 22s
+ok  PaperB.Planar 21s
+/proj/src/PaperB/Planar.lean:68:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/proj/src/PaperB/Planar.lean:77:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/proj/src/PaperB/Planar.lean:104:21: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+
+ok  PaperB.Trace 22s
+ok  PaperB.Orient 22s
+/proj/src/PaperB/Orient.lean:64:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/proj/src/PaperB/Orient.lean:65:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/proj/src/PaperB/Orient.lean:283:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/proj/src/PaperB/Orient.lean:290:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+
+ok  PaperB.Modules 23s
+/proj/src/PaperB/Modules.lean:109:80: warning: This simp argument is unused:
+  r00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bas, bas0, mat3, Fin.sum_univ_three, Fin.sum_univ_two, mul_assoc, r010, r20, h0, h1, h2, h3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+ok  PaperB.Twist 6s
+ok  PaperB.Sign 5s
+ok  PaperB.Chi 8s
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/proj/src/PaperB/Chi.lean:93:76: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/proj/src/PaperB/Chi.lean:107:76: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/proj/src/PaperB/Chi.lean:124:59: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/proj/src/PaperB/Chi.lean:144:59: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+ok  PaperB.U 8s
+/proj/src/PaperB/U.lean:147:0: warning: automatically included section variable(s) unused in theorem `PaperB.ev_zero`:
+  [CharP R 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP R 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/PaperB/U.lean:158:0: warning: automatically included section variable(s) unused in theorem `PaperB.ev_mono`:
+  [CharP R 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP R 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/proj/src/PaperB/U.lean:204:77: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+
+ok  PaperB.Component 4s
+/proj/src/PaperB/Component.lean:174:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/proj/src/PaperB/Component.lean:174:54: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+ok  PaperB.Jones 6s
+ok  PaperB.Main 6s
+/proj/src/PaperB/Main.lean:241:73: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_zero, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:241:82: warning: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:241:92: warning: This simp argument is unused:
+  invert_T
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:242:15: warning: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:242:62: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_zero, mul_one] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:250:73: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_zero, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:250:82: warning: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:250:92: warning: This simp argument is unused:
+  invert_T
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:251:15: warning: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:251:62: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_zero, mul_one] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:259:73: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_zero, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:259:82: warning: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:259:92: warning: This simp argument is unused:
+  invert_T
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:260:43: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:260:62: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_zero, mul_one] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:268:73: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_zero, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:268:82: warning: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:268:92: warning: This simp argument is unused:
+  invert_T
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:269:15: warning: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:269:62: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_zero, mul_one] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:277:82: warning: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:278:43: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:278:62: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_zero, mul_one] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:286:73: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_zero, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:286:82: warning: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:286:92: warning: This simp argument is unused:
+  invert_T
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:287:43: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:287:62: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_zero, mul_one] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:295:73: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_zero, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:295:82: warning: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:295:92: warning: This simp argument is unused:
+  invert_T
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:296:43: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:296:62: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_zero, mul_one] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:304:82: warning: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, invert_T, mul_add, add_mul,
+    ← T_add, add_zero, mul_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:305:43: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_one, one_mul] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:305:62: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, map_add, map_zero, invert_T, mul_add,
+    add_mul, ← T_add, add_zero, mul_zero, mul_one] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/proj/src/PaperB/Main.lean:322:35: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/PaperB/Main.lean:329:15: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+
+ok  PaperB.Count 6s
+/proj/src/PaperB/Count.lean:76:8: warning: `Finsupp.mapDomain_notin_range` has been deprecated: Use `Finsupp.mapDomain_of_notMem_range` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵u̵p̵p̵.̵m̵a̵p̵D̵o̵m̵a̵i̵n̵_̵n̵o̵t̵i̵n̵_̵r̵a̵n̵g̵e̵F̲i̲n̲s̲u̲p̲p̲.̲m̲a̲p̲D̲o̲m̲a̲i̲n̲_̲o̲f̲_̲n̲o̲t̲M̲e̲m̲_̲r̲a̲n̲g̲e̲
+/proj/src/PaperB/Count.lean:142:25: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/PaperB/Count.lean:142:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/PaperB/Count.lean:142:25: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/PaperB/Count.lean:142:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/PaperB/Count.lean:142:25: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/PaperB/Count.lean:142:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/PaperB/Count.lean:142:25: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/proj/src/PaperB/Count.lean:142:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/proj/src/PaperB/Count.lean:173:8: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+
+ok  PaperB.Check 3s
+@PaperB.bracket_closureCode : ∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ),
+  IsLeftRegular (↑a⁻¹ ^ 2 - ↑a ^ 2) →
+    ∀ {n : ℕ} (W : PaperB.TangleWord (n + 1)),
+      TauCeti.TemperleyLieb.jonesDelta a * PaperB.bracket a (PaperB.closureCode W) = (PaperB.tr a) (PaperB.wordTL a W)
+'PaperB.bracket_closureCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.exists_oriented : ∀ {m : ℕ} {W : PaperB.TangleWord m} {o : Fin m → Bool} {z : ℤ},
+  PaperB.Path W o o z → ∃ D, D.toPDCode = (PaperB.closureCode W).snd ∧ D.writhe = z
+'PaperB.exists_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.planar_closure : ∀ {m : ℕ} (w : TauCeti.BraidWord m), w.closure.IsPlanar
+'PaperB.planar_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.planar_closureCode : ∀ {m : ℕ} (W : PaperB.TangleWord m), (PaperB.closureCode W).snd.IsPlanar
+'PaperB.planar_closureCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.trace_knotWord : ∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ) (n : ℕ) (w : TauCeti.BraidWord 4),
+  (PaperB.act2 (TauCeti.TemperleyLieb.jonesDelta a)) ↑((TauCeti.TemperleyLieb.jones 4 a) w.toBraid) = 1 →
+    (PaperB.tr a) (PaperB.wordTL a (PaperB.knotWord n w)) =
+      -(↑a ^ 4 + ↑a⁻¹ ^ 4) * (-↑a ^ 3) ^ n +
+        (1 - ↑a⁻¹ ^ 4) * ↑a⁻¹ ^ n * (TauCeti.TemperleyLieb.jonesDelta a ^ 2 - 1) * (PaperB.chi a w.toBraid + 1)
+'PaperB.trace_knotWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.bracket_knot : ∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ) [CharP R 2],
+  IsLeftRegular (TauCeti.TemperleyLieb.jonesDelta a) →
+    ∀ (n : ℕ) (w : TauCeti.BraidWord 4),
+      (PaperB.act2 (TauCeti.TemperleyLieb.jonesDelta a)) ↑((TauCeti.TemperleyLieb.jones 4 a) w.toBraid) = 1 →
+        PaperB.bracket a (PaperB.closureCode (PaperB.knotWord n w)) =
+          TauCeti.TemperleyLieb.jonesDelta a * ↑a ^ (3 * n) +
+            ↑a⁻¹ ^ (n + 2) * (1 + TauCeti.TemperleyLieb.jonesDelta a ^ 2) * (1 + PaperB.chi a w.toBraid)
+'PaperB.bracket_knot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.chi_eq : ∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ) (g : TauCeti.BraidGroup 4),
+  PaperB.chi a g =
+    ∑ j,
+      PaperB.gram (TauCeti.TemperleyLieb.jonesDelta a) 0 j *
+        ((PaperB.act3 (TauCeti.TemperleyLieb.jonesDelta a)) ↑((TauCeti.TemperleyLieb.jones 4 a) g) - 1) j 1
+'PaperB.chi_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.exponentSum_of_mem : ∀ {g : TauCeti.BraidGroup 4},
+  g ∈ PaperB.N → (TauCeti.ArtinGroup.exponentSum (CoxeterMatrix.A (4 - 1))) g = 1
+'PaperB.exponentSum_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.path_knot : ∀ (n : ℕ) {w : TauCeti.BraidWord 4},
+  w.toBraid ∈ PaperB.N →
+    w.toBraid ∈ TauCeti.BraidGroup.pureSubgroup 4 →
+      PaperB.Path (PaperB.knotWord n w) PaperB.dirs PaperB.dirs (PaperB.knotWrithe n)
+'PaperB.path_knot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.UForm.mul : ∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ) {g h : TauCeti.BraidGroup 4} {μ ν : R},
+  PaperB.UForm a g μ → PaperB.UForm a h ν → PaperB.UForm a (g * h) (μ + ν)
+'PaperB.UForm.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.UForm.chi : ∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ) [CharP R 2] {g : TauCeti.BraidGroup 4} {μ : R},
+  PaperB.UForm a g μ → PaperB.chi a g = TauCeti.TemperleyLieb.jonesDelta a * μ
+'PaperB.UForm.chi' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.conj_zpow : ∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ) [CharP R 2] {g : TauCeti.BraidGroup 4} {μ : R},
+  PaperB.UForm a g μ →
+    ∀ (k : ℤ),
+      PaperB.UForm a (TauCeti.BraidGroup.sigma 0 ^ k * g * TauCeti.BraidGroup.sigma 0 ^ (-k))
+        (↑(PaperB.tUnit a ^ k) * μ)
+'PaperB.conj_zpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.uWord_eq : PaperB.uWord =
+  have y :=
+    have y :=
+      have y := [(0, 1), (2, -1), (1, -1), (2, 1), (0, -1), (2, 1), (0, -1)];
+      (0, 1) :: (2, -1) :: (1, -1) :: (2, 1) :: (0, -1) :: (1, 1) :: y;
+    have y := (2, -1) :: (0, 1) :: (2, -1) :: (1, -1) :: (0, 1) :: (2, -1) :: (1, 1) :: y;
+    (0, 1) :: (2, -1) :: (1, 1) :: (0, 1) :: (2, -1) :: (0, 1) :: y;
+  have y :=
+    have y := (0, 1) :: (2, -1) :: (0, 1) :: (2, -1) :: (0, 1) :: (2, -1) :: (1, -1) :: y;
+    (0, 1) :: (2, -1) :: (1, -1) :: (0, 1) :: (2, -1) :: (1, 1) :: y;
+  have y := (2, -1) :: (1, -1) :: (0, 1) :: (2, -1) :: (1, 1) :: (0, 1) :: (2, -1) :: y;
+  (2, 1) :: (0, -1) :: (1, 1) :: (0, 1) :: (2, -1) :: (0, 1) :: y
+'PaperB.uWord_eq' depends on axioms: [propext]
+PaperB.length_uWord : List.length PaperB.uWord = 52
+'PaperB.length_uWord' depends on axioms: [propext]
+PaperB.u_mem_N : PaperB.uWord.toBraid ∈ PaperB.N
+'PaperB.u_mem_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.u_pure : PaperB.uWord.toBraid ∈ TauCeti.BraidGroup.pureSubgroup 4
+'PaperB.u_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.mat_u : ∀ {R : Type u_1} [inst : CommRing R] [CharP R 2] (a : Rˣ),
+  PaperB.mat a PaperB.uWord.toBraid * PaperB.frame a =
+    PaperB.frame a *
+      PaperB.upper (↑a ^ 4 + ↑a⁻¹ ^ 4 + ↑a⁻¹ ^ 8 + ↑a⁻¹ ^ 16) (PaperB.muU a)
+        (↑a ^ 6 + ↑a ^ 2 + ↑a⁻¹ ^ 2 + ↑a⁻¹ ^ 6 + ↑a⁻¹ ^ 14 + ↑a⁻¹ ^ 22)
+'PaperB.mat_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.componentCount_eq_one : ∀ {n : ℕ},
+  n ≠ 0 → ∀ (D : TauCeti.PDCode n), D.kauffmanBracket 1 = 1 → D.componentCount = 1
+'PaperB.componentCount_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.chi_one_of_pure : ∀ {w : TauCeti.BraidWord 4},
+  w.toBraid ∈ TauCeti.BraidGroup.pureSubgroup 4 → PaperB.chi 1 w.toBraid = 0
+'PaperB.chi_one_of_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.jones_knot : ∀ (n : ℕ) {w : TauCeti.BraidWord 4},
+  w.toBraid ∈ PaperB.N →
+    w.toBraid ∈ TauCeti.BraidGroup.pureSubgroup 4 →
+      ∀ {x : PaperB.F2L},
+        PaperB.chi PaperB.A w.toBraid = PaperB.inA x →
+          ∃ D,
+            D.toPDCode = (PaperB.closureCode (PaperB.knotWord n w)).snd ∧
+              D.IsPlanar ∧
+                D.componentCount = 1 ∧
+                  D.writhe = PaperB.knotWrithe n ∧
+                    PaperB.modTwo D.jonesPolynomial = PaperB.inSquare (PaperB.formula n x)
+'PaperB.jones_knot' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.IsReduction.invert : ∀ {q : PaperB.F2L}, PaperB.IsReduction q → PaperB.IsReduction (LaurentPolynomial.invert q)
+'PaperB.IsReduction.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.chi_beta : ∀ (S : Finset ℤ),
+  PaperB.chi PaperB.A (PaperB.betaWord S).toBraid = PaperB.inA (PaperB.sumT S * PaperB.chiU)
+'PaperB.chi_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.isReduction_knot : ∀ (n : ℕ) (S : Finset ℤ),
+  PaperB.IsReduction (PaperB.formula n 0 + LaurentPolynomial.T (PaperB.jexp n - 4) * PaperB.f * PaperB.sumT S)
+'PaperB.isReduction_knot' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.f_eq : PaperB.f = (1 + LaurentPolynomial.T 1) ^ 4 * (1 + LaurentPolynomial.T 1 + LaurentPolynomial.T 2) ^ 2
+'PaperB.f_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.ref_table : PaperB.ref =
+  ![1, LaurentPolynomial.T 1 + LaurentPolynomial.T 3 + LaurentPolynomial.T 4,
+    LaurentPolynomial.T 2 + LaurentPolynomial.T 4 + LaurentPolynomial.T 5 + LaurentPolynomial.T 6 +
+      LaurentPolynomial.T 7,
+    LaurentPolynomial.T 1 + LaurentPolynomial.T 2 + LaurentPolynomial.T 4 + LaurentPolynomial.T 5 +
+      LaurentPolynomial.T 6,
+    LaurentPolynomial.T 3 + LaurentPolynomial.T 4 + LaurentPolynomial.T 7,
+    1 + LaurentPolynomial.T 1 + LaurentPolynomial.T 7,
+    1 + LaurentPolynomial.T 1 + LaurentPolynomial.T 2 + LaurentPolynomial.T 3 + LaurentPolynomial.T 5 +
+        LaurentPolynomial.T 6 +
+      LaurentPolynomial.T 7,
+    1 + LaurentPolynomial.T 2 + LaurentPolynomial.T 3 + LaurentPolynomial.T 5 + LaurentPolynomial.T 6]
+'PaperB.ref_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.table : ∀ (i : Fin 8),
+  (if PaperB.rowMirror i = true then LaurentPolynomial.invert (PaperB.ref i) else PaperB.ref i) =
+    PaperB.formula (PaperB.rowN i) 0 +
+      LaurentPolynomial.T (PaperB.jexp (PaperB.rowN i) - 4) * PaperB.f *
+        (List.map (fun k => LaurentPolynomial.T k) (PaperB.rowS i)).sum
+'PaperB.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.main_theorem : ∀ {q : PaperB.F2L}, PaperB.Allowed q → PaperB.IsReduction q
+'PaperB.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.ref_class : ∀ {i j : Fin 8} {g : PaperB.F2L}, PaperB.ref i = PaperB.ref j + PaperB.f * g → i = j
+'PaperB.ref_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.ncard_allowed : ∀ {a b : ℤ},
+  7 ≤ b - a → {q | PaperB.Allowed q ∧ PaperB.InRange a b q}.ncard = 2 ^ (b - a - 4).toNat
+'PaperB.ncard_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PaperB.corollary_lower : ∀ {a b : ℤ},
+  7 ≤ b - a → 2 ^ (b - a - 4).toNat ≤ {q | PaperB.IsReduction q ∧ PaperB.InRange a b q}.ncard
+'PaperB.corollary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperB.corollary_count : (∀ (q : PaperB.F2L), PaperB.IsReduction q → PaperB.Allowed q) →
+  ∀ {a b : ℤ}, 7 ≤ b - a → {q | PaperB.IsReduction q ∧ PaperB.InRange a b q}.ncard = 2 ^ (b - a - 4).toNat
+'PaperB.corollary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ALL OK 130 of 130
+exit=0

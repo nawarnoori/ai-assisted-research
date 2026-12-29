@@ -1,0 +1,822 @@
+% Paper 1, version of 24 December 2026. Not yet compiled: no LaTeX is installed on the laptop.
+% Open points before submission are listed in README.md in this folder.
+% The text between "BEGIN GENERATED" and "END GENERATED" is written by verify.py --write.
+% Do not edit those parts by hand.
+\documentclass[11pt,a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Arf}{\operatorname{Arf}}
+
+\title{The smallest knots with trivial Jones polynomial modulo 5}
+\author{Nawar Noori}
+% PLACEHOLDER: affiliation and address of the author, to be supplied.
+\address{[address to be supplied]}
+\date{Draft, 24 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+We exhibit a hyperbolic knot with $17$ crossings whose Jones polynomial is congruent to $1$
+modulo $5$. By a computation over Burton's census of prime knots with at most $19$
+crossings, it is the only such prime knot with at most $18$ crossings, and there are exactly
+three more with $19$ crossings. In the same range a Jones polynomial different from $1$ is
+congruent to $1$ modulo $m$ only for $m=2,3,4,5$; we give the number of knots in each case.
+That the $17$-crossing diagram has the stated property is also proved in the proof assistant
+Lean. We collect the conditions which classical evaluations impose on such knots, treat in
+the same way knots whose Jones polynomial is a single power of $t$ modulo $m$, and list $27$
+further knots for $m=5$ outside the census.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Whether the Jones polynomial $V_K(t)\in\Z[t^{\pm1}]$ distinguishes every non-trivial knot
+$K$ from the unknot is an open problem; see \cite[Section~1.4]{K3} for a recent account. The
+answer is positive for all knots with at most $24$ crossings \cite{TuzunSikora}. A related
+problem, studied by Eliahou and Fromentin \cite{EliahouFromentin} and by Pagel \cite{Pagel},
+concerns the Jones polynomial with coefficients reduced modulo an integer.
+
+\begin{definition}\label{def:trivial}
+Let $m\ge2$ be an integer. A knot $K$ is \emph{$m$-trivial} if $V_K\neq1$ and $m$ divides
+every coefficient of $V_K-1$. For a knot with $V_K\ne1$ let $g(K)$ be the greatest common
+divisor of the coefficients of $V_K-1$. Thus $K$ is $m$-trivial if and only if $m$ divides
+$g(K)$.
+\end{definition}
+
+Pagel \cite{Pagel} requires that $K$ is not the unknot, in place of $V_K\neq1$. For knots
+with at most $24$ crossings the two definitions agree by \cite{TuzunSikora}. Pagel's
+Problem~2 asks whether an $m$-trivial knot exists for every $m\ge2$. For $m=5$ we give the
+following answer.
+
+\begin{theorem}[computational]\label{thm:five}
+Among the prime knots in Burton's census, which has all prime knots with at most $19$
+crossings, exactly four are $5$-trivial, where a knot and its mirror image are counted once.
+One of them, \textup{\texttt{17nh\_1956596}}, has $17$ crossings; the other three have $19$
+crossings.
+\end{theorem}
+
+\begin{theorem}[computational]\label{thm:census}
+Among the same knots, $m$-trivial knots exist only for $m=2,3,4,5$. The smallest ones have
+$12$ crossings for $m=2$ and for $m=3$, $15$ crossings for $m=4$, and $17$ crossings for
+$m=5$. In particular, a prime $m$-trivial knot with $m\ge6$ has at least $20$ crossings.
+\end{theorem}
+
+Both theorems depend on the completeness of the census \cite{Burton} and on computer
+programs. The knots of Theorem~\ref{thm:five} are described in Section~\ref{sec:knots}, the
+counts in Section~\ref{sec:census}, and the programs and their checks in
+Section~\ref{sec:computations}. For the $17$-crossing diagram the congruence has also been
+proved in the proof assistant Lean (Section~\ref{sec:lean}). Sections \ref{sec:conditions}
+and \ref{sec:single} contain elementary consequences of known evaluations of the Jones
+polynomial, and Section~\ref{sec:beyond} describes $27$ further $5$-trivial knots which are
+not in the census.
+
+\subsection*{Relation to earlier work}
+Cooper and Long \cite[p.~537]{CooperLong97} state that there are knots whose Jones
+polynomial is $1$ modulo $2$, with examples of $13$ crossings taken from tables of Jones.
+Eliahou and Fromentin \cite{EliahouFromentin} construct $m$-trivial knots for the powers of
+$2$ and count the $m$-trivial prime knots with at most $16$ crossings for $m=2,3,4,5$; for
+$m=5$ they find none. Pagel \cite[Theorem~3]{Pagel} proves by connected sums that an
+$m$-trivial knot gives $m^k$-trivial knots for all $k\ge1$, which settles the powers of $2$
+and of $3$. Pagel's thesis \cite{PagelThesis} also reports searches among braids for $m=5$
+and $m=6$ which found nothing. Maguire's thesis \cite{Maguire} computes the Jones polynomials of
+all prime knots with at most $19$ crossings, but does not consider them modulo an integer.
+
+The existence of some $5$-trivial knot follows from results in print, although we have not
+found this stated. Cooper and Long studied the Burau representation of the braid group on
+four strands modulo $2$ and $3$ \cite{CooperLong97,CooperLong98}, and Gibson, Williamson and
+Yacobi \cite{GWY} proved that it is not faithful modulo $5$. As Maria and Queff\'elec
+explain \cite[Section~5.1]{MariaQueffelec}, following Bigelow \cite{Bigelow}, a kernel
+element of the Burau representation on four strands gives a kernel element of the Hecke
+algebra representation, and a theorem of Ito \cite[Theorem~1]{Ito} produces from such a
+kernel knots with trivial polynomials. This argument exhibits no knot. Over the integers it
+cannot be applied on four strands if the recent preprint of Bharathram, Birman and Brendle
+\cite{BBB} is correct, since they prove that the Burau representation of the four-strand
+braid group is faithful.
+
+To our knowledge the following are new: the explicit $5$-trivial knots and the minimality
+statement of Theorem~\ref{thm:five}, the counts for $17$ to $19$ crossings, a knot with
+Jones polynomial $t^{18}$ modulo $3$ (Section~\ref{sec:single}), and a machine-checked proof
+that some knot has a Jones polynomial which is $1$ modulo $5$ and is not $1$. In a companion
+paper we treat knots whose HOMFLY-PT polynomial is $1$ modulo $5$, a gluing rule, and
+$m$-trivial knots for $m=6$ and other composite numbers.
+
+\section{The four knots}\label{sec:knots}
+
+Knot names are those of Burton's census \cite{Burton}. Throughout the paper we put
+\[
+  f=(1-t)(1-t^3)(1+t^2)(1-t+t^2),\qquad s=1-t+t^2 .
+\]
+Table~\ref{tab:four} lists the four knots of Theorem~\ref{thm:five}. Their diagrams are given
+by the planar diagram codes below, in the convention of Regina \cite{Regina}: the edges are
+numbered along the knot, and each crossing lists its four edges in cyclic order, starting
+from the incoming lower one. The Jones polynomial is given for one of the two mirror images.
+
+\begin{table}[ht]
+\begin{tabular}{llrrr}
+\hline
+Knot & $V$ & Determinant & $a_2$ & Volume\\
+\hline
+% BEGIN GENERATED four knots
+\texttt{17nh\_1956596} & $1-5t\,f\,s$ & 361 & 10 & 24.7695\\
+\texttt{19nh\_026709103} & $1-5\,f\,s$ & 359 & 10 & 26.7149\\
+\texttt{19nh\_089725130} & $1-5t^{-2}\,f\,s\,(1-t)$ & 719 & 0 & 29.5463\\
+\texttt{19nh\_093843735} & $1+5t^{-4}\,f\,s\,(1-t)$ & 721 & 0 & 29.6785\\
+% END GENERATED four knots
+\hline
+\end{tabular}
+\caption{The prime $5$-trivial knots with at most $19$ crossings. Here $a_2$ is the
+coefficient of $z^2$ in the Conway polynomial. Volumes are numerical approximations.}
+\label{tab:four}
+\end{table}
+
+Written out, the Jones polynomial of \texttt{17nh\_1956596} is
+\begin{align*}
+V={}&
+% BEGIN GENERATED poly 17nh_1956596
+1-5t+15t^{2}-30t^{3}+45t^{4}-55t^{5}+60t^{6}-55t^{7}\\
+&\quad +45t^{8}-30t^{9}+15t^{10}-5t^{11}
+% END GENERATED poly 17nh_1956596
+\end{align*}
+A diagram with $17$ crossings has the planar diagram code
+% BEGIN GENERATED pd 17nh_1956596
+\begin{verbatim}
+[[3,17,4,16],[4,24,5,23],[6,30,7,29],[7,1,8,34],[8,13,9,14],
+ [10,19,11,20],[12,26,13,25],[15,20,16,21],[17,3,18,2],[18,11,19,12],
+ [22,32,23,31],[24,2,25,1],[26,10,27,9],[27,15,28,14],[30,6,31,5],
+ [32,22,33,21],[33,29,34,28]]
+\end{verbatim}
+% END GENERATED pd 17nh_1956596
+and the Dowker--Thistlethwaite code
+\begin{center}\small
+% BEGIN GENERATED dt 17nh_1956596
+$[28, -20, -12, -2, 14, 30, -4, -26, -32, -6, 8, -34, -16, 22, -18, 10, -24]$
+% END GENERATED dt 17nh_1956596
+\end{center}
+Its Alexander polynomial is
+\[
+% BEGIN GENERATED alexander 17nh_1956596
+t^{-4}-9t^{-3}+39t^{-2}-81t^{-1}+101-81t+39t^{2}-9t^{3}+t^{4}
+% END GENERATED alexander 17nh_1956596
+\]
+
+% PLACEHOLDER: figure with the 17-crossing diagram given by the code above.
+\begin{figure}[ht]
+\centering
+\fbox{\parbox{0.7\textwidth}{\centering\vspace{2cm}[Figure to be supplied: the
+$17$-crossing diagram of \texttt{17nh\_1956596}]\vspace{2cm}}}
+\caption{The smallest prime $5$-trivial knot.}\label{fig:knot}
+\end{figure}
+
+\noindent The knot \texttt{19nh\_026709103}:
+{\footnotesize
+% BEGIN GENERATED pd 19nh_026709103
+\begin{verbatim}
+[[3,15,4,14],[4,20,5,19],[6,24,7,23],[7,1,8,38],[11,27,12,26],
+ [12,17,13,18],[15,3,16,2],[16,33,17,34],[18,32,19,31],[20,2,21,1],
+ [21,9,22,8],[24,6,25,5],[25,30,26,31],[28,35,29,36],[29,11,30,10],
+ [32,13,33,14],[34,27,35,28],[36,10,37,9],[37,23,38,22]]
+\end{verbatim}
+% END GENERATED pd 19nh_026709103
+}
+\noindent The knot \texttt{19nh\_089725130}:
+{\footnotesize
+% BEGIN GENERATED pd 19nh_089725130
+\begin{verbatim}
+[[2,28,3,27],[4,20,5,19],[5,1,6,38],[8,24,9,23],[9,32,10,33],
+ [12,8,13,7],[13,18,14,19],[15,34,16,35],[17,22,18,23],[20,4,21,3],
+ [21,14,22,15],[24,12,25,11],[26,36,27,35],[28,2,29,1],[30,26,31,25],
+ [31,10,32,11],[33,16,34,17],[36,30,37,29],[37,7,38,6]]
+\end{verbatim}
+% END GENERATED pd 19nh_089725130
+}
+\noindent The knot \texttt{19nh\_093843735}:
+{\footnotesize
+% BEGIN GENERATED pd 19nh_093843735
+\begin{verbatim}
+[[2,10,3,9],[4,2,5,1],[5,36,6,37],[7,35,8,34],[10,4,11,3],
+ [12,25,13,26],[13,32,14,33],[16,11,17,12],[17,24,18,25],[19,1,20,38],
+ [22,32,23,31],[23,18,24,19],[26,15,27,16],[27,8,28,9],[29,7,30,6],
+ [30,22,31,21],[33,14,34,15],[35,29,36,28],[37,21,38,20]]
+\end{verbatim}
+% END GENERATED pd 19nh_093843735
+}
+
+For all four knots $g=5$, so none of them is $25$-trivial. By Pagel's theorem
+\cite[Theorem~3]{Pagel} connected sums of copies of any one of them give $5^k$-trivial knots
+for all $k\ge1$. None of the four has HOMFLY-PT polynomial congruent to $1$ modulo $5$.
+
+\begin{remark}[Composite knots]\label{rem:composite}
+Theorem~\ref{thm:five} is a statement about prime knots. Let $K=K_1\#\cdots\#K_r$ be a
+$5$-trivial connected sum of non-trivial knots. Since the units of $\mathbb{F}_5[t^{\pm1}]$
+are the monomials and $V_{K_i}(1)=1$, every summand satisfies
+$V_{K_i}\equiv t^{k_i}\pmod5$ for some integer $k_i$ (this is the argument of
+\cite[Proposition~9]{Pagel}). If $k_i=0$, then $K_i$ has at least $17$ crossings by
+Theorem~\ref{thm:five} and \cite{TuzunSikora}; if $k_i\neq0$, then it has at least $20$ by
+Corollary~\ref{cor:crossings} below. So every summand has at least $17$ crossings. We do not
+conclude that $K$ itself has at least $17$ crossings, because it is not known that crossing
+numbers are additive under connected sum.
+\end{remark}
+
+\section{The census for all moduli}\label{sec:census}
+
+Table~\ref{tab:counts} gives the number of prime knots with each value of $g\geq2$. No prime
+knot with fewer than $12$ crossings has $g\ge2$. Alternating knots do not contribute: the two
+extreme coefficients of the Jones polynomial of an alternating knot are $\pm1$ and its span
+is the crossing number \cite{Thistlethwaite}, so $g=1$. This was already observed in
+\cite{EliahouFromentin}.
+
+\begin{table}[ht]
+\begin{tabular}{rrrrrr}
+\hline
+Crossings & $g=2$ & $g=3$ & $g=4$ & $g=5$ & $g\ge6$\\
+\hline
+% BEGIN GENERATED counts
+12 & 4 & 1 & 0 & 0 & 0\\
+13 & 9 & 0 & 0 & 0 & 0\\
+14 & 35 & 1 & 0 & 0 & 0\\
+15 & 139 & 2 & 1 & 0 & 0\\
+16 & 581 & 26 & 1 & 0 & 0\\
+17 & 2{,}296 & 98 & 0 & 1 & 0\\
+18 & 9{,}422 & 364 & 22 & 0 & 0\\
+19 & 40{,}115 & 1{,}316 & 61 & 3 & 0\\
+% END GENERATED counts
+\hline
+\end{tabular}
+\caption{Number of prime knots by crossing number and by the greatest common divisor $g$ of
+the coefficients of $V-1$. Mirror images are counted once. The number of $2$-trivial knots is
+the sum of the columns $g=2$ and $g=4$.}\label{tab:counts}
+\end{table}
+
+Eliahou and Fromentin \cite[p.~2]{EliahouFromentin} give the number of $m$-trivial prime knots
+with at most $16$ crossings for $m=2,3,4,5$. Our numbers agree with theirs with one exception.
+For $m=4$ they give one knot with $15$ crossings and none with $16$. We find one with $16$
+crossings as well, the knot \texttt{16nh\_0186985}, with
+\begin{align*}
+V={}&
+% BEGIN GENERATED poly 16nh_0186985
+1-4t+12t^{2}-20t^{3}+28t^{4}-32t^{5}+32t^{6}-28t^{7}+20t^{8}-12t^{9}+4t^{10}
+% END GENERATED poly 16nh_0186985
+\end{align*}
+and planar diagram code
+{\footnotesize
+% BEGIN GENERATED pd 16nh_0186985
+\begin{verbatim}
+[[2,20,3,19],[4,15,5,16],[7,1,8,32],[9,19,10,18],[11,23,12,22],
+ [13,29,14,28],[14,5,15,6],[16,25,17,26],[17,11,18,10],[20,2,21,1],
+ [21,9,22,8],[24,30,25,29],[26,3,27,4],[27,7,28,6],[30,24,31,23],
+ [31,13,32,12]]
+\end{verbatim}
+% END GENERATED pd 16nh_0186985
+}
+\noindent Their number of $2$-trivial knots with $16$ crossings, $582$, equals our $581+1$ and
+so includes this knot. The entry for $m=4$ and $16$ crossings in their table therefore appears
+to be a slip.
+
+\begin{remark}\label{rem:shape}
+The smallest knots for $m=2$, $3$ and $4$ include knots with the polynomial $1-m\,t\,f(t)$:
+it belongs, up to mirror image, to \texttt{12nh\_229} for $m=2$, to \texttt{12nh\_509} for
+$m=3$ and to \texttt{15nh\_015386} for $m=4$. For $m=5$ this polynomial does not occur in the
+census; the smallest knot has $1-5\,t\,f\,s$ instead. In the census $f$ divides $V-1$ whenever
+$g\in\{3,4,5\}$; compare Proposition~\ref{prop:sixth}.
+\end{remark}
+
+\section{How the computations were done and checked}\label{sec:computations}
+
+\subsection*{The census}
+The census \cite{Burton} contains $352{,}152{,}252$ prime knots with at most $19$ crossings.
+We computed the Jones polynomial of all $1{,}701{,}935$ knots with at most $16$ crossings, and of
+all non-alternating knots with $17$, $18$ and $19$ crossings: these are $6{,}283{,}385$,
+$39{,}866{,}095$ and $253{,}510{,}828$ hyperbolic knots, together with $29$, $86$ and $245$
+satellite knots. The polynomial was computed from the knot signature in the census through the
+Kauffman bracket.
+
+For $m=5$ two programs read every one of these knots, one written by us in Rust and one based
+on the software Regina \cite{Regina}. They found the same four knots. For the other moduli both
+programs were run on all knots with at most $17$ crossings, with identical counts. For $18$ and
+$19$ crossings the columns $g=2,3,4$ of Table~\ref{tab:counts}, and the zeros in the column
+$g\geq6$, were computed by the Rust program, which was run twice with the same result.
+
+As an independent check we used the table of Jones polynomials of all prime knots with at most
+$19$ crossings which accompanies Maguire's thesis \cite{Maguire,MaguireData}. These polynomials were
+computed by other authors with other software. From the files for the non-alternating knots with $12$ to
+$19$ crossings ($300{,}870{,}655$ hyperbolic knots and $380$ satellite knots) we computed the greatest common
+divisor of the coefficients of $V-1$ for every knot. The result is Table~\ref{tab:counts}, entry for
+entry, and the four knots with $g=5$ have the Jones polynomials of Table~\ref{tab:four}.
+
+\subsection*{The individual knots}
+For every knot whose code is printed in this paper, the script \texttt{verify.py} which
+accompanies it recomputes the Jones polynomial, the congruence, the factorization and the
+determinant. The Jones polynomial is computed by Regina and by a separate implementation of the
+Kauffman bracket; for the diagrams given by planar diagram codes it is computed a third time by
+SageMath \cite{Sage}. The polynomials, codes and tables were copied into the text by this
+script. % PLACEHOLDER: address of the public repository with the script and the data.
+
+\subsection*{What these computations do not show}
+Theorems \ref{thm:five} and \ref{thm:census} are statements about the census and rest on its
+completeness. Volumes were computed numerically with the SnapPea kernel \cite{SnapPy} contained
+in Regina; they are not rigorously verified, and the same holds for statements that a knot is
+hyperbolic. Knots outside the census were distinguished by their HOMFLY-PT polynomials, which
+were computed exactly.
+
+\section{A machine-checked proof for the 17-crossing diagram}\label{sec:lean}
+
+We have proved in the proof assistant Lean~4 the following statement about the
+$17$-crossing diagram of Section~\ref{sec:knots}: \emph{there is a knot in the $3$-sphere with
+this diagram, its Jones polynomial is the polynomial $V$ displayed there, every coefficient of
+$V-1$ is divisible by $5$, and $V\neq1$.} In particular, some knot has a Jones polynomial that
+is $1$ modulo $5$ and is not $1$. The $2^{17}$ states of the Kauffman bracket are summed inside
+Lean's kernel, in $128$ parts. The proof uses only the three standard axioms of Lean
+(propositional extensionality, the axiom of choice, and the soundness of quotients) and does not
+trust compiled code.
+
+The proof is built on the library \emph{Quantum topology in Lean} \cite{QTLean}, maintained by
+D.~Jordan and S.~Longpre. The definitions of knots, diagrams and the Jones polynomial, the
+special values of the Jones polynomial, and the tool which evaluates a state sum are taken from
+this library. An early formalization of tangles and the bracket polynomial, in the proof assistant
+Isabelle, is due to Prathamesh \cite{Prathamesh}.
+
+In the same way we have proved in Lean that $m$-trivial knots exist for $m=2,3,4$, using
+diagrams of the knots named in Section~\ref{sec:census}; that for $p=2,3,5$ and every $k\ge1$
+there is a $p^k$-trivial knot, by the method of Pagel's theorem; and the results of Sections
+\ref{sec:conditions} and \ref{sec:single} which are marked there.
+
+The following is not proved in Lean: that the diagrams represent the census knots of the given
+names, that these knots are the smallest, and that no other value of $m$ occurs in the census. The
+script \texttt{verify.py} checks that the diagram in the Lean file and the code printed in
+Section~\ref{sec:knots} agree after renaming the crossings.
+
+\section{Conditions on \texorpdfstring{$m$}{m}-trivial knots}\label{sec:conditions}
+
+The statements of this section are short consequences of evaluations of the Jones polynomial due
+to Jones, Lickorish and Millett, and Murakami. We record them because they restrict any search.
+We use the following facts about the Jones polynomial $V$ of a knot $K$.
+\begin{enumerate}
+\item[(a)] $V(1)=1$, $V'(1)=0$, $V(e^{2\pi i/3})=1$, and $1-V$ is divisible by $(1-t)(1-t^3)$ in
+$\Z[t^{\pm1}]$ \cite[(12.1), (12.2), (12.4) and Proposition~12.5, pp.~368--369]{Jones}.
+\item[(b)] $V(i)=(-1)^{\Arf(K)}$ \cite[(12.6), p.~369]{Jones}, where it is credited to
+\cite{LickorishMillett} and \cite{Murakami}.
+\item[(c)] $V''(1)=-6\,a_2(K)$, where $a_2$ is the coefficient of $z^2$ in the Conway polynomial,
+and $|V(-1)|$ is the determinant of $K$ \cite[(12.2) and (12.3), pp.~368--369]{Jones}.
+\item[(d)] $V(e^{i\pi/3})=\pm(i\sqrt3)^{d}$, where $d$ is the dimension of
+$H_1(\Sigma(K);\Z/3)$ and $\Sigma(K)$ is the double branched cover of $K$
+\cite[Theorem~3]{LickorishMillett}.
+\end{enumerate}
+
+\begin{proposition}[consequence of Jones {\cite[Section~12]{Jones}}, \cite{LickorishMillett} and
+\cite{Murakami}]\label{prop:conditions}
+Let $K$ be an $m$-trivial knot, $m\ge2$. Then
+\[
+  V_K=1+m\,(1-t)(1-t^3)(1+t^2)\,U\qquad\text{for some }U\in\Z[t^{\pm1}].
+\]
+Consequently $\Arf(K)=0$, the number $2m$ divides $a_2(K)$, and $V_K(-1)\equiv1\pmod{8m}$, so
+that the determinant of $K$ is $\pm1$ modulo $8m$.
+\end{proposition}
+
+\begin{proof}
+Write $V-1=mW$ with $W\in\Z[t^{\pm1}]$. The polynomial $(1-t)(1-t^3)$ has leading and lowest
+coefficient $1$, so division with remainder by it is possible over $\Z$, and since it divides
+$mW$ it divides $W$; write $W=(1-t)(1-t^3)U_0$. As $(1-i)(1-i^3)=2$, we get
+$V(i)=1+2m\,U_0(i)$ with $U_0(i)\in\Z[i]$. If $V(i)=-1$, then $m\,U_0(i)=-1$, which is impossible.
+Hence $V(i)=1$ and $U_0(i)=0$, and $1+t^2$ divides $U_0$. Put
+$P=(1-t)(1-t^3)(1+t^2)$. Then $P''(1)=12$ and $P(-1)=8$. The first gives
+$-6a_2(K)=V''(1)=12m\,U(1)$, and the second gives $V(-1)=1+8m\,U(-1)$.
+\end{proof}
+
+\begin{corollary}\label{cor:diagrams}
+An $m$-trivial knot is not alternating, has no adequate diagram, and is not a positive knot.
+\end{corollary}
+
+\begin{proof}
+For alternating knots see \cite{EliahouFromentin} and Section~\ref{sec:census}. If $D$ is an
+adequate diagram with $c\geq1$ crossings, we use the argument of Lickorish and Thistlethwaite
+\cite{LickorishThistlethwaite} (see also \cite[Proposition~3.1]{StoimenowCoefficients}). Let $a,b\ge1$ be
+the numbers of circles in the all-$A$ and the all-$B$ state. By adequacy the highest power of $A$ in the
+bracket, with exponent $c+2a-2$, comes only from the all-$A$ state, and the lowest, with exponent
+$-c-2b+2$, only from the all-$B$ state, and both have coefficient $\pm1$. The difference of the exponents
+is $2c+2a+2b-4\geq2c>0$. So $V$ has coefficients $\pm1$ at two different powers of $t$, one of which is
+not $t^0$. This is also a coefficient of $V-1$, which contradicts divisibility by $m\geq2$. If $K$ is a non-trivial positive knot, then the
+term of lowest degree of $V$ is $t^{\gamma}$, where $\gamma>0$ is the genus of $K$
+\cite{StoimenowPositive}, and the same argument applies.
+\end{proof}
+
+The argument does not exclude diagrams which are adequate on one side only, since the coefficient
+$\pm1$ may then be the constant term.
+
+\begin{proposition}[consequence of Lickorish and Millett {\cite[Theorem~3]{LickorishMillett}}]
+\label{prop:sixth}
+Let $K$ be an $m$-trivial knot and let $d$ be as in \textup{(d)}. Then $d$ is even and
+$V_K(e^{i\pi/3})=\pm3^{d/2}\equiv1\pmod{2m}$. If $3$ divides $m$, then $d=0$. If $d=0$, then
+\[
+  V_K=1+m\,f\,U'\qquad\text{for some }U'\in\Z[t^{\pm1}],
+\]
+and the determinant of $K$ is $\pm1$ modulo $24m$.
+\end{proposition}
+
+\begin{proof}
+Let $z=e^{i\pi/3}$. Then $z^3=-1$ and $1+z^2=z$, so $P(z)=2z(1-z)=2$ and
+$V(z)=1+2m\,U(z)$ with $U(z)\in\Z[z]$. Suppose that $d=2e+1$ is odd. Since $i\sqrt3=2z-1$, we have
+$V(z)=\varepsilon3^e(2z-1)$ with $\varepsilon=\pm1$. Comparing coefficients of the basis $1,z$ of
+$\Z[z]$ gives $2m\mid2\cdot3^e$ and $2m\mid\varepsilon3^e+1$. Then $m$ divides both $3^e$ and
+$\varepsilon3^e+1$, hence $m=1$, a contradiction. So $d$ is even and $V(z)=\pm3^{d/2}$ is an
+integer congruent to $1$ modulo $2m$. If $3\mid m$ it is prime to $3$, so $d=0$. If $d=0$, then
+$V(z)=\pm1\equiv1\pmod{2m}$ with $m\geq2$ forces $V(z)=1$. Then $U(z)=0$ and $1-t+t^2$ divides
+$U$. The last statement follows from $f(-1)=24$.
+\end{proof}
+
+The polynomial $f$ appears in Theorem~2 of Aiello, Baader and Ferretti \cite{ABF}, which describes
+the Jones polynomials of all knots modulo $f$; Proposition~\ref{prop:sixth} is the corresponding
+statement for $m$-trivial knots. For $m=5$ and $d>0$ the condition $3^{d/2}\equiv\pm1\pmod{10}$
+requires $d\ge4$. Hence the determinant of a $5$-trivial knot is $\pm1$ modulo $120$ unless it is
+divisible by $81$. The division property, the condition on $V(e^{i\pi/3})$ and the resulting
+congruences have been proved in Lean as well.
+
+\section{Jones polynomials that are a power of \texorpdfstring{$t$}{t} modulo
+\texorpdfstring{$m$}{m}}\label{sec:single}
+
+By Remark~\ref{rem:composite} one is led to knots with $V_K\equiv t^k\pmod m$. Over the integers a
+Jones polynomial of a knot is a power of $t$ only if it is $1$. Stoimenow
+\cite[proof of Theorem~5.2, pp.~570--571]{StoimenowRestrictions} derives this from the values in
+\cite[Section~12]{Jones}, for $\pm t^k$; it is also proved by Ganzell \cite{Ganzell}, and Ganzell et al.\ \cite[Corollary~9]{GanzellEtAl} show more generally that
+the Jones polynomials of two knots never differ by a non-trivial power of $t$. Modulo $m$ the
+following elementary observation takes its place.
+
+\begin{proposition}\label{prop:single}
+Let $m\geq2$ and let $K,K'$ be knots with $V_K\equiv t^k\,V_{K'}\pmod m$. Then $6m$ divides $k$. If
+$K'$ is the unknot, then moreover $\Arf(K)=0$ when $m$ is even, $\Arf(K)\equiv k/(6m)\pmod2$ when
+$m$ is odd, and the determinant of $K$ is $\pm1$ modulo $m$.
+\end{proposition}
+
+\begin{proof}
+Write $V_K-t^kV_{K'}=m\,h$ with $h\in\Z[t^{\pm1}]$. At $t=1$ the left side is $0$, so
+$h=(t-1)q$ with $q\in\Z[t^{\pm1}]$. Differentiating at $t=1$ and using (a) gives $-k=m\,q(1)$. Let
+$\omega=e^{2\pi i/3}$. By (b) and (a),
+\[
+  m\sqrt2\,|q(i)|=|V_K(i)-i^kV_{K'}(i)|\le2<2\sqrt2,\qquad
+  m\sqrt3\,|q(\omega)|=|1-\omega^k|\le\sqrt3<2\sqrt3 .
+\]
+So $|q(i)|<1$ and $|q(\omega)|<1$. A non-zero element of $\Z[i]$ or of $\Z[\omega]$ has absolute
+value at least $1$, hence $q(i)=q(\omega)=0$. Therefore $(1+t^2)(1+t+t^2)$ divides $q$, and $6$
+divides $q(1)$. This proves $6m\mid k$. Let now $V_{K'}=1$. Then $q(i)=0$ gives $V_K(i)=i^k$
+exactly, and not only modulo $m$; this matters for $m=2$, where $1$ and $-1$ are congruent. The value,
+with $k=6mn$, is $(-1)^{mn}$; now use (b). Since $k$ is even, $V_K(-1)\equiv1\pmod m$.
+\end{proof}
+
+\begin{corollary}\label{cor:crossings}
+If $V_K\equiv t^k\pmod m$ with $k\ne0$, then every diagram of $K$ has at least
+$\tfrac23|k|\ge4m$ crossings.
+\end{corollary}
+
+\begin{proof}
+In a diagram with $c$ crossings and writhe $w$, a state with $a$ smoothings of type $A$, $b=c-a$ of
+type $B$ and $\ell$ loops contributes to the bracket powers of $A$ of absolute value at most
+$|a-b|+2(\ell-1)$. The largest such power is attained at one of the two extreme states, where
+$|a-b|=c$ and $\ell\le c+1$. So the powers of $A$ in the bracket have absolute value at most $3c$,
+those in $(-A^3)^{-w}\langle D\rangle$ at most $6c$, and $|k|\le6c/4$ because $t=A^{-4}$.
+\end{proof}
+
+\subsection*{Examples}
+Aiello, Baader and Ferretti \cite[Section~4]{ABF} observe that the knot $12n237$ has
+$V\equiv t^{12}\pmod2$, and use the sum of this knot with its mirror image. In the census, apart from
+the exponent $0$, only the exponents $\pm12$ occur for $m=2$ and only $\pm18$ for $m=3$; for $m=4$
+and $m=5$ no exponent other than $0$ occurs. There are $66$ knots with $V\equiv t^{\pm18}\pmod3$, of
+which $18$ have $18$ crossings and $48$ have $19$. The table of \cite{MaguireData} gives the same numbers: for $m=3$ exactly $18$ and $48$ knots with
+$V\equiv t^{\pm18}$, and for $m=4$, $5$ and $7$ none with a non-zero exponent.
+One of them is \texttt{18nh\_00594480}, with
+\begin{align*}
+V={}&
+% BEGIN GENERATED poly 18nh_00594480
+3t^{5}-6t^{6}+12t^{7}-15t^{8}+15t^{9}-12t^{10}+6t^{11}-6t^{13}+9t^{14}\\
+&\quad -9t^{15}+6t^{16}-3t^{17}+t^{18}
+% END GENERATED poly 18nh_00594480
+\end{align*}
+and planar diagram code
+{\footnotesize
+% BEGIN GENERATED pd 18nh_00594480
+\begin{verbatim}
+[[2,8,3,7],[4,2,5,1],[5,22,6,23],[8,4,9,3],[10,18,11,17],[11,1,12,36],
+ [14,28,15,27],[16,30,17,29],[18,10,19,9],[20,32,21,31],[21,6,22,7],
+ [23,13,24,12],[25,35,26,34],[28,16,29,15],[30,20,31,19],
+ [32,14,33,13],[33,25,34,24],[35,27,36,26]]
+\end{verbatim}
+% END GENERATED pd 18nh_00594480
+}
+
+\begin{corollary}\label{cor:powers}
+Let $m\ne1$ be a power of $2$ or a power of $3$. There is a knot with $V\equiv t^k\pmod m$ if and only
+if $6m$ divides $k$.
+\end{corollary}
+
+\begin{proof}
+One direction is Proposition~\ref{prop:single}. For the other we use the method of Pagel's Theorem~3
+\cite{Pagel}. Suppose that $V_K=t^k+mW$ and that a prime $p$ divides $m$. In
+$(t^k+mW)^p$ the terms with at least two factors $mW$ are divisible by $m^2$, hence by $mp$, and the
+term with one such factor has the coefficient $pm$. So the connected sum of $p$ copies of $K$ has
+$V\equiv t^{pk}\pmod{pm}$. Starting from $12n237$ and from \texttt{18nh\_00594480} we obtain the
+exponent $6m$ for all powers $m$ of $2$ and of $3$. Connected sums of copies of such a knot, or of its
+mirror image, give all multiples of $6m$.
+\end{proof}
+
+The connected sum of two copies of \texttt{18nh\_00594480} has $V\equiv t^{36}\pmod3$. This answers
+Question~1 of \cite{ABF}, whether some knot has Jones polynomial $t^{12p}$ modulo an odd prime $p$, for
+$p=3$. Proposition \ref{prop:single} (for $K'$ the unknot) and Corollaries \ref{cor:crossings} (in the
+form of the bound $4m$) and \ref{cor:powers} have been checked in Lean, including the two
+examples for $m=2$ and $m=3$. The mathematics is short, and we mention this only for completeness.
+
+\section{Knots for 5 outside the census}\label{sec:beyond}
+
+Further $5$-trivial knots were found by changing diagrams of census knots. In most cases one crossing
+was replaced by a row of crossings, that is, by a twist region along which the two strands run in
+opposite directions; in other cases three or four crossings were replaced by such rows, or one
+crossing was replaced by another rational tangle. Table~\ref{tab:beyond} in the appendix lists the
+$27$ knots, with drawings of $20$ to $26$ crossings.
+
+\begin{proposition}[computational]\label{prop:beyond}
+The $27$ knots of Table~\ref{tab:beyond} are $5$-trivial, are pairwise different up to mirror image, and
+are different from the four knots of Theorem~\ref{thm:five}. None has HOMFLY-PT polynomial congruent to
+$1$ modulo $5$. If they are hyperbolic, as the numerical computation of their volumes indicates, then
+each has crossing number at least $20$, and the six with drawings of $20$ crossings have crossing number
+exactly $20$.
+\end{proposition}
+
+\begin{proof}
+The first two sentences were checked by computing the Jones and HOMFLY-PT polynomials from the
+signatures in the appendix; the $27+4$ HOMFLY-PT polynomials are pairwise different, also after
+replacing any of them by that of the mirror image. A hyperbolic knot is prime, so if one of the $27$ had
+at most $19$ crossings, it would be one of the four knots of Theorem~\ref{thm:five}.
+\end{proof}
+
+For the other $21$ knots the number of crossings in the table is an upper bound for the crossing number.
+The list is the state of our searches on 24 December 2026 and is not complete in any sense; in particular
+there may be more $5$-trivial knots with $20$ crossings. A table of the prime knots with $20$ crossings
+exists \cite{Thistlethwaite20}, but we did not have access to it.
+
+The Jones polynomial does not distinguish these knots. The polynomial $1-5\,t\,f\,s$ of
+\texttt{17nh\_1956596} belongs also to two knots of the table with crossing number $20$, that of
+\texttt{19nh\_093843735} belongs to three knots of the table, and that of \texttt{19nh\_089725130} to one.
+In all $31$ cases $V-1$ is divisible by $5f$, and the determinant is $\pm1$ modulo $120$.
+
+\subsection*{Searches without result}
+The following searches found no knot with $V\equiv1\pmod7$ and $V\neq1$. Diagrams with $V=1$ exactly
+occurred and were left out; we have not shown that they represent the unknot.
+\begin{itemize}
+\item One crossing of each prime knot with at most $16$ crossings, and of each non-alternating prime
+hyperbolic knot with $17$, $18$ or $19$ crossings, was replaced by a row of crossings of arbitrary
+length. All lengths were treated at once by comparing two polynomials modulo $m$, for $m=5$ and $7$ and,
+up to $16$ crossings, also for other moduli up to $13$.
+% SCOPE: update when the 18- and 19-crossing runs end
+\item One crossing of each prime knot with at most $17$ crossings ($9{,}755{,}298$ knots) was replaced by a rational tangle from
+$78$ families, with one twist region of arbitrary length and at most four crossings in the others.
+\item Three crossings, and then four crossings, of $81{,}671$ selected diagrams of census knots with $17$ to $19$
+crossings were replaced by rows of at most three crossings, which gave $38{,}224{,}169{,}928$ and
+$1{,}220{,}457{,}172{,}800$ diagrams. For $18{,}890$ selected diagrams with at most $16$
+crossings and four rows the number was $125{,}150{,}295{,}360$.
+\item Montesinos knots made of $3$ to $6$ rational tangles with at most $28$ crossings, and of $7$ tangles
+with at most $26$, and with at most three additional crossings in the ring. Here no $5$-trivial knot was found
+either.
+\item Pairs of tangles obtained from braids on six strands with words of at most $16$ letters, closed by
+three bridges at the top, whose invariants agree modulo $5$ or $7$; braids on four strands with words of at
+most $19$ letters whose Burau matrix modulo $5$ or $7$ has finite order up to a power of $t$. No pair and no
+braid suitable for constructing a knot was found.
+\end{itemize}
+These searches cover small parts of the set of knots, and most of them were made with one program only. They
+do not suggest that $7$-trivial knots do not exist.
+
+\section{Questions}\label{sec:questions}
+
+The following questions are open to our knowledge of the literature cited here. None of them is answered in
+this paper.
+
+\begin{question}[Pagel {\cite[Problem~2]{Pagel}}, for $m=7$]
+Is there a $7$-trivial knot? If it is prime, it has at least $20$ crossings by Theorem~\ref{thm:census}.
+\end{question}
+
+\begin{question}
+How many prime $5$-trivial knots with $20$ crossings are there? By Proposition~\ref{prop:beyond} there are
+at least six, if the volumes computed there are correct.
+\end{question}
+
+\begin{question}
+Is there for every $m\ge2$ an integer $k$ such that $1+m\,t^k f(t)$ or $1-m\,t^kf(t)$ is the Jones polynomial
+of a knot? By Remark~\ref{rem:shape} this holds for $m=2,3,4$. Kanenobu, Kishimoto and Sumi \cite{KKS} study
+the polynomials $1+a\,f(t)$ and show that they satisfy a list of known necessary conditions.
+\end{question}
+
+\begin{question}\label{q:single}
+Is there for every $m\ge2$ a knot with $V\equiv t^{6m}\pmod m$? We expect that the answer is yes, but have no
+evidence beyond Corollary~\ref{cor:powers}. The first open cases are $m=5$ and $m=6$; by
+Corollary~\ref{cor:crossings} such a knot has at least $20$ and at least $24$ crossings, respectively. The sum
+of such a knot with its mirror image has $V\equiv1\pmod m$, so a positive answer would imply a positive answer
+to Pagel's Problem~2.
+\end{question}
+
+\appendix
+\section{The knots outside the census}\label{sec:appendix}
+
+In Table~\ref{tab:beyond} the second column names a census knot from which the knot was made. The third column
+says how: $1$, $3$ or $4$ is the number of crossings which were replaced by rows, and T means that one crossing
+was replaced by a rational tangle (of fraction $-3/8$ for \texttt{18nh\_04968141} and $-7/12$ for
+\texttt{18nh\_00720820}). The fourth column is the number of crossings of our smallest drawing. The Jones
+polynomial is given for one of the two mirror images.
+
+\begin{table}[ht]
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rlcrrrl}
+\hline
+No. & Made from & How & Cr. & Volume & Det. & $V$\\
+\hline
+% BEGIN GENERATED beyond
+1 & \texttt{18nh\_10765893} & 1 & 20 & 29.8419 & 721 & $1+5t^{-4}\,f\,s\,(1-t)$\\
+2 & \texttt{19nh\_057418615} & 1 & 21 & 30.3009 & 721 & $1+5t^{-4}\,f\,s\,(1-t)$\\
+3 & \texttt{19nh\_071712755} & 1 & 21 & 30.3963 & 721 & $1+5t^{-4}\,f\,s\,(1-t)$\\
+4 & \texttt{18nh\_22595366} & 1 & 20 & 27.5985 & 361 & $1-5t\,f\,s$\\
+5 & \texttt{19nh\_095567336} & 1 & 20 & 28.6916 & 361 & $1-5t\,f\,s$\\
+6 & \texttt{19nh\_014558225} & 1 & 20 & 29.9131 & 719 & $1-5t^{-2}\,f\,s\,(1-t)$\\
+7 & \texttt{19nh\_010757968} & 1 & 20 & 31.5637 & 1079 & $1-5t^{-2}\,f\,s^{2}$\\
+8 & \texttt{19nh\_176272521} & 1 & 21 & 30.8627 & 1079 & $1-5t^{-2}\,f\,s^{2}$\\
+9 & \texttt{18nh\_04968141} & T & 22 & 31.3845 & 1079 & $1-5t^{-2}\,f\,s^{2}$\\
+10 & \texttt{19nh\_177149010} & 1 & 21 & 35.0555 & 2159 & $1+5t^{-3}\,f\,s^{2}\,(1-t)$\\
+11 & \texttt{19nh\_217352598} & 1 & 21 & 35.6062 & 2159 & $1+5t^{-3}\,f\,s^{2}\,(1-t)$\\
+12 & \texttt{18nh\_07591374} & 3 & 22 & 27.5227 & 361 & $1-5t^{-1}\,f\,s$\\
+13 & \texttt{19nh\_161628030} & 3 & 23 & 32.2883 & 1081 & $1-5t^{-1}\,f\,s^{2}$\\
+14 & \texttt{19nh\_032254937} & 1 & 23 & 33.5347 & 1801 & $1-5t^{-1}\,f\,s\,(1-t+t^{2}-t^{3}+t^{4})$\\
+15 & \texttt{18nh\_38665759} & 3 & 22 & 31.5363 & 721 & $1-5t^{-3}\,f\,s\,(1-t)$\\
+16 & \texttt{18nh\_22318862} & 3 & 22 & 32.3954 & 1081 & $1-5t^{-3}\,f\,s^{2}$\\
+17 & \texttt{16nh\_0244218} & 4 & 23 & 35.9921 & 2881 & $1-5t^{-7}\,f\,s\,(1-t)^{2}\,(1+t^{2})$\\
+18 & \texttt{18nh\_00720820} & T & 23 & 31.1805 & 1081 & $1-5t\,f\,s\,(1+t^{2}-t^{3})$\\
+19 & \texttt{19nh\_007815365} & 1 & 21 & 27.8345 & 359 & $1-5t^{2}\,f\,s$\\
+20 & \texttt{18nh\_04806813} & 3 & 26 & 36.7975 & 4799 & $1+5t^{-3}\,f\,(1-t)\,(1+t^{2})^{2}\,(1-t+t^{2}-t^{3}+t^{4})$\\
+21 & \texttt{19nh\_087422813} & 1 & 21 & 33.9996 & 1439 & $1+5t^{-3}\,f\,s\,(1-t)^{2}$\\
+22 & \texttt{19nh\_103835569} & 1 & 21 & 27.4848 & 359 & $1+5t^{-5}\,f\,s$\\
+23 & \texttt{19nh\_017170941} & 1 & 20 & 30.5917 & 719 & $1+5t^{-5}\,f\,s\,(1-t)$\\
+24 & \texttt{19nh\_176617162} & 1 & 21 & 35.8427 & 2159 & $1+5t^{-5}\,f\,s^{2}\,(1-t)$\\
+25 & \texttt{19nh\_170649459} & 3 & 25 & 39.0240 & 3599 & $1+5t^{-5}\,f\,s\,(1-t)\,(1-t+2t^{2}-t^{3})$\\
+26 & \texttt{19nh\_120058680} & 3 & 21 & 34.8231 & 2161 & $1+5t^{-6}\,f\,s^{2}\,(1-t)$\\
+27 & \texttt{19nh\_172408197} & 3 & 25 & 39.2308 & 4319 & $1+5t^{-7}\,f\,s^{2}\,(1-t)\,(1+t^{2})$\\
+% END GENERATED beyond
+\hline
+\end{tabular}
+\caption{Known $5$-trivial knots outside the census.}\label{tab:beyond}
+\end{table}
+
+The knots are determined by the following knot signatures, which Regina \cite{Regina} turns into diagrams.
+{\scriptsize
+% BEGIN GENERATED beyond signatures
+\begin{verbatim}
+ 1 uabcdefghijkglmnodpqarcsthibrpeonmstlfkjqRSKzP1c-HrlKGj
+ 2 vabcdefghijklmgnopqrnfedasmhrocbtukjpqilutsRvLj1Ymhb2IHN5
+ 3 vabcdefghijkedclmnofphqolbrstunmatijsrkpgquxjPL0mxdcK2FML
+ 4 uabcdefgahijklmnopqkrmsqgdcbhinotfetpslrjB1wAsvc-E-C-Tl
+ 5 uabcdefghijklfemknojapqrshtlmdrqcbpsgtnoiRTQmPsd-+-NDEo
+ 6 uabcdefghijkglmdcnoplqrmphionbstkjaserqftNtLvk1bZEWa--m
+ 7 uabcdefghijfebklmnaolpqrgjsmoktqrdctphisnNSu1wvb--ZKrSl
+ 8 vabcdefgcdghijklmnopqrastuhilopkjfeqrbumntsxLYuQwwdW-5+d9
+ 9 wabcdefgchijkilmndgopfeqrsatqnhuvboptrmljkuvsxrDwLk1adeoJ3-Nd
+10 vabcdefghijbklgfemndopcqrsmnqjatlopktuirshuNeBtvzvZrogGTH
+11 vabcdefghiejaklmifnopqjdcbmrstghruopklustnqBwsLYYwVK70zK-
+12 wabcdefghijkldmbnopqrlsteuanovihgstfumcrkjqpvxvPmzz1aVFNbYt7d
+13 xabcdefghijklmcngophqrasmtudefnqijrbsvkwtuopwlvV5KLjJXcdt4jaqNl
+14 xabcdefghijdcklmnopqrfshtlubevitmwarqpongsvjkuwNzQYQMYcti9RE-3p
+15 wabcdefghijklbmncophqlrpsftuesgvatumndorijkqvN0KPSvtb7C3qjZ7c
+16 wabcdefghijkalmdnopblqkjirongstuvmcprhsfetuvqNiTSQMRal8--h0ac
+17 xabcdefghijbklmnojihcpqrstuonmavlwpdeqrfgutswkv3kLSwvQeFqa6JXZj
+18 xabcdefghijkaflmnopqrdcpstqrtsouvbenmlwjkvuwghiBnvzvsReV-X--eop
+19 vabcdefghijkldcmnopqarspgftbmluhosqteukjinrxjTmtll-FlVfT+
+20 AabcdefghijfedcbklmngjopqrstuvwmlknxpytuawzsrqyoihxzvRQsJALY6c---xaVPOf
+21 vabcdefghijbklmnopaqlfrsioqkedctsugmnhurtjp3MustzwduX7ccK
+22 vabcdefghijklmnopqijrpebmsodcnstkualtrqhgfuNA1mvvjFmP9TmG
+23 uabcdefbghijcdklmnoghpqijkrsaontsferlqpmtNuvzvzgdFoZjHm
+24 vabcdefgahijklhmnopfeqrsopqkjrstungdcblitumBLLPQMm-ggdaZ5
+25 zabcdefghijklmnbodpqrskltpqrgfeocumvwhstunxyawijvxyNMYoQPmXbla+dh14Nd
+26 vabcdefghijklmnhofpbmqijkresctroguanqltdspuxlXSvvfVc2bTC8
+27 zabcdefghijklmincdeoplkqrstpuhgfnbvwxrstqyavwxoumjyxzswzRvQa-h6b4fWyc
+\end{verbatim}
+% END GENERATED beyond signatures
+}
+\noindent For the four knots of Theorem~\ref{thm:five} the signatures in the census are as follows.
+{\scriptsize
+% BEGIN GENERATED four signatures
+\begin{verbatim}
+17nh_1956596    rabcdefgahijklhmndckjnopeblimqgfpoqNOwUYc-l14-p
+19nh_026709103  tabcdefgahijklmdcnloebhpgfqkrsjqomnrsipNCMYmRa--m-Lcd
+19nh_089725130  tabcdeafghijkglmnopledmphkqrcbsqjionrsflZuZQ0a-NbM-Hd
+19nh_093843735  tabcdbefghcdijklminoapqronjmhsfqrklgseplTmntwbFBaEWZc
+\end{verbatim}
+% END GENERATED four signatures
+}
+
+% ACKNOWLEDGEMENT OF AI ASSISTANCE: wording to be decided by the author
+
+\begin{thebibliography}{99}
+
+\bibitem{ABF} V. Aiello, S. Baader, L. Ferretti, \emph{On the Jones polynomial modulo primes}, Glasgow Math. J.
+\textbf{65} (2023), no.~3, 730--734. arXiv:2204.12259.
+
+\bibitem{K3} R. \.{I}. Baykur, R. Kirby, D. Ruberman, \emph{K3: A New Problem List in Low-Dimensional Topology},
+Mathematical Surveys and Monographs \textbf{295}, American Mathematical Society, 2026.
+
+\bibitem{BBB} V. Bharathram, J. Birman, T. Brendle, \emph{The Burau representation of the braid group is faithful for $n=4$},
+preprint, version 2, 14 September 2026. arXiv:2607.05283.
+
+\bibitem{Bigelow} S. Bigelow, \emph{Does the Jones polynomial detect the unknot?}, J. Knot Theory Ramifications
+\textbf{11} (2002), no.~4, 493--505. arXiv:math/0012086.
+
+\bibitem{Burton} B. A. Burton, \emph{The next 350 million knots}, 36th International Symposium on Computational
+Geometry (SoCG 2020), LIPIcs \textbf{164}, 25:1--25:17.
+
+\bibitem{Regina} B. A. Burton, R. Budney, W. Pettersson, et al., \emph{Regina: software for low-dimensional
+topology}, \url{http://regina-normal.github.io}.
+
+\bibitem{CooperLong97} D. Cooper, D. D. Long, \emph{A presentation for the image of
+$\mathrm{Burau}(4)\otimes Z_2$}, Invent. Math. \textbf{127} (1997), 535--570.
+
+\bibitem{CooperLong98} D. Cooper, D. D. Long, \emph{On the Burau representation modulo a small prime}, Geom.
+Topol. Monogr. \textbf{1} (1998), 127--138.
+
+\bibitem{SnapPy} M. Culler, N. M. Dunfield, M. Goerner, J. R. Weeks, \emph{SnapPy, a computer program for studying
+the geometry and topology of $3$-manifolds}, \url{http://snappy.computop.org}.
+
+\bibitem{EliahouFromentin} S. Eliahou, J. Fromentin, \emph{A remarkable $20$-crossing tangle}, J. Knot Theory
+Ramifications \textbf{26} (2017), no.~14, 1750091. arXiv:1610.05560.
+
+\bibitem{Ganzell} S. Ganzell, \emph{Local moves and restrictions on the Jones polynomial}, J. Knot Theory
+Ramifications \textbf{23} (2014), 1450011.
+
+\bibitem{GanzellEtAl} S. Ganzell, A. Huffman, L. Mavrakis, K. Tademy, G. Walker, \emph{Unoriented links and the
+Jones polynomial}, Involve \textbf{12} (2019), 1357--1367.
+
+\bibitem{GWY} J. Gibson, G. Williamson, O. Yacobi, \emph{$4$-strand Burau is unfaithful modulo $5$}, J. Exp. Math.
+\textbf{1} (2025), no.~1, 36--50. arXiv:2310.02403.
+
+\bibitem{Ito} T. Ito, \emph{A kernel of a braid group representation yields a knot with trivial knot polynomials},
+Math. Z. \textbf{280} (2015), 347--353. arXiv:1402.2028.
+
+\bibitem{Jones} V. F. R. Jones, \emph{Hecke algebra representations of braid groups and link polynomials}, Ann. of
+Math. \textbf{126} (1987), 335--388.
+
+\bibitem{QTLean} D. Jordan, S. Longpre (maintainers), \emph{Quantum topology in Lean},
+\url{https://github.com/formal-math-library/quantum-topology}, commit 4934c65b, 23 December 2026.
+
+\bibitem{KKS} T. Kanenobu, K. Kishimoto, T. Sumi, \emph{Jones polynomial of a knot with small span}, Kobe J. Math.
+\textbf{42} (2025), 25--31.
+
+\bibitem{LickorishMillett} W. B. R. Lickorish, K. C. Millett, \emph{Some evaluations of link polynomials}, Comment.
+Math. Helv. \textbf{61} (1986), 349--359.
+
+\bibitem{LickorishThistlethwaite} W. B. R. Lickorish, M. B. Thistlethwaite, \emph{Some links with non-trivial
+polynomials and their crossing-numbers}, Comment. Math. Helv. \textbf{63} (1988), 527--539.
+
+\bibitem{Maguire} R. J. Maguire, \emph{Khovanov homology and Legendrian simple knots}, Ph.D. thesis, Dartmouth
+College, 2024. \url{https://digitalcommons.dartmouth.edu/dissertations/270}.
+
+\bibitem{MaguireData} R. J. Maguire, \emph{Knot data: tables of knot invariants. The Jones polynomial}, data set,
+\url{https://knots.dartmouth.edu/jones_polynomial/}, files dated October 2023, retrieved 24 December 2026.
+
+\bibitem{MariaQueffelec} C. Maria, H. Queff\'elec, \emph{A fast algorithm for the Hecke representation of the braid group, and
+applications to the computation of the HOMFLY-PT polynomial and the search for interesting braids}, SoCG 2026, LIPIcs \textbf{367}, 76:1--76:18. arXiv:2512.06142.
+
+\bibitem{Murakami} H. Murakami, \emph{A recursive calculation of the Arf invariant of a link}, J. Math. Soc. Japan
+\textbf{38} (1986), 335--338.
+
+\bibitem{Pagel} G. Pagel, \emph{On the modular Jones polynomial}, C. R. Math. Acad. Sci. Paris \textbf{358} (2020),
+no.~8, 901--908. arXiv:2008.00716.
+
+\bibitem{PagelThesis} G. Pagel, \emph{Enchev\^etrements et polyn\^ome de Jones modulaire}, doctoral thesis, Universit\'e du Littoral C\^ote d'Opale, 2021. HAL tel-03621946.
+
+\bibitem{Prathamesh} T. V. H. Prathamesh, \emph{Knot Theory}, Archive of Formal Proofs, 2016.
+\url{https://www.isa-afp.org/entries/Knot_Theory.html}.
+
+\bibitem{Sage} The Sage Developers, \emph{SageMath, the Sage Mathematics Software System (Version 10.10)}, 2026,
+\url{https://www.sagemath.org}.
+
+\bibitem{StoimenowRestrictions} A. Stoimenow, \emph{On some restrictions to the values of the Jones polynomial},
+Indiana Univ. Math. J. \textbf{54} (2005), 557--574.
+
+\bibitem{StoimenowPositive} A. Stoimenow, \emph{On polynomials and surfaces of variously positive links}, J. Eur.
+Math. Soc. \textbf{7} (2005), no.~4, 477--509. arXiv:math/0202226.
+
+\bibitem{StoimenowCoefficients} A. Stoimenow, \emph{Coefficients and non-triviality of the Jones polynomial}, J.
+Reine Angew. Math. \textbf{657} (2011), 1--55. The statement number refers to arXiv:math/0606255.
+
+\bibitem{Thistlethwaite} M. B. Thistlethwaite, \emph{A spanning tree expansion of the Jones polynomial}, Topology
+\textbf{26} (1987), 297--309.
+
+\bibitem{Thistlethwaite20} M. B. Thistlethwaite, \emph{The enumeration and classification of prime $20$-crossing
+knots}, Algebr. Geom. Topol. \textbf{25} (2025), 329--344.
+
+\bibitem{TuzunSikora} R. E. Tuzun, A. S. Sikora, \emph{Verification of the Jones unknot conjecture up to $24$
+crossings}, J. Knot Theory Ramifications \textbf{30} (2021), no.~3, 2150020. arXiv:2003.06724.
+
+\end{thebibliography}
+
+\end{document}

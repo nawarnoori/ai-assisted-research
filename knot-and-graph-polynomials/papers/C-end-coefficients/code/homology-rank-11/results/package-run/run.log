@@ -1,0 +1,2 @@
+program=homology rank=11 sizes=20 parts=4096 option=largest: 4096 parts to do, 0 already finished
+program=homology rank=11 sizes=20 parts=4096 option=largest: all parts of this process are finished, 15301.6 s of processor time

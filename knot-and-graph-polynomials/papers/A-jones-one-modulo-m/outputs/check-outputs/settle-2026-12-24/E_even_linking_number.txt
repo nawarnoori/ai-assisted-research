@@ -1,0 +1,20 @@
+p = 3 , words on 2 strands, (linking number, V = 1 modulo p): count {(2, False): 625}
+p = 3 , words on 4 strands, (linking number, V = 1 modulo p): count {(2, False): 105, (4, False): 157}
+p = 3 , words on 5 strands, (linking number, V = 1 modulo p): count {(1, False): 20, (1, True): 37, (5, False): 90}
+p = 5 , words on 2 strands, (linking number, V = 1 modulo p): count {(2, False): 608}
+p = 5 , words on 3 strands, (linking number, V = 1 modulo p): count {(1, False): 35, (1, True): 204, (3, False): 350}
+p = 5 , words on 4 strands, (linking number, V = 1 modulo p): count {(2, False): 94, (4, False): 188}
+p = 5 , words on 6 strands, (linking number, V = 1 modulo p): count {(2, False): 10, (4, False): 8, (6, False): 16}
+p = 7 , words on 3 strands, (linking number, V = 1 modulo p): count {(1, False): 32, (1, True): 209, (3, False): 358}
+p = 7 , words on 4 strands, (linking number, V = 1 modulo p): count {(2, False): 101, (4, False): 198}
+p = 7 , words on 5 strands, (linking number, V = 1 modulo p): count {(1, False): 25, (1, True): 42, (3, False): 41, (5, False): 92}
+p = 7 , words on 6 strands, (linking number, V = 1 modulo p): count {(2, False): 10, (4, False): 6, (6, False): 10}
+odd linking numbers allowed for V = 1 at period 3 : [1, 5, 7, 11, 13, 17, 19, 23]
+odd linking numbers allowed for V = 1 at period 5 : [1, 9, 11, 19, 21, 29, 31, 39]
+odd linking numbers allowed for V = 1 at period 7 : [1, 13, 15, 27, 29, 41, 43, 55]
+odd linking numbers allowed for V = 1 at period 11 : [1, 21, 23, 43, 45, 65, 67, 87]
+odd linking numbers allowed for V = 1 at period 13 : [1, 25, 27, 51, 53, 77, 79, 103]
+
+real	0m10.972s
+user	0m10.380s
+sys	0m0.423s

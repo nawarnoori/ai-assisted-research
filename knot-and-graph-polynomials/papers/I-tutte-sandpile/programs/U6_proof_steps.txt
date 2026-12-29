@@ -1,0 +1,15 @@
+4.3 trace identity with sign +1 and exponent (n-1+r-S)/2: 1500 random weighted braids, all equal
+4.2 both Reidemeister moves (F and the group) and 4.6 the replacement by two parallel edges: 1500 random graphs, exact equality
+4.4 coker N = coker L_0 at p, modulo p^6: 6000 weighted braids equal; number of generators: {0: 2642, 1: 2125, 2: 883, 3: 281, 4: 59, 5: 10}
+Proposition 7 with power series weights whose constant terms are prime to p, coefficients up to x^3: 400 graphs, no failure; p | Fitt_2, Fitt_4, Fitt_6 in [71, 0, 0]
+Section 3, Step 1, exact formula with loops, multiple edges, weights 0 and negative: 1500 random graphs, equal
+Proposition 6 with signs: 400 plane graphs and duals, groups isomorphic, counts dual up to the common sign; Fitt_2, Fitt_4 != Z in [33, 1]
+Theorem 4, p=5: K=(Z/p)^3, N[0,1]=222, N[0,1] = c_1 = 2 mod p, p^(p-4) | N[1,0]
+Theorem 4, p=7: K=(Z/p)^5, N[0,1]=68295, N[0,1] = c_1 = 3 mod p, p^(p-4) | N[1,0]
+Theorem 4, p=11: K=(Z/p)^9, N[0,1]=25201854045, N[0,1] = c_1 = 5 mod p, p^(p-4) | N[1,0]
+Theorem 4, p=13: K=(Z/p)^11, N[0,1]=26667815195274, N[0,1] = c_1 = 6 mod p, p^(p-4) | N[1,0]
+Theorem 4, p=17: K=(Z/p)^15, N[0,1]=70964911709203684440, N[0,1] = c_1 = 8 mod p, p^(p-4) | N[1,0]
+Theorem 4, p=19: K=(Z/p)^17, N[0,1]=166855112441313024389625, N[0,1] = c_1 = 9 mod p, p^(p-4) | N[1,0]
+Theorem 4, p=23: K=(Z/p)^21, N[0,1]=1698290885721959150222444964351, N[0,1] = c_1 = 11 mod p, p^(p-4) | N[1,0]
+R_10 (matrix [I|A] checked to be totally unimodular): [1, 3, 3, 3, 6] N00,N10,N01 = 162 195 195 c_1 = 0
+dual of M(K_5): [1, 1, 1, 5, 5, 5] N00,N10,N01 = 125 222 110

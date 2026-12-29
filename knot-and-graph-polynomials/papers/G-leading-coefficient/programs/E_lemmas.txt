@@ -1,0 +1,3 @@
+(1) Lemma 11.1, i = 1, the calculation by hand: ok
+(2) Section 10.2, the conjugation by S_i: ok
+(3) Lemma 2.2 on 200 random closed braids (strands: number {2: 14, 3: 21, 4: 33, 5: 39, 6: 37, 7: 56}), Q itself not 0 for 21 of them: ok

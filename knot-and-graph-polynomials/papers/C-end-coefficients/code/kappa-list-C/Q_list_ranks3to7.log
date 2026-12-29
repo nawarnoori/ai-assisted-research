@@ -1,0 +1,162 @@
+rank 3, 3 edges in T, 2 trees, part 0 of 1: 2 nodes, 0 hits, 0 graphs so far
+rank 3, 4 edges in T, 3 trees, part 0 of 1: 11 nodes, 3 hits, 2 graphs so far
+rank 3, 5 edges in T, 6 trees, part 0 of 1: 20 nodes, 2 hits, 3 graphs so far
+sizes 3 4 4 hits 1 largest 1
+sizes 3 4 5 hits 2 largest 2
+sizes 3 5 5 hits 2 largest 3
+rank 4, 4 edges in T, 3 trees, part 0 of 1: 3 nodes, 0 hits, 0 graphs so far
+rank 4, 5 edges in T, 6 trees, part 0 of 1: 54 nodes, 21 hits, 5 graphs so far
+rank 4, 6 edges in T, 11 trees, part 0 of 1: 68 nodes, 19 hits, 12 graphs so far
+rank 4, 7 edges in T, 23 trees, part 0 of 1: 91 nodes, 10 hits, 15 graphs so far
+sizes 4 5 5 hits 4 largest 3
+sizes 4 5 6 hits 10 largest 0
+sizes 4 5 7 hits 7 largest 1
+sizes 4 6 6 hits 10 largest 4
+sizes 4 6 7 hits 9 largest 3
+sizes 4 7 7 hits 10 largest 5
+rank 5, 5 edges in T, 6 trees, part 0 of 1: 21 nodes, 3 hits, 1 graphs so far
+rank 5, 6 edges in T, 11 trees, part 0 of 1: 356 nodes, 220 hits, 23 graphs so far
+rank 5, 7 edges in T, 23 trees, part 0 of 1: 723 nodes, 426 hits, 78 graphs so far
+rank 5, 8 edges in T, 47 trees, part 0 of 1: 654 nodes, 261 hits, 131 graphs so far
+rank 5, 9 edges in T, 106 trees, part 0 of 1: 790 nodes, 88 hits, 145 graphs so far
+sizes 5 5 5 hits 3 largest 2
+sizes 5 6 6 hits 13 largest 3
+sizes 5 6 7 hits 56 largest 4
+sizes 5 6 8 hits 96 largest 2
+sizes 5 6 9 hits 55 largest 1
+sizes 5 7 7 hits 109 largest 5
+sizes 5 7 8 hits 191 largest 4
+sizes 5 7 9 hits 126 largest 3
+sizes 5 8 8 hits 148 largest 6
+sizes 5 8 9 hits 113 largest 5
+sizes 5 9 9 hits 88 largest 8
+rank 6, 6 edges in T, 11 trees, part 0 of 1: 82 nodes, 20 hits, 5 graphs so far
+rank 6, 7 edges in T, 23 trees, part 0 of 1: 4115 nodes, 2966 hits, 133 graphs so far
+rank 6, 8 edges in T, 47 trees, part 0 of 1: 9440 nodes, 7140 hits, 679 graphs so far
+rank 6, 9 edges in T, 106 trees, part 0 of 1: 13081 nodes, 8319 hits, 1534 graphs so far
+rank 6, 10 edges in T, 235 trees, part 0 of 1: 8748 nodes, 3347 hits, 2069 graphs so far
+rank 6, 11 edges in T, 551 trees, part 0 of 1: 6774 nodes, 450 hits, 2145 graphs so far
+sizes 6 6 6 hits 4 largest 2
+sizes 6 6 7 hits 16 largest 3
+sizes 6 7 7 hits 153 largest 5
+sizes 6 7 8 hits 457 largest 3
+sizes 6 7 9 hits 868 largest 4
+sizes 6 7 10 hits 996 largest 4
+sizes 6 7 11 hits 492 largest 3
+sizes 6 8 8 hits 1049 largest 6
+sizes 6 8 9 hits 2542 largest 7
+sizes 6 8 10 hits 2497 largest 6
+sizes 6 8 11 hits 1052 largest 4
+sizes 6 9 9 hits 3183 largest 8
+sizes 6 9 10 hits 3516 largest 8
+sizes 6 9 11 hits 1620 largest 5
+sizes 6 10 10 hits 2152 largest 10
+sizes 6 10 11 hits 1195 largest 8
+sizes 6 11 11 hits 450 largest 13
+rank 7, 7 edges in T, 23 trees, part 0 of 4: 62 nodes, 8 hits, 4 graphs so far
+rank 7, 8 edges in T, 47 trees, part 0 of 4: 11807 nodes, 9391 hits, 593 graphs so far
+rank 7, 9 edges in T, 106 trees, part 0 of 4: 14171 nodes, 10620 hits, 2540 graphs so far
+rank 7, 10 edges in T, 235 trees, part 0 of 4: 131234 nodes, 112514 hits, 8869 graphs so far
+rank 7, 11 edges in T, 551 trees, part 0 of 4: 74889 nodes, 55987 hits, 14988 graphs so far
+rank 7, 12 edges in T, 1301 trees, part 0 of 4: 37045 nodes, 15234 hits, 18596 graphs so far
+rank 7, 13 edges in T, 3159 trees, part 0 of 4: 32101 nodes, 1840 hits, 19024 graphs so far
+sizes 7 7 7 hits 1 largest 0
+sizes 7 7 8 hits 7 largest 2
+sizes 7 8 8 hits 441 largest 5
+sizes 7 8 9 hits 2396 largest 6
+sizes 7 8 10 hits 4005 largest 5
+sizes 7 8 11 hits 2371 largest 3
+sizes 7 8 12 hits 178 largest 3
+sizes 7 9 9 hits 2838 largest 7
+sizes 7 9 10 hits 4255 largest 8
+sizes 7 9 11 hits 3144 largest 7
+sizes 7 9 12 hits 383 largest 6
+sizes 7 10 10 hits 16488 largest 10
+sizes 7 10 11 hits 40621 largest 10
+sizes 7 10 12 hits 41109 largest 10
+sizes 7 10 13 hits 14296 largest 9
+sizes 7 11 11 hits 22379 largest 12
+sizes 7 11 12 hits 24261 largest 12
+sizes 7 11 13 hits 9347 largest 10
+sizes 7 12 12 hits 10539 largest 16
+sizes 7 12 13 hits 4695 largest 13
+sizes 7 13 13 hits 1840 largest 21
+rank 7, 7 edges in T, 23 trees, part 1 of 4: 6 nodes, 0 hits, 0 graphs so far
+rank 7, 8 edges in T, 47 trees, part 1 of 4: 37722 nodes, 29623 hits, 446 graphs so far
+rank 7, 9 edges in T, 106 trees, part 1 of 4: 33953 nodes, 29461 hits, 1738 graphs so far
+rank 7, 10 edges in T, 235 trees, part 1 of 4: 33652 nodes, 25279 hits, 6276 graphs so far
+rank 7, 11 edges in T, 551 trees, part 1 of 4: 42746 nodes, 18505 hits, 10201 graphs so far
+rank 7, 12 edges in T, 1301 trees, part 1 of 4: 47752 nodes, 21766 hits, 14251 graphs so far
+rank 7, 13 edges in T, 3159 trees, part 1 of 4: 21364 nodes, 0 hits, 14251 graphs so far
+sizes 7 8 8 hits 530 largest 5
+sizes 7 8 9 hits 1224 largest 6
+sizes 7 8 10 hits 2612 largest 4
+sizes 7 8 11 hits 8451 largest 4
+sizes 7 8 12 hits 11665 largest 4
+sizes 7 8 13 hits 5141 largest 4
+sizes 7 9 9 hits 2704 largest 8
+sizes 7 9 10 hits 5250 largest 8
+sizes 7 9 11 hits 9652 largest 7
+sizes 7 9 12 hits 8757 largest 4
+sizes 7 9 13 hits 3098 largest 4
+sizes 7 10 10 hits 9034 largest 10
+sizes 7 10 11 hits 9920 largest 10
+sizes 7 10 12 hits 4615 largest 10
+sizes 7 10 13 hits 1710 largest 6
+sizes 7 11 11 hits 10411 largest 13
+sizes 7 11 12 hits 6078 largest 13
+sizes 7 11 13 hits 2016 largest 8
+sizes 7 12 12 hits 15011 largest 16
+sizes 7 12 13 hits 6755 largest 13
+rank 7, 7 edges in T, 23 trees, part 2 of 4: 744 nodes, 318 hits, 33 graphs so far
+rank 7, 8 edges in T, 47 trees, part 2 of 4: 11 nodes, 0 hits, 33 graphs so far
+rank 7, 9 edges in T, 106 trees, part 2 of 4: 109699 nodes, 98830 hits, 3619 graphs so far
+rank 7, 10 edges in T, 235 trees, part 2 of 4: 71958 nodes, 53858 hits, 7485 graphs so far
+rank 7, 11 edges in T, 551 trees, part 2 of 4: 41139 nodes, 21563 hits, 12131 graphs so far
+rank 7, 12 edges in T, 1301 trees, part 2 of 4: 20601 nodes, 316 hits, 12148 graphs so far
+rank 7, 13 edges in T, 3159 trees, part 2 of 4: 25866 nodes, 2118 hits, 12564 graphs so far
+sizes 7 7 7 hits 11 largest 1
+sizes 7 7 8 hits 119 largest 2
+sizes 7 7 9 hits 188 largest 4
+sizes 7 9 9 hits 7132 largest 7
+sizes 7 9 10 hits 24425 largest 8
+sizes 7 9 11 hits 35090 largest 8
+sizes 7 9 12 hits 24534 largest 8
+sizes 7 9 13 hits 7649 largest 6
+sizes 7 10 10 hits 11967 largest 10
+sizes 7 10 11 hits 20213 largest 10
+sizes 7 10 12 hits 16355 largest 10
+sizes 7 10 13 hits 5323 largest 7
+sizes 7 11 11 hits 10037 largest 12
+sizes 7 11 12 hits 8205 largest 11
+sizes 7 11 13 hits 3321 largest 8
+sizes 7 12 12 hits 316 largest 16
+sizes 7 13 13 hits 2118 largest 16
+rank 7, 7 edges in T, 23 trees, part 3 of 4: 167 nodes, 28 hits, 7 graphs so far
+rank 7, 8 edges in T, 47 trees, part 3 of 4: 5224 nodes, 4164 hits, 337 graphs so far
+rank 7, 9 edges in T, 106 trees, part 3 of 4: 42177 nodes, 31273 hits, 1515 graphs so far
+rank 7, 10 edges in T, 235 trees, part 3 of 4: 23859 nodes, 17248 hits, 5679 graphs so far
+rank 7, 11 edges in T, 551 trees, part 3 of 4: 64935 nodes, 45709 hits, 10367 graphs so far
+rank 7, 12 edges in T, 1301 trees, part 3 of 4: 14250 nodes, 2251 hits, 10842 graphs so far
+rank 7, 13 edges in T, 3159 trees, part 3 of 4: 16369 nodes, 724 hits, 10880 graphs so far
+sizes 7 7 7 hits 14 largest 3
+sizes 7 7 8 hits 14 largest 2
+sizes 7 8 8 hits 88 largest 3
+sizes 7 8 9 hits 883 largest 5
+sizes 7 8 10 hits 1899 largest 3
+sizes 7 8 11 hits 1206 largest 4
+sizes 7 8 12 hits 88 largest 4
+sizes 7 9 9 hits 1271 largest 6
+sizes 7 9 10 hits 5033 largest 8
+sizes 7 9 11 hits 10600 largest 6
+sizes 7 9 12 hits 10557 largest 6
+sizes 7 9 13 hits 3812 largest 5
+sizes 7 10 10 hits 8158 largest 10
+sizes 7 10 11 hits 7692 largest 11
+sizes 7 10 12 hits 1398 largest 9
+sizes 7 11 11 hits 19533 largest 12
+sizes 7 11 12 hits 19068 largest 11
+sizes 7 11 13 hits 7108 largest 9
+sizes 7 12 12 hits 1580 largest 16
+sizes 7 12 13 hits 671 largest 10
+sizes 7 13 13 hits 724 largest 10

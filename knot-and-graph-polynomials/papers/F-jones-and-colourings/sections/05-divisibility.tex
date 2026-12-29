@@ -1,0 +1,21 @@
+\section{Proof of Theorem~\ref{thm:A} and Corollary~\ref{cor:B}}\label{sec:divisibility}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+Let $L$ be the closure of a braid word $\beta$ on $n$ strands, and put $r=n-1$. By Lemma~\ref{lem:M0}(a) the group $H$ is the cokernel of the $r\times r$ matrix $N$. So $H$ has $r$ invariant factors $h_1\mid\dots\mid h_r$, if we allow invariant factors $1$; these additional factors do not change the products in the theorem. By Lemma~\ref{lem:minors} and \eqref{eq:minors} the coefficient $C_j$ of $x^j$ in $\tr(S_\beta)$ is divisible by $h_1h_2\cdots h_{r-2j}$, for every $j\ge0$. By Lemma~\ref{lem:trace}(a), $\tr(S_\beta)=\pm s^iV_L$ for an integer $i$, and $\tr(S_\beta)$ lies in $R$. So the $C_j$ are, up to a common sign, the coefficients $c_j$ in \eqref{eq:expansion} for the exponent $a=-i$. By Lemma~\ref{lem:units} the statement does not depend on the choice of $a$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:B}]
+(1) Exactly $d=d_p(L)$ of the invariant factors are divisible by $p$, and these are the $d$ largest. So at least $d-2j$ of the numbers $h_1,\dots,h_{r-2j}$ are divisible by $p$, and Theorem~\ref{thm:A} gives $v_p(c_j)\ge d-2j$. So each term $c_jx^j$ lies in $I_d$.
+
+(2) If $j<d/2$, then $p$ divides $c_j$ by (1).
+
+(3) If $j<\nu/2$, then one of the numbers $h_1,\dots,h_{r-2j}$ is $0$, because the $\nu$ largest invariant factors are $0$. So $c_j=0$ by Theorem~\ref{thm:A}.
+\end{proof}
+
+\begin{remark}
+\begin{enumerate}
+\item No step divides by $2$, so the results hold for $p=2$. In this case it is well known that $d_2(L)$ is the number of components of $L$ minus $1$. Remark~\ref{rem:two} gives a stronger statement for $p=2$.
+\item For $j=1$ Corollary~\ref{cor:B} says that $p^{d-2}$ divides $c_1$. For $p=3$ the stronger statement $3^{d-1}\mid c_1$ is proved in Section~\ref{sec:three}, and in another way in Section~\ref{sec:casson}. For $p\ge5$ the exponent $d-2$ is best possible by Proposition~\ref{prop:C}.
+\item Let $p\ge3$ and $\zeta=e^{i\pi/p}$. In the ring $\Z[\zeta]$ the prime $p$ is a unit times $(1+\zeta)^{p-1}$. So part (1) of Corollary~\ref{cor:B} shows that $V_L(\zeta)$ is divisible by $(1+\zeta)^{\lceil d/2\rceil}$ in $\Z[e^{i\pi/2p}]$, because $(p-1)i+j\ge(i+2j)/2$ for all $i,j\ge0$.
+\end{enumerate}
+\end{remark}

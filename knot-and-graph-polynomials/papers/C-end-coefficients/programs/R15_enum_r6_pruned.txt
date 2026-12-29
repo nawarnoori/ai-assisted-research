@@ -1,0 +1,9 @@
+r=6 n=6 mode=1 mindeg=2 Ysystems=12 nodes=530 sets=10 iso=5 max|f|=3 graphs_at_max=2 max|X|=7 by|X|(sets,max)=[(6, (4, 2)), (7, (6, 3))] t=0.0s
+r=6 n=7 mode=1 mindeg=2 Ysystems=27 nodes=3342 sets=1118 iso=128 max|f|=5 graphs_at_max=1 max|X|=11 by|X|(sets,max)=[(7, (140, 5)), (8, (342, 3)), (9, (394, 4)), (10, (200, 4)), (11, (42, 3))] t=0.0s
+r=6 n=8 mode=1 mindeg=2 Ysystems=65 nodes=9659 sets=2856 iso=546 max|f|=7 graphs_at_max=1 max|X|=11 by|X|(sets,max)=[(8, (900, 6)), (9, (1283, 7)), (10, (589, 6)), (11, (84, 4))] t=0.0s
+r=6 n=9 mode=1 mindeg=2 Ysystems=175 nodes=20357 sets=3884 iso=856 max|f|=8 graphs_at_max=6 max|X|=11 by|X|(sets,max)=[(9, (2328, 8)), (10, (1304, 8)), (11, (252, 5))] t=0.0s
+r=6 n=10 mode=1 mindeg=2 Ysystems=490 nodes=27887 sets=1394 iso=535 max|f|=10 graphs_at_max=1 max|X|=11 by|X|(sets,max)=[(10, (1100, 10)), (11, (294, 8))] t=0.0s
+r=6 n=11 mode=1 mindeg=2 Ysystems=1473 nodes=57739 sets=168 iso=76 max|f|=13 graphs_at_max=1 max|X|=11 by|X|(sets,max)=[(11, (168, 13))] t=0.0s
+r=6 n=12 mode=1 mindeg=2 Ysystems=4588 nodes=138666 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.2s
+r=6 n=13 mode=1 mindeg=2 Ysystems=14782 nodes=352848 sets=0 iso=0 max|f|=0 graphs_at_max=0 max|X|=0 by|X|(sets,max)=[] t=0.6s
+TOTAL r=6 different graphs=2145 max|f|=13

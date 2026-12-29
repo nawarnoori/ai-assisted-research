@@ -1,0 +1,1 @@
+wh2 6000 seed 11 {'links': 5987, 'W odd': 5987, 'nontrivial': 3582, 'distinct (W,prod)': 113, 'diff exactly 32 mod 64': 2862, 'FAIL mod16': 0, 'FAIL mod32': 0, 'W=1 mod 8': 3090, 'repeated diagrams (skipped)': 13}

@@ -1,0 +1,3 @@
+changing c2: 0 crossings left after 1 calls of simplify
+changing c3: 0 crossings left after 1 calls of simplify
+Alexander polynomial from 35 primes: the minor is ['1*t^197']

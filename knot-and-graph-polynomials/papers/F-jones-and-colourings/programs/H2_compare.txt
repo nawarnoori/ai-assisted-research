@@ -1,0 +1,1 @@
+own V agrees with M18_eval up to units +-t^i modulo (729, x^6): 600 of 600

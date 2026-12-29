@@ -1,0 +1,30 @@
+Lemma 2 applies: 750 (first 13nh_0251)
+d<=3: 56283 (first 13ah_0001)
+d=0 g=0 zeros=0: 26265 (first 13ah_0001)
+d=1 g=1 zeros=0: 3281 (first 13nh_0249)
+d=2 g=1 zeros=1: 13790 (first 13nh_0007)
+d=2 g=2 zeros=0: 6144 (first 13nh_0017)
+d=3 g=1 zeros=1: 3183 (first 13nh_0003)
+d=3 g=1 zeros=2: 48 (first 13nh_1712)
+d=3 g=2 zeros=1: 3019 (first 13nh_0055)
+d=3 g=3 zeros=0: 553 (first 13nh_0079)
+d=4, no end +-1, g=2 zeros=2: 299 (first 13nh_0571)
+d=4, no end +-1, g=3 zeros=1: 170 (first 13nh_1593)
+d=4, no end +-1, g=4 zeros=0: 9 (first 13nh_1795)
+knots: 59937 (first 13ah_0001)
+c=3 larger end d=2: 0, d=3: 0; smaller end d=4: 0
+c=4 larger end d=2: 0, d=3: 0; smaller end d=4: 0
+c=5 larger end d=2: 0, d=3: 0; smaller end d=4: 0
+c=6 larger end d=2: 0, d=3: 0; smaller end d=4: 0
+c=7 larger end d=2: 0, d=3: 0; smaller end d=4: 0
+c=8 larger end d=2: 2, d=3: 1; smaller end d=4: 0
+c=9 larger end d=2: 2, d=3: 2; smaller end d=4: 0
+c=10 larger end d=2: 2, d=3: 2; smaller end d=4: 1
+c=11 larger end d=2: 3, d=3: 3; smaller end d=4: 2
+c=12 larger end d=2: 3, d=3: 4; smaller end d=4: 3
+c=13 larger end d=2: 3, d=3: 4; smaller end d=4: 3
+c=14 larger end d=2: 4, d=3: 4; smaller end d=4: 3
+
+real	3m18.461s
+user	3m11.041s
+sys	0m0.026s

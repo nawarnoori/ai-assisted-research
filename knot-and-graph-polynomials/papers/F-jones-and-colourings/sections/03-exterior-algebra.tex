@@ -1,0 +1,96 @@
+\section{The Temperley--Lieb action on an exterior algebra}\label{sec:exterior}
+
+Let $n\ge1$, let $E$ be the free $R$-module with basis $e_1,\dots,e_n$, and let $\Lambda$ be the exterior algebra of $E$ over $R$. For a linear form $\psi\in E^*=\Hom_R(E,R)$ let $\iota_\psi\colon\Lambda\to\Lambda$ be the contraction with $\psi$: this is the $R$-linear map with $\iota_\psi(1)=0$ and
+\begin{equation}\label{eq:car}
+\iota_\psi(f\wedge v)=\psi(f)\,v-f\wedge\iota_\psi(v)\qquad(f\in E,\ v\in\Lambda).
+\end{equation}
+Let $\iota_1,\dots,\iota_n$ be the contractions with the basis dual to $e_1,\dots,e_n$. For $1\le i<n$ put
+\[
+w_i=e_i+e_{i+1}\in E,\qquad \varphi_i=t\,e_i^*+e_{i+1}^*\in E^* ,
+\]
+and let $P_i\colon\Lambda\to\Lambda$ be the projection onto the span of those products of basis elements $e_{k_1}\wedge\dots\wedge e_{k_a}$ that contain both $e_i$ and $e_{i+1}$, along the span of the other products. We define
+\begin{equation}\label{eq:h}
+\Gamma_i(v)=w_i\wedge\iota_{\varphi_i}(v)-x\,P_i(v),\qquad v\in\Lambda .
+\end{equation}
+
+The operator $\Gamma_i$ has even degree and involves only $e_i$ and $e_{i+1}$. So it is enough to know it on the exterior algebra of the span of $e_i$ and $e_{i+1}$, and it acts there as
+\begin{equation}\label{eq:haction}
+1\mapsto0,\qquad e_i\mapsto t\,w_i,\qquad e_{i+1}\mapsto w_i,\qquad e_i\wedge e_{i+1}\mapsto0 .
+\end{equation}
+For the last value note that $w_i\wedge\iota_{\varphi_i}(e_i\wedge e_{i+1})=w_i\wedge(t\,e_{i+1}-e_i)=(t+1)\,e_i\wedge e_{i+1}$, and the term $-xP_i$ removes this.
+
+\begin{lemma}\label{lem:TL}
+We have $\Gamma_i^2=x\,\Gamma_i$, $\Gamma_i\Gamma_{i\pm1}\Gamma_i=t\,\Gamma_i$, and $\Gamma_i\Gamma_j=\Gamma_j\Gamma_i$ if $|i-j|\ge2$.
+\end{lemma}
+\begin{proof}
+The first relation follows from \eqref{eq:haction}, because the image of $\Gamma_i$ on the span of $e_i$ and $e_{i+1}$ consists of multiples of $w_i$, and $\Gamma_i(w_i)=(t+1)w_i$. The third relation holds because the two operators have even degree and involve different basis elements. For the second relation it is enough to look at three strands $1,2,3$ and at the eight products of $e_1,e_2,e_3$. We write $e_{12}=e_1\wedge e_2$ and so on. By \eqref{eq:haction},
+\begin{align*}
+\Gamma_1&:\ e_1\mapsto t(e_1+e_2),& e_2&\mapsto e_1+e_2,& e_{13}&\mapsto t(e_{13}+e_{23}),& e_{23}&\mapsto e_{13}+e_{23},\\
+\Gamma_2&:\ e_2\mapsto t(e_2+e_3),& e_3&\mapsto e_2+e_3,& e_{12}&\mapsto t(e_{12}+e_{13}),& e_{13}&\mapsto e_{12}+e_{13},
+\end{align*}
+and $\Gamma_1$ is $0$ on $1,e_3,e_{12},e_{123}$, while $\Gamma_2$ is $0$ on $1,e_1,e_{23},e_{123}$. We apply $\Gamma_1$, $\Gamma_2$, $\Gamma_1$ one after the other:
+\begin{align*}
+e_1&\mapsto t(e_1+e_2)\mapsto t^2(e_2+e_3)\mapsto t^2(e_1+e_2),\\
+e_2&\mapsto e_1+e_2\mapsto t(e_2+e_3)\mapsto t(e_1+e_2),\\
+e_{13}&\mapsto t(e_{13}+e_{23})\mapsto t(e_{12}+e_{13})\mapsto t^2(e_{13}+e_{23}),\\
+e_{23}&\mapsto e_{13}+e_{23}\mapsto e_{12}+e_{13}\mapsto t(e_{13}+e_{23}).
+\end{align*}
+In each line the last element is $t$ times the first image, so $\Gamma_1\Gamma_2\Gamma_1=t\,\Gamma_1$. In the same way $\Gamma_2$, $\Gamma_1$, $\Gamma_2$ give
+\begin{align*}
+e_2&\mapsto t(e_2+e_3)\mapsto t(e_1+e_2)\mapsto t^2(e_2+e_3),\\
+e_3&\mapsto e_2+e_3\mapsto e_1+e_2\mapsto t(e_2+e_3),\\
+e_{12}&\mapsto t(e_{12}+e_{13})\mapsto t^2(e_{13}+e_{23})\mapsto t^2(e_{12}+e_{13}),\\
+e_{13}&\mapsto e_{12}+e_{13}\mapsto t(e_{13}+e_{23})\mapsto t(e_{12}+e_{13}),
+\end{align*}
+so $\Gamma_2\Gamma_1\Gamma_2=t\,\Gamma_2$.
+\end{proof}
+
+The elements $-s\,e_i^{\mathrm{TL}}$ of the Temperley--Lieb algebra satisfy the same relations: $(-s\,e_i^{\mathrm{TL}})^2=s^2\delta\,e_i^{\mathrm{TL}}=x\,(-s\,e_i^{\mathrm{TL}})$, and $(-s)^3e_i^{\mathrm{TL}}e_{i\pm1}^{\mathrm{TL}}e_i^{\mathrm{TL}}=t\,(-s\,e_i^{\mathrm{TL}})$. So $\Lambda\otimes_R\Z[A^{\pm1}]$ is a module over the Temperley--Lieb algebra on $n$ strands, in which $e_i^{\mathrm{TL}}$ acts as $-s^{-1}\Gamma_i$. The bracket of a crossing acts as
+\[
+\sigma_i=A+A^{-1}e_i^{\mathrm{TL}}=A\,(1+s\,e_i^{\mathrm{TL}})=A\,(1-\Gamma_i),\qquad
+\sigma_i^{-1}=A^{-1}+A\,e_i^{\mathrm{TL}}=A^{-1}(1-t^{-1}\Gamma_i).
+\]
+We put $S_i=1-\Gamma_i$. Then $S_i^{-1}=1-t^{-1}\Gamma_i$, and both operators are defined over $R$.
+
+For an $R$-linear map $b\colon E\to E$ let $\Lambda(b)$ be the induced map $f_1\wedge\dots\wedge f_a\mapsto b(f_1)\wedge\dots\wedge b(f_a)$. Let
+\[
+b_i\colon E\to E,\qquad b_i(f)=f-\varphi_i(f)\,w_i .
+\]
+Since $\varphi_i(w_i)=1+t$, the map $b_i$ is invertible with $b_i^{-1}(f)=f-t^{-1}\varphi_i(f)\,w_i$. In the basis $e_1,\dots,e_n$ this is a form of the Burau matrix of $\sigma_i$.
+
+\begin{lemma}\label{lem:factor}
+We have $S_i=\Lambda(b_i)\,(1-x\,t^{-1}P_i)$ and $S_i^{-1}=\Lambda(b_i^{-1})\,(1-x\,P_i)$.
+\end{lemma}
+\begin{proof}
+All operators have even degree and act only on $e_i$ and $e_{i+1}$, so we compare them on $1$, $e_i$, $e_{i+1}$ and $e_i\wedge e_{i+1}$. On the first three elements $P_i$ is $0$, and $\Gamma_i(f)=\varphi_i(f)w_i$ for $f\in E$, so both sides agree. On $e_i\wedge e_{i+1}$ the operators on the left are the identity by \eqref{eq:haction}. The map $\Lambda(b_i)$ multiplies $e_i\wedge e_{i+1}$ by the determinant of $b_i$ on the span of $e_i$ and $e_{i+1}$, which is $1-\varphi_i(w_i)=-t$. Now $-t(1-xt^{-1})=-t+x=1$ and $-t^{-1}(1-x)=-t^{-1}(-t)=1$.
+\end{proof}
+
+So a braid acts on $\Lambda$ through its Burau matrix, up to corrections that carry a factor $x$ and act on two basis vectors at a time. This is the reason for the number $2j$ in Theorem~\ref{thm:A}: one factor $x$ can make up for at most two dimensions of a kernel.
+
+For a word $\beta$ in the $\sigma_i^{\pm1}$ let $S_\beta$ be the product of the corresponding operators $S_i^{\pm1}$, and let $b(\beta)$ be the product of the corresponding maps $b_i^{\pm1}$, in the same order. For $n=1$ there are no generators $\sigma_i$, and $S_\beta$ and $b(\beta)$ are the identity. Then all statements below on braids with $n$ strands are trivial.
+
+For $f\in E$ and $\psi\in E^*$ we write $f\otimes\psi$ for the map $E\to E$, $y\mapsto\psi(y)f$. Its rank is at most $1$. The next lemma says that $S_\beta$ is a combination of operators of the simple form $\Lambda(G)$, where a factor $x^k$ allows $G$ to differ from the Burau matrix $b(\beta)$ by $2k$ such maps.
+
+\begin{lemma}\label{lem:expansion}
+The operator $S_\beta$ is a finite sum of terms $x^k\,g\,\Lambda(G)$ with $k\ge0$ and $g\in R$, where each $G\colon E\to E$ is of the form
+\begin{equation}\label{eq:normal}
+G=b(\beta)+\sum_{l=1}^{2k}f_l\otimes\psi_l,\qquad f_l\in E,\ \psi_l\in E^* .
+\end{equation}
+\end{lemma}
+\begin{proof}
+For a set $\Omega\subset\{1,\dots,n\}$ let $\pr_\Omega\colon E\to E$ be the map with $e_i\mapsto0$ for $i\in\Omega$ and $e_i\mapsto e_i$ for $i\notin\Omega$. The operator $\Lambda(\pr_\Omega)$ is the projection onto the span of the products of basis elements that contain no $e_i$ with $i\in\Omega$. The projection $P_i$ belongs to the products that contain both $e_i$ and $e_{i+1}$. So
+\[
+P_i=1-\Lambda(\pr_{\{i\}})-\Lambda(\pr_{\{i+1\}})+\Lambda(\pr_{\{i,i+1\}}) .
+\]
+For $g\in\{t^{-1},1\}$ this gives
+\[
+1-xg\,P_i=(1-xg)+xg\,\bigl(\Lambda(\pr_{\{i\}})+\Lambda(\pr_{\{i+1\}})-\Lambda(\pr_{\{i,i+1\}})\bigr) .
+\]
+By Lemma~\ref{lem:factor}, $S_\beta$ is a product of factors $\Lambda(b)(1-xg\,P_i)$ with $b=b_i^{\pm1}$. We insert the last formula and multiply out. If in a term the second summand is chosen $k$ times, then the term is $x^k$ times an element of $R$ times $\Lambda(G)$, where $G$ is the product of all maps $b_i^{\pm1}$, in their order, with $k$ maps $\pr_\Omega$, $|\Omega|\le2$, inserted.
+
+It remains to compare $G$ with $b(\beta)$. If $G=G'\pr_\Omega G''$, then
+\[
+G=G'G''-\sum_{i\in\Omega}G'(e_i)\otimes(e_i^*\circ G'') .
+\]
+So if we leave out the $k$ maps $\pr_\Omega$ one after the other, we add at most two maps of the form $f\otimes\psi$ each time. At the end we have $b(\beta)$. This is \eqref{eq:normal}, where some of the $f_l$ may be $0$.
+\end{proof}

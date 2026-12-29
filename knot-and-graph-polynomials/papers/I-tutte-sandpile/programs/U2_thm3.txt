@@ -1,0 +1,7 @@
+$ U2_check thm3 5000
+Theorem 3, non-planar, weights -6..6: tried 122624, Fitt_2!=Z 5000, Fitt_4!=Z 97, failures 0; the same graphs violating N[0,1] in Fitt_2: 1
+
+real	0m1.191s
+user	0m1.183s
+sys	0m0.008s
+exit 0

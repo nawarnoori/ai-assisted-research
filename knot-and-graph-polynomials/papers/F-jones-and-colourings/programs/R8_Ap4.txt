@@ -1,0 +1,7 @@
+base braids j = 4 letters [226, 234, 222]
+mode Ap groups 40 failures 0
+  j=4 different finite exponents 6
+  j=4 finite prediction, H infinite 17
+  j=4 groups 40
+  j=4 prediction infinite or at the cap 1
+  step 1: steps 320

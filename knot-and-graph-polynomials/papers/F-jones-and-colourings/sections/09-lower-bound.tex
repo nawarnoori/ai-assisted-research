@@ -1,0 +1,65 @@
+\section{The absolute value in the theorem of Lickorish and Millett}\label{sec:absolute}
+
+The proofs of Theorems~\ref{thm:F}, \ref{thm:X} and~\ref{thm:P} use only the absolute value in \eqref{eq:LM}. We include a short proof of this part, so that these theorems do not depend on \cite{LickorishMillett}. The idea is that at $t=e^{i\pi/3}$ the braid group acts on a finite Heisenberg group, and that $|V_L|^2$ counts the vectors that are fixed by the Burau matrix modulo $3$. The representation of the braid group that we use is well known; compare Goldschmidt and Jones \cite{GoldschmidtJones}.
+
+\begin{proposition}\label{prop:absolute}
+For every link $L$ we have $|V_L(e^{i\pi/3})|^2=3^{d_3(L)}$.
+\end{proposition}
+
+Let $\zeta=e^{i\pi/3}$, $\xi=1+\zeta$ and $\omega=\zeta^2=e^{2\pi i/3}$. So $\xi^2=3\zeta$ and $|\xi|^2=3$. For $n\ge1$ let $\overline W_n$ be the vector space over $\F_3$ with the basis $w_1,\dots,w_{n-1}$ and with the alternating form for which $\langle w_i,w_{i+1}\rangle=1$ and $\langle w_i,w_k\rangle=0$ for $|i-k|\ne1$.
+
+\subsection{The algebra}
+Let $\mathcal A_n$ be the complex vector space with the basis $U_v$, $v\in\overline W_n$, and the product
+\[
+U_vU_{v'}=\omega^{-\langle v,v'\rangle}\,U_{v+v'} .
+\]
+It is associative, because the form is bilinear. The unit is $U_0$, the inverse of $U_v$ is $U_{-v}$, and since $\omega^{-2}=\omega$,
+\begin{equation}\label{eq:weyl}
+U_vU_{v'}U_v^{-1}=\omega^{\langle v,v'\rangle}\,U_{v'} .
+\end{equation}
+Two more structures on $\mathcal A_n$ are used. The conjugate linear map $*$ with $U_v^*=U_{-v}$ satisfies $(yz)^*=z^*y^*$. The linear map $\theta$ with $\theta(U_v)=U_{-v}$ is an automorphism of the algebra. For $y\in\mathcal A_n$ let $\epsilon(y)$ be the coefficient of $U_0$ in $y$.
+
+We write $u_i=U_{w_i}$, so $u_i^3=1$ and $u_i^{-1}=u_i^2$. Put
+\[
+\eta_i=\tfrac{\xi}3\,(1+u_i+u_i^{-1}) .
+\]
+
+\begin{lemma}\label{lem:potts}
+\textup{(a)} The $\eta_i$ satisfy the relations of the operators $\Gamma_i$ in Lemma~\ref{lem:TL} for $t=\zeta$.
+\textup{(b)} Let $\beta$ be a braid word on $n$ strands, $L$ its closure and $g_\beta\in\mathcal A_n$ the product of the corresponding elements $(1-\eta_i)^{\pm1}$. Then $|V_L(\zeta)|^2=3^{n-1}|\epsilon(g_\beta)|^2$.
+\textup{(c)} We have $(1-\eta_i)(1-\eta_i)^*=1$ and $(1-\eta_i)\,U_v\,(1-\eta_i)^{-1}=U_{v'}$ with $v'=v-\langle w_i,v\rangle w_i$, for all $v\in\overline W_n$.
+\end{lemma}
+\begin{proof}
+(a) Let $\varpi_i=\frac13(1+u_i+u_i^{-1})$. Then $u_i\varpi_i=\varpi_iu_i=\varpi_i$ and $\varpi_i^2=\varpi_i$, so $\eta_i^2=\xi\eta_i$. Let $k=i\pm1$. By \eqref{eq:weyl}, $u_iu_k=\omega^{\pm1}u_ku_i$. So $\varpi_iu_k\varpi_i=\varpi_iu_iu_k\varpi_i=\omega^{\pm1}\varpi_iu_ku_i\varpi_i=\omega^{\pm1}\varpi_iu_k\varpi_i$, and hence $\varpi_iu_k\varpi_i=0$. In the same way $\varpi_iu_k^{-1}\varpi_i=0$. So $\varpi_i\varpi_k\varpi_i=\frac13\varpi_i$ and $\eta_i\eta_k\eta_i=\frac{\xi^3}3\varpi_i=\frac{\xi^2}3\eta_i=\zeta\eta_i$. For $|i-k|\ge2$ the elements $u_i$ and $u_k$ commute.
+
+(b) Put $A=e^{-i\pi/12}$, so $s=A^{-2}=e^{i\pi/6}$ and $t=\zeta$. By (a) there is a homomorphism from the Temperley--Lieb algebra on $n$ strands, with this value of $A$, to $\mathcal A_n$ that maps $-s\,e_i^{\mathrm{TL}}$ to $\eta_i$. For an element $Y$ of the Temperley--Lieb algebra let $\overline Y\in\mathcal A_n$ be its image, and let $\langle\widehat Y\rangle$ be the bracket of the closure of all $n$ strands. We claim that $\langle\widehat Y\rangle=\delta^n\epsilon(\overline Y)$, and we use induction on $n$. For $n=1$ both sides are $\delta$ times a scalar. Let $n\ge2$. It is enough to consider $Y=a$ and $Y=a\,(-s\,e_{n-1}^{\mathrm{TL}})\,b$, where $a$ and $b$ belong to the algebra on the first $n-1$ strands. For $Y=a$ the last strand gives one more loop, that is, a factor $\delta$, and $\epsilon(\overline a)$ does not change. In the second case, closing the last strand turns $e_{n-1}^{\mathrm{TL}}$ into the identity of $n-1$ strands. So $\langle\widehat Y\rangle=-s\,\langle\widehat{ab}\rangle=-s\,\delta^{n-1}\epsilon(\overline{ab})$. On the other side $\epsilon(\overline a\,\eta_{n-1}\overline b)=\frac\xi3\,\epsilon(\overline a\,\overline b)$, because the terms with $u_{n-1}^{\pm1}$ are combinations of elements $U_v$ in which $w_{n-1}$ occurs with the coefficient $\pm1$. Finally $\delta=-s^{-1}\xi$ by Section~\ref{sec:bracket}, so $\delta\cdot\frac\xi3=-s^{-1}\frac{\xi^2}3=-s^{-1}\zeta=-s$. This proves the claim.
+
+The element $1-\eta_i$ is the image of $A^{-1}\sigma_i$ (Section~\ref{sec:exterior}), and $|A|=1$. So $|\langle D\rangle|=|\delta|^n|\epsilon(g_\beta)|$ for the closed diagram $D$ of $\beta$, and $|\langle D\rangle|=|\delta|\cdot|V_L(\zeta)|$ by \eqref{eq:VL}. Since $|\delta|^2=|\xi|^2=3$, the claim follows.
+
+(c) We have $\frac\xi3=\zeta\xi^{-1}$, because $\xi^2=3\zeta$. Put $b=-\frac\xi3$. Then
+\[
+\frac{1+b}b=1-\frac3\xi=1-\zeta^{-1}\xi=-\zeta^{-1}=\omega,\qquad\text{so}\qquad1-\eta_i=b\,(\omega+u_i+u_i^{-1}) .
+\]
+Here $|b|^2=\frac13$. Since $(u_i+u_i^{-1})^2=2+u_i+u_i^{-1}$ and $\omega+\omega^{-1}=-1$, the product $(\omega+u_i+u_i^{-1})(\omega^{-1}+u_i+u_i^{-1})$ is $1-(u_i+u_i^{-1})+2+(u_i+u_i^{-1})=3$. This proves the first statement.
+
+Put $S=1-\eta_i$ and $k=\langle v,w_i\rangle\in\F_3$. By \eqref{eq:weyl}, $U_vSU_v^{-1}=b\,(\omega+\omega^ku_i+\omega^{-k}u_i^{-1})$. We claim that this is a multiple of $u_i^{-k}S$. For $k=0$ this is clear. For $k=1$,
+\[
+\omega\,u_i^{-1}S=\omega b\,(\omega u_i^{-1}+1+u_i)=b\,(\omega+\omega u_i+\omega^{-1}u_i^{-1}),
+\]
+because $u_i^{-2}=u_i$. For $k=-1$ exchange $u_i$ and $u_i^{-1}$. From $U_vS=m\,u_i^{-k}SU_v$ with $m\in\C$ we get $SU_vS^{-1}=m^{-1}u_i^{k}U_v$, which is a multiple of $U_{v+kw_i}=U_{v'}$. So there are numbers $q(v)\in\C$ with $SU_vS^{-1}=q(v)\,U_{v'}$. The map $v\mapsto v'$ is linear and preserves the form. So $q(v_1+v_2)=q(v_1)q(v_2)$, and $q(v)^3=q(3v)=1$. The automorphism $\theta$ fixes $S$ and maps $U_v$ to $U_{-v}$. So $q(-v)=q(v)$, that is, $q(v)^2=1$. Hence $q(v)=1$.
+\end{proof}
+
+\subsection{Counting}
+\begin{proof}[Proof of Proposition~\ref{prop:absolute}]
+Let $L$ be the closure of a braid $\beta$ on an odd number $n$ of strands. Then $\overline W_n=W\otimes\F_3$, and the form is not degenerate (Section~\ref{sec:action}). Put $g=g_\beta$ and $B=b^0(\beta)$. By Lemma~\ref{lem:potts}(c) and \eqref{eq:transvection}, $gg^*=1$ and
+\[
+g\,U_v\,g^{-1}=U_{Bv}\qquad(v\in\overline W_n) .
+\]
+We compute the trace of the linear map $F\colon\mathcal A_n\to\mathcal A_n$, $y\mapsto gyg^{-1}$, in two ways.
+
+\emph{First way.} The map $F$ permutes the basis elements $U_v$ as $B$ permutes the vectors $v$. So its trace is the number of $v\in\overline W_n$ with $Bv=v$. By Lemma~\ref{lem:M0}(b) this number is $3^{d_3(L)}$.
+
+\emph{Second way.} Write $g=\sum_vg_vU_v$ with $g_v\in\C$. Then $g^{-1}=g^*=\sum_v\overline{g_v}\,U_v^{-1}$. So $F$ is the sum of the maps $g_v\overline{g_{v'}}\,F_{v,v'}$ with $F_{v,v'}(y)=U_vyU_{v'}^{-1}$. The map $F_{v,v'}$ sends $U_z$ to a multiple of $U_{z+v-v'}$. So its trace is $0$ for $v\ne v'$. For $v=v'$ the trace is $\sum_z\omega^{\langle v,z\rangle}$ by \eqref{eq:weyl}. This is $0$ for $v\ne0$, because the form is not degenerate, and it is $3^{n-1}$ for $v=0$. So the trace of $F$ is $3^{n-1}|g_0|^2=3^{n-1}|\epsilon(g)|^2$.
+
+By Lemma~\ref{lem:potts}(b) this is $|V_L(\zeta)|^2$.
+\end{proof}

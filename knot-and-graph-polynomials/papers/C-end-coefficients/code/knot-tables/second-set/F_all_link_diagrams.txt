@@ -1,0 +1,70 @@
+n=2 maps 1 rooted 1 drawings 4 | largest end at c(D)-span=2: knots 0 links 0
+      of these with >1 component: 4
+    c(D)-span<=3: 4
+    structure checked: 4
+n=3 maps 2 rooted 2 drawings 16 | largest end at c(D)-span=2: knots 0 links 0
+    c(D)-span<=3: 16
+    structure checked: 16
+n=4 maps 3 rooted 6 drawings 48 | largest end at c(D)-span=2: knots 0 links 1
+      of these g=1, both extreme coefficients 0: 12
+      of these with >1 component: 32
+    c(D)-span<=3: 36
+    structure checked: 48
+n=5 maps 6 rooted 22 drawings 192 | largest end at c(D)-span=2: knots 1 links 0
+      of these with >1 component: 44
+    c(D)-span<=3: 88
+    structure checked: 192
+n=6 maps 15 rooted 91 drawings 960 | largest end at c(D)-span=2: knots 1 links 2
+      of these g=1, both extreme coefficients 0: 28
+      of these with >1 component: 262
+    Lemma 2 applies: 8
+    c(D)-span<=3: 382
+    structure checked: 960
+n=7 maps 36 rooted 408 drawings 4608 | largest end at c(D)-span=2: knots 1 links 2
+      of these g=1, both extreme coefficients 0: 112
+      of these with >1 component: 688
+    Lemma 2 applies: 8
+    c(D)-span<=3: 1232
+    structure checked: 4608
+n=8 maps 114 rooted 1938 drawings 29184 | largest end at c(D)-span=2: knots 2 links 3
+      of these g=1, both extreme coefficients 0: 408
+      of these with >1 component: 3358
+    Lemma 2 applies: 26
+    c(D)-span<=3: 5598
+    genus 3 with a large extreme coefficient: 8
+    structure checked: 29184
+n=9 maps 396 rooted 9614 drawings 202752 | largest end at c(D)-span=2: knots 2 links 3
+      of these g=1, both extreme coefficients 0: 1732
+      of these with >1 component: 13264
+    Lemma 2 applies: 100
+    c(D)-span<=3: 26144
+    genus 3 with a large extreme coefficient: 124
+    structure checked: 202752
+n=10 maps 1565 rooted 49335 drawings 1602560 | largest end at c(D)-span=2: knots 2 links 4
+      of these g=1, both extreme coefficients 0: 7380
+      of these with >1 component: 78568
+    Lemma 2 applies: 410
+    c(D)-span<=3: 133992
+    c(D)-span=4 with no end +-1: 128
+    genus 3 with a large extreme coefficient: 856
+    structure checked: 1602560
+n=11 maps 6756 rooted 260130 drawings 13836288 | largest end at c(D)-span=2: knots 3 links 4
+      of these g=1, both extreme coefficients 0: 34820
+      of these with >1 component: 394820
+    Lemma 2 applies: 1864
+    c(D)-span<=3: 733248
+    c(D)-span=4 with no end +-1: 720
+    genus 3 with a large extreme coefficient: 3612
+    structure checked: 733248
+n=12 maps 31563 rooted 1402440 drawings 129282048 | largest end at c(D)-span=2: knots 3 links 5
+      of these g=1, both extreme coefficients 0: 174404
+      of these with >1 component: 2394984
+    Lemma 2 applies: 9028
+    c(D)-span<=3: 4235982
+    c(D)-span=4 with no end +-1: 5584
+    genus 3 with a large extreme coefficient: 22346
+    structure checked: 4235982
+
+real	3m50.054s
+user	3m41.673s
+sys	0m0.031s

@@ -1,0 +1,65 @@
+\section{Links with \texorpdfstring{$d=4$}{d=4}: the invariant \texorpdfstring{$\rho$}{rho}}\label{sec:rho}
+
+From here to the end of Section~\ref{sec:values} we have $p=3$, $\Phi=t^2-t+1=x^2-3x+3$ and $d(L)=d_3(L)$. As in Section~\ref{sec:three} let $\zeta=e^{i\pi/3}$ and $\xi=1+\zeta$. So $\xi^2=3\zeta$ and $\Phi(\zeta)=0$. In this section we define $\rho$ and make two reductions for the proof of Theorem~\ref{thm:P}.
+
+\subsection{Definition}
+\begin{proposition}\label{prop:rho}
+Let $d(L)=4$. With the notation of \eqref{eq:expansion} put
+\begin{equation}\label{eq:alpha}
+\alpha'=c_2/3\bmod3,\qquad\alpha=c_4-c_2/3\bmod3 .
+\end{equation}
+Then $\alpha\ne0$ and
+\begin{equation}\label{eq:VJ5}
+V_L\equiv s^a(\alpha\,x^4+\alpha'\,x^2\Phi)\pmod{J_5} .
+\end{equation}
+The element $\rho(L)=\alpha'/\alpha$ of $\F_3$ is an invariant of $L$. It does not depend on $a$, and it does not change under $3$-moves.
+\end{proposition}
+\begin{proof}
+By Theorem~\ref{thm:F}, $V_L\in J_4$. So $9\mid c_1$, $3\mid c_2$ and $3\mid c_3$ by Lemma~\ref{lem:level}. Moreover $81\mid c_0$, because $|c_0|$ is the order of $H$ or $0$. So $c_0$, $c_1x$, $c_3x^3$ and all $c_jx^j$ with $j\ge5$ lie in $J_5$, and only $c_4x^4+c_2x^2$ remains modulo $J_5$. Since $x^2\Phi\equiv x^4+3x^2$ modulo $J_5$, this is \eqref{eq:VJ5}.
+
+The point $\zeta$ maps $\Phi$ to $0$ and $J_5$ into the multiples of $\xi^5$, because $3=\zeta^{-1}\xi^2$. So the value of $s^{-a}V_L$ at $t=\zeta$ is $\alpha\,\xi^4$ modulo $\xi^5$. By \eqref{eq:LM} it is not a multiple of $\xi^5$. Hence $\alpha\ne0$.
+
+A unit $\pm s^i$ multiplies the class of $V_L$ in $J_4/J_5$ by an element of $\F_9$, which cancels in the quotient $\alpha'/\alpha$. So $\rho(L)$ depends only on $L$. If $L'$ differs from $L$ by one $3$-move, then $d(L')=4$ by Lemma~\ref{lem:dmove}, and $V_{L'}\equiv u\,V_L$ modulo $J_5$ with a unit $u$ by Corollary~\ref{cor:threemoves}. So $\rho(L')=\rho(L)$.
+\end{proof}
+
+By \eqref{eq:alpha}, $c_2/3\equiv\alpha\rho(L)$ and $c_4\equiv\alpha(1+\rho(L))$ modulo $3$. So $\rho(L)=0$ means that $9\mid c_2$, and $\rho(L)=-1$ means that $3\mid c_4$. Both cannot hold, because $\alpha\ne0$. The value $\rho(L)=1$ means that neither of them holds. This shows that the two statements in Theorem~\ref{thm:P} on $\rho$ and on $c_2,c_4$ are equivalent. The trivial link $O_5$ has $\rho=0$. The Chen link and the links $T(5,10)$ and $T(6,6)$ have $\rho=-1$ (Table~\ref{tab:named}).
+
+\subsection{The colourings of a closed braid}
+Every link is the closure of a braid (Section~\ref{sec:matrix}). By a stabilisation we can make the number of strands odd. So let $L$ be the closure of a braid $\beta$ on an odd number $n$ of strands, and put
+\[
+B=b^0(\beta).
+\]
+We use the notation of Sections~\ref{sec:action}, \ref{sec:symbols} and~\ref{sec:tensor}. For an abelian group $G$ the Fox colourings of the closed braid with values in $G$ are the vectors in $M\otimes G$ that are fixed by $B$. Since $M=W\oplus\Z f_0$ and $B$ fixes $f_0$, this group is $G\oplus\ker(B-1\,|\,W\otimes G)$. By Lemma~\ref{lem:M0}(b), $H\cong\coker\bigl((B-1)|_W\bigr)$.
+For $q=3$ and $q=9$ let
+\[
+\mathcal K_q=\ker\bigl(B-1\,|\,W\otimes\Z/q\bigr).
+\]
+So $\mathcal K_3$ is the space of the $3$-colourings with alternating sum $0$ at the bottom of the braid, and $\dim\mathcal K_3=d(L)$.
+
+\begin{lemma}\label{lem:vectors}
+Let $n$ be odd. Every non-zero vector of $W\otimes\F_3$ is of the form $b^0(g)w_i$ modulo $3$, for a braid $g$ on $n$ strands and an index $i$.
+\end{lemma}
+\begin{proof}
+A vector of $W\otimes\F_3$ is a list of $n$ colours in $\F_3$ with alternating sum $0$. The braids $\sigma_i^{\pm1}$ change two neighbouring colours $(e,f)$ into $(2e-f,e)$ or into $(f,2f-e)$. We show that every non-zero list can be changed into one of the lists $w_i$, which have the colour $1$ at the places $i,i+1$ and $0$ elsewhere. The inverse braid then gives the claim. The list is not constant, because the alternating sum of a constant list is the constant.
+
+(i) If $e\ne f$ and $h$ is the third colour, then the pair $(e,f)$ can be changed into $(h,e)$ and into $(f,h)$. So the second colour of the pair can be made equal to any given colour.
+
+(ii) A pair of equal neighbouring colours $(e,e)$ can be moved past a neighbour $f$ without a change of $f$ in two ways. If both strands of the pair pass on one side of the strand with colour $f$, the colours change by $(e,e,f)\to(e,2e-f,e)\to(f,e,e)$. If they pass on the other side, they change by $(e,e,f)\to(e,f,e')\to(f,e',e')$ with $e'=2f-e$. So a pair can be moved to every place, and it can be replaced by its reflection $e'=2f-e$ in any colour $f$ of the list outside the pair.
+
+(iii) We collect pairs at the right end. Let the first $m$ colours be the part that is not yet paired, with $m$ odd and $m\ge3$. If two neighbours among them are equal, we move this pair to the right end of the part. If not, we change the first two of them by (i) such that the second one is equal to the third one, and we move this pair. At the end the list is $(z,e_1,e_1,e_2,e_2,\dots)$. Its alternating sum is $z$, so $z=0$.
+
+(iv) Some $e_j$ is not $0$. By (ii) with $f=z=0$ each $e_j$ can be replaced by $-e_j$. If two pairs have $e_i,e_j\ne0$, we make $e_i=1$ and $e_j=-1$. The reflection of $-1$ in the colour $f=1$ is $2+1=0$, so $e_j$ can be made $0$. At the end exactly one pair is not $0$, and its colour can be made $1$. Then the list is a vector $w_i$.
+\end{proof}
+
+\subsection{Reduction to invariant factors that are divisible by \texorpdfstring{$9$}{9}}
+\begin{lemma}\label{lem:lift}
+Let $\beta$ be a braid on an odd number $n$ of strands whose closure has $d=4$. There is a product $\gamma$ of braids $g\sigma_i^{\pm3}g^{-1}$ such that for $\beta'=\beta\gamma$ the matrix of $(b^0(\beta')-1)|_W$ is equivalent over $\Z/9$ to
+\[
+\operatorname{diag}(C,0,0,0,0),
+\]
+where $C$ is a square matrix that is invertible modulo $3$. The closures of $\beta$ and $\beta'$ are related by $3$-moves, and $\mathcal K_3$ is the same space for both.
+\end{lemma}
+Here two matrices $N$ and $N'$ are called equivalent over a ring if $N'=\mathsf UN\mathsf V$ with matrices $\mathsf U$ and $\mathsf V$ that are invertible over this ring.
+\begin{proof}
+Let $\gamma$ be the product of Proposition~\ref{prop:E} for $p=3$ and $K=2$, and let $B'=b^0(\beta\gamma)$. We have $B'\equiv B$ modulo $3$, so $\mathcal K_3$ is the same space for both braids. By the proposition and Lemma~\ref{lem:M0}(b), exactly four invariant factors of $(B'-1)|_W$ are divisible by $3$, and these are divisible by $9$. So over $\Z/9$ the Smith normal form of $(B'-1)|_W$ is a matrix as in the lemma. If we insert $g\sigma_i^{\pm3}g^{-1}$ into a braid, the closure changes by a $3$-move, up to isotopy.
+\end{proof}

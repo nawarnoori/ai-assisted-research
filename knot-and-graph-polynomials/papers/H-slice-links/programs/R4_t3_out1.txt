@@ -1,0 +1,1 @@
+1 {'ribbon 3 mu=3': 219, 'parallel 2 mu=2': 200, 'ribbon 2 mu=2': 200, 'cable of ribbon mu=3': 222, 'bing knot mu=2': 219, 'bing knot W!=prod': 75, 'difference = 32 mod 64': 129, 'whitehead of ribbon mu=2': 223, 'parallel 2 W!=prod': 56, 'ribbon 4 mu=4': 217}

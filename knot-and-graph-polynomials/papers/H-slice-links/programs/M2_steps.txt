@@ -1,0 +1,6 @@
+(a) L_5 mod 2 has 64 elements; pairs in the kernel mod 2: 8 ; parity statement holds for 8
+rho_1 lk 0 mu(1122),mu(2211) (4, 4) eps1 5 eps2 4 values {(0,): 1, (1,): 1, (0, 1): 17} product relation True A_3,A_4,A_5 Lie: [True, False, False] S_4+eps1+eps2 even: True a_3 -4
+rho_2 lk 0 mu(1122),mu(2211) (4, 4) eps1 4 eps2 5 values {(0,): 1, (1,): 1, (0, 1): 17} product relation True A_3,A_4,A_5 Lie: [True, False, False] S_4+eps1+eps2 even: True a_3 -4
+mirror_1 lk 0 mu(1122),mu(2211) (-4, -4) eps1 -5 eps2 -4 values {(0,): 1, (1,): 1, (0, 1): 17} product relation True A_3,A_4,A_5 Lie: [True, False, False] S_4+eps1+eps2 even: True a_3 4
+mirror_2 lk 0 mu(1122),mu(2211) (-4, -4) eps1 -4 eps2 -5 values {(0,): 1, (1,): 1, (0, 1): 17} product relation True A_3,A_4,A_5 Lie: [True, False, False] S_4+eps1+eps2 even: True a_3 4
+(c),(d) {'string links': 1500, 'product relation fails': 0, 'm not +-a_3': 0, 'm != 0': 300, 'A_4 not Lie': 300, 'm != 0 and A_4 Lie': 0, 'A_3,A_4,B_3,B_4 are m times those of one link with m=1': 1500, 'A_5 - m*ref Lie': 1500}

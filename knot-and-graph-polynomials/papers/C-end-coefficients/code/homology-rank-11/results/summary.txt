@@ -1,0 +1,3 @@
+13580 parts 12.73 core-hours, longest 854.32 hits 1217899014 : 982492541 235406473 bounds 110 89
+4096 parts 4.18209 core-hours, longest 8.22 hits 348171660 : 294827564 53344096 bounds  
+parts of the stored run 4096 rerun 4096 parts with different numbers of graphs 0

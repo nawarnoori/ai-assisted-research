@@ -1,0 +1,20 @@
+resume: skipping 0 knots already read
+progress: 100000 knots read, the last one 18ah_1030005
+progress: 200000 knots read, the last one 18ah_3830005
+progress: 300000 knots read, the last one 18ah_6630005
+progress: 400000 knots read, the last one 19ah_01029720
+progress: 500000 knots read, the last one 19ah_03829720
+progress: 600000 knots read, the last one 19ah_06629720
+progress: 700000 knots read, the last one 19ah_09429720
+progress: 800000 knots read, the last one 19ah_12229720
+progress: 900000 knots read, the last one 19ah_15029720
+progress: 1000000 knots read, the last one 19ah_17829720
+progress: 1100000 knots read, the last one 19ah_20629720
+progress: 1200000 knots read, the last one 19ah_23429720
+progress: 1300000 knots read, the last one 19ah_26229720
+progress: 1400000 knots read, the last one 19ah_29029720
+progress: 1500000 knots read, the last one 19ah_31829720
+progress: 1600000 knots read, the last one 19ah_34629720
+progress: 1700000 knots read, the last one 19ah_37429720
+progress: 1800000 knots read, the last one 19ah_40229720
+1813916 knots, 34037966 crossings, 0 lines written, 650980 exact cases, 10244764 exact checks, 0 families too wide; 258464496248 values of n tested, passing point 1, 2, 3: [5916730132, 235628544, 10244764]

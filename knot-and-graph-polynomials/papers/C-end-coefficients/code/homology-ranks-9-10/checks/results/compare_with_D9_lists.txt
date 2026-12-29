@@ -1,0 +1,10 @@
+3 graphs of D9 have the same f, b and Betti numbers
+15 graphs of D9 have the same f, b and Betti numbers
+145 graphs of D9 have the same f, b and Betti numbers
+2145 graphs of D9 have the same f, b and Betti numbers
+43032 graphs of D9 have the same f, b and Betti numbers
+rank 3: D9 list 3 graphs, 3 different entries, all found by betti9: True; 0 further entries of betti9, all with an invariant that the D9 list has with other class sizes: True []
+rank 4: D9 list 15 graphs, 15 different entries, all found by betti9: True; 0 further entries of betti9, all with an invariant that the D9 list has with other class sizes: True []
+rank 5: D9 list 145 graphs, 145 different entries, all found by betti9: True; 0 further entries of betti9, all with an invariant that the D9 list has with other class sizes: True []
+rank 6: D9 list 2145 graphs, 2145 different entries, all found by betti9: True; 1 further entries of betti9, all with an invariant that the D9 list has with other class sizes: True [(9, 9, 4, 4)]
+rank 7: D9 list 43032 graphs, 43031 different entries, all found by betti9: True; 6 further entries of betti9, all with an invariant that the D9 list has with other class sizes: True [(10, 10, 0, 0), (10, 10, 4, 0), (10, 11, 2, 2), (11, 11, 4, 4), (11, 11, 4, 4), (11, 11, 6, 6)]

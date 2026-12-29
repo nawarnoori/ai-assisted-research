@@ -1,0 +1,9 @@
+82945 knots, by m: {2: 80888, 3: 1874, 4: 86, 5: 93, 6: 4}
+modulus 4: 3530 knots have a partner; the smallest sums (crossings, knot, knot, g): [(24, '12nh_229', '12nh_229', 4), (24, '12nh_229*', '12nh_229*', 4), (24, '12nh_326', '12nh_326', 4), (24, '12nh_334', '12nh_334', 4), (24, '12nh_334*', '12nh_334*', 4)]
+modulus 8: 61 knots have a partner; the smallest sums (crossings, knot, knot, g): [(30, '15nh_015386', '15nh_015386', 8), (30, '15nh_015386*', '15nh_015386*', 8), (32, '16nh_0186985', '16nh_0186985', 8), (32, '16nh_0186985*', '16nh_0186985*', 8), (36, '18nh_00231081', '18nh_00231081', 8)]
+modulus 16: 24 knots have a partner; the smallest sums (crossings, knot, knot, g): [(36, '18nh_03297906', '18nh_06987234', 16), (36, '18nh_03297906*', '18nh_06987234', 16), (36, '18nh_15457222', '18nh_24624984', 16), (36, '18nh_15457222*', '18nh_24624984*', 16), (36, '18nh_16538587', '18nh_24624984', 16)]
+modulus 32: 0 knots have a partner; the smallest sums (crossings, knot, knot, g): []
+modulus 9: 544 knots have a partner; the smallest sums (crossings, knot, knot, g): [(32, '16nh_0258007', '16nh_0267000*', 9), (32, '16nh_0258007*', '16nh_0267000', 9), (33, '16nh_0378382', '17nh_0616766', 9), (33, '16nh_0378382*', '17nh_0616766', 9), (33, '16nh_0639492', '17nh_3613254', 9)]
+modulus 27: 0 knots have a partner; the smallest sums (crossings, knot, knot, g): []
+modulus 25: 12 knots have a partner; the smallest sums (crossings, knot, knot, g): [(39, '19nh_089725130', 'outside 30', 25), (39, '19nh_089725130*', 'outside 30*', 25), (42, 'outside 15', 'outside 32*', 25), (42, 'outside 15*', 'outside 32', 25), (42, 'outside 24', 'outside 85', 25)]
+modulus 125: 0 knots have a partner; the smallest sums (crossings, knot, knot, g): []

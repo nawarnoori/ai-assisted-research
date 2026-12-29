@@ -1,0 +1,3 @@
+$ U5_check zero
+Theorem 1, weights -6..6 with 0: tried 5387, Fitt_2!=Z 3000, Fitt_4!=Z 655, with a zero weight 1823, failures 0
+exit 0

@@ -1,0 +1,38 @@
+17a-hyp.csv.bz2: OK
+17n-hyp.csv.bz2: OK
+17n-satellite.csv.bz2: OK
+18a-hyp.csv.bz2: OK
+18n-hyp.csv.bz2: OK
+18n-satellite.csv.bz2: OK
+19a-hyp.csv.bz2: OK
+19n-hyp.csv.bz2: OK
+19n-satellite.csv.bz2: OK
+all_13-16.tar.bz2: OK
+all_3-12.tar.bz2: OK
+    Finished `release` profile [optimized] target(s) in 0.00s
+start 19:16:35
+3-12 TOTAL read=2977 unreadable=0 hits=5 19:16:35
+13-16 TOTAL read=1698958 unreadable=0 hits=795 19:16:39
+17n-satellite TOTAL read=29 unreadable=0 hits=0 19:16:39
+18n-satellite TOTAL read=86 unreadable=0 hits=0 19:16:39
+19n-satellite TOTAL read=245 unreadable=0 hits=0 19:16:39
+17n-hyp TOTAL read=6283385 unreadable=0 hits=2395 19:16:57
+17a-hyp TOTAL read=1769978 unreadable=0 hits=0 19:17:01
+18n-hyp TOTAL read=39866095 unreadable=0 hits=9808 19:19:31
+18a-hyp TOTAL read=8400285 unreadable=0 hits=0 19:19:59
+19a-hyp TOTAL read=40619384 unreadable=0 hits=0 19:22:33
+19n-hyp TOTAL read=253510828 unreadable=0 hits=41495 19:40:19
+12 [4, 1, 0, 0, 0]
+13 [9, 0, 0, 0, 0]
+14 [35, 1, 0, 0, 0]
+15 [139, 2, 1, 0, 0]
+16 [581, 26, 1, 0, 0]
+17 [2296, 98, 0, 1, 0]
+18 [9422, 364, 22, 0, 0]
+19 [40115, 1316, 61, 3, 0]
+knots with V = t^k modulo p, as (p, |k|, crossings): number {(2, 12, 12): 2, (2, 12, 13): 5, (2, 12, 14): 19, (2, 12, 15): 78, (2, 12, 16): 265, (2, 12, 17): 1179, (2, 12, 18): 4977, (2, 12, 19): 21762, (3, 18, 18): 18, (3, 18, 19): 48}
+ok      352152250 knots read, 0 unreadable; the census has 352152252, the two torus knots with 17 and 19 crossings that are alternating are not in the files
+ok      Table 2, all entries
+ok      no knot with V = 1: 0
+ok      Table 1, the names of the knots for 5: ['17nh_1956596', '19nh_026709103', '19nh_089725130', '19nh_093843735']
+THE CENSUS CHECK AGREES WITH THE PAPER

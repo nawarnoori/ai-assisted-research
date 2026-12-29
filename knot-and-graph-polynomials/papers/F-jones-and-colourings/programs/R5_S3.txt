@@ -1,0 +1,16 @@
+A': d=6 j=3 finite, equal exponents: 3
+A': d=7 j=3 cap/INF: 1
+A': d=7 j=3 finite, equal exponents: 2
+A': d=7 j=3 finite, mixed exponents: 1
+A': d=8 j=3 cap/INF: 1
+A': d=8 j=3 finite, equal exponents: 2
+A': d=8 j=3 finite, mixed exponents: 1
+B: p=11 d=6 j=3 finite, equal exponents: 4
+B: p=11 d=7 j=3 cap/INF: 2
+B: p=5 d=7 j=3 cap/INF: 2
+B: p=5 d=7 j=3 finite, equal exponents: 1
+B: p=5 d=7 j=3 finite, mixed exponents: 1
+B: p=7 d=6 j=3 finite, equal exponents: 2
+B: p=7 d=7 j=3 cap/INF: 2
+B: p=7 d=7 j=3 finite, equal exponents: 2
+failures 0

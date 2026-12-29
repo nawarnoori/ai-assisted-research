@@ -1,0 +1,5 @@
+$ python3 U2_section4.py
+(a),(e) moves checked on 200 weighted graphs
+(b) operator identity ok
+(c) trace identity with explicit sign (-1)^(n-1+S-r) on 300 closed braids; (d) cokernels equal on the same, more than one factor in 51
+exit 0

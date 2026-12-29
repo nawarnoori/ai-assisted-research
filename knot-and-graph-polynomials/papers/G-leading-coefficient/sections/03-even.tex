@@ -1,0 +1,75 @@
+\section{Even nullity}\label{sec:even}
+
+\subsection{Evaluation at \texorpdfstring{$t=-1$}{t=-1}}
+For an element $Z$ of $\Lambda^lM\otimes\Lambda^lM^*$, regarded as an operator by \eqref{eq:pairs}, put
+\[
+\mathcal T_x(Z)=\sum_{I\subset\{2,\dots,n\}}t^{|I|}\,\plat I{Z\,\Lambda(B)|I},\qquad t=-1+x .
+\]
+
+\begin{lemma}\label{lem:det}
+Let $Z=f_1\cdots f_l\,\psi_l\cdots\psi_1$. Then $\mathcal T_x(Z)$ is the coefficient of $\varsigma_1\cdots\varsigma_l$ in
+\begin{equation}\label{eq:Tx}
+\det\Bigl(N+x\,\pr B\inc-(1-x)\sum_k\varsigma_k\,\pr f_k\otimes\psi_kB\inc\Bigr).
+\end{equation}
+The coefficient of $x^m$ in $\mathcal T_x(Z)$ is $0$ if $l+m<\nu$. Moreover
+\begin{equation}\label{eq:T0}
+\mathcal T_0(Z)=(-1)^\nu\,D\cdot\Top(Z)\quad\text{for }l=\nu .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Formula \eqref{eq:Tx} is (P5) with $t=-1+x$. So the coefficient of $x^m$ in $\mathcal T_x(Z)$ is a combination of minors of $N$ of size at least $n-1-l-m$. The minors of $N$ of size larger than $n-1-\nu$ are $0$. This gives the second statement. For $l=\nu$ and $m=0$ we multiply the matrix from the left by $\mathsf U$ and from the right by $\mathsf V$. In the block form only the lower right block of size $\nu$ of the sum over $k$ can contribute together with $\det C'$, and we get
+\[
+\mathcal T_0(Z)=(-1)^\nu D\cdot\det\bigl(\kappa_i(\pr f_j)\bigr)\cdot\det\bigl(\psi_i(By_j)\bigr).
+\]
+Since $By_j=y_j$, this is \eqref{eq:T0}.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:A}}
+By (P4) we have $S_\beta=\sum_kx^kY_k\,\Lambda(B)$, and $Y_k$ has at most $2k$ pairs. Consider a part of $Y_k$ with $l\le2k$ pairs. By Lemma~\ref{lem:det} it contributes to the coefficient of $x^i$ in $\mathcal V(\beta)$ only through the coefficient of $x^m$ in $\mathcal T_x$ with $m=i-k\ge0$, and only if $l+m\ge\nu=2j$. Now
+\[
+l+m\le2k+(i-k)=k+i\le2i .
+\]
+So $i\ge j$, and $c_0=\dots=c_{j-1}=0$. For $i=j$ all inequalities are equalities, that is, $k=j$, $l=2j$ and $m=0$. The part of $Y_j$ with exactly $2j$ pairs is the coefficient of $x^j$ in the symbol $\exp(xQ)$, by (P6). This is $Q^j/j!$. By \eqref{eq:T0}, with $(-1)^\nu=1$, it contributes $D\cdot\Top(Q^j/j!)$. \qed
+
+\smallskip
+The proof uses only the facts (P1) to (P6), all of which are proved by hand. It needs no condition on the parity of $n$ and no symplectic form. The number $c_j$ is an invariant of $L$ up to sign, so the right side does not depend on the braid, on the number of strands or on the bases, up to sign. Theorem~\ref{thm:C} will explain this. The argument is that of \F{Lemma~15.1}, which treats residues modulo $3$ and $9$ and nullity $2$ and $4$; here it is made over $\Z$ and for every even nullity. The companion paper quotes Theorem~\ref{thm:A} from here \F{Remark~16.4} and does not use it.
+
+\subsection{The normalisation on the lattice of colourings}\label{sec:canonical}
+Let $n$ be odd, and let
+\[
+\K=\ker(B-1)\cap W .
+\]
+This is a lattice of rank $\nu$ with the alternating form $\bracket{\cdot,\cdot}$. Let $y_1,\dots,y_\nu$ be the basis of the right kernel of $N$ from \eqref{eq:D}, and put $k_i=y_i-\alt(y_i)f_0$. By Lemma~\ref{lem:N}(a) the $k_i$ form a basis of $\K$. By Lemma~\ref{lem:N}(b) and (P7) the forms $\kappa\pr$ for $\kappa$ in the left kernel are the forms $\bracket{k,\cdot}-\bracket{k,e_1}\alt$ with $k\in\K$. So we can choose the basis $\kappa_i$ such that $\kappa_i\pr$ differs from $\bracket{k_i,\cdot}$ by a multiple of $\alt$. By (P7)(c) we may replace $\kappa_i\pr$ by $\bracket{k_i,\cdot}$ and $y_i$ by $k_i$ when we evaluate $Q$ and its powers. So $Q$ becomes the tensor $Q(v,v';y,y')$ on $\K$, and there it is an algebraic curvature tensor.
+
+We write $\Topc$ for the map $\Top$ for this common choice of the bases on both sides. If the basis $k_1,\dots,k_\nu$ is changed by a matrix $\mathsf C$, then $\Topc$ is multiplied by $\det(\mathsf C)^2=1$. So it does not depend on the basis. The same definition makes sense for every tensor $q(a,b;c,d)$ on a lattice $\K$ of rank $\nu=2j$ that is alternating in $a,b$ and alternating in $c,d$: such a tensor is an element of $\Lambda^2\K^*\otimes\Lambda^2\K^*$, and $\Topc(q^j/j!)$ is the value of $q^j/j!$ at $(k_1,\dots,k_\nu;k_1,\dots,k_\nu)$. For $\nu=0$ it is $1$. For $\nu=2$ it is $q(k_1,k_2;k_1,k_2)$. For $\nu=4$ it is
+\begin{equation}\label{eq:top4}
+\tfrac12\sum_{I,J}\sgn(I)\sgn(J)\,q(k_I;k_J)\,q(k_{I'};k_{J'}),
+\end{equation}
+where $I$ and $J$ run over the subsets of $\{1,2,3,4\}$ with two elements, $I'$ is the complement of $I$, and $\sgn(I)$ is the sign of the permutation $(I,I')$.
+
+If $n$ is even, we add one strand and the letter $\sigma_n$. This does not change the link.
+
+\subsection{Proof of Theorem A\texorpdfstring{$'$}{'}}\label{sec:proofAprime}
+Let $n$ be odd, and let $D_\K$ be the number $D$ that belongs to the bases $\bracket{k_i,\cdot}$ and $k_i$. So $D_\K=\pm|\Tors|$, and $c_j=D_\K\cdot\Topc(Q^j/j!)$ by Theorem~\ref{thm:A}. We determine the sign of $D_\K$. For $\nu=0$ the following construction inserts no letters, and the theorem is the classical formula in Step~4.
+
+The images of $w_1$ under the braids span $W$. So there are braids $h_m$ and indices $i_m$, for $m=1,\dots,\nu$, such that the vectors $v_m=\bu(h_m)w_{i_m}$ give linearly independent functionals $\bracket{v_m,\cdot}$ on $\K$. Let
+\[
+\gamma_m=h_m\sigma_{i_m}h_m^{-1},\qquad\beta'=\gamma_1\cdots\gamma_\nu\,\beta,
+\]
+and let $L'$ be the closure of $\beta'$. By \eqref{eq:bi}, $\bu(\gamma_m)$ is the map $y\mapsto y-\bracket{v_m,y}v_m$.
+
+\emph{Step 1: each factor lowers the nullity by one, so $\nu(L')=0$.} This is the argument in \F{proof of Lemma~16.2, Step~1}, over $\Q$. Let $\K_1$ be the space of the vectors in $W\otimes\Q$ that are fixed by $B$, and let $v\in W$ be a vector for which $\bracket{v,\cdot}$ is not $0$ on $\K_1$. Suppose that $By-\bracket{v,By}v=y$. Then $(B-1)y$ is a multiple of $v$. On the other hand it is orthogonal to $\K_1$, because $B$ preserves the form. So the multiple is $0$, hence $By=y$ and $\bracket{v,y}=0$. The new space of fixed vectors is therefore the kernel of $\bracket{v,\cdot}$ on $\K_1$, and its dimension is smaller by one. We apply this for $v=v_\nu,v_{\nu-1},\dots,v_1$.
+
+\emph{Step 2: the value at $t=-1$.} At $x=0$ the operator $S_{\gamma_m}$ is $\Lambda(\bu(\gamma_m))=1-v_m\wedge\iota_{\bracket{v_m,\cdot}}$. In the product of these $\nu$ operators only the term with $\nu$ pairs contributes, by Lemma~\ref{lem:det}. So
+\[
+\mathcal V(\beta')\big|_{t=-1}=(-1)^\nu\cdot(-1)^\nu D_\K\cdot\det\bigl(\bracket{k_i,v_m}\bigr)\cdot\det\bigl(\bracket{v_m,k_i}\bigr)=D_\K\,\varDelta^2
+\]
+with $\varDelta=\det(\bracket{v_m,k_i})\ne0$. The two determinants are equal, because $\nu$ is even.
+
+\emph{Step 3: the signature does not change.} We may assume that every letter $\sigma_1,\dots,\sigma_{n-1}$ or its inverse occurs in $\beta$, since we can insert $\sigma_i\sigma_i^{-1}$. Then the Seifert surface of the closed braid, which consists of $n$ discs and one band for each letter, is connected, and the nullity of its symmetrised Seifert matrix is $\nu$. The word $h_1h_1^{-1}\cdots h_\nu h_\nu^{-1}\beta$ has the closure $L$, and $\beta'$ arises from it by inserting $\nu$ letters. One more letter adds one band, so the symmetrised Seifert matrix gets one more row and column. If the nullity drops by one, then the rank grows by two. A symmetric matrix that is enlarged by one row and column gains at most one positive and at most one negative eigenvalue, so it gains exactly one of each, and its signature does not change. By Step~1 this is the case for each of the $\nu$ letters. So $\sign(L')=\sign(L)$.
+
+\emph{Step 4: conclusion.} For a link with $V_{L'}(-1)\ne0$ we have $V_{L'}=i^{\sign(L')}\,|V_{L'}(-1)|$ at $s=i$. This is classical. With our conventions, that is, with $t^{1/2}=i$ and the signature $-2$ for the positive trefoil, it is equation~(5.2) of Jost and Lewark, who give a short proof \cite[Proposition~5.5]{JostLewark}. See also \cite[Theorem~2.4]{Mullins} and \cite[formula~(13)]{Eisermann}, where the value is taken at $s=-i$, which gives the complex conjugate. The exponent sum of $\beta'$ is $\wri(\beta)+\nu$. By \eqref{eq:unit} and Step~2, at $s=i$,
+\[
+V_{L'}=(-i)^{\wri(\beta)+\nu-n+1}\,D_\K\,\varDelta^2 .
+\]
+Since $(-i)^\nu=(-1)^j$, we get $(-i)^{\wri(\beta)-n+1}\sgn(D_\K)=(-1)^j\,i^{\sign(L)}$. By \eqref{eq:unit} for $L$, the limit of $V_L/x^j$ for $s\to i$ is $(-i)^{\wri(\beta)-n+1}c_j=(-i)^{\wri(\beta)-n+1}D_\K\cdot\Topc(Q^j/j!)$. This is the claim. \qed

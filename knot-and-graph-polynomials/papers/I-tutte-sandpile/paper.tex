@@ -1,0 +1,92 @@
+% Paper I: the Tutte polynomial and the invariant factors of the sandpile group.
+% 27 December 2026, version h.
+% The sections are in the folder sections, one file for each.
+% The theorems are tested by verify.py.
+\documentclass[11pt,a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tikz}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\newtheorem{maincor}[mainthm]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Fitt}{\operatorname{Fitt}}
+\newcommand{\coker}{\operatorname{coker}}
+\newcommand{\ia}{\operatorname{ia}}
+\newcommand{\ea}{\operatorname{ea}}
+\newcommand{\wri}{\operatorname{wr}}
+\newcommand{\Wh}{\mathrm{Wh}}
+\newcommand{\T}{\mathsf{T}}
+\newcommand{\Lap}{\mathcal{L}}
+\newcommand{\Rx}{R[[x]]}
+\newcommand{\ext}{\textstyle\bigwedge}
+\newcommand{\eps}{\varepsilon}
+\hypersetup{pdftitle={The Tutte polynomial and the invariant factors of the sandpile group},pdfauthor={Nawar Noori}}
+
+\title[The Tutte polynomial and the sandpile group]{The Tutte polynomial and the invariant factors of the sandpile group}
+\author{Nawar Noori}
+\address{Independent researcher}
+\email{nawar.noori1@gmail.com}
+\date{Preprint, 29 December 2026}
+\subjclass[2020]{05C31 (primary), 05C10, 05C50, 57K14 (secondary)}
+\keywords{Tutte polynomial, sandpile group, critical group, Laplacian, invariant factors, planar graphs, spanning forests, Jones polynomial}
+
+% The address of the public repository.
+\input{publication-details}
+
+\begin{document}
+
+\begin{abstract}
+Let $N[c,m]$ be the number of edge sets of a graph $G$ that have $c$ components more than $G$ and contain $m$ independent cycles. These numbers are the coefficients of the Tutte polynomial at $(1,1)$, and $N[0,0]$ is the order of the sandpile group $K$ if $G$ is connected. Noble and Royle recently proved a conjecture of Las Vergnas for planar graphs, in a stronger form: if $b$ is the number of even invariant factors of $K$, then $2^{b-k}$ divides the sum of the $N[c,m]$ with $c+m=k$. We ask what holds for the single numbers and for all primes. For planar graphs, $N[c,m]$ is divisible by the product of all invariant factors of $K$ except the $2(c+m)$ largest. This holds with weights on the edges in any commutative ring, if products of invariant factors are replaced by Fitting ideals. Neither of the two theorems contains the other. Following the method of Noble and Royle with two variables, we also prove a refinement of their theorem at the prime $2$, for the same class of graphs.
+
+For forests, that is, for $m=0$, the divisibility holds for every graph; this is a short consequence of a known formula. For graphs that are not planar it can fail for connected spanning subgraphs with one cycle, for example for the complete graph $K_p$ for every prime $p\ge5$. This leads to a characterisation: a connected graph is planar if and only if the divisibility for $(c,m)=(0,1)$ holds for all graphs that arise from it by multiplying and subdividing edges.
+
+The proof for planar graphs draws the graph in the plane, sweeps it from below, and translates the drawing into operators on an exterior algebra. A coefficient of a power series then becomes a combination of minors of a matrix that presents $K$. The theorem on forests, the failure for $K_p$, and the main step of a second proof with closed braids have been checked in the proof assistant Lean.
+\end{abstract}
+
+\maketitle
+
+\begin{center}
+\fbox{\begin{minipage}{0.94\textwidth}\small
+\textbf{Status of this paper.} The results, proofs, programs and text were produced by AI models (Claude, by Anthropic), directed by the author, who chose the problems. The author is not able to check the proofs, and no human mathematician has read them yet. The computed results can be rerun with the programs in the public repository \repositoryaddress{}, with the exceptions that the file \texttt{README.md} lists. Theorems~\ref{thm:forests}, \ref{thm:failure} and~\ref{thm:braids}, and for the graphs $K_5$ and $Y$ the group $K$ and the number $N[0,1]$, were checked by the proof assistant Lean (Section~\ref{sec:lean}). All other proofs were checked only by further AI agents and should be treated as unrefereed. Corrections are welcome. The text of this paper is released under the Creative Commons Attribution 4.0 licence; the programs in the repository are released under the MIT licence.
+\end{minipage}}
+\end{center}
+
+\input{sections/01-introduction}
+\input{sections/02-preliminaries}
+\input{sections/03-forests}
+\input{sections/04-duality}
+\input{sections/05-failure}
+\input{sections/06-planarity}
+\input{sections/07-planar}
+\input{sections/08-drawing}
+\input{sections/09-determinants}
+\input{sections/10-links}
+\input{sections/11-prime-two}
+\input{sections/12-sharpness}
+\input{sections/13-literature}
+\input{sections/14-tests}
+\input{sections/15-questions}
+\input{sections/16-machine-checked}
+
+
+\input{sections/17-references}
+
+\end{document}

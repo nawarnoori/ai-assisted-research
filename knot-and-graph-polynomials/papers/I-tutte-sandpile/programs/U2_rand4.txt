@@ -1,0 +1,8 @@
+$ U2_check rand4 1000
+random planar with Fitt_4!=Z, signed false: tried 83907, found 1000, Fitt_4 not a power of 2 in 4, Fitt_6!=Z 16, without cut vertex 58, failures 0
+random planar with Fitt_4!=Z, signed true: tried 91255, found 1000, Fitt_4 not a power of 2 in 48, Fitt_6!=Z 17, without cut vertex 68, failures 0
+
+real	0m1.471s
+user	0m1.464s
+sys	0m0.007s
+exit 0

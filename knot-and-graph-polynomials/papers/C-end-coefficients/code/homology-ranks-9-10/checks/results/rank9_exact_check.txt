@@ -1,0 +1,11 @@
+D11_homology (integers, modulo 2, modulo 3) on the 1112 printed graphs of rank 9 with the largest b for their class sizes: same f, b and Betti numbers for all: True; lines with a pivot other than 1 or -1: 0
+The 6 graphs that betti9 did not certify, computed by D11_homology 0 2 3 (integers, modulo 2, modulo 3); Z=unit: free over the integers:
+9 12 12 f=1 b=5 H=5:2,6:3, Z=unit rows 3 48 384 3072 2565 28 232 46 360 1600 2566 2880
+9 12 12 f=1 b=5 H=5:2,6:3, Z=unit rows 3 48 384 3072 29 14 216 232 1541 2565 832 1728
+9 12 12 f=1 b=5 H=5:2,6:3, Z=unit rows 3 48 384 3072 29 30 216 104 1541 2564 1856 1728
+9 12 12 f=1 b=5 H=5:2,6:3, Z=unit rows 3 48 384 3072 517 30 200 46 1856 2566 360 2880
+9 15 15 f=5 b=11 H=6:3,7:8, Z=unit rows 3 24576 13 14 14336 53 56 213 224 3584 853 896 21840 3413 13648
+9 15 15 f=5 b=11 H=6:3,7:8, Z=unit rows 3 24576 14 14336 56 3584 896 224 1365 21848 1366 21856 21888 22016 22528
+6 graphs, 0 with a pivot other than +-1, 0 where the moduli differ
+
+Counts and largest |f| of all 41 pairs of class sizes against kappa-list-E/S_gen_rank9.log: equal

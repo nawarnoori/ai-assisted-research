@@ -1,0 +1,100 @@
+\section{The coefficient \texorpdfstring{$c_1$}{c1} and the Casson--Walker--Lescop invariant}\label{sec:casson}
+
+By Theorem~\ref{thm:X}, $3^{d-1}$ divides $c_1$ if $d=d_3(L)\ge1$. In this section we give a second proof. It does not use Theorem~\ref{thm:A} or the theorem of Lickorish and Millett. It uses the formula of Mullins and Garoufalidis, which expresses $V_L'(-1)$ through the Casson--Walker--Lescop invariant of $\Sigma$, together with Lescop's surgery formula. It gives a statement on all closed oriented $3$-manifolds (Theorem~\ref{thm:manifold}). We regard both statements as corollaries of these theorems. We are not aware of a place where they are stated.
+
+\subsection{The results that we use}
+For a closed oriented $3$-manifold $Y$ let $\cwl(Y)\in\Q$ be Lescop's extension of the Casson--Walker invariant, in the normalisation of \cite{Lescop}. Let $|H_1(Y)|$ be the order of $H_1(Y;\Z)$, or $0$ if this group is infinite.
+
+\smallskip
+(G) \emph{Garoufalidis} \cite[Theorem~1]{Garoufalidis}; for links with $V_L(-1)\ne0$ due to Mullins \cite[Theorem~5.1]{Mullins}. Let $\varsigma$ be the signature of $L$ and $c$ its number of components, and let $\nu$ be the nullity as before. Put $\widetilde V(t)=(-1)^{c-1}V_L(1/t)$. Then
+\begin{equation}\label{eq:garoufalidis}
+i^{\varsigma+\nu}\cdot2\cwl(\Sigma)=\tfrac16\widetilde V'(-1)+\tfrac14\widetilde V(-1)\,\varsigma .
+\end{equation}
+The invariant in \cite{Garoufalidis} is twice Lescop's, hence the factor $2$. There is no condition on the determinant of $L$.
+
+\smallskip
+(L) \emph{Lescop's surgery formula for algebraically split links.} Let $Y$ be obtained by surgery on a link in $S^3$ with components $K_1,\dots,K_n$, pairwise linking numbers $0$, and integer framings $f_1,\dots,f_n$. Let $m_+$ and $m_-$ be the numbers of positive and negative framings. Then
+\begin{equation}\label{eq:lescop}
+\begin{aligned}
+\cwl(Y)={}&\frac{|H_1(Y)|}{8}(m_+-m_-)+(-1)^{m_-}\Bigl[\,\sum_i\Bigl(a_2(K_i)-\frac{f_i^2+2}{24}\Bigr)\prod_{l\ne i}f_l\\
+&+\sum_{i<j}\mu_{iijj}\prod_{l\ne i,j}f_l+\sum_{i<j<k}\mu_{ijk}^2\prod_{l\ne i,j,k}f_l\Bigr].
+\end{aligned}
+\end{equation}
+Here $a_2(K)$ is the coefficient of $z^2$ in the Conway polynomial, and $\mu_{iijj}$ and $\mu_{ijk}$ are Milnor's invariants, which are integers here. This is Lescop's formula \cite[1.4.8]{Lescop} in the form stated by Habegger and Beliakova \cite[Section~4]{HabeggerBeliakova}. Sublinks with four or more components do not contribute. The printed text of \cite{HabeggerBeliakova} says this only for more than four components, but it holds for four components too: Casejuane and Meilhan prove a surgery formula in which, for an algebraically split link, the contribution of a sublink with $k\ge2$ components is a multiple of the coefficient of $z^{k+1}$ of its Conway polynomial \cite[Theorem~5.1, footnote~1, Theorem~4.10 and Definition~2.1]{CasejuaneMeilhan}, and by Levine \cite{Levine} the Conway polynomial of an algebraically split link with $k$ components is divisible by $z^{2k-2}$. For $k\ge4$ we have $k+1<2k-2$.
+
+\smallskip
+(D) \emph{Diagonalisation} (H.~Murakami and Ohtsuki). For every closed oriented $3$-manifold $Y$ and every odd prime $p$ there are lens spaces $X_1,\dots,X_r$ with first homology of order prime to $p$ such that $Y\cs X_1\cs\cdots\cs X_r$ is surgery on an algebraically split link with integer framings. In this form the lemma is stated by Cochran and Melvin \cite[proof of Theorem~4.3]{CochranMelvin}, with reference to \cite[\S2.3]{Murakami}. L\^e \cite[Proposition~3.2, proved in Section~3.5]{Le} proves a related statement, in which the orders of the lens spaces are powers of the primes that divide the order of the torsion of $H_1(Y)$; we do not use it. The first Betti number of $Y$ may be positive; then some framings are $0$.
+
+\smallskip
+(P) \emph{Properties of $\cwl$} \cite{Lescop}; the statements for first Betti number at least $3$ are also printed in \cite[equation~(7) and Section~7]{Poudel}. We have $\cwl(Y\cs X)=|H_1(X)|\cwl(Y)+|H_1(Y)|\cwl(X)$. For a lens space $L(p,q)$ the invariant is $\mp\frac p2s(q,p)$ with the Dedekind sum $s(q,p)$. If the first Betti number of $Y$ is $3$ and $a,b,c$ is a basis of $H^1(Y;\Z)$, then $\cwl(Y)=|\mathrm{Tors}\,H_1(Y;\Z)|\cdot\bracket{a\cup b\cup c,[Y]}^2$. If it is at least $4$, then $\cwl(Y)=0$.
+
+\subsection{The statement for $3$-manifolds}
+\begin{theorem}\label{thm:manifold}
+Let $Y$ be a closed oriented $3$-manifold and $b=\dim H_1(Y;\Z/3)$. Then $12\cwl(Y)$ is divisible by $3^{b-2}$, that is, $v_3(12\cwl(Y))\ge b-2$. If all triple cup products $\alpha\cup\beta\cup\gamma$ of classes in $H^1(Y;\Z/3)$ are zero, then $v_3(12\cwl(Y))\ge b-1$.
+\end{theorem}
+\begin{proof}
+\emph{Step 1: reduction.} Choose lens spaces as in (D) with $p=3$, and let $X$ be their connected sum. By (P),
+\[
+12\cwl(Y\cs X)=|H_1(X)|\cdot12\cwl(Y)+|H_1(Y)|\cdot12\cwl(X).
+\]
+For a lens space $L(p,q)$ the number $12\cwl=\mp6p\,s(q,p)$ is an integer, so $12\cwl(X)$ is an integer by (P). The number $|H_1(Y)|$ is $0$ or divisible by $3^b$, and $|H_1(X)|$ is prime to $3$. So it is enough to prove the claim for $Y\cs X$. This manifold has the same $b$, and its triple cup products modulo $3$ vanish if those of $Y$ do, because $H^1(X;\Z/3)=0$. So we assume that $Y$ is surgery on an algebraically split link with framings $f_1,\dots,f_n$.
+
+\emph{Step 2: the framings.} The group $H_1(Y;\Z/3)$ is the cokernel of the diagonal matrix with entries $f_1,\dots,f_n$ modulo $3$. So exactly $b$ of the framings are divisible by $3$; a framing $0$ is counted. We call these framings and their components \emph{special}.
+
+\emph{Step 3: the terms.} We multiply \eqref{eq:lescop} by $12$ and bound the exponent of $3$ in each term.
+\begin{itemize}
+\item $\frac32|H_1(Y)|(m_+-m_-)$: at least $b+1$.
+\item $12a_2(K_i)\prod_{l\ne i}f_l$: at least $1+(b-1)=b$.
+\item $\frac12(f_i^2+2)\prod_{l\ne i}f_l$: at least $b-1$ if $K_i$ is special. If $K_i$ is not special, then $3\mid f_i^2+2$ and the product contains all special framings; at least $b+1$.
+\item $12\mu_{iijj}\prod_{l\ne i,j}f_l$: at least $1+(b-2)=b-1$.
+\item $12\mu_{ijk}^2\prod_{l\ne i,j,k}f_l$: at least $1+(b-3)=b-2$ if $K_i,K_j,K_k$ are all special, and at least $b-1$ if not.
+\end{itemize}
+This proves the first claim.
+
+\emph{Step 4: three special components.} Suppose now that the triple cup products vanish. We show that $3\mid\mu_{ijk}$ if $K_i,K_j,K_k$ are special. Then the last term has exponent at least $1+2+(b-3)=b$, and the second claim follows.
+
+Since the linking numbers are $0$, each $K_i$ has a Seifert surface $F_i$ that is disjoint from all other components; we take these surfaces in general position. Let $U_i$ be the solid torus glued in by the surgery on $K_i$. The curve $\ell_i+f_i\mu_i$, where $\ell_i$ is the longitude and $\mu_i$ the meridian of $K_i$, bounds a disc $G_i$ in $U_i$. So the boundary of $F_i-G_i$ is homologous to $-f_i\mu_i$ in $\partial U_i$. This is $0$ modulo $3$ if $K_i$ is special. So we can add a $2$-chain modulo $3$ in $\partial U_i$ and get a $2$-cycle $S_i$ modulo $3$ in $Y$. The meridian $\mu_j$ of $K_j$ meets $S_i$ in $\delta_{ij}$ points, counted with signs, so $S_i$ is dual to a class $\alpha_i\in H^1(Y;\Z/3)$ with $\alpha_i(\mu_j)=\delta_{ij}$. For three special components the cycle $S_j$ is disjoint from $U_i$ if $j\ne i$. Hence the triple intersections of $S_i,S_j,S_k$ are the points of $F_i\cap F_j\cap F_k$. Let $n_{ijk}$ be their number, counted with signs. Then
+\begin{equation}\label{eq:cup}
+\bracket{\alpha_i\cup\alpha_j\cup\alpha_k,[Y]}\equiv\pm n_{ijk}\pmod3 .
+\end{equation}
+The boundary of each surface is disjoint from the other two surfaces. In this case $n_{ijk}=\pm\mu_{ijk}$ by a result of Cochran \cite{Cochran}, which Mellor and Melvin \cite[Section~2]{MellorMelvin} state as follows: ``We also recover Cochran's result that $\bar\mu_{ijk}=-t_{ijk}(F)$ if the boundary of $F$ is disjoint from the double point set (which is only possible if the pairwise linking numbers vanish).'' Here $F=F_i\cup F_j\cup F_k$, and $t_{ijk}(F)$ is our $n_{ijk}$. So if the left side of \eqref{eq:cup} vanishes, then $3\mid\mu_{ijk}$.
+\end{proof}
+
+The exponent $b-2$ is best possible for general $3$-manifolds: the $3$-torus has $b=3$ and $\cwl=1$ by (P).
+
+\begin{lemma}\label{lem:involution}
+Let $\Sigma$ be a double branched cover of $S^3$. Then all triple cup products on $H^1(\Sigma;\Z/3)$, and all triple cup products on $H^1(\Sigma;\Z)$, are zero.
+\end{lemma}
+\begin{proof}
+Let $\tau$ be the covering involution. For $a\in H_1(\Sigma;\Z)$ the class $a+\tau_*(a)$ is the transfer of the image of $a$ in $H_1(S^3;\Z)=0$. So $\tau$ acts as $-1$ on $H_1(\Sigma;\Z)$ and on the two groups $H^1$. It preserves the orientation. So each triple cup product, evaluated on $[\Sigma]$, equals its own negative, and $2$ is not a zero divisor in $\Z/3$ or in $\Z$.
+\end{proof}
+
+\subsection{The statement for links}
+\begin{corollary}\label{cor:casson}
+Let $L$ be a link with $d=d_3(L)\ge1$. Then $3^{d-1}$ divides $c_1$. Equivalently, $V_L'(-1)$ is divisible by $3^{d-1}$ in $\Z[i]$. For every $d\ge1$ there is a link for which the exponent $d-1$ is exact. If the nullity of $L$ is at least $3$, then $V_L(-1)=V_L'(-1)=0$.
+\end{corollary}
+\begin{proof}
+The number $c_0$ is $0$ or $\pm|H_1(\Sigma)|$, so $3^d\mid c_0$. By Theorem~\ref{thm:manifold} and Lemma~\ref{lem:involution}, $v_3(12\cwl(\Sigma))\ge d-1$. By \eqref{eq:garoufalidis},
+\[
+\widetilde V'(-1)=i^{\varsigma+\nu}\,12\cwl(\Sigma)-\tfrac32\widetilde V(-1)\varsigma ,
+\]
+and the last term is divisible by $3^{d+1}$, up to a factor $\frac12$. Now $\widetilde V'(-1)=\pm V_L'(-1)$, and $V_L=s^a\mathcal P$ with $\mathcal P(-1)=c_0$ and $\mathcal P'(-1)=c_1$, so
+\begin{equation}\label{eq:derivative}
+V_L'(-1)=i^{a}\bigl(c_1-\tfrac a2c_0\bigr).
+\end{equation}
+Here $ac_0$ is even: if $a$ is odd, the number of components is even, and then $c_0=\pm V_L(-1)$ is even. So $V'_L(-1)\in\Z[i]$, and $3^{d-1}$ divides $c_1$ and $V_L'(-1)$; by \eqref{eq:derivative} the two statements are equivalent.
+
+\emph{Sharpness.} The trefoil has $c_0=\pm3$ and $3\nmid c_1$, for example $V=t(1+t^2-t^3)$ with $c_0=3$ and $c_1=-5$. The torus knot $T(2,9)$ has $d=1$, $c_0=\pm9$ and $V'(-1)=\pm80$, so $3\nmid c_1$. Let $L$ be the connected sum of $d-1$ trefoils and one $T(2,9)$. Then $d(L)=d$, and by the product rule $c_1(L)$ is a sum of one term with exponent of $3$ equal to $d-1$ and, if $d\ge2$, of $d-1$ equal terms with exponent $(d-2)+2=d$. So $v_3(c_1(L))=d-1$.
+
+\emph{Nullity at least $3$.} Then $V_L(-1)=0$. If the nullity is $3$, then $\cwl(\Sigma)=0$ by (P) and Lemma~\ref{lem:involution}; if it is at least $4$, then $\cwl(\Sigma)=0$ by (P). So $V_L'(-1)=0$ by \eqref{eq:garoufalidis}. For nullity at least $4$ this is \cite[Corollary~1.4]{Garoufalidis}.
+\end{proof}
+
+\begin{remark}
+In Step~1 one can stay with links. Every lens space is the double branched cover of a $2$-bridge link, so $\Sigma\cs X$ is the double branched cover of the connected sum of $L$ with $2$-bridge links, whose polynomials at $t=-1$ are prime to $3$. For Corollary~\ref{cor:casson} this replaces the formula for $\cwl(Y\cs X)$ in (P).
+\end{remark}
+
+\begin{remark}
+The value \eqref{eq:LM} determines only the combination $c_1+3c_2+6c_3$ modulo $9$. So it does not imply $9\mid c_1$ for $d\ge4$. The statement $3^{d-1}\mid c_1$ is also not a statement on graphs. The Kauffman bracket of a diagram is a sum over the edge sets of its Tait graph, and this sum makes sense for every graph. For the complete graph $K_6$, which is not planar, with all signs positive, the analogue of $d$ is $4$, but the analogue of $c_1$ is $\pm9060=\pm3\cdot3020$, which is not divisible by $9$.
+\end{remark}
+
+The last statement of Corollary~\ref{cor:casson} also follows from Corollary~\ref{cor:B}(3), and for nullity at least $5$ that corollary gives more.

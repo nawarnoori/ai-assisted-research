@@ -1,0 +1,56 @@
+--- Theorem 1 (order at t = -1)
+PASS  Lemma 2.1: the relations of the operators h_i, exact, for n = 2, ..., 5  [8 s]
+PASS  Lemma 2.2: the trace formula on 150 random closed braids, exact polynomials, up to a unit and the convention for the sign of a crossing  [8 s]
+PASS  Lemma 5.1: the calculation by hand, line by line; formula (9), the conjugation before the limit; exact  [9 s]
+PASS  Lemma 5.1, exact, first program, n = 2, 3, 4, 5  [9 s]
+PASS  Lemma 5.1, and Lemmas 4.1 and 4.2 on 30 random braids, exact, second program, from the braid operators  [9 s]
+PASS  Proposition 7.1(c): the invariant functions F_1, F_2 for n = 2, ..., 5  [9 s]
+PASS  Theorem 1 on 600 ribbon links (components: number {2: 172, 3: 197, 4: 113, 5: 66, 6: 52}): order exactly mu-1  [10 s]
+PASS  Theorem 1 on 1700 links obtained by infection, not ribbon by construction (components: number {3: 415, 4: 890, 5: 395}): order exactly mu-1  [38 s]
+PASS  for these links the leading coefficient is an odd square modulo 32, up to sign  [38 s]
+PASS  Theorem 1 on 105 Whitehead and Bing doubles and fusions of them (components: number {3: 35, 4: 60, 5: 10}): order exactly mu-1; no Milnor number of length at most 4 for the 19 links with fewer than 60 crossings  [55 s]
+PASS  Section 8: the five printed words are the diagrams of S2_refute.links; the bands of the three fusions are where the text says, and the numbers of components are 4, 3 and 6, 3, 4  [55 s]
+PASS  Section 8: f294 without its last two crossings is BDbor; the clasp is carried around the braid by 130 elementary moves, each checked, and the plane diagrams at the end are the same  [55 s]
+PASS  Proposition 8.1 and its table: five links with maximal Alexander nullity (Lemma 8.2; here at random values) and the orders 2, 1, 3, 2, 1, smaller than mu-1  [55 s]
+--- Theorems 2 to 6 (the value of the quotient at t = -1)
+PASS  Lemma 11.1 on 734 closed braids with 2 components, 196 with linking number not 0; Theorem 5 with the factorisation, Q(1) = k^2 and Q_0(1) = a_3/4 for the 602 with V(-1) = 0: l = -12, difference 24: 2; l = -12, difference 8: 2; l = -4, difference 24: 12; l = -4, difference 8: 8; l = -8, difference 16: 4; l = 0, difference 0: 531; l = 0, difference 16: 2; l = 12, difference 24: 2; l = 12, difference 8: 2; l = 4, difference 24: 14; l = 4, difference 8: 19; l = 8, difference 16: 4  [56 s]
+PASS  Theorem 5 and Proposition 12.1 on 211 pretzel links with V(-1) = 0, 111 of them with linking number 0; P(-6,10,15) has W(-1) = -431  [59 s]
+PASS  Theorem 6 with the factorisation and Q(1), and Lemma 9.2(a), on 632 links with 3 components and linking numbers 0: sum of the a_3 is -4 for 1; sum of the a_3 is -8 for 13; sum of the a_3 is 0 for 609; sum of the a_3 is 4 for 1; sum of the a_3 is 8 for 8  [98 s]
+PASS  Theorem 3 with the factorisation, Theorem 4 modulo 128, Lemma 9.2(b) and the divisibility of Phi_S for every S on 375 links with (M), 2 to 4 components; the two sides of Theorem 4 differ for 60, and modulo 256 for 25  [100 s]
+PASS  Section 13.1: three 0-framed parallels of the figure-eight knot (5, 25, 509) and of the trefoil (-3, -23, 261): the two sides of Theorem 4 differ by 384 = 3*128; the closure of (s2 s1^2 s2)^4 s1 with l = 8  [100 s]
+        ribbon links, 2 components: 470 links, W(-1) different from the product for 83
+        ribbon links, 3 components: 390 links, W(-1) different from the product for 25
+        ribbon links, 4 components: 150 links, W(-1) different from the product for 5
+        boundary links, 2 components: 200 links, W(-1) different from the product for 87
+        Whitehead doubles, 2 components: 300 links, W(-1) different from the product for 185
+        Whitehead doubles, 3 components: 200 links, W(-1) different from the product for 156
+        Bing doubles of knots: 60 links, W(-1) different from the product for 25
+        infected ribbon links, 2 components: 250 links, W(-1) different from the product for 27
+        infected ribbon links, 3 components: 150 links, W(-1) different from the product for 25
+PASS  Theorems 1, 3, 4 on 2170 links with (M): W is a Laurent polynomial with W(1) = 1 and W(-1) odd, and the congruences modulo 32 and 128 hold; W(-1) is not equal to the product for 618 links, and the two sides of Theorem 4 are different for 148  [110 s]
+PASS  Theorem 2: W(-1) = 1 modulo 8 for all ribbon links among them  [110 s]
+PASS  control, closed braids with 2 components and linking number 0, not chosen for (M): W is a Laurent polynomial for 2074 of 3000, and then the congruence holds modulo 16 (formula (4)) and fails modulo 32 for 3  [111 s]
+PASS  Theorem 2 on 40 links that bound disjoint locally flat discs (infections of ribbon links by Whitehead doubles): both congruences; W(-1) is not equal to the product for 1  [114 s]
+PASS  Theorem 3, boundaries of annuli with framing 0: W(-1) = 1 - 24 a_2(J): {'3_1': -23, '4_1': 25, '5_1': -71, '5_2': -47, '6_2': 25, '6_3': -23, '7_1': -143}  [114 s]
+PASS  Section 12: the linking number of P(2,-3,-6) is 4, up to orientation  [114 s]
+PASS  Lemma 9.2: (t-1)^(2|S|) divides Y_S for all sublinks of 100 links in four families  [117 s]
+PASS  Lemma 12.4 on 2000 random symmetric polynomials  [117 s]
+PASS  Lemmas 12.2, 12.3, 12.4 on 317 pretzel links, with Delta from the formula for Seifert manifolds; the equivalence in Proposition S5.1 for the 139 with linking number 0, where the congruence modulo 32 fails for 28  [118 s]
+PASS  Section 12: the three pretzel links of the check, both sides -11, -23, -279  [118 s]
+PASS  Lemmas 12.2, 12.3 and Proposition 12.1 under (M) on 146 Whitehead doubles with 2 components, with Delta computed from the diagram; Delta is not constant for 81  [120 s]
+PASS  Section 13.1: two examples given by diagrams, and two further links (rib22_4285, braid1_6317) that are not in the paper: rib22_4285 0:9 1:1 01:-23; braid1_6317 0:1 1:-3 01:-19; split_fig8_unknot 0:5 1:1 01:5; ribbr1_138:rb 0:9 1:1 01:-23  [120 s]
+PASS  Section 13.1: the polynomials that Eisermann prints for 10n36 and 10n57 have the values -23 and -15 at q = i  [120 s]
+--- The supplement
+PASS  Lemma S7.1: the closures of 300 string links times their inverse satisfy Theorem 2; for two wrong inverses 214 and 10 of 300 closures do not have linking numbers 0, a Laurent polynomial W and the congruences  [120 s]
+PASS  Section S8.2: the ranks 1, 0, 3 of D_3, D_4, D_5, and Lemma S8.4(a) on a basis of D_5  [120 s]
+PASS  Lemmas S8.1(b), (c), S8.3, S8.4(a) on 400 random string links with linking number 0, 131 of them with mu(1122) not 0  [125 s]
+PASS  Lemma S8.2 on 1986 string links, 1017 of them with mu(1122) not 0; Lemma S8.4(a) for the 1952 with 4 | mu(1122)  [156 s]
+PASS  Section S8.4: the table of the four string links; Lemmas S8.4(b), S8.5 and the claim in S8.6 on 718 string links with V(-1) = 0; Lemma S8.6 and the additivity in Lemma S8.2 on 60 pairs  [166 s]
+--- Theorem 5 for linking number 0, with Milnor invariants
+PASS  formula (4), first set of programs: 433 pretzel links, mu(1122) not 0 for 133 and = 4 mod 8 for 112; 522 closed braids, mu(1122) not 0 for 255 and = 4 mod 8 for 248; 200 stacks of 2 to 6 string links, mu(1122) not 0 for 140 and = 4 mod 8 for 87  [169 s]
+PASS  formula (4), programs of the independent check: 200 pretzel links, mu(1122) = 4 mod 8 for 15, and not 0 but divisible by 8 for 10; 400 algebraic links, mu(1122) = 4 mod 8 for 32, and not 0 but divisible by 8 for 43  [170 s]
+PASS  Proposition 13.1: two links with 9 and 10 crossings, W is the polynomial in the text (two programs), linking numbers 4 and 0, first non-zero Milnor number of length 2 and 4, Conway polynomials, Burau matrix  [170 s]
+PASS  Section 13.2, (1): the link (a) and the parallel of the Hopf link have the same Jones polynomial; four parallels of the Whitehead link have linking number 0, mu(1122) = +-16, W a Laurent polynomial and W(-1) = V(-1) V(-1)  [170 s]
+PASS  Section 13.2, (2): W of 10n57 minus 1 is divisible by (t-1)^3, so the linking number is 0, and Q_0(1) = 6/6 = 1, so a_3 = +-4  [170 s]
+PASS  Section 13.3: the concordant links M and M' with 3 components and nullity 1 have the orders 2 and 1 (values 35 and 96), by the bracket and by the trace formula; the same with a split circle; V of the mirror image of K(1,-8) is V_M  [170 s]
+ALL CHECKS PASSED, seed 20261227, 170 seconds

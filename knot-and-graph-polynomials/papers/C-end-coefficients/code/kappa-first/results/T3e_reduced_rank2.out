@@ -1,0 +1,4 @@
+1 2 3 3 [(0, 1), (0, 2), (1, 2)] ; [1, 2, 3] ; CEFCBFDBADEA
+0 1 2 2 [(0, 1), (0, 2)] ; [2, 3] ; DBDBCACA
+# rank 2: nodes 7 circle tests 4 time 0.0s
+# distribution of |f|: [(0, 2), (1, 4), (2, 1)]

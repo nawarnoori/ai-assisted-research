@@ -1,0 +1,14 @@
+$ U2_check exh 8
+simple connected planar n=1: 1 graphs, Fitt_2!=Z 0, Fitt_4!=Z 0, failures 0
+simple connected planar n=2: 1 graphs, Fitt_2!=Z 0, Fitt_4!=Z 0, failures 0
+simple connected planar n=3: 2 graphs, Fitt_2!=Z 0, Fitt_4!=Z 0, failures 0
+simple connected planar n=4: 6 graphs, Fitt_2!=Z 0, Fitt_4!=Z 0, failures 0
+simple connected planar n=5: 20 graphs, Fitt_2!=Z 0, Fitt_4!=Z 0, failures 0
+simple connected planar n=6: 99 graphs, Fitt_2!=Z 4, Fitt_4!=Z 0, failures 0
+simple connected planar n=7: 646 graphs, Fitt_2!=Z 25, Fitt_4!=Z 0, failures 0
+simple connected planar n=8: 5974 graphs, Fitt_2!=Z 286, Fitt_4!=Z 2, failures 0
+
+real	0m0.976s
+user	0m0.967s
+sys	0m0.009s
+exit 0

@@ -1,0 +1,9 @@
+mode planar : distinct cases 109405 , largest number of edges 34
+Theorem B: tested by b (index = b, last = 15 or more) [0, 0, 17499, 14629, 13230, 12280, 10713, 8007, 5534, 3705, 2318, 1312, 681, 284, 91, 26]
+   of these without loops and multiple edges 758; equality in some condition with i>0: 17372 times; FAILURES 0 None
+Conjecture: with 4 | third largest 2-part 27478, with 4 | fifth largest 6198, FAILURES 0
+p=3 signed sums: tested by d [0, 0, 11022, 2269, 1096, 1106, 1439, 1426, 1077, 456, 97, 7] FAILURES 0 None
+p=3: 11022 planar cases with d=2; combinations always divisible by p: ["N10+2N01"]
+p=5: 15473 planar cases with d=2; combinations always divisible by p: []
+p=7: 11442 planar cases with d=2; combinations always divisible by p: []
+one-point unions of two of the planar graphs: 1125750, conjecture fails 0, Theorem B fails 0

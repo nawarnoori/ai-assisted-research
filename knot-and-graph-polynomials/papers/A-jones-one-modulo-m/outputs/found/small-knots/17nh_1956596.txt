@@ -1,0 +1,19 @@
+crossings in the diagram: 17  components: 1
+Regina Jones (x^2 = t): -5 x^22 + 15 x^20 - 30 x^18 + 45 x^16 - 55 x^14 + 60 x^12 - 55 x^10 + 45 x^8 - 30 x^6 + 15 x^4 - 5 x^2 + 1
+Regina HOMFLY-PT (a, z): x^-2 y^4 + x^-2 y^2 - 2 x^-4 y^6 - 2 x^-4 y^4 + x^-4 y^2 + x^-6 y^8 + 2 x^-6 y^6 + 2 x^-6 y^4 + x^-6 y^2 - x^-8 y^6 + 4 x^-8 y^4 + 11 x^-8 y^2 + 5 x^-8 - 4 x^-10 y^2 - 4 x^-10
+PD code: [[3, 17, 4, 16], [4, 24, 5, 23], [6, 30, 7, 29], [7, 1, 8, 34], [8, 13, 9, 14], [10, 19, 11, 20], [12, 26, 13, 25], [15, 20, 16, 21], [17, 3, 18, 2], [18, 11, 19, 12], [22, 32, 23, 31], [24, 2, 25, 1], [26, 10, 27, 9], [27, 15, 28, 14], [30, 6, 31, 5], [32, 22, 33, 21], [33, 29, 34, 28]]
+SageMath Jones from the PD code: -5*t^11 + 15*t^10 - 30*t^9 + 45*t^8 - 55*t^7 + 60*t^6 - 55*t^5 + 45*t^4 - 30*t^3 + 15*t^2 - 5*t + 1
+DT code: [28, -20, -12, -2, 14, 30, -4, -26, -32, -6, 8, -34, -16, 22, -18, 10, -24]
+SageMath Jones from the DT code: -5/t + 15/t^2 - 30/t^3 + 45/t^4 - 55/t^5 + 60/t^6 - 55/t^7 + 45/t^8 - 30/t^9 + 15/t^10 - 5/t^11 + 1
+the two SageMath results agree, allowing for a mirror image: True
+Jones is 1 modulo 5 (PD route): True;  (DT route): True
+Jones is 1 with whole-number coefficients: False
+Jones evaluated at t = 1 (must be 1 for any knot): 1
+SageMath HOMFLY-PT from the PD code: -L^-2*M^4 + 2*L^-4*M^6 - L^-6*M^8 + L^-2*M^2 - 2*L^-4*M^4 + 2*L^-6*M^6 - L^-4*M^2 - 2*L^-6*M^4 + L^-8*M^6 + L^-6*M^2 + 4*L^-8*M^4 - 11*L^-8*M^2 + 5*L^-8 - 4*L^-10*M^2 + 4*L^-10
+SageMath Alexander polynomial: t^-4 - 9*t^-3 + 39*t^-2 - 81*t^-1 + 101 - 81*t + 39*t^2 - 9*t^3 + t^4
+--- our own code, bracket_check.py ---
+writhe used: 9
+Jones polynomial, exponent of t -> coefficient: {0: 1, 1: -5, 2: 15, 3: -30, 4: 45, 5: -55, 6: 60, 7: -55, 8: 45, 9: -30, 10: 15, 11: -5}
+value at t = 1: 1
+is 1 modulo 5: True
+is 1 with whole-number coefficients: False

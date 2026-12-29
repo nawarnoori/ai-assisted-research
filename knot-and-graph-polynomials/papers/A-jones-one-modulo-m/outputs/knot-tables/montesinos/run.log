@@ -1,0 +1,14 @@
+07:44:55 t3_n24_s3_5_7 (run by hand, 8 workers, 34 seconds): 0 hit lines; 1048574 rational tangles; 605148665 rings tested, 390320 passed the quick test
+07:45:23 t4_n24_s3_5_7 ended with status 0 after 28 seconds: 0 hit lines; 4 tangles in a ring, at most 24 crossings, shift up to 3: 1103238663 rings tested, 341802 passed the quick test, 0 different hit lines
+07:46:14 t5_n24_s3_5_7 ended with status 0 after 51 seconds: 0 hit lines; 5 tangles in a ring, at most 24 crossings, shift up to 3: 1393765297 rings tested, 173054 passed the quick test, 0 different hit lines
+07:47:15 t6_n24_s3_5_7 ended with status 0 after 61 seconds: 0 hit lines; 6 tangles in a ring, at most 24 crossings, shift up to 3: 1221656359 rings tested, 71729 passed the quick test, 0 different hit lines
+07:49:44 t3_n26_s3_5_7 ended with status 0 after 149 seconds: 0 hit lines; 3 tangles in a ring, at most 26 crossings, shift up to 3: 2989965561 rings tested, 1748498 passed the quick test, 0 different hit lines
+07:52:00 t4_n26_s3_5_7 ended with status 0 after 136 seconds: 0 hit lines; 4 tangles in a ring, at most 26 crossings, shift up to 3: 6161695239 rings tested, 1881413 passed the quick test, 0 different hit lines
+07:56:15 t5_n26_s3_5_7 ended with status 0 after 255 seconds: 0 hit lines; 5 tangles in a ring, at most 26 crossings, shift up to 3: 8952632649 rings tested, 1256480 passed the quick test, 0 different hit lines
+08:03:35 t6_n26_s3_5_7 ended with status 0 after 440 seconds: 0 hit lines; 6 tangles in a ring, at most 26 crossings, shift up to 3: 9272189863 rings tested, 566564 passed the quick test, 0 different hit lines
+08:11:19 t7_n26_s3_5_7 ended with status 0 after 464 seconds: 0 hit lines; 7 tangles in a ring, at most 26 crossings, shift up to 3: 6731848613 rings tested, 189755 passed the quick test, 0 different hit lines
+08:39:41 t3_n28_s3_5_7 ended with status 143 after 1702 seconds: 0 hit lines; 3 tangles in a ring, at most 28 crossings, shift up to 3: 14482888441 rings tested, 7854246 passed the quick test, 0 different hit lines
+09:01:34 t4_n28_s3_5_7 ended with status 0 after 1313 seconds: 0 hit lines; 4 tangles in a ring, at most 28 crossings, shift up to 3: 33307383815 rings tested, 10201752 passed the quick test, 0 different hit lines
+09:30:00 t5_n28_s3_5_7 ended with status 0 after 1706 seconds: 0 hit lines; 5 tangles in a ring, at most 28 crossings, shift up to 3: 54732437353 rings tested, 8558404 passed the quick test, 0 different hit lines
+10:24:55 t6_n28_s3_5_7 ended with status 0 after 3295 seconds: 0 hit lines; 6 tangles in a ring, at most 28 crossings, shift up to 3: 65426276935 rings tested, 4591189 passed the quick test, 0 different hit lines
+10:24:55 queue done

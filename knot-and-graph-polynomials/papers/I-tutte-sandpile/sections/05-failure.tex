@@ -1,0 +1,41 @@
+\section{Graphs for which the divisibility fails}\label{sec:failure}
+
+\begin{proof}[Proof of Theorem~\ref{thm:failure}]
+The isomorphism $K(K_p)\cong(\Z/p)^{p-2}$ is classical \cite{Lorenzini}. A connected spanning subgraph with exactly one cycle is the same as a connected set of $p$ edges, since $m(A)=|A|-p+1$ for connected sets. Let $\mathcal X$ be the set of all connected sets of $p$ edges, so $|\mathcal X|=N[0,1]$.
+
+We number the vertices of $K_p$ by the elements of $\Z/p$. The rotation $v\mapsto v+1$ generates a group of order $p$ that acts on $\mathcal X$. Each orbit has $1$ or $p$ elements, so $N[0,1]$ is congruent modulo $p$ to the number of sets in $\mathcal X$ that are fixed by the rotation.
+
+A fixed set is a union of orbits of edges. For $i\ne0$ in $\Z/p$ let $O_i$ be the set of the $p$ edges $\{v,v+i\}$ with $v\in\Z/p$. These edges are different: if $\{v,v+i\}=\{v',v'+i\}$ with $v\ne v'$, then $v'=v+i$ and $v=v'+i$, so $2i=0$, which is impossible because $p$ is odd. The rotation permutes the edges in $O_i$ in one orbit. We have $O_i=O_{-i}$, and every edge lies in exactly one of the $\frac{p-1}2$ sets $O_{\pm i}$. So the orbits of edges are these sets, each has $p$ elements, and a fixed set of $p$ edges is one of them. Conversely, each $O_i$ is connected, because the multiples of $i$ are all elements of $\Z/p$; it is the cycle $0,i,2i,\dots$ of length $p$. Hence there are exactly $\frac{p-1}2$ fixed sets, and
+\[
+N[0,1]\equiv\frac{p-1}2\pmod p .
+\]
+This is not $0$ modulo $p$. For $k<p-2$ the ideal $\Fitt_k(K)=p^{\,p-2-k}\Z$ is contained in $p\Z$, so it does not contain $N[0,1]$. For $p\ge5$ this applies to $k=2$.
+\end{proof}
+
+This proof was found in the formalisation (Section~\ref{sec:lean}). There is also an exact formula for $N[0,1]$, which gives the residue once more. We count the connected spanning subgraphs with exactly one cycle by the length $k$ of the cycle. Write $(p)_k=p(p-1)\cdots(p-k+1)$. There are $(p)_k/(2k)$ cycles of length $k$ in $K_p$. For $k<p$ the number of ways to complete a given cycle to a connected spanning subgraph without a further cycle is the number of spanning forests with $k$ components in which $k$ given vertices lie in different components. By Cayley's formula \cite{Cayley} it is $k\,p^{p-k-1}$. For $k=p$ there are $(p-1)!/2$ cycles, and nothing has to be added. So
+\begin{equation}\label{eq:unicyclic}
+N[0,1]=\frac12\sum_{k=3}^{p-1}(p)_k\,p^{\,p-k-1}+\frac{(p-1)!}2 .
+\end{equation}
+Each term of the sum is divisible by $p$. By Wilson's theorem $(p-1)!\equiv-1$, so $N[0,1]\equiv-\frac12\equiv\frac{p-1}2$ modulo $p$.
+
+\emph{Known congruences for complete graphs.} The congruence for $N[0,1]$ is close to known results, and we do not claim it as new. Mani and Stones \cite{ManiStonesConnected} study $T_{K_n}(1,b)$ modulo prime powers with group actions. Their Proposition~1 contains the following: for a prime $p\ge3$ and an integer $b\not\equiv1$ modulo $p$ we have $T_{K_p}(1,b)\equiv b^{(p-1)/2}-1$ modulo $p$. Since $T_{K_p}(1,b)=\sum_mN[0,m](b-1)^m$, these values determine the sum $N[0,1]+N[0,p]+N[0,2p-1]+\cdots$ modulo $p$, but not directly $N[0,1]$.
+
+The first proof above gives more if we keep the number of edges as a variable. For every prime $p\ge3$ we have
+\[
+\sum_Ay^{|A|}\equiv(1+y^p)^{(p-1)/2}-1\pmod p
+\]
+as polynomials in $y$, where $A$ runs over the edge sets of all connected spanning subgraphs of $K_p$. Indeed, the rotation keeps $|A|$, so modulo $p$ only the fixed sets count. These are the unions of the $\frac{p-1}2$ sets $O_{\pm i}$; each of these sets has $p$ edges and is connected, so every union except the empty one is connected. The coefficient of $y^p$ is the congruence of Theorem~\ref{thm:failure}. The values at the integers $y=b-1$ that are not divisible by $p$ give the quoted congruence, because then $y^{p-1}\equiv1$. This is the argument of Mani and Stones. Their Lemma~1 determines the fixed sets, and their proof contains the sum $(1+z^p)^{(p-1)/2}$ over these sets for integers $z=b-1$ that are not divisible by $p$ \cite[pp.~1048--1053]{ManiStonesConnected}. They do not state the congruence for polynomials or for single coefficients. We only add that $z$ can be a variable.
+
+For forests, Mani and Stones \cite[Lemma~2]{ManiStonesForests} prove that for odd $n\ge3$ the number of labelled forests with $n$ vertices and $q\ge1$ edges is divisible by $n$. So $p$ divides $N[c,0](K_p)$ for all $c<p-1$. Theorem~\ref{thm:forests} gives the divisor $p^{\,p-2-2c}$. This is more for $c<\frac{p-3}2$, the same for $c=\frac{p-3}2$, and nothing for larger $c$. Kotek and Makowsky \cite[Theorem~1.5]{KotekMakowsky} prove for positive integers $a$, $b$, $\mu$ with $a,b>1$ that the sequence $T_{K_n}(a,b)$ is ultimately periodic modulo $\mu$ if $a-1$ and $b-1$ are prime to $\mu$. We did not find the sandpile group or the failure of \eqref{eq:D} in the papers that we read.
+
+\begin{remark}\label{rem:c1}
+The first statement of Corollary~\ref{cor:hyperbola} fails for the same graphs. By \eqref{eq:tutte} and \eqref{eq:hyperbola} we have $\gamma_1=N[0,1]-N[1,0]$ for every graph. By Theorem~\ref{thm:forests}, $N[1,0]$ lies in $\Fitt_2(K(K_p))=p^{\,p-4}\Z\subset p\Z$. So $\gamma_1\equiv\frac{p-1}2$ modulo $p$, and $\gamma_1\notin\Fitt_k(K)$ for every $k<p-2$.
+\end{remark}
+
+\begin{example}[more independent cycles]\label{ex:twoK5}
+The failure is not restricted to $(c,m)=(0,1)$. For the complete graph $K_8$ we have $K\cong(\Z/8)^6$ and $\Fitt_4(K)=64\Z$. The numbers $N[1,1]=709936$ and $N[0,2]=4483360$ are not divisible by $64$. So \eqref{eq:D} fails for $(1,1)$ and for $(0,2)$. For another example without a computer let $G$ consist of two copies of $K_5$ with one common vertex. By Section~\ref{sec:disconnected} we have $K\cong(\Z/5)^6$ and $\Fitt_4(K)=25\Z$. Since $N[0,0](K_5)=125$ and $N[0,1](K_5)=222$, we get $N[0,2](G)\equiv222^2\equiv4$ modulo $5$. So \eqref{eq:D} fails for $(0,2)$.
+\end{example}
+
+\begin{example}[graphs on surfaces]\label{ex:torus}
+For a graph on an orientable surface one could hope that \eqref{eq:D} holds if the index $2(c+m)$ is increased by twice the genus. This is false. The graph $K_7$ can be drawn on the torus. By Theorem~\ref{thm:failure}, $N[0,1](K_7)\equiv3$ modulo $7$, but $\Fitt_4(K(K_7))=7\Z$.
+\end{example}

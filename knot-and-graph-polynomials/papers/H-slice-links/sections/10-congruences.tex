@@ -1,0 +1,75 @@
+\section{The values at the roots of unity of orders \texorpdfstring{$3$}{3} and \texorpdfstring{$4$}{4}}\label{sec:values}
+
+The method of this section is that of Nikkuni \cite{Nikkuni}, who used it for pairs of links that are related by $C_n$-moves; Section~\ref{sec:novelty} quotes the theorem. We apply it to $W_L$ and to the alternating sums $Y_S$.
+
+\subsection{Classical values}
+Let $\omega=e^{2\pi i/3}$. For a link with $c$ components
+\begin{equation}\label{eq:special}
+V_L(1)=(-2)^{c-1},\qquad V_L(\omega)=(-1)^{c-1},\qquad V_L(i)=\begin{cases}\pm(\sqrt2)^{\,c-1}&\text{if $L$ is proper},\\0&\text{otherwise,}\end{cases}
+\end{equation}
+where $s=e^{\pi i/3}$ and $s=e^{\pi i/4}$ at the last two places. The first two values are due to Jones \cite{Jones85}, \cite[(12.1) and (12.4)]{Jones87}. The third one is due to Lickorish and Millett \cite[Theorem~1]{LickorishMillett} and Murakami \cite{Murakami}. A link is \emph{proper} if for each component the sum of its linking numbers with the other components is even. The sign is given by the Arf invariant; we do not need it.
+
+Since $s+s^{-1}$ is $1$ and $\sqrt2$ at the two places, we have for every link for which $W_L$ is a Laurent polynomial in $t$
+\begin{equation}\label{eq:Wspecial}
+W_L(1)=1,\qquad W_L(\omega)=1,\qquad W_L(i)\in\{0,1,-1\},\quad\text{and }W_L(i)=\pm1\text{ if $L$ is proper.}
+\end{equation}
+
+\begin{lemma}\label{lem:division}
+Let $n\ge2$, and let $\Phi\in\Z[t,t^{-1}]$ be divisible by $(t-1)^n$, with $\Phi(\omega)=0$ and $\Phi(i)\in\{0,2,-2\}$. If $n=2$, suppose in addition that the value of $\Phi/(t-1)^2$ at $t=1$ is even. Then there is a $Q\in\Z[t,t^{-1}]$ with
+\[
+\Phi=(t-1)^n(t^2+t+1)(t^2+1)\,Q ,
+\]
+and the coefficient of $u^n$ in the expansion of $\Phi$ at $t=1$ is $6\,Q(1)$.
+\end{lemma}
+\begin{proof}
+All divisors here have the leading coefficient $1$, so the quotients have integer coefficients. Since $\Phi(\omega)=0$, we have $\Phi=(t-1)^2(t^2+t+1)P$ with $P\in\Z[t,t^{-1}]$. Now $(i-1)^2(i^2+i+1)=(-2i)\,i=2$. So $P(i)=\Phi(i)/2$ is $0$ or $\pm1$. The number $P(1)$ is even: for $n\ge3$ it is $0$, and for $n=2$ it is even because $3P(1)$ is. So $P(i)\equiv P(1)\equiv0$ modulo $i-1$ in $\Z[i]$. The numbers $\pm1$ are not divisible by $i-1$, so $P(i)=0$. Hence $\Phi$ is divisible by $t^2+1$, and by the product of the three factors, which have no common zeros. The last statement holds because $(t^2+t+1)(t^2+1)$ is $6$ at $t=1$.
+\end{proof}
+
+\subsection{Theorems \ref{thm:many}, \ref{thm:milnor} and \ref{thm:slice}}
+\begin{proof}[Proof of Theorem~\ref{thm:many}]
+Let all linking numbers of $L$ be $0$, let $W_L$ be a Laurent polynomial, and put $\Phi=W_L-\prod_iV_{K_i}$. For $S\subset\{1,\dots,\mu\}$ put $Y'_S=\prod_{i\in S}(V_{K_i}-1)$. For one component $Y_{\{i\}}=V_{K_i}-1$. It vanishes at $t=1$ at least to the order $2$, by Lemma~\ref{lem:YS}(a), or by the classical fact that $V_K'(1)=0$. So $Y_S'$ vanishes at least to the order $2|S|$. Since $\prod_iV_{K_i}=\sum_SY'_S$,
+\begin{equation}\label{eq:PhiS}
+\Phi=\sum_{|S|\ge2}(Y_S-Y_S') .
+\end{equation}
+By Lemma~\ref{lem:YS}(a) the terms with $|S|\ge3$ vanish at least to the order $4$. For $S=\{i,j\}$ the term is $W_{K_i\cup K_j}-V_{K_i}V_{K_j}$, and by Lemma~\ref{lem:muskein} for $l=0$ it is $\frac32a_3(K_i\cup K_j)\,u^3$ plus higher terms. So
+\[
+\Phi=\tfrac32\sum_{i<j}a_3(K_i\cup K_j)\,u^3+\cdots .
+\]
+By \eqref{eq:Wspecial}, $\Phi(\omega)=1-1=0$. All linking numbers are $0$, so $L$ is proper, and $\Phi(i)$ is a difference of two numbers $\pm1$. So Lemma~\ref{lem:division} applies with $n=3$ and gives the factorisation, with $6\,Q(1)=\frac32\sum a_3(K_i\cup K_j)$. At $t=-1$ we have $(t-1)^3(t^2+t+1)(t^2+1)=-16$ and $Q(-1)\equiv Q(1)$ modulo $2$. So $\Phi(-1)\equiv16\,Q(1)$ modulo $32$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:milnor}]
+By Theorem~\ref{thm:order} and Lemma~\ref{lem:sublinks}(a), the $W$ of $L$ and of its sublinks are Laurent polynomials. By Lemma~\ref{lem:YS}(b) all terms in \eqref{eq:PhiS} are divisible by $(t-1)^4$. As in the last proof, $\Phi(\omega)=0$ and $\Phi(i)\in\{0,\pm2\}$. So Lemma~\ref{lem:division} applies with $n=4$. At $t=-1$ the factor $(t-1)^4(t^2+t+1)(t^2+1)$ is $32$.
+\end{proof}
+
+The congruence of Theorem~\ref{thm:milnor} also follows from Theorem~\ref{thm:many} alone. If $L$ satisfies \eqref{eq:M}, then $\bar\mu(1122)=0$ for each pair of components, and this number is $\pm a_3$ (Section~\ref{sec:twocomp}). So Lemma~\ref{lem:YS}(b) is not needed for it.
+
+\begin{proof}[Proof of Theorem~\ref{thm:slice}]
+Let $L$ bound disjoint discs in $X$, where $X$ has the homology of a point with coefficients $\F_2$. Then the groups $H_k(X;\Z)$ with $k\ge1$ are finite of odd order, so $X$ has the rational homology of a point. By Lemma~\ref{lem:discs}, $L$ satisfies \eqref{eq:M}, and Theorem~\ref{thm:milnor} gives the congruence modulo $32$.
+
+It remains to show that $V_K(-1)\equiv1$ modulo $8$ for a knot $K$ that bounds a locally flat disc $D$ in $X$. This is a theorem of Fox and Milnor for the $4$-ball; the following proof covers all $X$. Let $X_0$ be the exterior of $D$, let $\widetilde X_0$ be its double cover and $\Sigma_K$ the double cover of $S^3$ branched along $K$. As in the proof of Lemma~\ref{lem:discs}, $H_k(X_0;\F_2)$ is $\F_2$ for $k=0,1$ and $0$ for $k\ge2$, and $H_1$ is generated by the meridian. The transfer sequence
+\[
+\cdots\to H_{k+1}(X_0;\F_2)\to H_k(X_0;\F_2)\to H_k(\widetilde X_0;\F_2)\to H_k(X_0;\F_2)\to H_{k-1}(X_0;\F_2)\to\cdots ,
+\]
+in which $H_1(X_0;\F_2)\to H_0(X_0;\F_2)$ is an isomorphism, shows that $H_k(\widetilde X_0;\F_2)$ is $\F_2$ for $k=0,1$ and $0$ for $k\ge2$, and that $H_1$ is generated by the transfer of the meridian, that is, by the meridian of the preimage of $D$. So the double cover $P$ of $X$ branched along $D$, which arises from $\widetilde X_0$ by gluing in a copy of $D\times D^2$, has the homology of a point with coefficients $\F_2$. Its boundary is $\Sigma_K$. The groups $H_k(P;\Z)$ and $H_k(P,\Sigma_K;\Z)$ with $1\le k\le3$ and the groups $H_1(\Sigma_K;\Z)$ and $H_2(\Sigma_K;\Z)$ are finite of odd order, because the groups with coefficients $\F_2$ are $0$; for the pair this is duality, and for $\Sigma_K$ it follows from the exact sequence. In particular $H_2(\Sigma_K;\Z)=0$, because this group is free. Duality and universal coefficients give $H_3(P,\Sigma_K)=0$, $|H_2(P,\Sigma_K)|=|H_1(P)|$ and $|H_1(P,\Sigma_K)|=|H_2(P)|$. So the sequence
+\[
+0\to H_2(P)\to H_2(P,\Sigma_K)\to H_1(\Sigma_K)\to H_1(P)\to H_1(P,\Sigma_K)\to0
+\]
+gives $|H_1(\Sigma_K)|=\bigl(|H_1(P)|/|H_2(P)|\bigr)^2$. This is the square of an odd number. It is classical that $|V_K(-1)|=|H_1(\Sigma_K)|$, and $V_K(-1)=\nabla_K(2i)=1-4a_2(K)+16a_4(K)-\cdots\equiv1$ modulo $4$. An odd square is $\equiv1$ modulo $8$, so the sign is $+$ and $V_K(-1)\equiv1$ modulo $8$.
+\end{proof}
+
+\begin{remark}\label{rem:figureeight}
+For discs in a rational homology ball the congruence modulo $32$ holds, by Lemma~\ref{lem:discs} and Theorem~\ref{thm:milnor}. The congruence modulo $8$ can fail. The figure-eight knot has $V(-1)=5$, and it bounds a smooth disc in a rational homology ball $X$ with $\pi_1(X)=\Z/2$. This is due to Fintushel and Stern, as quoted in \cite[Problem~1.60, Remark~2]{BKR}; see also Cha \cite[proof of Lemma~4.3]{Cha}. The proof above breaks down because $X$ does not have the homology of a point modulo $2$.
+\end{remark}
+
+\subsection{Theorem \ref{thm:pairs}}\label{sec:proofpairs}
+\begin{proof}[Proof of Theorem~\ref{thm:pairs}]
+Let $L$ satisfy \eqref{eq:M}, and put $\Phi_S=Y_S-Y_S'$ for $|S|\ge2$. We show that $\Phi_S$ is divisible by $(t-1)^{2|S|}(t^2+t+1)(t^2+1)$. By Lemma~\ref{lem:YS}(b), $(t-1)^{2|S|}$ divides $Y_S$ and $Y_S'$. By \eqref{eq:Wspecial}, $Y_S(\omega)=\sum_{R\subset S}(-1)^{|S\setminus R|}=0$ and $Y'_S(\omega)=0$. Equation \eqref{eq:PhiS} for the link $L_S$ says
+\[
+\Phi_S=\Bigl(W_{L_S}-\prod_{i\in S}V_{K_i}\Bigr)-\sum_{R\subsetneq S,\ |R|\ge2}\Phi_R .
+\]
+By induction on $|S|$ the sum on the right vanishes at $t=i$, and the first term lies in $\{0,\pm2\}$ there. So Lemma~\ref{lem:division} applies with $n=2|S|$.
+
+At $t=-1$ the factor is $2\cdot4^{|S|}$. So $\Phi_S(-1)$ is divisible by $128$ if $|S|\ge3$, and \eqref{eq:PhiS} gives Theorem~\ref{thm:pairs}.
+\end{proof}
+The proof shows more: $\Phi_S(-1)\equiv0$ modulo $2\cdot4^{|S|}$ for every $S$ with $|S|\ge2$. So modulo $512$ the number $W_L(-1)$ is determined by the sublinks with at most three components, and so on.

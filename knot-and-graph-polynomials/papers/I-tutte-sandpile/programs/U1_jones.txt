@@ -1,0 +1,2 @@
+(1) alternating diagrams checked: 600 by (Fitt_2!=1, Fitt_4!=1): {(False, False): 521, (True, False): 77, (True, True): 2}
+(2) weighted closed braids checked (trace identity in F_P, cokernel for weights +-1): 228

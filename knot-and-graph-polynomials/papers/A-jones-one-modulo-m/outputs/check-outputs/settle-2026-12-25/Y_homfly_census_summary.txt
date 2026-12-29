@@ -1,0 +1,11 @@
+lines: 54498 ; lines that are not results: 0
+indices all present once: True
+Jones modulus from Regina equals the modulus of the Dartmouth table for every knot: True
+largest modulus of P - 1 by crossing number: {(12, 1): 5, (13, 1): 6, (13, 2): 3, (14, 1): 30, (14, 2): 6, (15, 1): 110, (15, 2): 32, (16, 1): 533, (16, 2): 73, (16, 3): 2, (17, 1): 2031, (17, 2): 360, (17, 3): 4, (18, 1): 8843, (18, 2): 954, (18, 3): 8, (18, 4): 3, (19, 1): 38370, (19, 2): 3087, (19, 3): 34, (19, 4): 4}
+m = 2: [3, 6, 32, 73, 360, 957, 3091] (12 crossings: 0 )
+m = 3: [0, 0, 0, 2, 4, 8, 34] (12 crossings: 0 )
+m = 4: [0, 0, 0, 0, 0, 3, 4] (12 crossings: 0 )
+m = 5: [0, 0, 0, 0, 0, 0, 0] (12 crossings: 0 )
+m = 6: [0, 0, 0, 0, 0, 0, 0] (12 crossings: 0 )
+Table 6 of the paper:  2: [3, 6, 32, 73, 360, 957, 3091]  3: [0, 0, 0, 2, 4, 8, 34]  4: [0, 0, 0, 0, 0, 3, 4]
+satellite or torus knots among the hits: []

@@ -1,0 +1,162 @@
+\section{Odd nullity}\label{sec:odd}
+
+For odd nullity the operators with fewer than the maximal number of pairs also contribute. So we need more than the symbol.
+
+\subsection{The full symbol}
+Every operator is in one way a combination of the operators \eqref{eq:pairs} for basis elements. Its \emph{full symbol} is the corresponding element of $\Lambda(M\oplus M^*)[[x]]$, in which all numbers of pairs are kept. To \emph{contract} a pair $f\psi$ with a pair $f'\psi'$ means to replace the two pairs by the one pair $\psi(f')\cdot f\psi'$. From $\iota_\psi(f'\wedge v)=\psi(f')v-f'\wedge\iota_\psi(v)$ one gets the following rule: the full symbol of a product $YZ$ is the sum over all ways to contract some of the forms $\psi$ of $Y$ with some of the vectors $f'$ of $Z$, and the contraction of $f\psi$ and $f'\psi'$ gives $+\psi(f')\cdot f\psi'$.
+
+\begin{lemma}\label{lem:connected}
+Let $F_\beta=S_\beta\,\Lambda(B)^{-1}$. Its full symbol is $\exp(\Phi)$ with $\Phi=\sum_{k\ge1}x^k\Phi_k$, where every term of $\Phi_k$ has at most $k+1$ pairs.
+\end{lemma}
+\begin{proof}
+For one letter, \eqref{eq:Si} and \eqref{eq:Npm} give $F$ as a product of an operator $1+y\,w_i\wedge\iota_\psi$ with $y\in x\Z[[x]]$ and an operator $1+y'P_i$ with $y'\in x\Z[[x]]$. The logarithm of its full symbol has at most two pairs, and every term has a factor $x$. So the claim holds for one letter, and it is preserved by the action of $\bu(\gamma)$ for a braid $\gamma$.
+
+For a product of letters we have to contract between several exponentials. The sum over all ways to do this is the exponential of the sum over the \emph{connected} patterns. A pattern is a graph: its vertices are the terms that are used, and its edges are the contractions. Consider a connected pattern with vertices of orders $k_1,\dots,k_m$ in $x$ and with at most $k_i+1$ pairs at the vertex $i$. It has at least $m-1$ contractions, and each contraction removes one pair. So it has at most $\sum_i(k_i+1)-(m-1)=\sum_ik_i+1$ pairs, and its order is $\sum_ik_i$.
+\end{proof}
+
+\subsection{Evaluation with a Green's function}
+\begin{lemma}\label{lem:green}
+Let $X$ be a square matrix of size $n-1$, with $G$ and $D$ as in \eqref{eq:D}. If the entries of $X$ are multiples of formal variables, then
+\begin{equation}\label{eq:green}
+\det(N-X)=(-1)^\nu\,D\cdot\det(1-GX)\cdot\det\bigl(\kappa_i(X+XGX+XGXGX+\cdots)\,y_j\bigr)_{i,j=1,\dots,\nu}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Write $\mathsf U(N-X)\mathsf V$ as a matrix of four blocks, where the upper left block is $C'-X_{11}$ and the lower right block is $-X_{22}$. The determinant is the product of $\det(C'-X_{11})$ and of the determinant of the Schur complement
+\[
+-X_{22}-X_{21}(C'-X_{11})^{-1}X_{12}=-\bigl(X_{22}+X_{21}C'^{-1}X_{12}+X_{21}C'^{-1}X_{11}C'^{-1}X_{12}+\cdots\bigr).
+\]
+With the definition of $G$, the entries of the last bracket are the numbers $\kappa_i(X+XGX+\cdots)y_j$, and $\det(C'-X_{11})=\det C'\cdot\det(1-GX)$.
+\end{proof}
+
+We apply this to the matrix in \eqref{eq:Tx}. For $f\in M$ and $\psi\in M^*$ put
+\begin{equation}\label{eq:g}
+\Gr(f,\psi)=\psi(B\,\inc\,G\,\pr f).
+\end{equation}
+For $x=0$ we take $X=\sum_k\varsigma_k\,\pr f_k\otimes\psi_kB\inc$. The coefficient of $\varsigma_1\cdots\varsigma_l$ in \eqref{eq:green} can be read as follows: $\mathcal T_0(Z)$ is $(-1)^\nu D\cdot\Top$ of the sum over all ways to contract pairs inside $Z$, where the contraction of $f\psi$ with $f'\psi'$ now has the factor $\Gr(f',\psi)$. An open chain of contractions has the sign $+$. A closed loop comes from $\det(1-GX)$, and each closed loop has the sign $-$.
+
+The variable $x$ enters in \eqref{eq:Tx} in two more ways. The first one is the factor $1-x$ for each pair of $Z$. The second one is the term $x\,\pr B\inc=x\sum_m\pr e_m\otimes e_m^*B\inc$. The $n$ summands are multiples of $x$ and have rank one, and the determinant is affine in each of them. So they enter in the same way as the terms with the variables $\varsigma_k$, each summand at most once. Since pairs commute and have the square $0$, this means that the exponential of an additional element with one pair is multiplied to $Z$. This element is
+\begin{equation}\label{eq:extra}
+-x\sum_{m=1}^ne_me_m^* .
+\end{equation}
+
+\begin{lemma}\label{lem:Psi}
+We have
+\begin{equation}\label{eq:Psi}
+\mathcal V(\beta)=(-1)^\nu\,D\cdot\Top(\exp\Psi)\cdot(1+O(x)),\qquad\Psi=\sum_{k\ge1}x^k\Psi_k,
+\end{equation}
+where every term of $\Psi_k$ has at least one and at most $k+1$ pairs. Here $1+O(x)$ is a power series with rational coefficients and with constant term $1$.
+\end{lemma}
+\begin{proof}
+We take the full symbol $\exp(\Phi)$ of Lemma~\ref{lem:connected}, multiply it by the exponential of \eqref{eq:extra} and contract with the factors $\Gr$. The result is again the exponential of a sum over connected patterns. The count of Lemma~\ref{lem:connected} applies: the factors $1-x$ only raise the order, the element \eqref{eq:extra} has one pair at the order $1$, and a connected pattern with $m$ vertices has at least $m-1$ contractions, each of which removes one pair. The patterns in which no pair is left form a power series without constant term, and its exponential is the factor $1+O(x)$.
+\end{proof}
+
+Lemma~\ref{lem:Psi} contains the bound \eqref{eq:bound} and Theorem~\ref{thm:A} once more. A product of terms of orders $k_i$ with $l_i$ pairs has $l_i\le k_i+1\le2k_i$. If $\sum l_i=\nu$, then its order $\sum k_i$ is at least $\nu/2$.
+
+\subsection{The terms \texorpdfstring{$\At$}{A} and \texorpdfstring{$\Tt$}{T}}
+We use the notation \eqref{eq:letters} for the letters of $\beta$. For the letter $m$ put
+\[
+\At_m=\begin{cases}-(f_1^m+f_2^m)\,\psi_2^m&\text{if }\beta_m=\sigma_i,\\+(f_1^m+f_2^m)\,\psi_1^m&\text{if }\beta_m=\sigma_i^{-1}.\end{cases}
+\]
+These elements are the derivative of the Burau matrix at $t=-1$, by \eqref{eq:Npm}. The one-pair element $\At$ is
+\begin{equation}\label{eq:A}
+\begin{aligned}
+\At={}&-\sum_{k=1}^ne_ke_k^*+\sum_m\At_m\\
+&+\sum_m\varepsilon_m\bigl[\Gr(f_2,\psi_1)f_1\psi_2+\Gr(f_1,\psi_2)f_2\psi_1-\Gr(f_1,\psi_1)f_2\psi_2-\Gr(f_2,\psi_2)f_1\psi_1\bigr],
+\end{aligned}
+\end{equation}
+where $f_\alpha=f_\alpha^m$ and $\psi_\alpha=\psi_\alpha^m$ in the last sum. The three-pair element $\Tt$ is
+\begin{equation}\label{eq:T}
+\Tt=\sum_{m,m'}\varepsilon_m\varepsilon_{m'}\sum_{\alpha,\gamma\in\{1,2\}}\Gamma_{mm'}(\alpha,\gamma)\cdot
+\bigl(f_\alpha^m\psi_{\gamma}^{m'}\bigr)\bigl(f_{\bar\alpha}^m\psi_{\bar\alpha}^m\bigr)\bigl(f_{\bar\gamma}^{m'}\psi_{\bar\gamma}^{m'}\bigr),
+\end{equation}
+where $m$ and $m'$ run over all letters, $\bar1=2$ and $\bar2=1$, and
+\begin{equation}\label{eq:Gamma}
+\Gamma_{mm'}(\alpha,\gamma)=[m<m']\cdot\psi_\alpha^m(f_{\gamma}^{m'})+\Gr(f_{\gamma}^{m'},\psi_\alpha^m).
+\end{equation}
+Here $[m<m']$ is $1$ if $m<m'$ and $0$ otherwise. The function $\Gamma$ is the Green's function of the closed braid. The terms with $m=m'$ are $0$: they contain three of the vectors $f_1^m,f_2^m$, so one of these vectors occurs twice. We keep them because the sum is then over all pairs.
+
+\subsection{Proof of Theorem \ref{thm:B}}
+We prove \eqref{eq:B} here. Section~\ref{sec:oddsign} proves the formula with the sign.
+
+Let $\nu=2j-1$. By \eqref{eq:Psi} the first coefficients of $\mathcal V(\beta)$ are $-D$ times those of $\Top(\exp\Psi)$, as far as these vanish, and the same holds for the first one that does not have to vanish. Consider a product of $p$ terms of $\Psi$ of orders $k_i$ with $l_i$ pairs, where $\sum l_i=2j-1$. Its order is at least $\nu/2$, so it is at least $j$. Suppose that $\sum k_i=j$, and put $\delta_i=k_i+1-l_i\ge0$. Then
+\[
+p=\sum l_i-\sum k_i+\sum\delta_i=j-1+\sum\delta_i ,
+\]
+and $p\le\sum k_i=j$. So there are two cases.
+\begin{itemize}
+\item $\sum\delta_i=0$ and $p=j-1$. One term has the order $2$ and three pairs, and the others have the order $1$ and two pairs.
+\item $\sum\delta_i=1$ and $p=j$. All terms have the order $1$, one of them has one pair, and the others have two pairs.
+\end{itemize}
+So $c_j$ has the form \eqref{eq:B}, where $Q$ and $\At$ are the parts of $\Psi_1$ with two pairs and with one pair, and $\Tt$ is the part of $\Psi_2$ with three pairs. It remains to compute these parts.
+
+\emph{The part of $\Psi_1$.} The part with two pairs is the part of $\Phi_1$ with two pairs, which is $Q$ by (P6). The part with one pair consists of three contributions. The first one is the part of $\Phi_1$ with one pair. It is the sum of the elements $\At_m$, by \eqref{eq:Npm} and the action \eqref{eq:cocycle}. The second one is the element \eqref{eq:extra}. The third one comes from one contraction with $\Gr$ inside the two-pair element $\varepsilon_m(f_1\psi_1)(f_2\psi_2)$ of one letter. The two contractions that join the two pairs are open chains and have the sign $+$. The other two contract a pair with itself. They are loops and have the sign $-$. This gives \eqref{eq:A}.
+
+\emph{The part of $\Psi_2$ with three pairs.} The part of $\Phi$ of one letter has no term with three pairs. So this part comes from two two-pair elements of letters that are joined by one contraction. If the letters are different, the contraction comes either from the product of the operators, where only a form $\psi$ of the earlier letter can be contracted with a vector $f$ of the later letter, or from $\Gr$, where both directions occur. If one letter is used twice, only $\Gr$ occurs. The factor $\frac12$ of the exponential series is then cancelled by the two directions of the contraction. This gives \eqref{eq:T} and \eqref{eq:Gamma}. \qed
+
+\smallskip
+The elements $\At$ and $\Tt$ and the matrix $G$ depend on the choices of the bases. The combination in \eqref{eq:B}, multiplied by $D$, does not, because $c_j$ does not.
+
+\subsection{Nullity \texorpdfstring{$1$}{1} and \texorpdfstring{$3$}{3}}\label{sec:nullity3}
+\begin{remark}\label{rem:nu1}
+For $\nu=1$ the theorem says $c_1=-D\cdot\Top(\At)$, and with the sign
+\[
+\lim_{s\to i}\frac{V_L}{t+1}=i^{\sign(L)+1}\,|\Tors|\cdot\Topc(\At)=i^{\sign(L)+1}\bigl(|\Tors|-6\Delta''(1)\bigr).
+\]
+Here $\Delta$ is the Alexander polynomial of the infinite cyclic cover of $\Sigma$, normalised by $\Delta(1)=|\Tors|$ and $\Delta(t)=\Delta(t^{-1})$. The second equation follows from Garoufalidis' theorem \cite[Theorem~1]{Garoufalidis} in the form \eqref{eq:garlimit} below and from Lescop's formula $\lambda_{\mathrm{Le}}(\Sigma)=\frac12\Delta''(1)-\frac1{12}|\Tors|$ for first Betti number $1$ \cite[T5.1, p.~13]{Lescop}. So $|\Tors|\cdot\Topc(\At)=|\Tors|-6\Delta''(1)$.
+\end{remark}
+
+\begin{remark}\label{rem:nu3}
+For $\nu=3$ the theorem says $c_2=-D\cdot\Top(Q\At+\Tt)$. One could expect the square of a trilinear form here, because Lescop's invariant for first Betti number $3$ is $|\Tors|$ times the square of the triple cup product \cite[T5.3, p.~14]{Lescop}. But all triple cup products vanish on a double branched cover (Lemma~\ref{lem:half}). So Lescop's formula says $c_1=0$ in this case, in agreement with \eqref{eq:bound}. The coefficient $c_2$ for $\nu=3$ is one order beyond the Casson--Walker--Lescop invariant. It is also not a square in disguise. For links with $\nu=3$ and $Q=0$ on $\K$ we have $c_2=-D\cdot\Top(\Tt)$, and among $400$ such links in our tests $20$ have $c_2\ne0$. Two of them have $|c_2|/|\Tors|=88\cdot144$ and $144\cdot144$. The ratio of these numbers is not the square of a rational number. So $c_2/|\Tors|$ is not a fixed constant times the square of an integer.
+\end{remark}
+
+\begin{remark}\label{rem:shorter}
+There is a shorter way to Theorems~\ref{thm:A} and~\ref{thm:B}, which was found with the formal proof of Section~\ref{sec:lean}. It avoids symbols, exponentials and connected patterns, so it does not need Lemmas~\ref{lem:connected} and~\ref{lem:Psi}. By \eqref{eq:Si} we have $S_i=\Lambda(\bu_i^t)+x\,P_i$ and $S_i^{-1}=\Lambda\bigl((\bu_i^t)^{-1}\bigr)+\frac xt\,P_i$, because the determinant of $\bu_i^t$ on the span of $e_i,e_{i+1}$ is $-t$. One multiplies out and writes $S_\beta$ as a sum over the sets $S$ of crossings, where the second summand is taken at the crossings in $S$ and the first one at all others. The term of $S$ has a factor $x^{|S|}$, and its trace can be read off from determinants in which $N$ is changed by a matrix of rank at most $2|S|$ and by multiples of $x$. By counting ranks, only the sets with $|S|=j$ contribute to $c_j$ if $\nu=2j$, and only those with $|S|=j$ or $|S|=j-1$ if $\nu=2j-1$. In the second case the sets with $j$ crossings give $\Tt$ and the terms with $\Gr$ in $\At$. The sets with $j-1$ crossings give a first derivative at $x=0$, and with it the other terms of $\At$.
+\end{remark}
+
+\subsection{The sign for odd nullity}\label{sec:oddsign}
+Let $n$ be odd, and let $k_1,\dots,k_\nu$ be a basis of the lattice $\K=\ker(B-1)\cap W$ from Section~\ref{sec:canonical}. Let $(k_i)_1$ be the first coordinate of $k_i$. Put
+\begin{equation}\tag{B1}\label{eq:bases}
+y_i=k_i-(k_i)_1\,f_0\in M',\qquad \kappa_i\,\pr=\bracket{k_i,\cdot}-\bracket{k_i,e_1}\,\alt .
+\end{equation}
+Here $\bracket{k_i,\cdot}$ is regarded as a form on all of $M$, with $\bracket{k_i,f_0}=0$. The form on the right side of the second equation vanishes on $e_1$, because $\alt(e_1)=1$. So there is exactly one row vector $\kappa_i$ on $M'$ that satisfies this equation.
+
+\begin{lemma}\label{lem:bases}
+\begin{enumerate}
+\item[\textup{(a)}] The vectors $y_1,\dots,y_\nu$ form a basis over $\Z$ of the right kernel of $N$, and $\kappa_1,\dots,\kappa_\nu$ form one of the left kernel.
+\item[\textup{(b)}] There are matrices $\mathsf U,\mathsf V$ as in \eqref{eq:D} whose last $\nu$ rows and columns are the $\kappa_i$ and the $y_i$. The number $D$ does not depend on the other rows and columns, and it does not depend on the basis $k_i$. We call it $D_\K$.
+\item[\textup{(c)}] Let $\Topc$ be the map $\Top$ for the bases \eqref{eq:bases}, and form $\At$ and $\Tt$ with the matrix $G$ that belongs to $\mathsf U,\mathsf V$ as in \textup{(b)}. Let $\nu=2j-1$. Then the number
+\[
+\Topc\Bigl(\frac{Q^{j-1}}{(j-1)!}\cdot\At+\frac{Q^{j-2}}{(j-2)!}\cdot\Tt\Bigr)
+\]
+does not depend on the choice of $\mathsf U$, $\mathsf V$ or of the basis $k_i$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) By Lemma~\ref{lem:N}(a) the right kernel is the lattice of the $y\in M'$ with $By=y$. The map $k\mapsto k-k_1f_0$, where $k_1$ is the first coordinate, maps $\K$ to this lattice. Its inverse is $y\mapsto y-\alt(y)f_0$, because $\alt(f_0)=1$ for odd $n$. By Lemma~\ref{lem:N}(b) the left kernel corresponds to the forms on $M$ that are invariant under $B$ and vanish on $e_1$. By (P7) such a form is $\bracket{v,\cdot}+m\alt$ with $v\in W$ and $m\in\Z$. Since $\alt$ is invariant and $B$ preserves the unimodular form on $W$, the invariance means $Bv=v$, that is, $v\in\K$. The value at $e_1$ determines $m$.
+
+(b) The kernels are direct summands of $\Z^{n-1}$, so the bases can be completed to $\mathsf U$ and $\mathsf V$. Since $\kappa_iN=0$ and $Ny_i=0$, the product $\mathsf UN\mathsf V$ is $\operatorname{diag}(C',0_\nu)$, and $\det C'\ne0$ because $N$ has the rank $n-1-\nu$. For another completion the first rows of $\mathsf U$ are multiplied by a matrix $\mathsf C_1\in\mathrm{GL}_{n-1-\nu}(\Z)$ and changed by multiples of the $\kappa_i$, and the first columns of $\mathsf V$ are multiplied by a matrix $\mathsf C_2$ and changed by multiples of the $y_i$. Then $C'$ becomes $\mathsf C_1C'\mathsf C_2$, and $\det\mathsf U$ and $\det\mathsf V$ are multiplied by $\det\mathsf C_1$ and $\det\mathsf C_2$. So $D$ does not change. If the basis $k_i$ is changed by a matrix $\mathsf C$, then the $\kappa_i$ and the $y_i$ are both changed by $\mathsf C$, and $D$ is multiplied by $\det(\mathsf C)^2=1$.
+
+(c) By \eqref{eq:B} the number is $-c_j/D$ for every choice. The number $c_j$ belongs to the braid word, and $D=D_\K\ne0$ for all these choices.
+\end{proof}
+
+For the tensor $Q$ and its powers we could replace $\kappa_i\pr$ by $\bracket{k_i,\cdot}$ and $y_i$ by $k_i$, by (P7)(c); this is what we did in Section~\ref{sec:canonical}, so the map $\Topc$ there is the same. For $\At$ and $\Tt$ this replacement is not allowed. These elements need not be $0$ if one form is $\alt$ or one vector is $f_0$. So the bases \eqref{eq:bases} must be used as they are.
+
+\begin{proof}[Proof of Theorem~\ref{thm:B}, the formula with the sign]
+We follow the proof of Theorem~A$'$ in Section~\ref{sec:proofAprime} and say what changes for $\nu=2j-1$. We choose $v_1,\dots,v_\nu$, $\gamma_m$, $\beta'$ and $L'$ as there, with the forms $\bracket{v_m,\cdot}$ linearly independent on $\K$. Steps~1 and~3 do not use the parity of $\nu$. So $\nu(L')=0$ and $\sign(L')=\sign(L)$.
+
+\emph{Step 2.} As before only the product of the $\nu$ terms $-v_m\wedge\iota_{\bracket{v_m,\cdot}}$ contributes, and \eqref{eq:T0} gives
+\[
+\mathcal V(\beta')\big|_{t=-1}=(-1)^\nu\cdot(-1)^\nu D_\K\cdot\det\bigl(\kappa_i(\pr v_m)\bigr)\cdot\det\bigl(\bracket{v_m,y_i}\bigr).
+\]
+Since $\alt(v_m)=0$, we have $\kappa_i(\pr v_m)=\bracket{k_i,v_m}=-\bracket{v_m,k_i}$. Since $\bracket{v_m,f_0}=0$, we have $\bracket{v_m,y_i}=\bracket{v_m,k_i}$. With $\varDelta=\det(\bracket{v_m,k_i})\ne0$ the value is
+\[
+\mathcal V(\beta')\big|_{t=-1}=(-1)^\nu\,D_\K\,\varDelta^2 .
+\]
+
+\emph{Step 4.} The exponent sum of $\beta'$ is $\wri(\beta)+\nu$. So \eqref{eq:unit} and $V_{L'}=i^{\sign(L)}\,|V_{L'}(-1)|$ at $s=i$ give
+\[
+(-i)^{\wri(\beta)+\nu-n+1}(-1)^\nu\sgn(D_\K)=i^{\sign(L)},\quad\text{that is,}\quad(-i)^{\wri(\beta)-n+1}\,\sgn(D_\K)=i^{-\nu}\,i^{\sign(L)},
+\]
+because $(-i)^\nu(-1)^\nu=i^\nu$. For $\nu=2j-1$ we have $i^{-\nu}=(-1)^j\,i$. The limit of $V_L/x^j$ for $s\to i$ is $(-i)^{\wri(\beta)-n+1}c_j$, and $c_j=-D_\K\cdot\Topc(\cdots)$ by \eqref{eq:B}. So the limit is $(-1)^{j+1}\,i^{\sign(L)+1}\,|\Tors|\cdot\Topc(\cdots)$. This is the claim. For $\nu=2j$ the same computation gives $i^{-\nu}=(-1)^j$ and Theorem~A$'$.
+\end{proof}

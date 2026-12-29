@@ -1,0 +1,9 @@
+done 9 9 part 0/1 trees 25 of 25 searches 24 nodes 45902
+done 9 10 part 0/1 trees 54 of 54 searches 213 nodes 1169761
+done 9 11 part 0/1 trees 134 of 134 searches 1132 nodes 8555446
+done 9 12 part 0/1 trees 337 of 337 searches 4419 nodes 33615788
+done 9 13 part 0/1 trees 901 of 901 searches 16084 nodes 92175605
+done 9 14 part 0/1 trees 2455 of 2455 searches 42844 nodes 154460054
+done 9 15 part 0/1 trees 6385 of 6385 searches 41430 nodes 83267934
+done 9 16 part 0/1 trees 4847 of 4847 searches 7661 nodes 10686395
+done 9 17 part 0/1 trees 82 of 82 searches 82 nodes 605043

@@ -1,0 +1,125 @@
+\section{Links: the Jones polynomial, and a second route with closed braids}\label{sec:links}
+
+\subsection{The series of a link diagram}\label{sec:dictionary}
+Let $\mathcal D$ be a connected diagram of an oriented link $\mathcal K$ on the sphere with at least one crossing. We colour its faces with two colours such that faces with a common edge have different colours, and call one colour \emph{shaded}. The \emph{graph of the diagram} is the plane graph $G$ that has the shaded faces as vertices, and for each crossing an edge that joins the two shaded faces that meet there. It is connected. Every connected plane graph with at least one edge arises in this way: its medial graph, which has one vertex on each edge, is the projection of a suitable link. At each crossing the Kauffman bracket uses two ways to remove the crossing, the $\mathsf A$-smoothing and the $\mathsf A^{-1}$-smoothing. One of them joins the two shaded faces and the other one separates them. We give the edge $e$ the weight
+\begin{equation}\label{eq:linkweights}
+w_e=\frac1{1-x}\ \text{ if the $\mathsf A$-smoothing joins the shaded faces,}\qquad w_e=-1\ \text{ otherwise.}
+\end{equation}
+Let $n_+$ and $n_-$ be the numbers of the edges of the two kinds, $\wri$ the writhe of $\mathcal D$, and $r$ the rank of $G$. We take $R=\Z$ and write $t=x-1$ also for the variable of the Jones polynomial $V_{\mathcal K}(t)$. Since $x=1+t$ and $\frac1{1-x}=-t^{-1}$, here $F(G,w)$ is a Laurent polynomial in $t$, and the equation in the next proposition holds in $\Z[t^{1/4},t^{-1/4}]$.
+
+\begin{proposition}\label{prop:jones}
+We have $V_{\mathcal K}(t)=(-1)^{\wri+r}\,t^{(2r+n_+-n_-+3\wri)/4}\,F(G,w)$.
+\end{proposition}
+\begin{proof}
+We write out the computation. The Kauffman bracket is the sum over all ways to smooth the crossings. A way with $q$ curves has the term $\mathsf A^{q'-q''}(-\mathsf A^2-\mathsf A^{-2})^{q-1}$, where $q'$ and $q''$ are the numbers of the $\mathsf A$-smoothings and of the $\mathsf A^{-1}$-smoothings. We put $\mathsf A=t^{-1/4}$; then $-\mathsf A^2-\mathsf A^{-2}=-\mathsf A^2x$. For a set $A$ of edges we smooth the crossings such that the shaded faces are joined exactly at the edges in $A$. This gives the boundary curves of a neighbourhood of the plane graph $(V,A)$. A connected plane graph with $m$ independent cycles has $m+1$ faces, so its neighbourhood has $m+1$ boundary curves. So there are $k(A)+m(A)=c(A)+m(A)+1$ curves. Let $a_+$ and $a_-$ be the numbers of the edges of the two kinds in $A$. The term of $A$ in the bracket is
+\[
+\mathsf A^{\,2a_+-2a_--n_++n_-}\,(-\mathsf A^2x)^{\,c(A)+m(A)} .
+\]
+The term of $A$ in $F(G,w)$ is $(-1)^{|A|}\mathsf A^{\,4a_++4c(A)}x^{\,c(A)+m(A)}$, because $\frac1{1-x}=-t^{-1}=-\mathsf A^4$. We have $|A|=a_++a_-=r-c(A)+m(A)$. So the first term is $(-1)^r\mathsf A^{\,n_--n_+-2r}$ times the second one, for every $A$. The Jones polynomial is $(-\mathsf A^3)^{-\wri}$ times the bracket, with $t=\mathsf A^{-4}$. This is Kauffman's definition \cite{Kauffman}, which we quote from \cite[Section~1]{EliahouKauffmanThistlethwaite}.
+\end{proof}
+
+This formula is known in substance. Up to the factor in front, the sum $F(G,w)$ is the bracket polynomial of a signed graph of Schw\"arzler and Welsh \cite{SchwaerzlerWelsh}, as printed by Noble and Welsh \cite[p.~107]{NobleWelsh}, written in powers of $x=1+t$.
+
+At $x=0$ the weights \eqref{eq:linkweights} are $1$ and $-1$, and $L_0$ is a Goeritz matrix of the diagram. It is classical that its cokernel is the first homology group $H$ of the double cover of the $3$-sphere branched along $\mathcal K$; see \cite[Chapter~9]{Lickorish}. So Proposition~\ref{prop:series} gives the following theorem for all links, because every link has a connected diagram with a crossing. \emph{If we split off the power of $t$ in Proposition~\ref{prop:jones}, then the coefficient of $(t+1)^j$ in the Jones polynomial lies in $\Fitt_{2j}(H)$.} This is Theorem~1.1 of \cite{PaperF}, which was the starting point of our work.
+
+If the diagram is alternating, we can choose the colouring such that the $\mathsf A$-smoothing joins the shaded faces at every crossing. Then all weights are $\frac1{1-x}$. From \eqref{eq:F} we get $F(G,w)=(1-x)^{-r}T_G(1-x,\frac1{1-x})$, and Proposition~\ref{prop:jones} becomes Thistlethwaite's formula \cite{Thistlethwaite}
+\begin{equation}\label{eq:thistlethwaite}
+V_{\mathcal K}(t)=(-1)^{\wri}\,t^{(|E|-2r+3\wri)/4}\,T_G(-t,-t^{-1}).
+\end{equation}
+So up to a common sign the numbers $\gamma_j$ in \eqref{eq:hyperbola} are the coefficients of the Jones polynomial in powers of $t+1$ after the power of $t$ in \eqref{eq:thistlethwaite} has been split off, and $H\cong K(G)$. The theorem on links is then Corollary~\ref{cor:hyperbola}. Theorem~\ref{thm:planar} says more: it gives a statement for each number $N[c,m]$, and it allows arbitrary weights.
+
+\subsection{The prime 3}\label{sec:three}
+For an integer $a$ let $v_3(a)$ be the exponent of $3$ in $a$, with $v_3(0)=\infty$. The following statement is a translation of \cite[Theorems~1.6 and~1.7]{PaperF} by \eqref{eq:thistlethwaite}. \emph{It is the only statement of the present paper that depends on the unrefereed preprint \cite{PaperF}, and we give no proof.}
+
+\begin{proposition}[from \cite{PaperF}]\label{prop:three}
+Let $G$ be a planar graph with weights $1$, and let $d=\dim K\otimes\F_3$. Then
+\begin{enumerate}
+\item $2v_3(\gamma_j)+j\ge\min\bigl(d,\lceil d/2\rceil+2\bigr)$ for all $j\ge0$,
+\item $3^d$ divides $\gamma_0$, and $3^{\,d-2j+1}$ divides $\gamma_j$ for $1\le j\le d/2$.
+\end{enumerate}
+\end{proposition}
+(If $G$ is not connected, we glue its components at single vertices, which changes neither the numbers $N[c,m]$ nor $K$.) So for $1\le j\le d/2$ there is one factor $3$ more than the factor $3^{\,d-2j}$ that Corollary~\ref{cor:hyperbola} gives in terms of $d$ alone.
+\begin{itemize}
+\item \emph{The additional factor belongs to $\gamma_j$ and not to the numbers $N[c,m]$.} For the wheel with four spokes we have $K\cong\Z/3\oplus\Z/15$, so $d=2$, and $N[1,0]=N[0,1]=52$ is not divisible by $3$. The difference $\gamma_1=0$ is.
+\item \emph{Planarity is needed.} The graph $K_{3,3}$ has $d=3$ and $\gamma_1=-39$, which is not divisible by $9$; so (2) fails. The graph $K_6$ has $d=4$ and $\gamma_1=2580=3\cdot860$; so $2v_3(\gamma_1)+1=3<4$, and (1) fails.
+\item \emph{One consequence holds for all graphs.} At $t=e^{i\pi/3}$ we have $|T_G(-t,-t^{-1})|^2=3^d$ for every graph $G$, by Jaeger's theorem on ternary matroids \cite{Jaeger}. Gioan and Las Vergnas \cite{GioanLasVergnas} determined the sign that Jaeger left open.
+\end{itemize}
+
+\subsection{A second route: closed braids}\label{sec:braids}
+We found Theorem~\ref{thm:planar} first in another way, with closed braids. We describe this route briefly, for two reasons. Its main step is checked in Lean, independently of Sections~\ref{sec:drawing} and~\ref{sec:determinants}. And it shows how the moves of Noble and Welsh for knot graphs \cite{NobleWelsh} act on the series $F$. No other statement of this paper depends on this subsection.
+
+\emph{Closed braids.} Let $i_1,\dots,i_k$ be a sequence of numbers in $\{1,\dots,n-1\}$ in which each of these numbers occurs. Draw $n$ vertical strands. At $k$ different heights let the strands in the positions $i_l$ and $i_l+1$ cross each other. Then join, for each position, the upper end to the lower end by an arc around the back of an annulus on the sphere. This gives a connected projection of a link, and we call it a \emph{closed braid}. The spaces between neighbouring strands are the gaps $1,\dots,n-1$, and the gaps $0$ and $n$ lie on the two sides of all strands. Faces in one gap have the same colour, and the colours of the gaps alternate. Both colourings give a graph $G$ as in Section~\ref{sec:dictionary}. Such a graph is called the graph of the closed braid.
+
+\begin{theorem}[checked in Lean]\label{thm:braids}
+Let $G$ be the graph of a closed braid, with weights that are units of $\Rx$ for a commutative ring $R$. Then for every $j\ge0$ the coefficient of $x^j$ in $F(G,w)$ lies in $\Fitt_{2j}(\coker L_0)$.
+\end{theorem}
+
+This is contained in Proposition~\ref{prop:series}. The Lean proof is different. All strands run upwards, so there are no cups and caps, and the crossing $l$ in gap $i$ gives the operator $1+g_l\Theta_i$ on $\ext P_n$. Here $\Theta_i$ is the operator of Section~\ref{sec:operators}. The factor is $g_l=w_e$ if gap $i$ is not shaded. If gap $i$ is shaded, then the edge runs in the vertical direction, and $g_l=1/(t\,w_e)$; this is why units are needed. In place of $\langle\mathcal T\rangle$ one uses the trace
+\[
+\operatorname{tr}(\mathcal S)=\sum_{I\subset\{2,\dots,n\}}t^{|I|}\langle I|\mathcal S|I\rangle ,
+\]
+where $\langle I|\mathcal S|I\rangle$ is the diagonal entry at the product of the $\eps_k$ with $k\in I$. The operators satisfy
+\begin{equation}\label{eq:TL}
+\Theta_i^2=x\,\Theta_i,\qquad\Theta_i\Theta_{i\pm1}\Theta_i=t\,\Theta_i,\qquad\Theta_i\Theta_l=\Theta_l\Theta_i\ (|i-l|\ge2),
+\end{equation}
+which follows from Lemma~\ref{lem:relations}. The rest is as in Sections~\ref{sec:drawing} and~\ref{sec:determinants}: the trace of a product of operators $\Theta_i$ is a power of $t$ times $x^{\ell-1}$, where $\ell$ is the number of closed curves; Lemma~\ref{lem:factor} compares $1+g_l\Theta_i$ with the map induced by a matrix; and the kernel of the matrix at $x=0$ consists of colourings, which correspond to potentials. Table~\ref{tab:leanbraids} names the formal statements.
+
+\begin{table}[ht]
+\caption{The second route in Lean. All names belong to the name space \texttt{Weighted}.}\label{tab:leanbraids}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.60\textwidth}>{\raggedright\arraybackslash}p{0.36\textwidth}@{}}
+\toprule
+statement & names\\
+\midrule
+the action of $\Theta_i$ on the exterior algebra, and \eqref{eq:TL} & \texttt{toLin\_hop}, \texttt{hop\_mul\_self}, \texttt{hop\_mul\_hop\_succ}, \texttt{hop\_mul\_hop\_pred}, \texttt{hop\_mul\_hop\_comm}\\
+\addlinespace[2pt]
+the trace of a product of $k$ operators $\Theta_i$ is $t^{(n+k-\ell)/2}x^{\ell-1}$, and $n+k-\ell$ is even & \texttt{tr\_turnOp}, \texttt{lemma\_trace}, \texttt{even\_curves}\\
+\addlinespace[2pt]
+the factorisation of Lemma~\ref{lem:factor}, and a shorter form with two terms & \texttt{lemma\_factor}, \texttt{one\_add\_smul\_hop}\\
+\addlinespace[2pt]
+the coefficients of the trace lie in ideals of minors & \texttt{coeff\_tr\_mem}, \texttt{stateSum\_eq\_tr}, \texttt{coeff\_stateSum\_mem\_fittingIdeal}\\
+\addlinespace[2pt]
+the transposed matrix at $x=0$ presents the cokernel of $L_0$, so the Fitting ideals agree & \texttt{coker\_redM\_equiv}, \texttt{fittingIdeal\_coker}, \texttt{fitting\_sandpile\_eq}\\
+\addlinespace[2pt]
+the number of curves is $c(A)+m(A)+1$; the graph is connected; its number of vertices & \texttt{curves\_eq\_corank\_add\_nullity}, \texttt{comps\_univ}, \texttt{card\_vert}, \texttt{corank\_nullity\_spec}\\
+\addlinespace[2pt]
+the trace is a unit times $F(G,w)$ & \texttt{stateSum\_eq\_Fsum}, \texttt{exponent\_eq}\\
+\addlinespace[2pt]
+Theorem~\ref{thm:braids} & \texttt{coeff\_Fsum\_mem\_fittingIdeal}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{From plane graphs to closed braids.} This part of the route is \emph{not} checked in Lean, and it quotes a theorem from knot theory. Two changes of a plane graph are needed. Both add two new edges with the weights $\frac1{1-x}$ and $-1$, which are the weights \eqref{eq:linkweights}.
+\begin{itemize}
+\item \emph{Change \textup{(I)}.} We add two parallel edges with these weights, or two loops at one vertex.
+\item \emph{Change \textup{(II)}.} We replace a vertex $z$ by two vertices $z'$ and $z''$ and distribute the ends of the edges at $z$ to them in some way. We add a new vertex $y$ and join it to $z'$ by a new edge with the weight $\frac1{1-x}$ and to $z''$ by a new edge with the weight $-1$.
+\end{itemize}
+
+\begin{lemma}\label{lem:moves}
+Change \textup{(I)} does not change $F(G,w)$, and change \textup{(II)} multiplies it by the unit $t^{-1}$. For every $k\ge0$ the ideal $\Fitt_k(\coker L_0)$ is the same before and after each change.
+\end{lemma}
+\begin{proof}
+Two parallel edges, or two loops at one vertex, with the weights $w'$ and $w''$ contribute to $F$ like one edge with the weight $w'+w''+xw'w''$, because the second of two parallel edges only adds an independent cycle. Here
+\begin{equation}\label{eq:cancel}
+\frac1{1-x}-1-\frac x{1-x}=0 .
+\end{equation}
+This gives (I) for the series. At $x=0$ the two weights cancel in $L_0$.
+
+(II) Let $A_0$ be a set of old edges. We compare the four sets that consist of $A_0$ and none, one or both of the new edges. The two sets with one new edge have the same $c$ and the same $m$. In the set without a new edge, $y$ is isolated; so $c$ is larger by $1$, and $m$ is the same. Hence these three sets contribute together a multiple of $t^{-1}x+\frac1{1-x}-1$, which is $0$ because $t^{-1}=-\frac1{1-x}$. If $A$ contains both new edges, then $c(A)$ and $m(A)$ are the numbers of $A_0$ in the old graph. These sets have the additional factor $-\frac1{1-x}=t^{-1}$.
+
+For the ideals we use Lemma~\ref{lem:yoneda} and \eqref{eq:reducedkernel}. Let $\varphi$ be a function with values in an $R$-module in the kernel of the new full Laplacian at $x=0$. The equation at $y$ is $(\varphi(y)-\varphi(z'))-(\varphi(y)-\varphi(z''))=0$, so $\varphi(z')=\varphi(z'')$. Hence $\varphi$ gives a function on the old vertices. The equations at $z'$ and $z''$ contain the terms $\varphi(z')-\varphi(y)$ and $-(\varphi(z'')-\varphi(y))$ of the new edges, and their sum is the old equation at $z$. If the old equation holds, then one of the two equations determines $\varphi(y)$ and the other one follows. So the kernels are isomorphic, naturally in the module.
+\end{proof}
+
+Modulo $x$ and $2$ both weights are $1$. So changes (I) and (II), read from right to left, are weighted versions of the moves that Noble and Royle call (K3) and (K4), which Noble and Welsh \cite{NobleWelsh} introduced for knot graphs: both edges of a parallel pair are deleted, or both edges at a vertex of degree two are contracted. In the language of links the two changes are the second Reidemeister move.
+
+\begin{theorem}[Yamada \cite{Yamada}; Vogel \cite{Vogel}]\label{thm:vogel}
+Every connected projection of a link on the sphere becomes a closed braid after finitely many moves of the following kind and a deformation of the sphere: choose an arc inside a face that joins two different edges of the face, and push one of the two edges along the arc across the other one, so that two new crossings arise.
+\end{theorem}
+\begin{proof}[Source]
+We quote this from the survey of Birman and Brendle \cite[Section~2.2]{BirmanBrendle}, which treats diagrams of oriented links. We choose directions for the curves and over- and undercrossings in any way. The survey draws the Seifert circles of the diagram and an arc for each crossing. The components of the complement of these circles and arcs correspond to the faces of the projection. Two Seifert circles are \emph{coherent} if they represent the same class in the annulus between them. If some pair is not coherent, there is an arc inside a face that joins two circles that are not coherent \cite[Lemma~2.2]{BirmanBrendle}, and the move along such an arc decreases the number of the pairs that are not coherent by $1$ \cite[Lemma~2.1]{BirmanBrendle}. The move keeps the projection connected. The survey states without a proof that the diagram is a closed braid if all pairs are coherent. The reason is as follows. No three of the circles bound disjoint discs, so the circles are nested, and each crossing lies between two neighbouring circles. Between two neighbouring circles there is at least one crossing, because the projection is connected. The arcs of these crossings cut the annulus between the two circles into discs, and each of the discs touches both circles. So we can draw a curve from the innermost to the outermost circle that meets each circle once and avoids all crossings. We cut along this curve and move the crossings to different heights.
+\end{proof}
+
+If the arc lies in a face that is not shaded, then the graph of the projection is changed by change (I). If it lies in a shaded face, then this vertex is divided, and the graph is changed by change (II). So by Lemma~\ref{lem:moves} and Remark~\ref{rem:unit}, Theorems~\ref{thm:braids} and~\ref{thm:vogel} together give a second proof of Proposition~\ref{prop:series} for all connected plane graphs with weights that are \emph{units} of $\Rx$.
+
+\emph{What the second route proves.} For integer weights it gives Theorem~\ref{thm:planar}, as follows. It is enough to work over the ring $\Z_{(p)}$ of fractions with denominators prime to $p$, for each prime $p$. Take $R=\Z_{(p)}[\vartheta,\vartheta^{-1}]$ with a variable $\vartheta$, and multiply all weights $w_e'\in\Z$ by $\vartheta$. If $p$ divides $w'_e$, replace the edge by two parallel edges with the weights $\vartheta$ and $\vartheta(w'_e-1)/(1+\vartheta x)$. These are units, and by the rule for parallel edges in the proof of Lemma~\ref{lem:moves} they act like one edge with the weight $\vartheta w_e'$. The powers of $\vartheta$ then separate the $N[c,m]$ with the same sum $c+m$, as the degrees do in Section~\ref{sec:separation}.

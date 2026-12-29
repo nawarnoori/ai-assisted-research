@@ -1,0 +1,6 @@
+eight reference polynomials = 8 classes; the same as the four families modulo 2: True
+residues of 256 with the four conditions: 8 ; equal to the eight classes: True
+random Laurent polynomials, exponents -30..30: 20000 tested, disagreements 0
+random members of the classes: 5000 tested, failures 0
+knots 28593 with 2200 different Jones polynomials; Arf 0/1: 16005 12588
+Arf from determinant and from Seifert form differ: 0 ; D2=D3=Arf fails: 0 ; ABF conditions or classes fail: 0

@@ -1,0 +1,15 @@
+mode B1 groups 3000 failures 0
+  B(1) j=1 different finite exponents 486
+  B(1) j=1 finite prediction, H infinite at p 476
+  B(1) j=1 infinite or at the cap 860
+  B(1) j=1 pairs (group,p) 2685
+  B(1) j=2 different finite exponents 269
+  B(1) j=2 finite prediction, H infinite at p 306
+  B(1) j=2 infinite or at the cap 236
+  B(1) j=2 pairs (group,p) 1155
+  B(1) j=3 different finite exponents 79
+  B(1) j=3 finite prediction, H infinite at p 221
+  B(1) j=3 infinite or at the cap 39
+  B(1) j=3 pairs (group,p) 540
+  B(1) j=4 finite prediction, H infinite at p 47
+  B(1) j=4 pairs (group,p) 89

@@ -1,0 +1,4 @@
+g2 R=10 classes 17,19 t=59: cores with |f| >= 33: 19 graphs, 64 diagrams; |f(G2)| >= 33
+  sizes 15,15: 58 diagrams
+  sizes 15,16: 976 diagrams
+  8912 diagrams of graphs G2, 950 pairs, 0 with |f| >= t (0 not circle graphs in this diagram); found 0 graphs:

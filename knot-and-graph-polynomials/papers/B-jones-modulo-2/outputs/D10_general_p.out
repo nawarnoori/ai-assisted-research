@@ -1,0 +1,16 @@
+A(u)-1 over Z: 2*s^-18 - 8*s^-16 + 14*s^-14 - 12*s^-12 - 2*s^-10 + 23*s^-8 - 35*s^-6 + 29*s^-4 - 8*s^-2 - 13 + 21*s^2 - 17*s^4 + 8*s^6 - 2*s^8
+B*d = 1-A over Z: True
+n 0 V difference = unit*(A-1)(1-t^3)/(1+t): (sign, power of s) [(-1, -4)] bar version []
+n 1 V difference = unit*(A-1)(1-t^3)/(1+t): (sign, power of s) [(1, 4)] bar version []
+n 2 V difference = unit*(A-1)(1-t^3)/(1+t): (sign, power of s) [(-1, 0)] bar version []
+n 3 V difference = unit*(A-1)(1-t^3)/(1+t): (sign, power of s) [(1, 8)] bar version []
+n 4 V difference = unit*(A-1)(1-t^3)/(1+t): (sign, power of s) [(-1, 4)] bar version []
+n 5 V difference = unit*(A-1)(1-t^3)/(1+t): (sign, power of s) [(1, 12)] bar version []
+p 2 z-1 = 1 + t
+p 3 z-1 = None
+p 5 z-1 = None
+p 7 z-1 = None
+p 11 z-1 = None
+p 13 z-1 = None
+p 17 z-1 = 2 + 8*t
+p 19 z-1 = None

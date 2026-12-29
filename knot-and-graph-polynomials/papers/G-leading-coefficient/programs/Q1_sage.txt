@@ -1,0 +1,22 @@
+== L
+Sage V in A (t=A^-4 or A^4): -A^2 - A^6 - A^10 - A^14 - A^22 - A^26 - A^30 - A^34
+factored in A: (-1) * (A^4 + 1)^2 * (A^8 + 1) * (A^16 - A^12 + A^8 - A^4 + 1)   multiplicity of A^4+1 in V, (V = polynomial in A^4 times a unit): 2
+Sage signature -2 determinant 0 number of components 4
+multivariable Alexander polynomial (units not normalised): (-1) * (t2^2*t3^2 - t0*t1) * (t0*t1*t2*t3 - 1)
+  at t_i = -1: 0
+double branched cover: free rank 1 , Alexander polynomial scaled to value 12 at 1: s^2 + 10*s + 1
+  Delta''(1)/2 = 1   Delta''(1)/2 - |Tors|/12 = 0
+== L'
+Sage V in A (t=A^-4 or A^4): -3*A^6 + 2*A^10 - 5*A^14 + 3*A^18 - 3*A^22 - A^26 + A^30 - 4*A^34 + 4*A^38 - 3*A^42 + 2*A^46 - A^50
+factored in A: (-1) * (A^4 + 1) * (A^8 + 1) * (A^32 - 3*A^28 + 5*A^24 - 7*A^20 + 9*A^16 - 8*A^12 + 7*A^8 - 5*A^4 + 3)   multiplicity of A^4+1 in V, (V = polynomial in A^4 times a unit): 1
+Sage signature -2 determinant 0 number of components 4
+multivariable Alexander polynomial (units not normalised): (t1*t3 - t1 + 1) * (t1*t3 - t3 + 1) * (t2^2*t3^2 - t0*t1) * (t0*t1*t2*t3 - 1)
+  at t_i = -1: 0
+double branched cover: free rank 1 , Alexander polynomial scaled to value 12 at 1: s^6 + 10*s^3 + 1
+  Delta''(1)/2 = 9   Delta''(1)/2 - |Tors|/12 = 8
+== L'' (21 letters)
+Sage V in A (t=A^-4 or A^4): -3*A^6 + 2*A^10 - 5*A^14 + 3*A^18 - 3*A^22 - A^26 + A^30 - 4*A^34 + 4*A^38 - 3*A^42 + 2*A^46 - A^50
+factored in A: (-1) * (A^4 + 1) * (A^8 + 1) * (A^32 - 3*A^28 + 5*A^24 - 7*A^20 + 9*A^16 - 8*A^12 + 7*A^8 - 5*A^4 + 3)   multiplicity of A^4+1 in V, (V = polynomial in A^4 times a unit): 1
+Sage signature -2 determinant 0 number of components 4
+multivariable Alexander polynomial (units not normalised): (t2*t3 - t2 + 1) * (t2*t3 - t3 + 1) * (t1^2*t3^2 - t0*t2) * (t0*t1*t2*t3 - 1)
+  at t_i = -1: 0

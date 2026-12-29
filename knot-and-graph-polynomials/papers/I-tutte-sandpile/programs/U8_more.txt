@@ -1,0 +1,4 @@
+(1) weights in F_p[y]: {'graphs': 1500, 'Fitt_4 not 1': 106} failures: 0
+(2) exchange identities checked: 300
+(3) K5 and K33 types at the prime 2: {'graphs, d>=3': 216, 'd>=5': 1, 'failures': 0, 'failures with full powers': 2}
+(4) p=3, planar, least v_3 of sum (-1)^c C(m,i) N[c,m] minus (d-2k), by (k,i): {(1, 0): 1, (1, 1): 0, (2, 0): 2, (2, 1): 2, (2, 2): 2, (3, 0): 3, (3, 1): 4, (3, 2): 4, (3, 3): 6}

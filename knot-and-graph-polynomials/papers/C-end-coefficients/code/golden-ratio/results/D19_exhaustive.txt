@@ -1,0 +1,1637 @@
+## exh4.out
+trees 2
+TREE 0 T: 0-1 0-2 1-3 ; H: star 0 nodes 5 reduced 0 seconds 0.0
+TREE 1 T: 0-1 0-2 0-3 ; H: star 1 nodes 8 reduced 1 seconds 0.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 1 no_step 0 phi_violations 0 local_X 1 local_Y 1 local_either 1 deeper 0 with_P 1 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 1 failures 0
+USE side_X P 1 S2 1 S 1 alpha 0 indicator 0
+USE side_Y P 1 S2 1 S 1 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 12 lemmaS2 12 orders 0 star 1 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.763932 T: 0-1 0-2 0-3 ; H: 1-2 1-3 2-3
+NODES 13 SECONDS 0.0
+## exh5.out
+trees 3
+TREE 0 T: 0-1 0-2 1-3 2-4 ; H: star 0 nodes 14 reduced 0 seconds 0.0
+TREE 1 T: 0-1 0-2 1-3 0-4 ; H: star 0 nodes 26 reduced 0 seconds 0.0
+TREE 2 T: 0-1 0-2 0-3 0-4 ; H: star 1 nodes 63 reduced 9 seconds 0.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 9 no_step 0 phi_violations 0 local_X 9 local_Y 9 local_either 9 deeper 0 with_P 9 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 9 failures 0
+USE side_X P 9 S2 9 S 9 alpha 0 indicator 0
+USE side_Y P 9 S2 3 S 9 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 108 lemmaS2 108 orders 0 star 9 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.472136 T: 0-1 0-2 0-3 0-4 ; H: 1-2 1-3 1-4 2-3 2-4
+NODES 103 SECONDS 0.0
+## exh6.out
+trees 6
+TREE 0 T: 0-1 0-2 1-3 2-4 3-5 ; H: star 0 nodes 42 reduced 0 seconds 0.0
+TREE 1 T: 0-1 0-2 1-3 2-4 1-5 ; H: star 0 nodes 84 reduced 0 seconds 0.0
+TREE 2 T: 0-1 0-2 1-3 2-4 0-5 ; H: star 0 nodes 97 reduced 0 seconds 0.0
+TREE 3 T: 0-1 0-2 1-3 0-4 0-5 ; H: star 0 nodes 268 reduced 0 seconds 0.0
+TREE 4 T: 0-1 0-2 1-3 0-4 1-5 ; H: star 0 nodes 184 reduced 15 seconds 0.0
+TREE 5 T: 0-1 0-2 0-3 0-4 0-5 ; H: star 1 nodes 893 reduced 147 seconds 0.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 162 no_step 0 phi_violations 0 local_X 162 local_Y 162 local_either 162 deeper 0 with_P 162 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 138 failures 0
+USE side_X P 162 S2 156 S 162 alpha 24 indicator 8
+USE side_Y P 162 S2 98 S 162 alpha 8 indicator 8
+CHECKS identity3 0 lemmaS 2492 lemmaS2 2260 orders 0 star 147 star_without_P 0 H_connected_places 8 H_acyclic 4
+MAXQ 0.708204 T: 0-1 0-2 1-3 0-4 1-5 ; H: 2-3 2-4 2-5 3-4 3-5
+NODES 1568 SECONDS 0.0
+## exh7.out
+trees 11
+TREE 0 T: 0-1 0-2 1-3 2-4 3-5 4-6 ; H: star 0 nodes 132 reduced 0 seconds 0.0
+TREE 1 T: 0-1 0-2 1-3 2-4 3-5 2-6 ; H: star 0 nodes 276 reduced 0 seconds 0.0
+TREE 2 T: 0-1 0-2 1-3 2-4 3-5 0-6 ; H: star 0 nodes 341 reduced 0 seconds 0.0
+TREE 3 T: 0-1 0-2 1-3 2-4 1-5 1-6 ; H: star 0 nodes 1003 reduced 0 seconds 0.0
+TREE 4 T: 0-1 0-2 1-3 2-4 1-5 0-6 ; H: star 0 nodes 804 reduced 0 seconds 0.0
+TREE 5 T: 0-1 0-2 1-3 2-4 1-5 2-6 ; H: star 0 nodes 604 reduced 13 seconds 0.0
+TREE 6 T: 0-1 0-2 1-3 2-4 0-5 5-6 ; H: star 0 nodes 415 reduced 0 seconds 0.0
+TREE 7 T: 0-1 0-2 1-3 2-4 0-5 0-6 ; H: star 0 nodes 1295 reduced 0 seconds 0.0
+TREE 8 T: 0-1 0-2 1-3 0-4 0-5 0-6 ; H: star 0 nodes 4724 reduced 0 seconds 0.0
+TREE 9 T: 0-1 0-2 1-3 0-4 0-5 1-6 ; H: star 0 nodes 2522 reduced 207 seconds 0.0
+TREE 10 T: 0-1 0-2 0-3 0-4 0-5 0-6 ; H: star 1 nodes 19714 reduced 3330 seconds 0.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 3550 no_step 0 phi_violations 0 local_X 3550 local_Y 3550 local_either 3550 deeper 0 with_P 3550 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 2766 failures 0
+USE side_X P 3550 S2 3550 S 3550 alpha 780 indicator 137
+USE side_Y P 3550 S2 2092 S 3550 alpha 141 indicator 122
+CHECKS identity3 0 lemmaS 66036 lemmaS2 61546 orders 0 star 3330 star_without_P 0 H_connected_places 164 H_acyclic 16
+MAXQ 0.437694 T: 0-1 0-2 1-3 0-4 0-5 1-6 ; H: 2-3 2-4 2-5 2-6 3-4 3-6 4-5
+NODES 31830 SECONDS 0.4
+## exh8_0.out
+trees 23
+TREE 0 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 ; H: star 0 nodes 429 reduced 0 seconds 0.0
+TREE 4 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 ; H: star 0 nodes 3617 reduced 0 seconds 0.0
+TREE 8 T: 0-1 0-2 1-3 2-4 3-5 0-6 6-7 ; H: star 0 nodes 1580 reduced 0 seconds 0.0
+TREE 12 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 ; H: star 0 nodes 12578 reduced 0 seconds 0.2
+TREE 16 T: 0-1 0-2 1-3 2-4 1-5 0-6 2-7 ; H: star 0 nodes 7884 reduced 424 seconds 0.1
+TREE 20 T: 0-1 0-2 1-3 0-4 0-5 0-6 1-7 ; H: star 0 nodes 54496 reduced 4443 seconds 0.8
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 4867 no_step 0 phi_violations 0 local_X 4867 local_Y 4867 local_either 4867 deeper 0 with_P 4867 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 1124 failures 0
+USE side_X P 4867 S2 4622 S 4867 alpha 3735 indicator 3251
+USE side_Y P 4867 S2 3279 S 4867 alpha 3333 indicator 2592
+CHECKS identity3 0 lemmaS 71878 lemmaS2 51674 orders 0 star 0 star_without_P 0 H_connected_places 4264 H_acyclic 96
+MAXQ 0.729490 T: 0-1 0-2 1-3 2-4 1-5 0-6 2-7 ; H: 3-4 3-5 3-6 4-6 4-7 5-6 6-7
+NODES 80584 SECONDS 1.1
+## exh8_1.out
+trees 23
+TREE 1 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 ; H: star 0 nodes 924 reduced 0 seconds 0.0
+TREE 5 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 ; H: star 0 nodes 3106 reduced 0 seconds 0.0
+TREE 9 T: 0-1 0-2 1-3 2-4 3-5 0-6 0-7 ; H: star 0 nodes 5225 reduced 0 seconds 0.1
+TREE 13 T: 0-1 0-2 1-3 2-4 1-5 1-6 2-7 ; H: star 0 nodes 8622 reduced 189 seconds 0.1
+TREE 17 T: 0-1 0-2 1-3 2-4 0-5 5-6 0-7 ; H: star 0 nodes 6937 reduced 0 seconds 0.1
+TREE 21 T: 0-1 0-2 1-3 0-4 0-5 1-6 1-7 ; H: star 0 nodes 42969 reduced 2934 seconds 0.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 3123 no_step 0 phi_violations 0 local_X 3123 local_Y 3123 local_either 3123 deeper 0 with_P 3123 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 810 failures 0
+USE side_X P 3123 S2 3123 S 3123 alpha 2259 indicator 2103
+USE side_Y P 3123 S2 1617 S 3123 alpha 2157 indicator 1668
+CHECKS identity3 0 lemmaS 47679 lemmaS2 34518 orders 0 star 0 star_without_P 0 H_connected_places 3036 H_acyclic 48
+MAXQ 0.270510 T: 0-1 0-2 1-3 0-4 0-5 1-6 1-7 ; H: 2-3 2-4 2-5 2-6 3-4 3-6 3-7 4-5 6-7
+NODES 67783 SECONDS 0.9
+## exh8_2.out
+trees 23
+TREE 2 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 ; H: star 0 nodes 1186 reduced 0 seconds 0.0
+TREE 6 T: 0-1 0-2 1-3 2-4 3-5 2-6 1-7 ; H: star 0 nodes 2726 reduced 0 seconds 0.0
+TREE 10 T: 0-1 0-2 1-3 2-4 3-5 0-6 1-7 ; H: star 0 nodes 3822 reduced 0 seconds 0.0
+TREE 14 T: 0-1 0-2 1-3 2-4 1-5 0-6 6-7 ; H: star 0 nodes 3962 reduced 0 seconds 0.0
+TREE 18 T: 0-1 0-2 1-3 2-4 0-5 0-6 0-7 ; H: star 0 nodes 27365 reduced 0 seconds 0.3
+TREE 22 T: 0-1 0-2 0-3 0-4 0-5 0-6 0-7 ; H: star 1 nodes 597510 reduced 95595 seconds 10.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 95595 no_step 0 phi_violations 0 local_X 95595 local_Y 95595 local_either 95595 deeper 0 with_P 95595 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 70920 failures 0
+USE side_X P 95595 S2 95595 S 95595 alpha 24675 indicator 0
+USE side_Y P 95595 S2 57795 S 95595 alpha 0 indicator 630
+CHECKS identity3 0 lemmaS 2084670 lemmaS2 2027340 orders 0 star 95595 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.222912 T: 0-1 0-2 0-3 0-4 0-5 0-6 0-7 ; H: 1-2 1-3 1-4 1-5 2-3 2-6 3-6 4-5 4-7 5-7
+NODES 636571 SECONDS 11.4
+## exh8_3.out
+trees 23
+TREE 3 T: 0-1 0-2 1-3 2-4 3-5 4-6 0-7 ; H: star 0 nodes 1266 reduced 0 seconds 0.0
+TREE 7 T: 0-1 0-2 1-3 2-4 3-5 2-6 3-7 ; H: star 0 nodes 2044 reduced 13 seconds 0.0
+TREE 11 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 ; H: star 0 nodes 19921 reduced 0 seconds 0.2
+TREE 15 T: 0-1 0-2 1-3 2-4 1-5 0-6 0-7 ; H: star 0 nodes 13780 reduced 0 seconds 0.1
+TREE 19 T: 0-1 0-2 1-3 0-4 0-5 0-6 0-7 ; H: star 0 nodes 121309 reduced 0 seconds 1.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 13 no_step 0 phi_violations 0 local_X 13 local_Y 13 local_either 13 deeper 0 with_P 13 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 13 S2 13 S 13 alpha 9 indicator 4
+USE side_Y P 13 S2 13 S 13 alpha 12 indicator 5
+CHECKS identity3 0 lemmaS 272 lemmaS2 196 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.270510 T: 0-1 0-2 1-3 2-4 3-5 2-6 3-7 ; H: 0-4 0-5 1-6 1-7 4-6 5-7
+NODES 158320 SECONDS 1.8
+## exh9_0.out
+trees 47
+TREE 0 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 6-8 ; H: star 0 nodes 1430 reduced 0 seconds 0.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1430 SECONDS 0.0
+## exh9_1.out
+trees 47
+TREE 1 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 4-8 ; H: star 0 nodes 3146 reduced 0 seconds 0.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 3146 SECONDS 0.0
+## exh9_10.out
+trees 47
+TREE 10 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 1-8 ; H: star 0 nodes 19795 reduced 0 seconds 0.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 19795 SECONDS 0.2
+## exh9_11.out
+trees 47
+TREE 11 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 0-8 ; H: star 0 nodes 15547 reduced 0 seconds 0.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 15547 SECONDS 0.2
+## exh9_12.out
+trees 47
+TREE 12 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 2-8 ; H: star 0 nodes 13072 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 13072 SECONDS 0.1
+## exh9_13.out
+trees 47
+TREE 13 T: 0-1 0-2 1-3 2-4 3-5 4-6 0-7 7-8 ; H: star 0 nodes 6313 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 6313 SECONDS 0.1
+## exh9_14.out
+trees 47
+TREE 14 T: 0-1 0-2 1-3 2-4 3-5 4-6 0-7 0-8 ; H: star 0 nodes 22101 reduced 0 seconds 0.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 22101 SECONDS 0.3
+## exh9_15.out
+trees 47
+TREE 15 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 2-8 ; H: star 0 nodes 77478 reduced 0 seconds 1.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 77478 SECONDS 1.1
+## exh9_16.out
+trees 47
+TREE 16 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 0-8 ; H: star 0 nodes 52490 reduced 0 seconds 0.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 52490 SECONDS 0.6
+## exh9_17.out
+trees 47
+TREE 17 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 1-8 ; H: star 0 nodes 42795 reduced 0 seconds 0.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 42795 SECONDS 0.5
+## exh9_18.out
+trees 47
+TREE 18 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 3-8 ; H: star 0 nodes 30172 reduced 189 seconds 0.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 189 no_step 0 phi_violations 0 local_X 189 local_Y 189 local_either 189 deeper 0 with_P 189 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 189 S2 189 S 189 alpha 135 indicator 75
+USE side_Y P 189 S2 189 S 189 alpha 177 indicator 75
+CHECKS identity3 0 lemmaS 3915 lemmaS2 2895 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.222912 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 3-8 ; H: 0-4 0-5 1-6 1-7 1-8 4-6 5-8 6-7
+NODES 30172 SECONDS 0.3
+## exh9_19.out
+trees 47
+TREE 19 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 7-8 ; H: star 0 nodes 16336 reduced 0 seconds 0.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 16336 SECONDS 0.2
+## exh9_2.out
+trees 47
+TREE 2 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 2-8 ; H: star 0 nodes 4134 reduced 0 seconds 0.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 4134 SECONDS 0.0
+## exh9_20.out
+trees 47
+TREE 20 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 0-8 ; H: star 0 nodes 59708 reduced 0 seconds 0.8
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 59708 SECONDS 0.8
+## exh9_21.out
+trees 47
+TREE 21 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 1-8 ; H: star 0 nodes 40776 reduced 0 seconds 0.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 40776 SECONDS 0.6
+## exh9_22.out
+trees 47
+TREE 22 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 3-8 ; H: star 0 nodes 27812 reduced 390 seconds 0.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 390 no_step 0 phi_violations 0 local_X 390 local_Y 390 local_either 390 deeper 0 with_P 390 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 390 S2 390 S 390 alpha 346 indicator 297
+USE side_Y P 390 S2 382 S 390 alpha 372 indicator 293
+CHECKS identity3 0 lemmaS 6491 lemmaS2 3966 orders 0 star 0 star_without_P 0 H_connected_places 80 H_acyclic 64
+MAXQ 0.334369 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 3-8 ; H: 1-4 1-5 1-7 1-8 2-3 4-6 4-7 5-8 6-7
+NODES 27812 SECONDS 0.3
+## exh9_23.out
+trees 47
+TREE 23 T: 0-1 0-2 1-3 2-4 3-5 2-6 1-7 7-8 ; H: star 0 nodes 13878 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 13878 SECONDS 0.1
+## exh9_24.out
+trees 47
+TREE 24 T: 0-1 0-2 1-3 2-4 3-5 2-6 1-7 1-8 ; H: star 0 nodes 48990 reduced 0 seconds 0.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 48990 SECONDS 0.6
+## exh9_25.out
+trees 47
+TREE 25 T: 0-1 0-2 1-3 2-4 3-5 0-6 6-7 0-8 ; H: star 0 nodes 29688 reduced 0 seconds 0.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 29688 SECONDS 0.4
+## exh9_26.out
+trees 47
+TREE 26 T: 0-1 0-2 1-3 2-4 3-5 0-6 6-7 1-8 ; H: star 0 nodes 20186 reduced 0 seconds 0.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 20186 SECONDS 0.3
+## exh9_27.out
+trees 47
+TREE 27 T: 0-1 0-2 1-3 2-4 3-5 0-6 0-7 0-8 ; H: star 0 nodes 121901 reduced 0 seconds 1.8
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 121901 SECONDS 1.8
+## exh9_28.out
+trees 47
+TREE 28 T: 0-1 0-2 1-3 2-4 3-5 0-6 0-7 1-8 ; H: star 0 nodes 73048 reduced 0 seconds 0.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 73048 SECONDS 0.9
+## exh9_29.out
+trees 47
+TREE 29 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 1-8 ; H: star 0 nodes 558574 reduced 0 seconds 8.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 558574 SECONDS 8.2
+## exh9_3.out
+trees 47
+TREE 3 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 0-8 ; H: star 0 nodes 4573 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 4573 SECONDS 0.1
+## exh9_30.out
+trees 47
+TREE 30 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 0-8 ; H: star 0 nodes 298068 reduced 0 seconds 4.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 298068 SECONDS 4.3
+## exh9_31.out
+trees 47
+TREE 31 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 2-8 ; H: star 0 nodes 196534 reduced 4119 seconds 3.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 4119 no_step 0 phi_violations 0 local_X 4119 local_Y 4119 local_either 4119 deeper 0 with_P 4119 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 72 failures 0
+USE side_X P 4119 S2 4119 S 4119 alpha 3135 indicator 2778
+USE side_Y P 4119 S2 3807 S 4119 alpha 3846 indicator 2142
+CHECKS identity3 0 lemmaS 87840 lemmaS2 66426 orders 0 star 0 star_without_P 0 H_connected_places 4176 H_acyclic 48
+MAXQ 0.222912 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 2-8 ; H: 0-3 0-4 0-5 3-5 4-8 6-7 6-8 7-8
+NODES 196534 SECONDS 3.1
+## exh9_32.out
+trees 47
+TREE 32 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 7-8 ; H: star 0 nodes 68920 reduced 0 seconds 1.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 68920 SECONDS 1.1
+## exh9_33.out
+trees 47
+TREE 33 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 0-8 ; H: star 0 nodes 256096 reduced 0 seconds 3.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 256096 SECONDS 3.7
+## exh9_34.out
+trees 47
+TREE 34 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 2-8 ; H: star 0 nodes 140558 reduced 6387 seconds 2.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 6387 no_step 0 phi_violations 0 local_X 6387 local_Y 6387 local_either 6387 deeper 0 with_P 6387 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 552 failures 0
+USE side_X P 6387 S2 6387 S 6387 alpha 5679 indicator 4197
+USE side_Y P 6387 S2 4059 S 6387 alpha 5478 indicator 4320
+CHECKS identity3 0 lemmaS 88404 lemmaS2 52908 orders 0 star 0 star_without_P 0 H_connected_places 2202 H_acyclic 168
+MAXQ 0.450850 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 2-8 ; H: 3-4 3-5 3-6 3-7 4-7 4-8 5-6 5-7 7-8
+NODES 140558 SECONDS 2.3
+## exh9_35.out
+trees 47
+TREE 35 T: 0-1 0-2 1-3 2-4 1-5 1-6 2-7 2-8 ; H: star 0 nodes 143806 reduced 2889 seconds 2.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 2889 no_step 0 phi_violations 0 local_X 2889 local_Y 2889 local_either 2889 deeper 0 with_P 2889 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 45 failures 0
+USE side_X P 2889 S2 2889 S 2889 alpha 1980 indicator 1836
+USE side_Y P 2889 S2 1476 S 2889 alpha 2700 indicator 1485
+CHECKS identity3 0 lemmaS 54000 lemmaS2 41760 orders 0 star 0 star_without_P 0 H_connected_places 2736 H_acyclic 36
+MAXQ 0.167184 T: 0-1 0-2 1-3 2-4 1-5 1-6 2-7 2-8 ; H: 0-3 0-4 3-5 4-7 5-6 5-7 5-8 6-7 7-8
+NODES 143806 SECONDS 2.0
+## exh9_36.out
+trees 47
+TREE 36 T: 0-1 0-2 1-3 2-4 1-5 0-6 6-7 2-8 ; H: star 0 nodes 43336 reduced 0 seconds 0.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 43336 SECONDS 0.6
+## exh9_37.out
+trees 47
+TREE 37 T: 0-1 0-2 1-3 2-4 1-5 0-6 6-7 0-8 ; H: star 0 nodes 80880 reduced 0 seconds 1.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 80880 SECONDS 1.2
+## exh9_38.out
+trees 47
+TREE 38 T: 0-1 0-2 1-3 2-4 1-5 0-6 0-7 0-8 ; H: star 0 nodes 341366 reduced 0 seconds 4.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 341366 SECONDS 4.6
+## exh9_39.out
+trees 47
+TREE 39 T: 0-1 0-2 1-3 2-4 1-5 0-6 0-7 2-8 ; H: star 0 nodes 164088 reduced 7268 seconds 2.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 7268 no_step 0 phi_violations 0 local_X 7268 local_Y 7268 local_either 7268 deeper 0 with_P 7256 without_P 12 without_P_good_R_at_X 12 without_P_good_R_at_Y 12 all_raw_losses_1 540 failures 0
+USE side_X P 7256 S2 5692 S 7268 alpha 6668 indicator 5583
+USE side_Y P 7256 S2 5336 S 7268 alpha 6249 indicator 5014
+CHECKS identity3 0 lemmaS 95256 lemmaS2 52766 orders 0 star 0 star_without_P 0 H_connected_places 2800 H_acyclic 256
+MAXQ 0.450850 T: 0-1 0-2 1-3 2-4 1-5 0-6 0-7 2-8 ; H: 3-5 3-6 3-7 4-6 4-7 4-8 5-6 6-7 6-8
+NODES 164088 SECONDS 2.3
+## exh9_4.out
+trees 47
+TREE 4 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 3-8 ; H: star 0 nodes 12903 reduced 0 seconds 0.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 12903 SECONDS 0.2
+## exh9_40.out
+trees 47
+TREE 40 T: 0-1 0-2 1-3 2-4 0-5 5-6 0-7 7-8 ; H: star 0 nodes 39983 reduced 0 seconds 0.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 39983 SECONDS 0.6
+## exh9_41.out
+trees 47
+TREE 41 T: 0-1 0-2 1-3 2-4 0-5 5-6 0-7 0-8 ; H: star 0 nodes 168884 reduced 0 seconds 2.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 168884 SECONDS 2.7
+## exh9_42.out
+trees 47
+TREE 42 T: 0-1 0-2 1-3 2-4 0-5 0-6 0-7 0-8 ; H: star 0 nodes 790350 reduced 0 seconds 11.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 790350 SECONDS 11.6
+## exh9_43.out
+trees 47
+TREE 43 T: 0-1 0-2 1-3 0-4 0-5 0-6 0-7 0-8 ; H: star 0 nodes 4071568 reduced 0 seconds 67.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 4071568 SECONDS 67.3
+## exh9_44.out
+trees 47
+TREE 44 T: 0-1 0-2 1-3 0-4 0-5 0-6 0-7 1-8 ; H: star 0 nodes 1599110 reduced 119025 seconds 31.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 119025 no_step 0 phi_violations 0 local_X 119025 local_Y 119025 local_either 119025 deeper 0 with_P 119025 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 23640 failures 0
+USE side_X P 119025 S2 119025 S 119025 alpha 95385 indicator 83190
+USE side_Y P 119025 S2 79305 S 119025 alpha 82830 indicator 57510
+CHECKS identity3 0 lemmaS 2111100 lemmaS2 1648650 orders 0 star 0 star_without_P 0 H_connected_places 135480 H_acyclic 240
+MAXQ 0.334369 T: 0-1 0-2 1-3 0-4 0-5 0-6 0-7 1-8 ; H: 2-3 2-4 2-5 3-4 3-6 3-8 4-5 6-7 6-8 7-8
+NODES 1599110 SECONDS 31.3
+## exh9_45.out
+trees 47
+TREE 45 T: 0-1 0-2 1-3 0-4 0-5 0-6 1-7 1-8 ; H: star 0 nodes 1066309 reduced 65853 seconds 16.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 65853 no_step 0 phi_violations 0 local_X 65853 local_Y 65853 local_either 65853 deeper 0 with_P 65853 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 14184 failures 0
+USE side_X P 65853 S2 65853 S 65853 alpha 51669 indicator 46431
+USE side_Y P 65853 S2 37737 S 65853 alpha 46431 indicator 33444
+CHECKS identity3 0 lemmaS 1155276 lemmaS2 872460 orders 0 star 0 star_without_P 0 H_connected_places 77040 H_acyclic 144
+MAXQ 0.278640 T: 0-1 0-2 1-3 0-4 0-5 0-6 1-7 1-8 ; H: 2-3 2-4 2-7 3-4 3-7 5-6 5-7 5-8 6-8 7-8
+NODES 1066309 SECONDS 16.7
+## exh9_46.out
+trees 47
+TREE 46 T: 0-1 0-2 0-3 0-4 0-5 0-6 0-7 0-8 ; H: star 1 nodes 22903403 reduced 3326400 seconds 585.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 3326400 no_step 0 phi_violations 0 local_X 3326400 local_Y 3326400 local_either 3326400 deeper 0 with_P 3326400 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 2275560 failures 0
+USE side_X P 3326400 S2 3326400 S 3326400 alpha 1050840 indicator 0
+USE side_Y P 3326400 S2 2061360 S 3326400 alpha 0 indicator 35280
+CHECKS identity3 0 lemmaS 82101600 lemmaS2 81784080 orders 0 star 3326400 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.137767 T: 0-1 0-2 0-3 0-4 0-5 0-6 0-7 0-8 ; H: 1-2 1-3 1-4 1-5 2-3 2-4 2-6 3-5 3-7 4-6 4-8 5-7 6-8
+NODES 22903403 SECONDS 585.5
+## exh9_5.out
+trees 47
+TREE 5 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 1-8 ; H: star 0 nodes 11496 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 11496 SECONDS 0.1
+## exh9_6.out
+trees 47
+TREE 6 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 0-8 ; H: star 0 nodes 10824 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 10824 SECONDS 0.1
+## exh9_7.out
+trees 47
+TREE 7 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 2-8 ; H: star 0 nodes 9460 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 9460 SECONDS 0.1
+## exh9_8.out
+trees 47
+TREE 8 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 4-8 ; H: star 0 nodes 7044 reduced 13 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 13 no_step 0 phi_violations 0 local_X 13 local_Y 13 local_either 13 deeper 0 with_P 13 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 13 S2 13 S 13 alpha 9 indicator 12
+USE side_Y P 13 S2 13 S 13 alpha 12 indicator 9
+CHECKS identity3 0 lemmaS 302 lemmaS2 224 orders 0 star 0 star_without_P 0 H_connected_places 8 H_acyclic 4
+MAXQ 0.167184 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 4-8 ; H: 0-5 0-6 1-2 1-7 2-8 5-7 6-8
+NODES 7044 SECONDS 0.1
+## exh9_9.out
+trees 47
+TREE 9 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 7-8 ; H: star 0 nodes 5789 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 5789 SECONDS 0.1
+## exh10_0.out
+trees 106
+TREE 0 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 6-8 7-9 ; H: star 0 nodes 4862 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 4862 SECONDS 0.1
+## exh10_1.out
+trees 106
+TREE 1 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 6-8 5-9 ; H: star 0 nodes 10868 reduced 0 seconds 0.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 10868 SECONDS 0.2
+## exh10_10.out
+trees 106
+TREE 10 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 4-8 5-9 ; H: star 0 nodes 24600 reduced 13 seconds 0.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 13 no_step 0 phi_violations 0 local_X 13 local_Y 13 local_either 13 deeper 0 with_P 13 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 13 S2 13 S 13 alpha 9 indicator 12
+USE side_Y P 13 S2 13 S 13 alpha 12 indicator 9
+CHECKS identity3 0 lemmaS 346 lemmaS2 260 orders 0 star 0 star_without_P 0 H_connected_places 8 H_acyclic 4
+MAXQ 0.063859 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 4-8 5-9 ; H: 0-3 0-4 1-2 1-5 2-6 2-8 3-7 3-9 6-8 7-9
+NODES 24600 SECONDS 0.3
+## exh10_100.out
+trees 106
+TREE 100 T: 0-1 0-2 1-3 2-4 0-5 0-6 0-7 0-8 0-9 ; H: star 0 nodes 28710033 reduced 0 seconds 555.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 28710033 SECONDS 555.3
+## exh10_102.out
+trees 106
+TREE 102 T: 0-1 0-2 1-3 0-4 0-5 0-6 0-7 0-8 1-9 ; H: star 0 nodes 58733052 reduced 3862395 seconds 1227.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 3862395 no_step 0 phi_violations 0 local_X 3862395 local_Y 3862395 local_either 3862395 deeper 0 with_P 3862395 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 650160 failures 0
+USE side_X P 3862395 S2 3861225 S 3862395 alpha 3212235 indicator 2776080
+USE side_Y P 3862395 S2 2611035 S 3862395 alpha 2744400 indicator 1780320
+CHECKS identity3 0 lemmaS 79040160 lemmaS2 65049120 orders 0 star 0 star_without_P 0 H_connected_places 5155200 H_acyclic 1440
+MAXQ 0.275535 T: 0-1 0-2 1-3 0-4 0-5 0-6 0-7 0-8 1-9 ; H: 2-3 2-4 2-5 2-9 3-4 3-9 4-5 6-7 6-8 6-9 7-8 7-9
+NODES 58733052 SECONDS 1227.5
+## exh10_103.out
+trees 106
+TREE 103 T: 0-1 0-2 1-3 0-4 0-5 0-6 0-7 1-8 1-9 ; H: star 0 nodes 34227730 reduced 1818585 seconds 648.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 1818585 no_step 0 phi_violations 0 local_X 1818585 local_Y 1818585 local_either 1818585 deeper 0 with_P 1818585 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 325080 failures 0
+USE side_X P 1818585 S2 1818585 S 1818585 alpha 1493505 indicator 1317375
+USE side_Y P 1818585 S2 1085445 S 1818585 alpha 1316295 indicator 878445
+CHECKS identity3 0 lemmaS 36672075 lemmaS2 29131020 orders 0 star 0 star_without_P 0 H_connected_places 2506320 H_acyclic 720
+MAXQ 0.241093 T: 0-1 0-2 1-3 0-4 0-5 0-6 0-7 1-8 1-9 ; H: 1-2 1-4 2-4 3-5 3-8 3-9 5-6 5-7 6-7 8-9
+NODES 34227730 SECONDS 648.7
+## exh10_104.out
+trees 106
+TREE 104 T: 0-1 0-2 1-3 0-4 0-5 0-6 1-7 1-8 1-9 ; H: star 0 nodes 28900633 reduced 1573353 seconds 532.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 1573353 no_step 0 phi_violations 0 local_X 1573353 local_Y 1573353 local_either 1573353 deeper 0 with_P 1573353 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 260712 failures 0
+USE side_X P 1573353 S2 1563201 S 1573353 alpha 1312641 indicator 1141128
+USE side_Y P 1573353 S2 1010169 S 1573353 alpha 1141128 indicator 795384
+CHECKS identity3 0 lemmaS 31012128 lemmaS2 24087888 orders 0 star 0 star_without_P 0 H_connected_places 2136960 H_acyclic 1152
+MAXQ 0.167184 T: 0-1 0-2 1-3 0-4 0-5 0-6 1-7 1-8 1-9 ; H: 2-3 2-4 2-7 3-4 3-7 5-6 5-8 5-9 6-8 8-9
+NODES 28900633 SECONDS 532.0
+## exh10_105.out
+trees 106
+TREE 105 star skipped
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 0 SECONDS 0.0
+## exh10_11.out
+trees 106
+TREE 11 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 2-8 8-9 ; H: star 0 nodes 20918 reduced 0 seconds 0.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 20918 SECONDS 0.3
+## exh10_12.out
+trees 106
+TREE 12 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 2-8 2-9 ; H: star 0 nodes 73043 reduced 0 seconds 1.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 73043 SECONDS 1.0
+## exh10_13.out
+trees 106
+TREE 13 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 2-8 0-9 ; H: star 0 nodes 59563 reduced 0 seconds 1.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 59563 SECONDS 1.0
+## exh10_14.out
+trees 106
+TREE 14 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 2-8 1-9 ; H: star 0 nodes 53914 reduced 0 seconds 0.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 53914 SECONDS 0.7
+## exh10_15.out
+trees 106
+TREE 15 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 2-8 3-9 ; H: star 0 nodes 45745 reduced 0 seconds 0.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 45745 SECONDS 0.6
+## exh10_16.out
+trees 106
+TREE 16 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 0-8 8-9 ; H: star 0 nodes 23899 reduced 0 seconds 0.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 23899 SECONDS 0.3
+## exh10_17.out
+trees 106
+TREE 17 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 0-8 0-9 ; H: star 0 nodes 86483 reduced 0 seconds 1.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 86483 SECONDS 1.2
+## exh10_18.out
+trees 106
+TREE 18 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 0-8 1-9 ; H: star 0 nodes 65382 reduced 0 seconds 0.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 65382 SECONDS 0.9
+## exh10_19.out
+trees 106
+TREE 19 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 3-8 3-9 ; H: star 0 nodes 290742 reduced 0 seconds 4.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 290742 SECONDS 4.5
+## exh10_2.out
+trees 106
+TREE 2 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 6-8 3-9 ; H: star 0 nodes 14502 reduced 0 seconds 0.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 14502 SECONDS 0.2
+## exh10_20.out
+trees 106
+TREE 20 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 3-8 1-9 ; H: star 0 nodes 204203 reduced 0 seconds 3.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 204203 SECONDS 3.1
+## exh10_21.out
+trees 106
+TREE 21 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 3-8 0-9 ; H: star 0 nodes 179950 reduced 0 seconds 3.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 179950 SECONDS 3.0
+## exh10_22.out
+trees 106
+TREE 22 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 3-8 2-9 ; H: star 0 nodes 149512 reduced 0 seconds 2.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 149512 SECONDS 2.2
+## exh10_23.out
+trees 106
+TREE 23 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 3-8 4-9 ; H: star 0 nodes 106942 reduced 189 seconds 1.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 189 no_step 0 phi_violations 0 local_X 189 local_Y 189 local_either 189 deeper 0 with_P 189 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 189 S2 189 S 189 alpha 135 indicator 177
+USE side_Y P 189 S2 189 S 189 alpha 177 indicator 135
+CHECKS identity3 0 lemmaS 4296 lemmaS2 3231 orders 0 star 0 star_without_P 0 H_connected_places 156 H_acyclic 12
+MAXQ 0.103326 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 3-8 4-9 ; H: 0-5 0-6 1-2 1-7 1-8 2-9 5-7 5-8 6-9
+NODES 106942 SECONDS 1.4
+## exh10_24.out
+trees 106
+TREE 24 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 1-8 8-9 ; H: star 0 nodes 63010 reduced 0 seconds 0.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 63010 SECONDS 0.9
+## exh10_25.out
+trees 106
+TREE 25 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 1-8 1-9 ; H: star 0 nodes 236928 reduced 0 seconds 4.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 236928 SECONDS 4.2
+## exh10_26.out
+trees 106
+TREE 26 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 1-8 0-9 ; H: star 0 nodes 174536 reduced 0 seconds 2.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 174536 SECONDS 2.6
+## exh10_27.out
+trees 106
+TREE 27 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 1-8 2-9 ; H: star 0 nodes 141782 reduced 0 seconds 2.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 141782 SECONDS 2.4
+## exh10_28.out
+trees 106
+TREE 28 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 1-8 4-9 ; H: star 0 nodes 99260 reduced 390 seconds 1.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 390 no_step 0 phi_violations 0 local_X 390 local_Y 390 local_either 390 deeper 0 with_P 390 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 390 S2 390 S 390 alpha 346 indicator 259
+USE side_Y P 390 S2 390 S 390 alpha 372 indicator 269
+CHECKS identity3 0 lemmaS 7146 lemmaS2 4443 orders 0 star 0 star_without_P 0 H_connected_places 84 H_acyclic 52
+MAXQ 0.334369 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 1-8 4-9 ; H: 0-5 0-6 2-7 2-8 2-9 5-7 6-9 7-8
+NODES 99260 SECONDS 1.4
+## exh10_29.out
+trees 106
+TREE 29 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 0-8 8-9 ; H: star 0 nodes 58656 reduced 0 seconds 0.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 58656 SECONDS 0.9
+## exh10_3.out
+trees 106
+TREE 3 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 6-8 1-9 ; H: star 0 nodes 16383 reduced 0 seconds 0.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 16383 SECONDS 0.2
+## exh10_30.out
+trees 106
+TREE 30 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 0-8 0-9 ; H: star 0 nodes 218592 reduced 0 seconds 3.8
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 218592 SECONDS 3.8
+## exh10_31.out
+trees 106
+TREE 31 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 0-8 2-9 ; H: star 0 nodes 147834 reduced 0 seconds 2.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 147834 SECONDS 2.2
+## exh10_32.out
+trees 106
+TREE 32 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 0-8 4-9 ; H: star 0 nodes 100324 reduced 361 seconds 1.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 361 no_step 0 phi_violations 0 local_X 361 local_Y 361 local_either 361 deeper 0 with_P 361 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 361 S2 361 S 361 alpha 325 indicator 285
+USE side_Y P 361 S2 361 S 361 alpha 354 indicator 258
+CHECKS identity3 0 lemmaS 8016 lemmaS2 5200 orders 0 star 0 star_without_P 0 H_connected_places 104 H_acyclic 76
+MAXQ 0.222912 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 0-8 4-9 ; H: 1-5 1-6 1-8 2-7 2-9 5-7 6-8 6-9
+NODES 100324 SECONDS 1.5
+## exh10_33.out
+trees 106
+TREE 33 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 2-8 8-9 ; H: star 0 nodes 49284 reduced 0 seconds 0.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 49284 SECONDS 0.7
+## exh10_34.out
+trees 106
+TREE 34 T: 0-1 0-2 1-3 2-4 3-5 4-6 3-7 2-8 2-9 ; H: star 0 nodes 175592 reduced 0 seconds 2.8
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 175592 SECONDS 2.8
+## exh10_35.out
+trees 106
+TREE 35 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 7-8 1-9 ; H: star 0 nodes 116866 reduced 0 seconds 2.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 116866 SECONDS 2.0
+## exh10_36.out
+trees 106
+TREE 36 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 7-8 0-9 ; H: star 0 nodes 85607 reduced 0 seconds 1.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 85607 SECONDS 1.3
+## exh10_37.out
+trees 106
+TREE 37 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 7-8 2-9 ; H: star 0 nodes 69981 reduced 0 seconds 1.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 69981 SECONDS 1.1
+## exh10_38.out
+trees 106
+TREE 38 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 1-8 1-9 ; H: star 0 nodes 491697 reduced 0 seconds 7.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 491697 SECONDS 7.9
+## exh10_39.out
+trees 106
+TREE 39 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 1-8 0-9 ; H: star 0 nodes 316542 reduced 0 seconds 5.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 316542 SECONDS 5.1
+## exh10_4.out
+trees 106
+TREE 4 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 6-8 0-9 ; H: star 0 nodes 16971 reduced 0 seconds 0.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 16971 SECONDS 0.2
+## exh10_40.out
+trees 106
+TREE 40 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 1-8 2-9 ; H: star 0 nodes 254319 reduced 0 seconds 3.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 254319 SECONDS 3.7
+## exh10_41.out
+trees 106
+TREE 41 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 0-8 8-9 ; H: star 0 nodes 86696 reduced 0 seconds 1.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 86696 SECONDS 1.3
+## exh10_42.out
+trees 106
+TREE 42 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 0-8 0-9 ; H: star 0 nodes 328822 reduced 0 seconds 5.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 328822 SECONDS 5.3
+## exh10_43.out
+trees 106
+TREE 43 T: 0-1 0-2 1-3 2-4 3-5 4-6 1-7 0-8 2-9 ; H: star 0 nodes 220013 reduced 0 seconds 3.8
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 220013 SECONDS 3.8
+## exh10_44.out
+trees 106
+TREE 44 T: 0-1 0-2 1-3 2-4 3-5 4-6 0-7 7-8 8-9 ; H: star 0 nodes 26309 reduced 0 seconds 0.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 26309 SECONDS 0.4
+## exh10_45.out
+trees 106
+TREE 45 T: 0-1 0-2 1-3 2-4 3-5 4-6 0-7 7-8 7-9 ; H: star 0 nodes 69890 reduced 0 seconds 1.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 69890 SECONDS 1.0
+## exh10_46.out
+trees 106
+TREE 46 T: 0-1 0-2 1-3 2-4 3-5 4-6 0-7 7-8 0-9 ; H: star 0 nodes 131768 reduced 0 seconds 2.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 131768 SECONDS 2.1
+## exh10_47.out
+trees 106
+TREE 47 T: 0-1 0-2 1-3 2-4 3-5 4-6 0-7 0-8 0-9 ; H: star 0 nodes 562849 reduced 0 seconds 9.8
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 562849 SECONDS 9.8
+## exh10_48.out
+trees 106
+TREE 48 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 2-8 2-9 ; H: star 0 nodes 2301510 reduced 0 seconds 47.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 2301510 SECONDS 47.0
+## exh10_49.out
+trees 106
+TREE 49 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 2-8 0-9 ; H: star 0 nodes 1315748 reduced 0 seconds 23.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1315748 SECONDS 23.7
+## exh10_5.out
+trees 106
+TREE 5 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 4-8 4-9 ; H: star 0 nodes 45990 reduced 0 seconds 0.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 45990 SECONDS 0.6
+## exh10_50.out
+trees 106
+TREE 50 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 2-8 1-9 ; H: star 0 nodes 1044467 reduced 0 seconds 19.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1044467 SECONDS 19.9
+## exh10_51.out
+trees 106
+TREE 51 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 2-8 3-9 ; H: star 0 nodes 710288 reduced 4119 seconds 12.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 4119 no_step 0 phi_violations 0 local_X 4119 local_Y 4119 local_either 4119 deeper 0 with_P 4119 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 4119 S2 4119 S 4119 alpha 3135 indicator 1854
+USE side_Y P 4119 S2 4119 S 4119 alpha 3918 indicator 1473
+CHECKS identity3 0 lemmaS 96162 lemmaS2 72030 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.137767 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 2-8 3-9 ; H: 0-3 0-4 0-6 1-5 1-7 1-8 1-9 4-6 5-9 7-8
+NODES 710288 SECONDS 12.5
+## exh10_52.out
+trees 106
+TREE 52 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 0-8 8-9 ; H: star 0 nodes 301812 reduced 0 seconds 5.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 301812 SECONDS 5.1
+## exh10_53.out
+trees 106
+TREE 53 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 0-8 0-9 ; H: star 0 nodes 1169479 reduced 0 seconds 22.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1169479 SECONDS 22.7
+## exh10_54.out
+trees 106
+TREE 54 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 0-8 1-9 ; H: star 0 nodes 773595 reduced 0 seconds 15.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 773595 SECONDS 15.6
+## exh10_55.out
+trees 106
+TREE 55 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 0-8 3-9 ; H: star 0 nodes 514348 reduced 5940 seconds 9.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 5940 no_step 0 phi_violations 0 local_X 5940 local_Y 5940 local_either 5940 deeper 0 with_P 5940 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 36 failures 0
+USE side_X P 5940 S2 5940 S 5940 alpha 5280 indicator 4671
+USE side_Y P 5940 S2 5520 S 5940 alpha 5688 indicator 4167
+CHECKS identity3 0 lemmaS 113328 lemmaS2 72186 orders 0 star 0 star_without_P 0 H_connected_places 1992 H_acyclic 240
+MAXQ 0.241093 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 0-8 3-9 ; H: 1-4 1-5 1-8 1-9 2-3 4-6 4-7 4-8 5-9 6-7 6-8
+NODES 514348 SECONDS 9.7
+## exh10_56.out
+trees 106
+TREE 56 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 1-8 8-9 ; H: star 0 nodes 235591 reduced 0 seconds 3.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 235591 SECONDS 3.5
+## exh10_57.out
+trees 106
+TREE 57 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 1-8 1-9 ; H: star 0 nodes 874277 reduced 0 seconds 14.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 874277 SECONDS 14.2
+## exh10_58.out
+trees 106
+TREE 58 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 1-8 3-9 ; H: star 0 nodes 480684 reduced 6216 seconds 7.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 6216 no_step 0 phi_violations 0 local_X 6216 local_Y 6216 local_either 6216 deeper 0 with_P 6216 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 30 failures 0
+USE side_X P 6216 S2 6216 S 6216 alpha 5454 indicator 4794
+USE side_Y P 6216 S2 4374 S 6216 alpha 5970 indicator 4356
+CHECKS identity3 0 lemmaS 103416 lemmaS2 66945 orders 0 star 0 star_without_P 0 H_connected_places 1956 H_acyclic 228
+MAXQ 0.278640 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 1-8 3-9 ; H: 0-4 0-5 4-6 5-9 6-7 6-8 6-9 7-8 8-9
+NODES 480684 SECONDS 7.4
+## exh10_59.out
+trees 106
+TREE 59 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 3-8 3-9 ; H: star 0 nodes 497162 reduced 2853 seconds 7.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 2853 no_step 0 phi_violations 0 local_X 2853 local_Y 2853 local_either 2853 deeper 0 with_P 2853 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 2853 S2 2853 S 2853 alpha 1980 indicator 1260
+USE side_Y P 2853 S2 1584 S 2853 alpha 2673 indicator 1116
+CHECKS identity3 0 lemmaS 57906 lemmaS2 44388 orders 0 star 0 star_without_P 0 H_connected_places 144 H_acyclic 0
+MAXQ 0.137767 T: 0-1 0-2 1-3 2-4 3-5 2-6 2-7 3-8 3-9 ; H: 0-4 0-5 0-6 0-8 1-7 1-9 4-6 4-7 5-8 5-9
+NODES 497162 SECONDS 7.6
+## exh10_6.out
+trees 106
+TREE 6 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 4-8 2-9 ; H: star 0 nodes 41850 reduced 0 seconds 0.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 41850 SECONDS 0.5
+## exh10_60.out
+trees 106
+TREE 60 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 7-8 7-9 ; H: star 0 nodes 189456 reduced 0 seconds 3.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 189456 SECONDS 3.1
+## exh10_61.out
+trees 106
+TREE 61 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 7-8 0-9 ; H: star 0 nodes 365000 reduced 0 seconds 7.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 365000 SECONDS 7.2
+## exh10_62.out
+trees 106
+TREE 62 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 7-8 1-9 ; H: star 0 nodes 235424 reduced 0 seconds 4.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 235424 SECONDS 4.2
+## exh10_63.out
+trees 106
+TREE 63 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 7-8 3-9 ; H: star 0 nodes 157292 reduced 0 seconds 2.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 157292 SECONDS 2.7
+## exh10_64.out
+trees 106
+TREE 64 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 0-8 0-9 ; H: star 0 nodes 1595562 reduced 0 seconds 28.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1595562 SECONDS 28.3
+## exh10_65.out
+trees 106
+TREE 65 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 0-8 1-9 ; H: star 0 nodes 918992 reduced 0 seconds 19.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 918992 SECONDS 19.5
+## exh10_66.out
+trees 106
+TREE 66 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 0-8 3-9 ; H: star 0 nodes 606804 reduced 6838 seconds 9.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 6838 no_step 0 phi_violations 0 local_X 6838 local_Y 6838 local_either 6838 deeper 0 with_P 6838 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 36 failures 0
+USE side_X P 6838 S2 6838 S 6838 alpha 6286 indicator 5669
+USE side_Y P 6838 S2 6482 S 6838 alpha 6554 indicator 4985
+CHECKS identity3 0 lemmaS 127401 lemmaS2 78634 orders 0 star 0 star_without_P 0 H_connected_places 2720 H_acyclic 392
+MAXQ 0.278640 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 0-8 3-9 ; H: 1-4 1-5 1-6 4-6 4-7 5-9 7-8 7-9 8-9
+NODES 606804 SECONDS 9.2
+## exh10_67.out
+trees 106
+TREE 67 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 1-8 8-9 ; H: star 0 nodes 230142 reduced 0 seconds 3.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 230142 SECONDS 3.5
+## exh10_68.out
+trees 106
+TREE 68 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 1-8 1-9 ; H: star 0 nodes 864794 reduced 0 seconds 14.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 864794 SECONDS 14.1
+## exh10_69.out
+trees 106
+TREE 69 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 1-8 3-9 ; H: star 0 nodes 472476 reduced 14837 seconds 7.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 14837 no_step 0 phi_violations 0 local_X 14837 local_Y 14837 local_either 14837 deeper 0 with_P 14813 without_P 24 without_P_good_R_at_X 24 without_P_good_R_at_Y 24 all_raw_losses_1 436 failures 0
+USE side_X P 14813 S2 9294 S 14837 alpha 14131 indicator 10235
+USE side_Y P 14813 S2 11153 S 14837 alpha 13732 indicator 11665
+CHECKS identity3 0 lemmaS 185648 lemmaS2 88487 orders 0 star 0 star_without_P 0 H_connected_places 1954 H_acyclic 976
+MAXQ 0.721360 T: 0-1 0-2 1-3 2-4 3-5 2-6 0-7 1-8 3-9 ; H: 4-6 4-7 4-8 5-7 5-8 5-9 6-7 7-8 8-9
+NODES 472476 SECONDS 7.6
+## exh10_7.out
+trees 106
+TREE 7 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 4-8 0-9 ; H: star 0 nodes 40956 reduced 0 seconds 0.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 40956 SECONDS 0.5
+## exh10_70.out
+trees 106
+TREE 70 T: 0-1 0-2 1-3 2-4 3-5 2-6 1-7 7-8 1-9 ; H: star 0 nodes 297182 reduced 0 seconds 4.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 297182 SECONDS 4.7
+## exh10_71.out
+trees 106
+TREE 71 T: 0-1 0-2 1-3 2-4 3-5 2-6 1-7 1-8 1-9 ; H: star 0 nodes 1276904 reduced 0 seconds 22.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1276904 SECONDS 22.7
+## exh10_72.out
+trees 106
+TREE 72 T: 0-1 0-2 1-3 2-4 3-5 0-6 6-7 0-8 8-9 ; H: star 0 nodes 178502 reduced 0 seconds 3.3
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 178502 SECONDS 3.3
+## exh10_73.out
+trees 106
+TREE 73 T: 0-1 0-2 1-3 2-4 3-5 0-6 6-7 0-8 0-9 ; H: star 0 nodes 782335 reduced 0 seconds 15.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 782335 SECONDS 15.2
+## exh10_74.out
+trees 106
+TREE 74 T: 0-1 0-2 1-3 2-4 3-5 0-6 6-7 0-8 1-9 ; H: star 0 nodes 448176 reduced 0 seconds 8.8
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 448176 SECONDS 8.8
+## exh10_75.out
+trees 106
+TREE 75 T: 0-1 0-2 1-3 2-4 3-5 0-6 6-7 1-8 8-9 ; H: star 0 nodes 112425 reduced 0 seconds 1.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 112425 SECONDS 1.7
+## exh10_76.out
+trees 106
+TREE 76 T: 0-1 0-2 1-3 2-4 3-5 0-6 6-7 1-8 1-9 ; H: star 0 nodes 419115 reduced 0 seconds 7.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 419115 SECONDS 7.0
+## exh10_77.out
+trees 106
+TREE 77 T: 0-1 0-2 1-3 2-4 3-5 0-6 0-7 0-8 0-9 ; H: star 0 nodes 3778058 reduced 0 seconds 80.2
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 3778058 SECONDS 80.2
+## exh10_78.out
+trees 106
+TREE 78 T: 0-1 0-2 1-3 2-4 3-5 0-6 0-7 0-8 1-9 ; H: star 0 nodes 1943983 reduced 0 seconds 42.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1943983 SECONDS 42.0
+## exh10_79.out
+trees 106
+TREE 79 T: 0-1 0-2 1-3 2-4 3-5 0-6 0-7 1-8 1-9 ; H: star 0 nodes 1589068 reduced 0 seconds 32.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1589068 SECONDS 32.4
+## exh10_8.out
+trees 106
+TREE 8 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 4-8 1-9 ; H: star 0 nodes 38318 reduced 0 seconds 0.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 38318 SECONDS 0.5
+## exh10_80.out
+trees 106
+TREE 80 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 1-8 1-9 ; H: star 0 nodes 20015874 reduced 0 seconds 425.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 20015874 SECONDS 425.9
+## exh10_81.out
+trees 106
+TREE 81 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 1-8 0-9 ; H: star 0 nodes 9333459 reduced 0 seconds 219.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 9333459 SECONDS 219.4
+## exh10_82.out
+trees 106
+TREE 82 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 1-8 2-9 ; H: star 0 nodes 6083884 reduced 111435 seconds 116.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 111435 no_step 0 phi_violations 0 local_X 111435 local_Y 111435 local_either 111435 deeper 0 with_P 111435 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 3000 failures 0
+USE side_X P 111435 S2 111435 S 111435 alpha 88395 indicator 76890
+USE side_Y P 111435 S2 102195 S 111435 alpha 103710 indicator 53145
+CHECKS identity3 0 lemmaS 2649060 lemmaS2 2092650 orders 0 star 0 star_without_P 0 H_connected_places 135480 H_acyclic 240
+MAXQ 0.241093 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 1-8 2-9 ; H: 0-3 0-4 0-5 0-9 2-6 3-5 4-9 6-7 6-8 7-8
+NODES 6083884 SECONDS 116.7
+## exh10_83.out
+trees 106
+TREE 83 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 0-8 8-9 ; H: star 0 nodes 1752277 reduced 0 seconds 31.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1752277 SECONDS 31.9
+## exh10_84.out
+trees 106
+TREE 84 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 0-8 0-9 ; H: star 0 nodes 6738206 reduced 0 seconds 112.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 6738206 SECONDS 112.5
+## exh10_85.out
+trees 106
+TREE 85 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 0-8 2-9 ; H: star 0 nodes 3642896 reduced 155220 seconds 62.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 155220 no_step 0 phi_violations 0 local_X 155220 local_Y 155220 local_either 155220 deeper 0 with_P 155220 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 10374 failures 0
+USE side_X P 155220 S2 149031 S 155220 alpha 141510 indicator 104607
+USE side_Y P 155220 S2 107412 S 155220 alpha 136455 indicator 101508
+CHECKS identity3 0 lemmaS 2515572 lemmaS2 1639122 orders 0 star 0 star_without_P 0 H_connected_places 71322 H_acyclic 1248
+MAXQ 0.390097 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 0-8 2-9 ; H: 3-4 3-5 3-8 4-6 4-8 4-9 5-8 6-7 6-9 7-9
+NODES 3642896 SECONDS 62.4
+## exh10_86.out
+trees 106
+TREE 86 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 2-8 2-9 ; H: star 0 nodes 3651104 reduced 66915 seconds 61.7
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 66915 no_step 0 phi_violations 0 local_X 66915 local_Y 66915 local_either 66915 deeper 0 with_P 66915 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 2196 failures 0
+USE side_X P 66915 S2 66915 S 66915 alpha 48375 indicator 42273
+USE side_Y P 66915 S2 41067 S 66915 alpha 62307 indicator 29961
+CHECKS identity3 0 lemmaS 1428093 lemmaS2 1118304 orders 0 star 0 star_without_P 0 H_connected_places 71136 H_acyclic 144
+MAXQ 0.137767 T: 0-1 0-2 1-3 2-4 1-5 1-6 1-7 2-8 2-9 ; H: 0-3 0-4 0-5 0-8 2-6 2-7 3-5 4-8 4-9 6-7 8-9
+NODES 3651104 SECONDS 61.7
+## exh10_87.out
+trees 106
+TREE 87 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 7-8 2-9 ; H: star 0 nodes 831620 reduced 0 seconds 14.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 831620 SECONDS 14.6
+## exh10_88.out
+trees 106
+TREE 88 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 7-8 0-9 ; H: star 0 nodes 1599930 reduced 0 seconds 29.9
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1599930 SECONDS 29.9
+## exh10_89.out
+trees 106
+TREE 89 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 0-8 0-9 ; H: star 0 nodes 7040440 reduced 0 seconds 131.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 7040440 SECONDS 131.1
+## exh10_9.out
+trees 106
+TREE 9 T: 0-1 0-2 1-3 2-4 3-5 4-6 5-7 4-8 3-9 ; H: star 0 nodes 33264 reduced 0 seconds 0.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 33264 SECONDS 0.5
+## exh10_90.out
+trees 106
+TREE 90 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 0-8 2-9 ; H: star 0 nodes 3301412 reduced 110856 seconds 62.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 110856 no_step 0 phi_violations 0 local_X 110856 local_Y 110856 local_either 110856 deeper 0 with_P 110796 without_P 60 without_P_good_R_at_X 60 without_P_good_R_at_Y 60 all_raw_losses_1 7092 failures 0
+USE side_X P 110796 S2 110856 S 110856 alpha 102150 indicator 88323
+USE side_Y P 110796 S2 70590 S 110856 alpha 97617 indicator 73383
+CHECKS identity3 0 lemmaS 1737180 lemmaS2 1061280 orders 0 star 0 star_without_P 0 H_connected_places 60948 H_acyclic 888
+MAXQ 0.278640 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 0-8 2-9 ; H: 3-5 3-6 3-7 3-8 4-7 4-8 4-9 5-6 5-7 7-8 7-9
+NODES 3301412 SECONDS 62.4
+## exh10_91.out
+trees 106
+TREE 91 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 2-8 2-9 ; H: star 0 nodes 2754517 reduced 97155 seconds 43.8
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 97155 no_step 0 phi_violations 0 local_X 97155 local_Y 97155 local_either 97155 deeper 0 with_P 97155 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 7452 failures 0
+USE side_X P 97155 S2 97155 S 97155 alpha 85797 indicator 64764
+USE side_Y P 97155 S2 49059 S 97155 alpha 84771 indicator 61884
+CHECKS identity3 0 lemmaS 1596870 lemmaS2 1032570 orders 0 star 0 star_without_P 0 H_connected_places 47412 H_acyclic 576
+MAXQ 0.278640 T: 0-1 0-2 1-3 2-4 1-5 1-6 0-7 2-8 2-9 ; H: 3-4 3-5 3-6 3-7 4-7 4-8 4-9 5-6 5-7 7-8 8-9
+NODES 2754517 SECONDS 43.8
+## exh10_92.out
+trees 106
+TREE 92 T: 0-1 0-2 1-3 2-4 1-5 0-6 6-7 2-8 0-9 ; H: star 0 nodes 1022484 reduced 0 seconds 18.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1022484 SECONDS 18.5
+## exh10_93.out
+trees 106
+TREE 93 T: 0-1 0-2 1-3 2-4 1-5 0-6 6-7 2-8 6-9 ; H: star 0 nodes 521760 reduced 15940 seconds 7.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 15940 no_step 0 phi_violations 0 local_X 15940 local_Y 15940 local_either 15940 deeper 0 with_P 15940 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 634 failures 0
+USE side_X P 15940 S2 10990 S 15940 alpha 14946 indicator 12149
+USE side_Y P 15940 S2 13908 S 15940 alpha 14849 indicator 12056
+CHECKS identity3 0 lemmaS 216948 lemmaS2 113022 orders 0 star 0 star_without_P 0 H_connected_places 4080 H_acyclic 1216
+MAXQ 0.450850 T: 0-1 0-2 1-3 2-4 1-5 0-6 6-7 2-8 6-9 ; H: 3-4 3-5 3-7 3-8 3-9 4-5 4-8 7-8 7-9
+NODES 521760 SECONDS 7.4
+## exh10_94.out
+trees 106
+TREE 94 T: 0-1 0-2 1-3 2-4 1-5 0-6 6-7 0-8 8-9 ; H: star 0 nodes 496292 reduced 0 seconds 8.1
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 496292 SECONDS 8.1
+## exh10_95.out
+trees 106
+TREE 95 T: 0-1 0-2 1-3 2-4 1-5 0-6 6-7 0-8 0-9 ; H: star 0 nodes 2222260 reduced 0 seconds 37.4
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 2222260 SECONDS 37.4
+## exh10_96.out
+trees 106
+TREE 96 T: 0-1 0-2 1-3 2-4 1-5 0-6 0-7 0-8 0-9 ; H: star 0 nodes 10918856 reduced 0 seconds 206.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 10918856 SECONDS 206.6
+## exh10_97.out
+trees 106
+TREE 97 T: 0-1 0-2 1-3 2-4 1-5 0-6 0-7 0-8 2-9 ; H: star 0 nodes 4557384 reduced 171444 seconds 85.6
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 171444 no_step 0 phi_violations 0 local_X 171444 local_Y 171444 local_either 171444 deeper 0 with_P 171444 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 9456 failures 0
+USE side_X P 171444 S2 157860 S 171444 alpha 161124 indicator 141129
+USE side_Y P 171444 S2 126468 S 171444 alpha 149643 indicator 114444
+CHECKS identity3 0 lemmaS 2639574 lemmaS2 1584402 orders 0 star 0 star_without_P 0 H_connected_places 97368 H_acyclic 1680
+MAXQ 0.390097 T: 0-1 0-2 1-3 2-4 1-5 0-6 0-7 0-8 2-9 ; H: 3-4 3-5 3-6 4-6 4-9 5-6 7-8 7-9 8-9
+NODES 4557384 SECONDS 85.6
+## exh10_98.out
+trees 106
+TREE 98 T: 0-1 0-2 1-3 2-4 0-5 5-6 0-7 7-8 0-9 ; H: star 0 nodes 1085276 reduced 0 seconds 21.0
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 1085276 SECONDS 21.0
+## exh10_99.out
+trees 106
+TREE 99 T: 0-1 0-2 1-3 2-4 0-5 5-6 0-7 0-8 0-9 ; H: star 0 nodes 5340938 reduced 0 seconds 105.5
+FORMULAS lemma1 0 alpha_y 0 alpha_x 0 indicator_chord 0 indicator_tree_edge 0
+SUM reduced_connected 0 no_step 0 phi_violations 0 local_X 0 local_Y 0 local_either 0 deeper 0 with_P 0 without_P 0 without_P_good_R_at_X 0 without_P_good_R_at_Y 0 all_raw_losses_1 0 failures 0
+USE side_X P 0 S2 0 S 0 alpha 0 indicator 0
+USE side_Y P 0 S2 0 S 0 alpha 0 indicator 0
+CHECKS identity3 0 lemmaS 0 lemmaS2 0 orders 0 star 0 star_without_P 0 H_connected_places 0 H_acyclic 0
+MAXQ 0.000000 
+NODES 5340938 SECONDS 105.5

@@ -1,0 +1,47 @@
+\section{Links with level smaller than \texorpdfstring{$d$}{d}}\label{sec:level}
+
+It is tempting to expect $V_L\in J_d$ for every link. By Theorem~\ref{thm:F} this is true for $d\le5$. It is false from $d=6$ on.
+
+\begin{proposition}\label{prop:T88}
+The torus link $T(8,8)$, the closure of $(\sigma_1\sigma_2\cdots\sigma_7)^8$, has $d=6$, $\ord_3=5$ and level $5$. So neither $V_L\in J_d$ nor $\ord_3(L)\ge d(L)$ holds for all links. The link is not $3$-move equivalent to a trivial link, and not to any link $L$ with $V_L\in J_6$.
+\end{proposition}
+\begin{proof}
+By \eqref{eq:torus} the polynomial is, for one of the two mirror images,
+\begin{align*}
+V=-t^{49/2}\bigl(&1+t^2+t^4+t^6+t^8+6t^9+t^{10}+6t^{11}+t^{12}+6t^{13}+t^{14}+6t^{15}+14t^{16}\\
+&+6t^{17}+14t^{18}+6t^{19}+14t^{20}+14t^{21}+14t^{22}+14t^{23}\bigr).
+\end{align*}
+Modulo $\Phi$ the bracket is $-27t$, so $d=6$ by \eqref{eq:LM}. In powers of $x$ the bracket is
+\[
+1680x^3-20160x^4+122192x^5-490208x^6+\cdots .
+\]
+Here $1680=3\cdot560$ and $20160=9\cdot2240$, and $122192$ is not divisible by $3$. So the level is $5$ and $\ord_3=5$. (The coefficients in Remark~\ref{rem:small-d} differ from these because the exponent $a$ is different.) The last statement is Corollary~\ref{cor:membership}.
+\end{proof}
+
+Table~\ref{tab:level} lists more links of this kind. The double branched cover of $T(8,8)$ is the link of the singularity $x^2+y^8+z^8=0$, a circle bundle over a surface of genus $3$. Among the examples are knots. The one with $61$ crossings is the closure of the braid
+\[
+(\beta_1\beta_2\beta_3)^4\,\sigma_1^{-1}\sigma_3^{-1}\sigma_5^{-1}\sigma_7^{-1}\,\sigma_2^3\sigma_4^3\sigma_6^3,\qquad \beta_i=\sigma_{2i}\sigma_{2i+1}\sigma_{2i-1}\sigma_{2i},
+\]
+and its determinant is $3645=3^6\cdot5$. Without the last nine letters this is the $2$-parallel of $T(4,4)$ with one negative half twist between the two strands of each pair, a $2$-cable of $T(4,4)$ with $52$ crossings and four components.
+
+\begin{table}[ht]
+\caption{Links with level smaller than $d$. The last line uses only the formula \eqref{eq:torus}.}\label{tab:level}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+link & crossings & components & $d$ & $\ord_3$ & level\\
+\midrule
+$T(8,8)$ & 56 & 8 & 6 & 5 & 5\\
+$T(7,14)$ & 84 & 7 & 6 & 5 & 5\\
+$3$-parallel of $T(3,3)$ & 54 & 9 & 6 & 5 & 5\\
+$2$-cable of $T(4,4)$, see the text & 52 & 4 & 6 & 5 & 5\\
+the knot described in the text & 61 & 1 & 6 & 5 & 5\\
+$T(8,8)$ followed by $\sigma_1^3\sigma_2^3\cdots\sigma_7^3$ & 77 & 1 & 6 & 5 & 5\\
+$T(7,7)$ with a strand that winds around it three times & 84 & 8 & 7 & 6 & 6\\
+$T(14,14)$ & 182 & 14 & 12 & 11 & 11\\
+$T(26,26)$ & 650 & 26 & 24 & 23 & 22\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Write $\lev(L)$ for the level. The difference $d-\lev$ is not bounded. This is easy to see from connected sums, since $d$ and the level are additive: the connected sum of $n$ copies of $T(8,8)$ has $d=6n$ and level $5n$. By Theorem~\ref{thm:F} the largest possible difference is $d-f(d)=\lfloor d/2\rfloor-2$ for $d\ge4$, and the links of Section~\ref{sec:ring} attain it. The torus links $T(n,n)$ are far from this bound: for even $n\le120$ we computed with \eqref{eq:torus} that $d-\lev$ is at most $3$, and that $\ord_3\ge d-1$. We do not know a formula for the level of $T(n,n)$.

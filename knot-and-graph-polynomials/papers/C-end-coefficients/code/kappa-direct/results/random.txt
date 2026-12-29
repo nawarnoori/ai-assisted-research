@@ -1,0 +1,6 @@
+W_out/rand_10_15_50 0 graphs, all correct
+W_out/rand_11_19_31000 0 graphs, all correct
+W_out/rand_11_19_777 3000 graphs, all correct
+W_out/rand_11_20_4321 0 graphs, all correct
+W_out/rand_12_22_41000 3000 graphs, all correct
+W_out/rand_12_22_9001 0 graphs, all correct

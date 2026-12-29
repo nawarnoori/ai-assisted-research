@@ -1,0 +1,149 @@
+value of a picture at the bound phi^rank: the smallest sum, over the options at its places, of phi^(-rank loss) over the terms
+
+TERMS FULLY REDUCED
+all pictures with 4 to 8 points (5 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 1204677; failures: 0
+   planar pictures: 107320; value above 1 with the first picture alone: 0 (largest 1.000000); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 0, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 990037; of these with value above 1: 20; of these without two adjacent vertices with two neighbours each: 20
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 20; pictures with no vertex with two neighbours: 0
+all pictures with 9 points, 46 of the 47 trees (not the star) (46 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 3226633; failures: 0
+   planar pictures: 206133; value above 1 with the first picture alone: 0 (largest 1.000000); with both pictures: 0 (largest 0.854102)
+   planar pictures in which every place is in case S1: first picture 36, both pictures 12
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 2814367; of these with value above 1: 998; of these without two adjacent vertices with two neighbours each: 998
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 188; pictures with no vertex with two neighbours: 0
+random pictures (modes random, planted, rich; seeds 2 and 3) (6 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 7330159; failures: 0
+   planar pictures: 3451396; value above 1 with the first picture alone: 0 (largest 1.000000); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 24, both pictures 9
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 427367; of these with value above 1: 2984; of these without two adjacent vertices with two neighbours each: 2970
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 2905; pictures with no vertex with two neighbours: 0
+pictures of D12c with value above 0.97 at some weights (D16_hard_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 300; failures: 0
+   planar pictures: 150; value above 1 with the first picture alone: 10 (largest 1.236068); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 31, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 0; of these with value above 1: 0; of these without two adjacent vertices with two neighbours each: 0
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 0; pictures with no vertex with two neighbours: 0
+5,000 pictures found by the walk with the first picture alone (D16_primal_tight_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 10000; failures: 0
+   planar pictures: 5000; value above 1 with the first picture alone: 5000 (largest 1.236068); with both pictures: 0 (largest 0.763932)
+   planar pictures in which every place is in case S1: first picture 5000, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 0; of these with value above 1: 0; of these without two adjacent vertices with two neighbours each: 0
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 0.618034); not planar 0; pictures with no vertex with two neighbours: 0
+named pictures of D12 to D14 (D16_named_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 206; failures: 0
+   planar pictures: 98; value above 1 with the first picture alone: 3 (largest 1.236068); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 3, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 10; of these with value above 1: 9; of these without two adjacent vertices with two neighbours each: 9
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 9; pictures with no vertex with two neighbours: 0
+stored pictures of D4 to D6 (D16_stored_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 504; failures: 0
+   planar pictures: 170; value above 1 with the first picture alone: 0 (largest 1.000000); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 0, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 164; of these with value above 1: 106; of these without two adjacent vertices with two neighbours each: 106
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 80; pictures with no vertex with two neighbours: 0
+pictures of D16_primal_tight_pictures.txt with one more edge of H at every tree edge with two neighbours (D16_broken_pair_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 61182; failures: 0
+   planar pictures: 1189; value above 1 with the first picture alone: 58 (largest 1.236068); with both pictures: 0 (largest 0.854102)
+   planar pictures in which every place is in case S1: first picture 1032, both pictures 1
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 58804; of these with value above 1: 27428; of these without two adjacent vertices with two neighbours each: 25098
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 0.854102); not planar 0; pictures with no vertex with two neighbours: 0
+TOTAL: checked 11833661; failures 0; planar 3771456; above 1 with the first picture alone 5071, of these without such a pair of vertices 0; above 1 with both pictures 0; every place S1 in the first picture 6126, in both 22; not planar 4290749, of these above 1: 31545, of these without such a pair 29201
+TOTAL: pictures without a good step at a vertex with two neighbours: planar 0; not planar 3202; pictures with no vertex with two neighbours: 0
+
+TERMS AS THE PROOF NAMES THEM, NOT REDUCED
+all pictures with 4 to 8 points (5 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 1204677; failures: 0
+   planar pictures: 107320; value above 1 with the first picture alone: 0 (largest 1.000000); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 0, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 990037; of these with value above 1: 606; of these without two adjacent vertices with two neighbours each: 605
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 20; pictures with no vertex with two neighbours: 0
+all pictures with 9 points, 46 of the 47 trees (not the star) (46 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 3226633; failures: 0
+   planar pictures: 206133; value above 1 with the first picture alone: 12 (largest 1.236068); with both pictures: 12 (largest 1.236068)
+   planar pictures in which every place is in case S1: first picture 36, both pictures 12
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 12
+   pictures that are not planar: 2814367; of these with value above 1: 9734; of these without two adjacent vertices with two neighbours each: 9344
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 188; pictures with no vertex with two neighbours: 0
+random pictures (modes random, planted, rich; seeds 2 and 3) (6 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 7330159; failures: 0
+   planar pictures: 3451396; value above 1 with the first picture alone: 10 (largest 1.236068); with both pictures: 8 (largest 1.236068)
+   planar pictures in which every place is in case S1: first picture 24, both pictures 9
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 8
+   pictures that are not planar: 427367; of these with value above 1: 3894; of these without two adjacent vertices with two neighbours each: 3677
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 2905; pictures with no vertex with two neighbours: 0
+pictures of D12c with value above 0.97 at some weights (D16_hard_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 300; failures: 0
+   planar pictures: 150; value above 1 with the first picture alone: 13 (largest 1.236068); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 31, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 0; of these with value above 1: 0; of these without two adjacent vertices with two neighbours each: 0
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 0; pictures with no vertex with two neighbours: 0
+5,000 pictures found by the walk with the first picture alone (D16_primal_tight_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 10000; failures: 0
+   planar pictures: 5000; value above 1 with the first picture alone: 5000 (largest 1.236068); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 5000, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 0; of these with value above 1: 0; of these without two adjacent vertices with two neighbours each: 0
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 0.618034); not planar 0; pictures with no vertex with two neighbours: 0
+named pictures of D12 to D14 (D16_named_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 206; failures: 0
+   planar pictures: 98; value above 1 with the first picture alone: 3 (largest 1.236068); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 3, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 10; of these with value above 1: 9; of these without two adjacent vertices with two neighbours each: 9
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 9; pictures with no vertex with two neighbours: 0
+stored pictures of D4 to D6 (D16_stored_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 504; failures: 0
+   planar pictures: 170; value above 1 with the first picture alone: 0 (largest 1.000000); with both pictures: 0 (largest 1.000000)
+   planar pictures in which every place is in case S1: first picture 0, both pictures 0
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 0
+   pictures that are not planar: 164; of these with value above 1: 106; of these without two adjacent vertices with two neighbours each: 106
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 1.000000); not planar 80; pictures with no vertex with two neighbours: 0
+pictures of D16_primal_tight_pictures.txt with one more edge of H at every tree edge with two neighbours (D16_broken_pair_pictures.txt) (1 files)
+   reduced connected pictures checked by the case analysis (both pictures of a planar one are counted): 61182; failures: 0
+   planar pictures: 1189; value above 1 with the first picture alone: 837 (largest 1.236068); with both pictures: 1 (largest 1.236068)
+   planar pictures in which every place is in case S1: first picture 1032, both pictures 1
+   planar pictures of value above 1 with the first picture alone that have no two adjacent vertices with two neighbours each: 1
+   pictures that are not planar: 58804; of these with value above 1: 32606; of these without two adjacent vertices with two neighbours each: 25217
+   pictures without a good step at a vertex with two neighbours (test on the bipartite graph alone): planar 0 (largest value of the best step 0.854102); not planar 0; pictures with no vertex with two neighbours: 0
+TOTAL: checked 11833661; failures 0; planar 3771456; above 1 with the first picture alone 5875, of these without such a pair of vertices 21; above 1 with both pictures 21; every place S1 in the first picture 6126, in both 22; not planar 4290749, of these above 1: 46955, of these without such a pair 38958
+TOTAL: pictures without a good step at a vertex with two neighbours: planar 0; not planar 3202; pictures with no vertex with two neighbours: 0
+
+WALKS
+D16_out/walk_both_seed11.out: pictures evaluated 1483163; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_both_seed12.out: pictures evaluated 1470643; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_both_seed13.out: pictures evaluated 1461978; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_both_seed14.out: pictures evaluated 1499047; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_both_seed15.out: pictures evaluated 1446109; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_both_seed21.out: pictures evaluated 1943982; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_both_seed22.out: pictures evaluated 1957726; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_both_seed23.out: pictures evaluated 1972148; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_first_seed11.out: pictures evaluated 709630; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_first_seed12.out: pictures evaluated 652872; of value above 1: 33465 (different ones written 5000); largest value 1.236068
+D16_out/walk_nopair_seed51.out: pictures evaluated 510813; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_nopair_seed52.out: pictures evaluated 500791; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_nopair_seed53.out: pictures evaluated 503361; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_nopair_seed54.out: pictures evaluated 501972; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_nopair_seed55.out: pictures evaluated 720529; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_nopair_seed56.out: pictures evaluated 697433; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_nopair_seed57.out: pictures evaluated 539547; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_pair_seed31.out: pictures evaluated 714021; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_pair_seed32.out: pictures evaluated 690295; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_pair_seed33.out: pictures evaluated 715724; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_pair_seed41.out: pictures evaluated 702880; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_pair_seed42.out: pictures evaluated 705539; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_pair_seed43.out: pictures evaluated 686220; of value above 1: 0 (different ones written 0); largest value 1.000000
+D16_out/walk_pair_seed44.out: pictures evaluated 695543; of value above 1: 0 (different ones written 0); largest value 1.000000
+
+output files of D16_mc read: 200; files without the line "FAILURES: 0": 0

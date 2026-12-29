@@ -1,0 +1,4 @@
+BDwhitehead components 4 crossings 30 all linking numbers 0: True | order 2 |leading coefficient| 1536 | nullity at random points [3, 3, 3]
+   arcs 30 crossings per component [26, 4, 20, 4] grid points 14175 largest rank 26 => multivariable nullity >= 3 (exact), maximal value 3 ; seconds 5
+fuse3Wh10 components 3 crossings 30 all linking numbers 0: True | order 1 |leading coefficient| 384 | nullity at random points [2, 2, 2]
+   arcs 30 crossings per component [30, 4, 20] grid points 3255 largest rank 27 => multivariable nullity >= 2 (exact), maximal value 2 ; seconds 1

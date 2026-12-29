@@ -1,0 +1,186 @@
+C_40_crossings | strands 5 | crossings 40 | components 5 | H_1 of the double cover: Z^4 + torsion [] | d 4
+   (1) braid code : lowest power of s 36 | c_0..c_8 = [0, 0, 240, -2280, 11121, -35844, 84108, -150936, 212982] | k 9 | level 4 | ok
+       V(1) = 16   coefficients of s^(-e0) V in powers of t: [1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 4, 0, 4, 0, 0, 0, 0, 5]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+Chen_link | strands 5 | crossings 20 | components 5 | H_1 of the double cover: Z^0 + torsion [6, 6, 6, 6] | d 4
+   (1) braid code : lowest power of s -12 | c_0..c_8 = [1296, -8208, 24324, -43284, 48003, -26922, -10125, 39248, -45524] | k 7 | level 4 | ok
+       V(1) = 16   coefficients of s^(-e0) V in powers of t: [1, -8, 32, -78, 136, -186, 221, -218, 193, -140, 81, -26, 0, 14, -8, 2]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+K24 | strands 5 | crossings 24 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 9] | d 4
+   (1) braid code : lowest power of s -2 | c_0..c_8 = [243, -3483, 18213, -54678, 110580, -162331, 179726, -152906, 100538] | k 5 | level 4 | ok
+       modulo 3: lowest power of t -1  coefficients 210211222112221
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-1, 7, -21, 38, -44, 37, -13, -22, 53, -77, 88, -76, 53, -28, 7]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+K_plus | strands 5 | crossings 52 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 3] | d 4
+   (1) braid code : lowest power of s 48 | c_0..c_8 = [81, -1512, 14856, -99324, 501492, -2010680, 6580448, -17889322, 40912260] | k 5 | level 4 | ok
+       modulo 3: lowest power of t 24  coefficients 10101000000000202002002011021
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 3, -6, 8, -12, 8, -6, 3, 2, -3, 0, 2, -6, 10, -8, 6, -4, 1]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+K_minus | strands 5 | crossings 52 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 3] | d 4
+   (1) braid code : lowest power of s 36 | c_0..c_8 = [81, -1782, 17583, -105438, 440103, -1377633, 3386746, -6742782, 11106158] | k 6 | level 4 | ok
+       modulo 3: lowest power of t 18  coefficients 1010100010101101222211211
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [1, 0, 1, 0, 1, 0, 0, 0, -2, 3, -8, 12, -11, 10, -3, -8, 14, -22, 26, -22, 16, -11, 5, -2, 1]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+Borromean | strands 3 | crossings 6 | components 3 | H_1 of the double cover: Z^0 + torsion [4, 4] | d 0
+   (1) braid code : lowest power of s -6 | c_0..c_8 = [-16, 48, -71, 62, -32, 9, -1] | k 0 | level 0 | ok
+       V(1) = 4   coefficients of s^(-e0) V in powers of t: [-1, 3, -2, 4, -2, 3, -1]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+Borromean_2parallel | strands 6 | crossings 24 | components 6 | H_1 of the double cover: Z^5 + torsion [] | d 5
+   (1) braid code : lowest power of s -19 | c_0..c_8 = [0, 0, 0, -384, 3072, -13183, 38521, -83043, 137261] | k 5 | level 5 | ok
+       V(1) = -32   coefficients of s^(-e0) V in powers of t: [-1, 3, 0, -4, 3, -1, -3, 0, -4, -9, -9, -4, 0, -3, -1, 3, -4, 0, 3, -1]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+C_and_unknot | strands 6 | crossings 40 | components 6 | H_1 of the double cover: Z^5 + torsion [] | d 5
+   (1) braid code : lowest power of s 35 | c_0..c_8 = [0, 0, 0, -240, 2280, -11121, 35844, -84108, 150936] | k 10 | level 5 | ok
+       V(1) = -32   coefficients of s^(-e0) V in powers of t: [-1, -1, -1, -1, -1, -1, 0, 0, 0, 0, 0, -4, -4, -4, -4, 0, 0, 0, -5, -5]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+KNOT_1 | strands 5 | crossings 26 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 15] | d 4
+   (1) braid code : lowest power of s -12 | c_0..c_8 = [405, -5022, 24396, -69969, 137592, -199320, 221108, -191907, 131733] | k 6 | level 4 | ok
+       modulo 3: lowest power of t -3  coefficients 1002001
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-3, 15, -33, 46, -45, 24, 14, -54, 90, -113, 111, -90, 60, -27, 9, -3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+KNOT_4 | strands 5 | crossings 24 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 9] | d 4
+   (1) braid code : lowest power of s -28 | c_0..c_8 = [-243, 1890, -6630, 14367, -21561, 23591, -19240, 11741, -5299] | k 5 | level 4 | ok
+       modulo 3: lowest power of t -11  coefficients 210002122
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [3, -6, 3, 2, -14, 30, -39, 45, -46, 37, -25, 14, -3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+KNOT_9 | strands 5 | crossings 24 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 45] | d 4
+   (1) braid code : lowest power of s -18 | c_0..c_8 = [1215, -7263, 21252, -39786, 52518, -51051, 37203, -20351, 8245] | k 7 | level 4 | ok
+       modulo 3: lowest power of t -7  coefficients 2102201101
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [3, -21, 56, -101, 150, -184, 194, -183, 148, -98, 54, -20, 3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+KNOT_11 | strands 5 | crossings 26 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 111] | d 4
+   (1) braid code : lowest power of s -22 | c_0..c_8 = [-2997, 21519, -76452, 177009, -296922, 380532, -383669, 309144, -200305] | k 6 | level 4 | ok
+       modulo 3: lowest power of t -10  coefficients 20021012011
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-3, 20, -66, 141, -238, 337, -408, 439, -421, 354, -260, 166, -87, 39, -15, 3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+KNOT_12 | strands 5 | crossings 26 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 39] | d 4
+   (1) braid code : lowest power of s 0 | c_0..c_8 = [1053, -26136, 178887, -670611, 1678941, -3072908, 4318151, -4794499, 4278417] | k 5 | level 4 | ok
+       modulo 3: lowest power of t 8  coefficients 10220022112
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-3, 24, -90, 216, -363, 465, -456, 309, -59, -228, 482, -628, 630, -510, 326, -160, 58, -14, 2]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+KNOT_14 | strands 5 | crossings 24 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 117] | d 4
+   (1) braid code : lowest power of s -26 | c_0..c_8 = [3159, -21411, 70644, -149244, 223734, -249821, 212671, -139163, 69749] | k 5 | level 4 | ok
+       modulo 3: lowest power of t -11  coefficients 12021221212
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [3, -21, 76, -172, 288, -403, 478, -493, 452, -356, 236, -125, 47, -9]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+KNOT_19 | strands 5 | crossings 24 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 9] | d 4
+   (1) braid code : lowest power of s -26 | c_0..c_8 = [243, -1863, 6087, -11490, 13323, -8081, -1610, 9071, -10390] | k 5 | level 4 | ok
+       modulo 3: lowest power of t -9  coefficients 10202010121
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-3, 9, -9, 0, 13, -33, 47, -51, 53, -42, 25, -9, -2, 5, -2]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+KNOT_21 | strands 5 | crossings 24 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 21] | d 4
+   (1) braid code : lowest power of s -18 | c_0..c_8 = [567, -4671, 17862, -42624, 71109, -87551, 81687, -58336, 31807] | k 5 | level 4 | ok
+       modulo 3: lowest power of t -9  coefficients 22211001112
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-1, 5, -7, -2, 19, -45, 75, -92, 100, -95, 74, -48, 24, -6]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+trefoil | strands 2 | crossings 3 | components 1 | H_1 of the double cover: Z^0 + torsion [3] | d 1
+   (1) braid code : lowest power of s 2 | c_0..c_8 = [3, -5, 4, -1] | k 1 | level 1 | ok
+       modulo 3: lowest power of t 1  coefficients 1012
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [1, 0, 1, -1]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+T8_8 | strands 8 | crossings 56 | components 8 | H_1 of the double cover: Z^6 + torsion [2] | d 6
+   (1) braid code : lowest power of s 49 | c_0..c_8 = [0, 0, 0, -1680, 20160, -122192, 490208, -1447292, 3323288] | k 5 | level 5 | VIOLATION
+       V(1) = -128   coefficients of s^(-e0) V in powers of t: [-1, 0, -1, 0, -1, 0, -1, 0, -1, -6, -1, -6, -1, -6, -1, -6, -14, -6, -14, -6, -14, -14, -14, -14]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+knot_61_crossings | strands 8 | crossings 61 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 3, 3, 15] | d 6
+   (1) braid code : lowest power of s 46 | c_0..c_8 = [-3645, 89181, -1038987, 7703934, -40997610, 167351261, -546575723, 1470284195, -3326250742] | k 5 | level 5 | VIOLATION
+       modulo 3: lowest power of t 23  coefficients 101010000202121122101100021222012
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [1, 0, 1, 0, 1, 0, -3, 6, -15, 23, -21, 14, 13, -61, 118, -176, 200, -151, 25, 159, -377, 565, -678, 705, -633, 491, -338, 200, -100, 44, -15, 4, -1]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+link_52_crossings | strands 8 | crossings 52 | components 4 | H_1 of the double cover: Z^3 + torsion [3, 3, 15] | d 6
+   (1) braid code : lowest power of s 37 | c_0..c_8 = [0, 0, 0, -753, 7776, -41756, 152216, -416894, 902410] | k 5 | level 5 | VIOLATION
+       V(1) = -8   coefficients of s^(-e0) V in powers of t: [-1, 0, -1, 0, -1, 0, 3, 0, 3, -2, -3, -2, 0, 3, 0, -1, -3, -1, 1, 5, 1, -3, -3, -3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+T7_14 | strands 7 | crossings 84 | components 7 | H_1 of the double cover: Z^6 + torsion [] | d 6
+   (1) braid code : lowest power of s 78 | c_0..c_8 = [0, 0, 0, 6720, -122640, 1150772, -7275449, 34480538, -129630826] | k 5 | level 5 | VIOLATION
+       V(1) = 64   coefficients of s^(-e0) V in powers of t: [1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 6, 0, 6, 0, 0, 0, 0, 0, 0, 14, 0, 14, 0, 0, 0, 0, 14]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+T3_3_3parallel | strands 9 | crossings 54 | components 9 | H_1 of the double cover: Z^6 + torsion [2, 2] | d 6
+   (1) braid code : lowest power of s 46 | c_0..c_8 = [0, 0, 0, 768, -7200, 30832, -61396, -67022, 971133] | k 5 | level 5 | VIOLATION
+       V(1) = 256   coefficients of s^(-e0) V in powers of t: [1, 0, 1, 0, 1, 0, 1, 6, 1, 6, 2, 6, 14, 6, 14, 20, 14, 20, 27, 28, 27, 12, 15, 12, 4, 12, 4, 0, 2]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+knot_77_crossings | strands 8 | crossings 77 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 3, 3, 33] | d 6
+   (1) braid code : lowest power of s 70 | c_0..c_8 = [8019, -234495, 3407751, -32655864, 231354189, -1289035780, 5870374900, -22431544012, 73289206749] | k 5 | level 5 | VIOLATION
+       modulo 3: lowest power of t 35  coefficients 101010101212020201022210212022220122010212
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [1, 0, 1, 0, 1, 0, 1, 0, 1, -1, 7, -13, 18, -25, 24, -25, 24, -26, 36, -67, 113, -178, 241, -282, 308, -326, 350, -402, 497, -604, 710, -784, 777, -701, 569, -406, 258, -143, 66, -25, 7, -1]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+T6_6_core | strands 7 | crossings 54 | components 7 | H_1 of the double cover: Z^5 + torsion [6] | d 6
+   (1) braid code : lowest power of s -26 | c_0..c_8 = [0, 0, 0, 1320, -15120, 88016, -341036, 977630, -2190550] | k 5 | level 5 | VIOLATION
+       V(1) = 64   coefficients of s^(-e0) V in powers of t: [1, 0, 1, 0, 1, 0, 0, 0, 0, 5, 0, 5, 0, 1, 0, 1, 9, 1, 5, 1, 5, 9, 10, 9]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+T8_8_two_cubes | strands 8 | crossings 62 | components 6 | H_1 of the double cover: Z^4 + torsion [3, 6] | d 6
+   (1) braid code : lowest power of s 49 | c_0..c_8 = [0, 0, 0, -1572, 19260, -120986, 510542, -1609484, 4008073] | k 5 | level 5 | VIOLATION
+       V(1) = -32   coefficients of s^(-e0) V in powers of t: [-1, 0, -1, 0, -1, 0, 0, 0, 0, -4, 0, -4, 1, -1, 1, -1, -6, -1, -4, 2, -4, -5, -7, -5, 3, 3, 3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+T7_7_core | strands 8 | crossings 84 | components 8 | H_1 of the double cover: Z^6 + torsion [6] | d 7
+   (1) braid code : lowest power of s 77 | c_0..c_8 = [0, 0, 0, -5040, 82320, -682416, 3751616, -15133236, 46942372] | k 6 | level 6 | VIOLATION
+       V(1) = -128   coefficients of s^(-e0) V in powers of t: [-1, 0, -1, 0, -1, 0, -1, 0, -1, 1, -1, -5, -1, -5, -1, -5, -1, -5, 5, -5, -9, -5, -9, -5, -9, 8, -9, -6, -9, -6, -1, -6, 0, -20, -14]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+T6_6 | strands 6 | crossings 30 | components 6 | H_1 of the double cover: Z^4 + torsion [2] | d 4
+   (1) braid code : lowest power of s 25 | c_0..c_8 = [0, 0, -120, 840, -2952, 6700, -10798, 12916, -11692] | k 5 | level 4 | ok
+       V(1) = -32   coefficients of s^(-e0) V in powers of t: [-1, 0, -1, 0, -1, 0, -1, -4, -1, -4, -1, -4, -5, -4, -5]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_3 | strands 5 | crossings 22 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 15, 15] | d 4
+   (1) braid code : lowest power of s -16 | c_0..c_8 = [2025, -20736, 100314, -307620, 672379, -1112973, 1444621, -1500985, 1262911] | k 4 | level 4 | ok
+       modulo 3: lowest power of t -8  coefficients 221002111
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-1, 5, -11, 15, -6, -31, 91, -170, 253, -306, 327, -306, 246, -171, 99, -45, 15, -3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_8 | strands 5 | crossings 22 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 3] | d 4
+   (1) braid code : lowest power of s -34 | c_0..c_8 = [-81, 1377, -7164, 21000, -41440, 59560, -64883, 54644, -35821] | k 4 | level 4 | ok
+       modulo 3: lowest power of t -14  coefficients 2122021201
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [3, -9, 15, -22, 22, -13, 2, 12, -28, 34, -34, 30, -17, 9, -3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_5 | strands 5 | crossings 22 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 27] | d 4
+   (1) braid code : lowest power of s -22 | c_0..c_8 = [-729, 4779, -15561, 32835, -49619, 56308, -49097, 33159, -17284] | k 4 | level 4 | ok
+       modulo 3: lowest power of t -10  coefficients 2022201211
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-3, 11, -24, 47, -73, 92, -108, 109, -94, 76, -50, 27, -12, 3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_7 | strands 5 | crossings 28 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 405] | d 4
+   (1) braid code : lowest power of s 8 | c_0..c_8 = [-10935, 127764, -711048, 2527278, -6458928, 12637522, -19652434, 24871669, -26008540] | k 5 | level 4 | ok
+       modulo 3: lowest power of t 4  coefficients 1102022221
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [1, -8, 30, -58, 72, -25, -130, 407, -775, 1168, -1488, 1650, -1620, 1404, -1071, 714, -408, 195, -75, 21, -3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_13 | strands 5 | crossings 24 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 9] | d 4
+   (1) braid code : lowest power of s -26 | c_0..c_8 = [243, 81, -6561, 29640, -74153, 126656, -159653, 154057, -115750] | k 4 | level 4 | ok
+       modulo 3: lowest power of t -11  coefficients 11001222202
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [3, -15, 34, -59, 81, -87, 76, -52, 17, 17, -37, 48, -40, 24, -12, 3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_15 | strands 5 | crossings 28 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 177] | d 4
+   (1) braid code : lowest power of s -4 | c_0..c_8 = [-4779, 39798, -164994, 448767, -892095, 1370632, -1682023, 1682983, -1390999] | k 5 | level 4 | ok
+       modulo 3: lowest power of t 6  coefficients 12201011122
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-3, 18, -57, 126, -228, 357, -486, 591, -644, 629, -553, 438, -305, 186, -98, 40, -14, 5, -1]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_18 | strands 5 | crossings 24 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 45] | d 4
+   (1) braid code : lowest power of s -28 | c_0..c_8 = [-1215, 10530, -43749, 115872, -218575, 310382, -341889, 296687, -203973] | k 4 | level 4 | ok
+       modulo 3: lowest power of t -14  coefficients 11221222012
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [1, -2, -1, 11, -35, 74, -118, 158, -186, 187, -166, 132, -84, 45, -18, 3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_22 | strands 5 | crossings 28 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 201] | d 4
+   (1) braid code : lowest power of s -16 | c_0..c_8 = [-5427, 39528, -133161, 263871, -306897, 113071, 316421, -769032, 987479] | k 5 | level 4 | ok
+       modulo 3: lowest power of t -8  coefficients 22001211202
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-1, 11, -51, 147, -317, 542, -758, 901, -925, 819, -616, 372, -144, -9, 69, -63, 30, -6]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_24 | strands 5 | crossings 28 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 45, 45] | d 4
+   (1) braid code : lowest power of s -12 | c_0..c_8 = [18225, -154062, 637419, -1705638, 3291429, -4842203, 5604622, -5198117, 3901606] | k 5 | level 4 | ok
+       modulo 3: lowest power of t -6  coefficients 20212000111
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [5, -36, 131, -344, 722, -1245, 1821, -2316, 2596, -2585, 2293, -1791, 1209, -687, 312, -105, 24, -3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_25 | strands 5 | crossings 28 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 177] | d 4
+   (1) braid code : lowest power of s -46 | c_0..c_8 = [4779, -87885, 611214, -2475375, 6855771, -14070096, 22401206, -28450858, 29324551] | k 6 | level 4 | ok
+       modulo 3: lowest power of t -23  coefficients 12112221121
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-2, 17, -74, 211, -436, 692, -862, 817, -494, -55, 697, -1263, 1593, -1620, 1368, -951, 534, -228, 66, -9]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+POWER_18 | strands 7 | crossings 34 | components 1 | H_1 of the double cover: Z^0 + torsion [35] | d 0
+   (1) braid code : lowest power of s 10 | c_0..c_8 = [35, 103, -1146, 3793, -7459, 10125, -10068, 7524, -4254] | k 0 | level 0 | ok
+       modulo 3: lowest power of t 18  coefficients 1
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [3, -6, 12, -15, 15, -12, 6, 0, -6, 9, -9, 6, -3, 1]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+Chen_link_and_unknot | strands 6 | crossings 20 | components 6 | H_1 of the double cover: Z^1 + torsion [6, 6, 6, 6] | d 5
+   (1) braid code : lowest power of s -13 | c_0..c_8 = [0, -1296, 8208, -24324, 43284, -48003, 26922, 10125, -39248] | k 8 | level 5 | ok
+       V(1) = -32   coefficients of s^(-e0) V in powers of t: [-1, 7, -24, 46, -58, 50, -35, -3, 25, -53, 59, -55, 26, -14, -6, 6, -2]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True
+LATER_26 | strands 5 | crossings 24 | components 1 | H_1 of the double cover: Z^0 + torsion [3, 3, 3, 243] | d 4
+   (1) braid code : lowest power of s 14 | c_0..c_8 = [-6561, 54513, -224244, 602694, -1179428, 1776381, -2125600, 2058860, -1630922] | k 4 | level 4 | ok
+       modulo 3: lowest power of t 13  coefficients 20101210102
+       V(1) = 1   coefficients of s^(-e0) V in powers of t: [-3, 21, -66, 162, -309, 492, -682, 831, -902, 882, -770, 596, -410, 243, -122, 51, -16, 3]
+   (2) libhomfly  : Jones polynomial from the HOMFLY polynomial equal to (1) or to its mirror image: True

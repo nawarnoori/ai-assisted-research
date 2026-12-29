@@ -1,0 +1,24 @@
+\section{Forests}\label{sec:forests}
+
+In this section we prove Theorem~\ref{thm:forests}. That the number of forests with a given number of components is a sum, with signs, of principal minors of the Laplacian is due to Liu and Chow \cite{LiuChow}. Myrvold \cite{Myrvold} gave a simpler proof. The next lemma is a special case of formula~(12) of Caracciolo, Jacobsen, Saleur, Sokal and Sportiello \cite{Caracciolo}: in the notation of that paper, take $t_\Gamma=1$ for single vertices other than $0$, $t_\Gamma=-1$ for single edges that are not loops and do not touch $0$, a variable $t_\Gamma=z$ for the vertex $0$, and $t_\Gamma=0$ otherwise. Then compare the coefficients of $z$ in the terms that belong to forests with $c+1$ components. We include the proof because it is short.
+
+\begin{lemma}\label{lem:forests}
+Let $G$ be connected with weights in a commutative ring and a root $0$. Then
+\begin{equation}\label{eq:forests}
+N[c,0]=\sum_{|I|+|J|=c}(-1)^{|J|}\,w^J\det L(I,J).
+\end{equation}
+Here $I$ runs over sets of vertices different from $0$, and $J$ over sets of edges that are not loops and do not touch $0$, such that the edges in $J$ are pairwise disjoint and disjoint from $I$. The matrix $L(I,J)$ arises from $L$ by leaving out the rows and columns of the vertices in $I$ and of the ends of the edges in $J$.
+\end{lemma}
+\begin{proof}
+Let $V(J)$ be the set of the ends of the edges in $J$. By the matrix-tree theorem for principal minors, which is an identity of polynomials in the weights with integer coefficients and so holds over every commutative ring, $\det L(I,J)$ is the weighted number of spanning forests in which each component contains exactly one of the vertices in $\{0\}\cup I\cup V(J)$. Such a forest contains no edge of $J$ and no edge parallel to one, because these edges join two of the chosen vertices. We add the edges of $J$ to the forest. The result is a spanning forest with $1+|I|+|J|=c+1$ components, in which each component that does not contain $0$ carries exactly one mark: a vertex, from $I$, or an edge, from $J$. Conversely, let a forest with $c+1$ components and such marks be given. The marks are disjoint, because they lie in different components, and marked edges are not loops. We remove the marked edges and get back the first forest. So the right side of \eqref{eq:forests} is a sum over the spanning forests with $c+1$ components. The forest with the edge set $A$ contributes $w^A$ times the product, over its $c$ components without $0$, of the number of vertices minus the number of edges. Each of these differences is $1$.
+\end{proof}
+
+The loops must be left out. For example, let $G$ have the vertices $0$ and $1$, one edge between them and one loop at $1$. Then $N[1,0]=1$, but a marked loop would contribute $-1$ to the sum.
+
+\begin{proof}[Proof of Theorem~\ref{thm:forests}]
+By Section~\ref{sec:disconnected} we may assume that $G$ is connected. In \eqref{eq:forests} at most $|I|+2|J|\le2c$ rows and the same columns of $L$ are left out. So each determinant is a minor of $L$ of size at least $r-2c$, and it lies in $\Delta_{r-2c}(L)=\Fitt_{2c}(K)$.
+\end{proof}
+
+\begin{remark}\label{rem:rooted}
+Let $G$ be connected with integer weights. There is a simpler relative for \emph{rooted} forests, that is, forests in which one vertex is chosen in each component. The weighted number of rooted spanning forests with $c+1$ components is the sum of the principal minors of the full Laplacian in which $c+1$ rows and columns are left out, one minor for each choice of the roots. These minors have the size $r-c$. The full Laplacian of a connected graph has the invariant factors $h_1,\dots,h_r,0$. So the number lies in $\Fitt_c(K)$. The formula is Kirchhoff's theorem for the graph with one additional vertex that is joined to all others.
+\end{remark}

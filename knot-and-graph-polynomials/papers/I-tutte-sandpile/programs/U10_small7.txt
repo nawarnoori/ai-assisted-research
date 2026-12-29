@@ -1,0 +1,17 @@
+reducible: K4 Yes K5 Yes K33 Yes K6 No Petersen No K7 No
+N table agrees with brute force on 400 random multigraphs
+reducible: by b [336, 318, 154, 25, 3, 0, 0, 0, 0]
+   Theorem B fails [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   LV property fails [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   2^(b-j)|c_j fails [0, 0, 0, 0, 0, 0, 0, 0, 0]
+not reducible: by b [3, 2, 5, 4, 3, 0, 0, 0, 0]
+   Theorem B fails [0, 0, 0, 0, 3, 0, 0, 0, 0]
+   LV property fails [0, 0, 0, 0, 3, 0, 0, 0, 0]
+   2^(b-j)|c_j fails [0, 0, 0, 0, 3, 0, 0, 0, 0]
+undecided: by b [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   Theorem B fails [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   LV property fails [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   2^(b-j)|c_j fails [0, 0, 0, 0, 0, 0, 0, 0, 0]
+[]
+LV property holds but Theorem B fails: 0 graphs
+failures with fewest edges: [(15, "FFzfw", true), (15, "FFzvg", true), (16, "FTm~w", true)]

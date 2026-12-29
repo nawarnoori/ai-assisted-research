@@ -1,0 +1,1 @@
+finished: strands 4 all words up to length 12 ; words tested 31622992 , of order at least 2 (any nullity) 162572

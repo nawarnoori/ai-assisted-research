@@ -1,0 +1,9 @@
+$ python3 U5_wheels.py
+(a),(e) moves checked on 200 weighted graphs
+(b) operator identity ok
+(c) trace identity with explicit sign (-1)^(n-1+S-r) on 300 closed braids; (d) cokernels equal on the same, more than one factor in 51
+wheel 4 K [3, 15] trees 45 f_1 104 p 3 d 2 f_1 mod p 2
+wheel 5 K [11, 11] trees 121 f_1 340 p 11 d 2 f_1 mod p 10
+wheel 8 K [21, 105] trees 2205 f_1 9760 p 7 d 2 f_1 mod p 2
+wheel 10 K [55, 275] trees 15125 f_1 83620 p 5 d 2 f_1 mod p 0
+exit 0

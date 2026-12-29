@@ -1,0 +1,114 @@
+\section{Determinants, and the end of the proof for planar graphs}\label{sec:determinants}
+
+We keep the drawing of $G$, the numbers $\mu$ and $\delta$ and the product $\mathcal T$ of Section~\ref{sec:drawing}.
+
+\subsection{The operator of an edge}
+For an edge $e$ in position $i$ we define a linear map on $P_n$ by
+\begin{equation}\label{eq:ae}
+a_e(y)=y+w_e\,\theta_i(y)\,\omega_i .
+\end{equation}
+For a set $I\subset\{1,\dots,n\}$ let $\kappa_I\colon P_n\to P_n$ be the map that sends $\eps_k$ to $0$ for $k\in I$ and fixes the other $\eps_k$.
+
+\begin{lemma}\label{lem:factor}
+With $\Pi_i=1-\ext(\kappa_{\{i\}})-\ext(\kappa_{\{i+1\}})+\ext(\kappa_{\{i,i+1\}})$ we have
+\[
+1+w_e\Theta_i=\ext(a_e)\Bigl(1-\frac{x\,w_e}{1+x\,w_e}\,\Pi_i\Bigr).
+\]
+\end{lemma}
+\begin{proof}
+Note that $1+xw_e$ is a unit of $\Rx$ for every $w_e\in\Rx$; this is why no condition on the weights is needed. We have $\Theta_i(z)=\omega_i\wedge\ext(\sigma_i\pi_i)\,\iota_{\theta_i}(z)$ and $\sigma_i\pi_i=\kappa_{\{i,i+1\}}$. Each operator in the lemma commutes with $z\mapsto\eps_k\wedge z$ for $k\ne i,i+1$. For $\Theta_i$ this holds because two signs cancel, one from the contraction and one from the exchange of $\omega_i$ and $\eps_k$. So it is enough to compare both sides on $1$, $\eps_i$, $\eps_{i+1}$ and $\eps_i\wedge\eps_{i+1}$. The operator $\Pi_i$ is the projection onto the products that contain both $\eps_i$ and $\eps_{i+1}$. On $1$ both sides are the identity. For $f=\eps_i$ or $f=\eps_{i+1}$ we get $\Theta_i(f)=\theta_i(f)\omega_i$, and both sides give $a_e(f)$. On $\eps_i\wedge\eps_{i+1}$ the contraction gives $t\,\eps_{i+1}-\eps_i$, which $\kappa_{\{i,i+1\}}$ sends to $0$. So the left side is the identity there. The right side multiplies by the determinant of $a_e$ on the span of $\eps_i$ and $\eps_{i+1}$, which is $1+w_e\theta_i(\omega_i)=1+xw_e$, and by $1-\frac{xw_e}{1+xw_e}$. The product is $1$.
+\end{proof}
+
+So the operator of an edge is the map induced by a matrix, up to a correction that has a factor $x$ and involves two basis vectors.
+
+\subsection{Products of cups, caps and induced maps}
+We consider finite sequences of maps of the following three kinds, which can be composed and lead from $\ext P_1$ to $\ext P_1$: cups $C_i$, caps $B_l$, and maps $\ext(a)$ for linear maps $a\colon P_n\to P_{n'}$. We allow $n\ne n'$. The cup $C_i$ consists of the linear map $\sigma_i$ and of the vector $\omega_i$; the cap $B_l$ consists of the form $\theta_l$ and of the linear map $\pi_l$. Suppose that the sequence has $\mu$ cups and $\mu$ caps. We number the caps by $\nu=1,\dots,\mu$ and the cups by $\lambda=1,\dots,\mu$, from below. We define a square matrix $M$ of size $\mu$ over $\Rx$: if the cup $\lambda$ comes before the cap $\nu$, then
+\[
+M_{\nu\lambda}=\theta(g(\omega)),
+\]
+where $\omega$ is the vector of the cup, $\theta$ is the form of the cap, and $g$ is the product of all linear maps between them, that is, the maps $a$ and the maps $\sigma$ and $\pi$ of the cups and caps between them. If the cup $\lambda$ comes after the cap $\nu$, then $M_{\nu\lambda}=0$.
+
+\begin{lemma}\label{lem:determinant}
+Let $\mathcal S$ be the product of such a sequence. Then $\langle\mathcal S\rangle=\eta\det M$ with a sign $\eta\in\{1,-1\}$ that depends only on the order of the cups and caps.
+\end{lemma}
+\begin{proof}
+Let $\varsigma_\lambda$ be the number of caps before the $\lambda$-th cup, and $\varsigma=\varsigma_1+\dots+\varsigma_\mu$. We show the lemma with
+\[
+\eta=(-1)^{\,\varsigma+\mu(\mu-1)/2},
+\]
+by induction on $\mu$. For $\mu=0$ the product is $\ext(g)$ for a linear map $g$, and both sides are $1$. Let $\mu\ge1$. If a cup comes after the last cap, then $\mathcal S(1)$ has no part of degree $0$, and $M$ has a column that is $0$. So both sides are $0$.
+
+Otherwise we move the contraction $\iota_\theta$ of the last cap down to the start. We use $\iota_\theta\ext(a)=\ext(a)\iota_{\theta\circ a}$, the rule \eqref{eq:contraction} at a cup, and $\iota_\theta\iota_{\theta'}=-\iota_{\theta'}\iota_\theta$ at a cap. When the contraction passes the $\lambda$-th cup, \eqref{eq:contraction} gives an additional term. In this term the last cap and the $\lambda$-th cup are replaced by the factor $M_{\mu\lambda}$, and only the linear maps $\pi$ and $\sigma$ of the two remain; they now count as maps of the third kind. When the contraction has arrived at the start, it gives $\iota_\theta(1)=0$. So $\langle\mathcal S\rangle$ is the sum of these terms over $\lambda$. The sign of a term is $-1$ to the number of cups and caps between the two. By the induction hypothesis the rest of the term is, up to a sign, the determinant of the matrix that belongs to the shorter sequence. This matrix is $M$ without the row $\mu$ and the column $\lambda$, because the maps $\pi$ and $\sigma$ have been kept.
+
+It remains to check the signs. Between the $\lambda$-th cup and the last cap there are $\mu-\lambda$ cups and $\mu-1-\varsigma_\lambda$ caps. For the shorter sequence the numbers $\varsigma_{\lambda'}$ of the other cups are the same, so its sign is $(-1)^{\,\varsigma-\varsigma_\lambda+(\mu-1)(\mu-2)/2}$. The product of the two signs is
+\[
+(-1)^{\,(\mu-\lambda)+(\mu-1-\varsigma_\lambda)+\varsigma-\varsigma_\lambda+(\mu-1)(\mu-2)/2}=(-1)^{\,\varsigma+\lambda+1+(\mu-1)(\mu-2)/2}=\eta\,(-1)^{\mu+\lambda},
+\]
+because $\frac{\mu(\mu-1)}2-\frac{(\mu-1)(\mu-2)}2=\mu-1$. So the sum over $\lambda$ is $\eta$ times the expansion of $\det M$ along its last row.
+\end{proof}
+
+\subsection{The coefficients lie in ideals of minors}
+From now on let $M$ be the matrix of Lemma~\ref{lem:determinant} for the cups and caps of the drawing and for the linear maps $a_e$, one for each edge. Let $M_0$ be its value at $x=0$. It is a matrix of size $\mu$ over $R$.
+
+\begin{proposition}\label{prop:bound}
+For every $j\ge0$ the coefficient of $x^j$ in $\langle\mathcal T\rangle$ lies in $\Delta_{\mu-2j}(M_0)$.
+\end{proposition}
+\begin{proof}
+\emph{Step 1: expansion.} Put $w_e^\circ=w_e/(1+xw_e)$. By Lemma~\ref{lem:factor},
+\[
+1+w_e\Theta_i=\ext(a_e)\Bigl[(1-xw_e^\circ)+x\,w_e^\circ\bigl(\ext(\kappa_{\{i\}})+\ext(\kappa_{\{i+1\}})-\ext(\kappa_{\{i,i+1\}})\bigr)\Bigr].
+\]
+We insert this for all edges and multiply out. So $\mathcal T$ is a finite sum of terms $x^kg\,\mathcal S$ with $k\ge0$ and $g\in\Rx$. Here $\mathcal S$ is the product of a sequence as above, which contains the cups, the caps and the maps $\ext(a_e)$ of all edges, and in addition, for $k$ of the edges, one of the maps $\ext(\kappa_I)$ with $|I|\le2$ directly before $\ext(a_e)$.
+
+\emph{Step 2: the additional maps change the matrix by a small rank.} Let $M'$ be the matrix of Lemma~\ref{lem:determinant} for $\mathcal S$. We compare it with $M$. Take out one of the maps $\kappa_I$. An entry can change only if the cup lies below this map and the cap lies above it. For such an entry write the product of the linear maps as $g_2\kappa_Ig_1$, where $g_1$ depends only on the cup and $g_2$ only on the cap. Then
+\[
+\theta(g_2\kappa_Ig_1\omega)=\theta(g_2g_1\omega)-\sum_{k'\in I}\theta(g_2\eps_{k'})\cdot(g_1\omega)_{k'} .
+\]
+So the matrix changes by at most two matrices of the form (column)$\cdot$(row). For $k'\in I$ the column has the entry $\theta(g_2\eps_{k'})$ for the caps above and $0$ for the other caps; the row has the entry $(g_1\omega)_{k'}$ for the cups below and $0$ for the other cups. If we take out the $k$ additional maps one after the other, we see that $M'=M+M_2$, where $M_2$ is a sum of at most $2k$ matrices of the form (column)$\cdot$(row).
+
+\emph{Step 3: the determinant.} All entries of $M$ are power series, and we write $M=M_0+xM_1$. By Lemma~\ref{lem:determinant} we have $\langle\mathcal S\rangle=\pm\det(M_0+xM_1+M_2)$. The determinant is linear in each column. So it is a sum of determinants in which each column is a column of $M_0$, or a column of $xM_1$, or a multiple of the column of one of the at most $2k$ summands of $M_2$. If the same summand is used for two columns, the determinant is $0$. Consider a term with $n_1$ columns from $xM_1$. It is $x^{n_1}$ times a determinant with at least $\mu-2k-n_1$ columns of $M_0$. We expand this determinant along the other columns. So it is a combination, with coefficients in $\Rx$, of finitely many minors of $M_0$ of size at least $\mu-2k-n_1$, and each of its coefficients lies in $\Delta_{\mu-2k-n_1}(M_0)$.
+
+\emph{Step 4: conclusion.} The term $x^kg\langle\mathcal S\rangle$ is a sum of terms $x^{k+n_1}g'$, where the coefficients of $g'\in\Rx$ lie in $\Delta_{\mu-2k-n_1}(M_0)$. Such a term contributes to the coefficient of $x^j$ only if $k+n_1\le j$. Then $\mu-2k-n_1\ge\mu-k-j\ge\mu-2j$, so the contribution lies in $\Delta_{\mu-2j}(M_0)$.
+\end{proof}
+
+\subsection{The matrix \texorpdfstring{$M_0$}{M0} and the Laplacian}\label{sec:cokernel}
+
+\begin{proposition}\label{prop:cokernel}
+We have $\Delta_{\mu-k}(M_0)=\Fitt_k(\coker L_0)$ for all $k\ge0$.
+\end{proposition}
+\begin{proof}
+We write $w_e$ for the constant term $w_e(0)$ in this proof. Let $U$ be an $R$-module. We construct an isomorphism between the kernel of $M_0$ on $U^\mu$ and the kernel of $L_0$ on $U^r$, naturally in $U$. Then the proposition follows from Lemma~\ref{lem:yoneda}.
+
+\emph{Step 1: colourings of the curves.} At $x=0$ we have $t=-1$ and $-t=1$. So $\sigma_i$ and $\pi_l$ only change the numbers of the coordinates, $\theta_i(y)=y_{i+1}-y_i$, and the map $a_e$ of an edge in position $i$ adds $w_e(y_{i+1}-y_i)$ to both $y_i$ and $y_{i+1}$.
+
+Let $\alpha=(\alpha_1,\dots,\alpha_\mu)\in U^\mu$. We give the strands \emph{colours}, that is, elements of $U$. At the lowest height the only strand gets the colour $0$. At the $\lambda$-th cup both new strands get the colour $\alpha_\lambda$. At an edge we apply $a_e$ to the vector of the colours. At a cap we forget the two strands. The vector of the colours just below the $\nu$-th cap is the sum of the vectors $\alpha_\lambda g(\omega)$ over the cups $\lambda$ before it, with $g$ as in the definition of $M$. So the $\nu$-th entry of $M_0\alpha$ is the difference of the two colours that meet in the $\nu$-th cap. Hence the kernel of $M_0$ on $U^\mu$ corresponds to the \emph{colourings} of the following kind. We cut the curves at the ends of the segments $\beta_e$, and give each piece a colour in $U$. The lowest piece of the long curve has the colour $0$. For each edge $e$ in position $i$ let $y$ be the vector of the colours just below $\beta_e$ and $y'$ the vector just above; then
+\begin{equation}\label{eq:colouring}
+y'_i-y_i=y'_{i+1}-y_{i+1}=w_e(y_{i+1}-y_i).
+\end{equation}
+
+\emph{Step 2: potentials on the regions.} Let such a colouring be given. On each horizontal line with $n$ strands we define values $\chi_0,\dots,\chi_n\in U$ on the gaps by $\chi_0=0$ and $\chi_i=y_i-\chi_{i-1}$. So $y_i=\chi_{i-1}+\chi_i$. We check what happens at the events.
+\begin{itemize}
+\item At a cup in position $i$ both new strands have the same colour $\alpha$. The gap $i-1$ is divided. The new gap $i$ gets the value $\alpha-\chi_{i-1}$, and the next gap the value $\alpha-(\alpha-\chi_{i-1})=\chi_{i-1}$. So both parts of the divided gap keep its value, and the values of the later gaps do not change.
+\item At a cap in position $l$ the two colours are equal, so $\chi_{l+1}=\chi_{l-1}$. So the two gaps that become one have the same value, and the values of the later gaps do not change.
+\item At an edge in position $i$ both colours increase by the same element. So $\chi_i$ increases by this element. The values of all other gaps stay.
+\end{itemize}
+So $\chi$ is a function on the plane without the curves and the segments, and it is locally constant. Hence it is constant on each region $X_v$, and we call this value $\varphi(v)$. It is also constant on each component of the complement of $X_E$, that is, on each face $f$ of $G$ by Lemma~\ref{lem:drawing}(4), and we call this value $\psi(f)$. We have $\varphi(0)=0$. Let $f_0$ be the face that contains the points far on the right. At the lowest height we see $\psi(f_0)=0-\chi_0=0$. Let the edge $e$ in position $i$ join $X_v$ on its left to $X_{v'}$ on its right. Since $y_{i+1}-y_i=\chi_{i+1}-\chi_{i-1}$, the condition \eqref{eq:colouring} says
+\[
+\psi(\text{face above }\beta_e)-\psi(\text{face below }\beta_e)=w_e\bigl(\varphi(v')-\varphi(v)\bigr).
+\]
+If we direct $e$ from $v$ to $v'$, that is, from left to right, then the face above $\beta_e$ is the face on the left of $e$. So this is the rule \eqref{eq:rule} of Lemma~\ref{lem:currents}.
+
+Conversely, let functions $\varphi$ on the vertices and $\psi$ on the faces with \eqref{eq:rule}, $\varphi(0)=0$ and $\psi(f_0)=0$ be given. We give a piece of a curve between $X_v$ and the face $f$ the colour $\varphi(v)+\psi(f)$. Then \eqref{eq:colouring} holds, and the lowest piece of the long curve has the colour $\varphi(0)+\psi(f_0)=0$. The two constructions are inverse to each other.
+
+\emph{Step 3: the Laplacian.} By Lemma~\ref{lem:currents} the pairs $(\varphi,\psi)$ in Step 2 correspond to the functions $\varphi$ with $\Lap\varphi=0$ and $\varphi(0)=0$, where $\Lap$ is the full Laplacian for the weights $w_e(0)$; the condition $\psi(f_0)=0$ makes $\psi$ unique. By \eqref{eq:reducedkernel} these functions form the kernel of $L_0$ on $U^r$. All steps are natural in $U$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:series}]
+By Proposition~\ref{prop:entry} the series $F(G,w)$ is a power of $t$ times $\langle\mathcal T\rangle$. By Propositions~\ref{prop:bound} and~\ref{prop:cokernel} the coefficient of $x^j$ in $\langle\mathcal T\rangle$ lies in $\Delta_{\mu-2j}(M_0)=\Fitt_{2j}(\coker L_0)$. The proposition follows by Remark~\ref{rem:unit}.
+\end{proof}
+
+This completes the proof of Theorem~\ref{thm:planar}. Planarity is used in three places: for the drawing (Lemma~\ref{lem:drawing}), for the number of curves (Euler's formula), and for the existence of $\psi$ (Lemma~\ref{lem:currents}).
+
+\begin{remark}[a formula]\label{rem:formula}
+Step 1 of the proof of Proposition~\ref{prop:bound} and Lemma~\ref{lem:determinant} give an explicit formula: $t^{\,\delta+r}F(G,w)$ is a sum of determinants of size $\mu$, one for each choice of one of the four operators $1$, $\ext(\kappa_{\{i\}})$, $\ext(\kappa_{\{i+1\}})$, $\ext(\kappa_{\{i,i+1\}})$ at each edge, with explicit coefficients. The matrices are those of a drawing. We do not know a formula like \eqref{eq:forests} for $N[c,m]$ with minors of the Laplacian itself (Question~\ref{q:formula}).
+\end{remark}

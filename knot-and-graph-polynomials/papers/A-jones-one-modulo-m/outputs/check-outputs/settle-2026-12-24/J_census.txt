@@ -1,0 +1,34 @@
+12965 knots; three against the project's table: agree up to mirror image: 12965 of 12965
+16832 different Jones polynomials with mirror images and the unknot; pairs 141658112
+m = 2 : shifts k between two knots: [-24, -12, 12, 24] | all divisible by 6m: True | V = t^k for k in [-12, 0, 12]
+m = 3 : shifts k between two knots: [-18, 18] | all divisible by 6m: True | V = t^k for k in [0]
+m = 4 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 5 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 6 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 7 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 8 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 9 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 10 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 11 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 12 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 13 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 16 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+m = 27 : shifts k between two knots: [] | all divisible by 6m: True | V = t^k for k in [0]
+knots up to 13 crossings with V = t^+-12 modulo 2: ['13nh_0277', '13nh_1419', '13nh_2684', '13nh_2685', '13nh_4949', '12nh_296', '12nh_764']
+sum of two copies modulo 4: {-24: 1} ; four copies modulo 8: {-48: 1}
+printed polynomial of 18nh_00594480 modulo 3: {18: 1} ; three copies modulo 9: {54: 1}
+conditions (3) of the paper fail for 0 polynomials
+3_1 V(i) = (-1, 0) V(zeta) = (-1, 2) in table: True
+5_1 V(i) = (-1, 0) V(zeta) = (-1, 0) in table: True
+8_21 V(i) = (1, 0) V(zeta) = (-1, 2) in table: True
+4_1 V(i) = (-1, 0) V(zeta) = (-1, 0) in table: True
+5_2 V(i) = (1, 0) V(zeta) = (-1, 0) in table: True
+V821 = 1+(t-1)h: True ; V31 = V51 + t h: True
+p = 2 |H| = 1 : sums give 8 classes, families give 8 , same set: True , expected 8 , table knots give 8 inside: True
+p = 3 |H| = 3 : sums give 10 classes, families give 10 , same set: True , expected 10 , table knots give 10 inside: True
+p = 5 |H| = 4 : sums give 16 classes, families give 16 , same set: True , expected 16 , table knots give 16 inside: True
+p = 7 |H| = 6 : sums give 24 classes, families give 24 , same set: True , expected 24 , table knots give 16 inside: True
+p = 11 |H| = 10 : sums give 40 classes, families give 40 , same set: True , expected 40 , table knots give 16 inside: True
+p = 13 |H| = 6 : sums give 24 classes, families give 24 , same set: True , expected 24 , table knots give 16 inside: True
+p = 17 |H| = 16 : sums give 64 classes, families give 64 , same set: True , expected 64 , table knots give 16 inside: True
+p = 41 |H| = 8 : sums give 32 classes, families give 32 , same set: True , expected 32 , table knots give 16 inside: True

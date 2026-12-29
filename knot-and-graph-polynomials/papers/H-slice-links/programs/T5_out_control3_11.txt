@@ -1,0 +1,2 @@
+fail32 {(0,): 1, (1,): 1, (2,): 1, (0, 1): 1, (0, 2): 1, (1, 2): -47, (0, 1, 2): -47} 
+control3 8000 seed 11 {'links': 7996, 'W not Laurent': 2198, 'W odd': 5798, 'nontrivial': 1, 'distinct (W,prod)': 18, 'diff exactly 32 mod 64': 0, 'FAIL mod16': 0, 'FAIL mod32': 1, 'W=1 mod 8': 4912, 'C nontrivial': 0, 'FAIL C mod64': 0, 'C differs mod 128': 0, 'repeated diagrams (skipped)': 4}

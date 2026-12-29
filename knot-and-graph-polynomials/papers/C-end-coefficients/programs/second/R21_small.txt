@@ -1,0 +1,7 @@
+rooted maps [1, 2, 9, 54, 378, 2916, 24057, 208494] Tutte: 1 2 9 54 378 2916 24057 208494
+crossings 2 maps 1 non-alternating diagrams 1 | diagrams with span n-2 by (mu, e): {} | not simplified, (n, mu, span, e): {}
+crossings 3 maps 2 non-alternating diagrams 6 | diagrams with span n-2 by (mu, e): {} | not simplified, (n, mu, span, e): {}
+crossings 4 maps 3 non-alternating diagrams 21 | diagrams with span n-2 by (mu, e): {(2, 1): 8} | not simplified, (n, mu, span, e): {}
+crossings 5 maps 6 non-alternating diagrams 90 | diagrams with span n-2 by (mu, e): {(1, 1): 16} | not simplified, (n, mu, span, e): {}
+crossings 6 maps 15 non-alternating diagrams 465 | diagrams with span n-2 by (mu, e): {(2, 1): 30, (1, 1): 15, (3, 1): 36, (3, 2): 10} | not simplified, (n, mu, span, e): {(6, 3, 4, 2): 10}
+crossings 7 maps 36 non-alternating diagrams 2268 | diagrams with span n-2 by (mu, e): {(1, 1): 102, (2, 1): 108, (2, 2): 12} | not simplified, (n, mu, span, e): {(7, 2, 5, 1): 10, (7, 2, 5, 2): 12}

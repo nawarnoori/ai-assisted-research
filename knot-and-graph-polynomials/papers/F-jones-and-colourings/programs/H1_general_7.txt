@@ -1,0 +1,2 @@
+strands 7 links 1500 of 1562 {'Q alternating mod 3': 1500, 'V in J_4': 1500, 'alpha nonzero': 1500, 'c4*(c2/3)=0 mod 3': 1500, 'rho=-lambda^2': 1500, 'rho=0': 1114, 'alpha=D mod 3 (kappa_j from k_j)': 1500, 'alpha=2': 746, 'H divisible by 9 at start': 370, 'd=2: c1=D*Q mod 3': 1147, 'd=2: Q(ab;ab)=0 mod 3': 1147, 'rho=2': 386, 'alpha=1': 754}
+failures {}

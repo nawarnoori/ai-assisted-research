@@ -1,0 +1,10 @@
+r=2 s=2 alpha=2 beta=2: c=21 (3(r+s)+a+b+5=21) components 1 genus 3; M,m = 35,-37; printed exponents 35,-37; true highest and lowest 31,-33; true span 64, printed span 72; ends -2,2; c - span V = 5
+r=3 s=2 alpha=2 beta=2: c=24 (3(r+s)+a+b+5=24) components 1 genus 3; M,m = 42,-42; printed exponents 42,-42; true highest and lowest 38,-38; true span 76, printed span 84; ends -2,-3; c - span V = 5
+r=2 s=3 alpha=2 beta=2: c=24 (3(r+s)+a+b+5=24) components 1 genus 3; M,m = 40,-44; printed exponents 40,-44; true highest and lowest 36,-40; true span 76, printed span 84; ends 3,2; c - span V = 5
+r=3 s=3 alpha=2 beta=2: c=27 (3(r+s)+a+b+5=27) components 1 genus 3; M,m = 47,-49; printed exponents 47,-49; true highest and lowest 43,-45; true span 88, printed span 96; ends 3,-3; c - span V = 5
+r=4 s=3 alpha=2 beta=2: c=30 (3(r+s)+a+b+5=30) components 1 genus 3; M,m = 54,-54; printed exponents 54,-54; true highest and lowest 50,-50; true span 100, printed span 108; ends 3,4; c - span V = 5
+r=2 s=2 alpha=3 beta=2: c=22 (3(r+s)+a+b+5=22) components 1 genus 3; M,m = 38,-38; printed exponents 38,-38; true highest and lowest 34,-34; true span 68, printed span 76; ends 2,2; c - span V = 5
+r=2 s=2 alpha=2 beta=3: c=22 (3(r+s)+a+b+5=22) components 1 genus 3; M,m = 36,-40; printed exponents 36,-40; true highest and lowest 32,-36; true span 68, printed span 76; ends -2,-2; c - span V = 5
+r=2 s=2 alpha=4 beta=3: c=24 (3(r+s)+a+b+5=24) components 1 genus 3; M,m = 42,-42; printed exponents 42,-42; true highest and lowest 38,-38; true span 76, printed span 84; ends -2,-2; c - span V = 5
+r=3 s=4 alpha=3 beta=3: c=32 (3(r+s)+a+b+5=32) components 1 genus 3; M,m = 56,-60; printed exponents 56,-60; true highest and lowest 52,-56; true span 108, printed span 116; ends 4,3; c - span V = 5
+r=5 s=2 alpha=2 beta=4: c=32 (3(r+s)+a+b+5=32) components 1 genus 3; M,m = 58,-58; printed exponents 58,-58; true highest and lowest 54,-54; true span 108, printed span 116; ends -2,-5; c - span V = 5

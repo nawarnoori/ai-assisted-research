@@ -1,0 +1,5 @@
+K3: d = 1, level of V_G = 1, ok; first coefficients of t^n Z in powers of x: [0, 0, 0, 0, 3, -4, 3, -1]
+K4: d = 0, level of V_G = 0, ok; first coefficients of t^n Z in powers of x: [0, 0, 0, 0, 0, 16, -48, 71, -62, 32, -9]
+K5: d = 0, level of V_G = 0, ok; first coefficients of t^n Z in powers of x: [0, 0, 0, 0, 0, 0, 125, -612, 1473, -2247, 2364, -1772]
+K6: d = 4, level of V_G = 3, FAILS; first coefficients of t^n Z in powers of x: [0, 0, 0, 0, 0, 0, 0, 1296, -9060, 31458, -71432, 117808, -148674]
+K7: d = 0, level of V_G = 0, ok; first coefficients of t^n Z in powers of x: [0, 0, 0, 0, 0, 0, 0, 0, 16807, -155760, 724378, -2243272, 5174999, -9428569]

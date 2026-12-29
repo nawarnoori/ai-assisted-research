@@ -1,0 +1,2 @@
+counts {('Tors differ', 2): 11970, ('nonzero', 2, 'L,L1'): 42636, ('nonzero', 2, 'L1,L2'): 63954, ('pairs', 2, 'L,L1'): 84568, ('pairs', 2, 'L1,L2'): 126852, ('values differ', 2): 20322}
+failures (for odd nullity they are expected) {}

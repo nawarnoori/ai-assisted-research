@@ -1,0 +1,10 @@
+$ U2_check self
+self test: 400 graphs, edge pass = subset enumeration, and |N[0][0]| = product of invariant factors
+n=1 graphs 1 connected 1 connected planar 1
+n=2 graphs 2 connected 1 connected planar 1
+n=3 graphs 4 connected 2 connected planar 2
+n=4 graphs 11 connected 6 connected planar 6
+n=5 graphs 34 connected 21 connected planar 20
+n=6 graphs 156 connected 112 connected planar 99
+n=7 graphs 1044 connected 853 connected planar 646
+exit 0

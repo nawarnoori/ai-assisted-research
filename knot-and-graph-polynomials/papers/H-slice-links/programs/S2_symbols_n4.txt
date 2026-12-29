@@ -1,0 +1,4 @@
+formulas for s_i of Section 3: ok, derived from the operators S_i
+Lemma 3: ok for n = 4
+product rho_n...rho_1 applied to (1,0,0) is invariant; linear parts: [{(7,): 2, (6,): -2, (5,): 2, (4,): -2}, {(0,): 2, (1,): 2, (2,): 2, (3,): 2}]
+Lemma 1 and equations (*): ok for 6 random braids on 4 strands

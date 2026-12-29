@@ -1,0 +1,8 @@
+formulas for s_i of Section 3: ok, derived from the operators S_i
+Lemma 3: ok for n = 2
+product rho_n...rho_1 applied to (1,0,0) is invariant; linear parts: [{(3,): 2, (2,): -2}, {(0,): 2, (1,): 2}]
+Lemma 1 and equations (*): ok for 20 random braids on 2 strands
+formulas for s_i of Section 3: ok, derived from the operators S_i
+Lemma 3: ok for n = 3
+product rho_n...rho_1 applied to (1,0,0) is invariant; linear parts: [{(5,): 2, (4,): -2, (3,): 2}, {(0,): 2, (1,): 2, (2,): 2}]
+Lemma 1 and equations (*): ok for 40 random braids on 3 strands

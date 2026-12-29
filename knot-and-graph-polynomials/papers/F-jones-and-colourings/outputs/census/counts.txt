@@ -1,0 +1,141 @@
+own_upto16	d=0	1092270
+own_upto16	d=1	539941
+own_upto16	d=1 v3(c_1)=d-1 exactly	539941
+own_upto16	d=2	67475
+own_upto16	d=2 v3(c_1)=d-1 exactly	44536
+own_upto16	d=3	2233
+own_upto16	d=3 k(<=7)=3	2233
+own_upto16	d=3 level(<=7)=3	2233
+own_upto16	d=3 v3(c_1)=d-1 exactly	1470
+own_upto16	d=4	16
+own_upto16	d=4 k(<=7)=4	16
+own_upto16	d=4 level(<=7)=4	16
+own_upto16	d=4 rho=0	16
+own_upto16	d=4 v3(c_1)=d-1 exactly	16
+own_upto16	knots	1701935
+own_17	d=0	4041240
+own_17	d=1	1986708
+own_17	d=1 v3(c_1)=d-1 exactly	1986708
+own_17	d=2	246443
+own_17	d=2 v3(c_1)=d-1 exactly	165012
+own_17	d=3	8907
+own_17	d=3 k(<=7)=3	8907
+own_17	d=3 level(<=7)=3	8907
+own_17	d=3 v3(c_1)=d-1 exactly	6676
+own_17	d=4	116
+own_17	d=4 k(<=7)=4	116
+own_17	d=4 level(<=7)=4	116
+own_17	d=4 rho=0	116
+own_17	d=4 v3(c_1)=d-1 exactly	104
+own_17	knots	6283414
+own_17a	d=0	1133119
+own_17a	d=1	564379
+own_17a	d=1 v3(c_1)=d-1 exactly	564379
+own_17a	d=2	69612
+own_17a	d=2 v3(c_1)=d-1 exactly	46587
+own_17a	d=3	2811
+own_17a	d=3 k(<=7)=3	2811
+own_17a	d=3 level(<=7)=3	2811
+own_17a	d=3 v3(c_1)=d-1 exactly	2014
+own_17a	d=4	57
+own_17a	d=4 k(<=7)=4	57
+own_17a	d=4 level(<=7)=4	57
+own_17a	d=4 rho=0	57
+own_17a	d=4 v3(c_1)=d-1 exactly	51
+own_17a	knots	1769978
+own_18a	d=0	5365145
+own_18a	d=1	2679252
+own_18a	d=1 v3(c_1)=d-1 exactly	2679252
+own_18a	d=2	341630
+own_18a	d=2 v3(c_1)=d-1 exactly	227386
+own_18a	d=3	13926
+own_18a	d=3 k(<=7)=3	13926
+own_18a	d=3 level(<=7)=3	13926
+own_18a	d=3 v3(c_1)=d-1 exactly	9481
+own_18a	d=4	327
+own_18a	d=4 k(<=7)=4	327
+own_18a	d=4 level(<=7)=4	327
+own_18a	d=4 rho=0	327
+own_18a	d=4 v3(c_1)=d-1 exactly	248
+own_18a	d=5	5
+own_18a	d=5 k(<=7)=5	5
+own_18a	d=5 level(<=7)=5	5
+own_18a	d=5 v3(c_1)=d-1 exactly	2
+own_18a	d>=5 Q holds	5
+own_18a	knots	8400285
+own_19a	d=0	25766830
+own_19a	d=1	13078502
+own_19a	d=1 v3(c_1)=d-1 exactly	13078502
+own_19a	d=2	1699815
+own_19a	d=2 v3(c_1)=d-1 exactly	1135535
+own_19a	d=3	73068
+own_19a	d=3 k(<=7)=3	73068
+own_19a	d=3 level(<=7)=3	73068
+own_19a	d=3 v3(c_1)=d-1 exactly	49978
+own_19a	d=4	1161
+own_19a	d=4 k(<=7)=4	1161
+own_19a	d=4 level(<=7)=4	1161
+own_19a	d=4 rho=0	1161
+own_19a	d=4 v3(c_1)=d-1 exactly	865
+own_19a	d=5	8
+own_19a	d=5 k(<=7)=5	8
+own_19a	d=5 level(<=7)=5	8
+own_19a	d=5 v3(c_1)=d-1 exactly	6
+own_19a	d>=5 Q holds	8
+own_19a	knots	40619384
+dart_small	d=0	6266853
+dart_small	d=1	3091122
+dart_small	d=1 v3(c_1)=d-1 exactly	3091122
+dart_small	d=2	383545
+dart_small	d=2 v3(c_1)=d-1 exactly	256145
+dart_small	d=3	13951
+dart_small	d=3 k(<=7)=3	13951
+dart_small	d=3 level(<=7)=3	13951
+dart_small	d=3 v3(c_1)=d-1 exactly	10160
+dart_small	d=4	189
+dart_small	d=4 k(<=7)=4	189
+dart_small	d=4 level(<=7)=4	189
+dart_small	d=4 rho=0	189
+dart_small	d=4 v3(c_1)=d-1 exactly	171
+dart_small	knots	9755660
+dart_18n	d=0	25507812
+dart_18n	d=1	12765552
+dart_18n	d=1 v3(c_1)=d-1 exactly	12765552
+dart_18n	d=2	1530318
+dart_18n	d=2 v3(c_1)=d-1 exactly	1018687
+dart_18n	d=3	60985
+dart_18n	d=3 k(<=7)=3	60985
+dart_18n	d=3 level(<=7)=3	60985
+dart_18n	d=3 v3(c_1)=d-1 exactly	41886
+dart_18n	d=4	1411
+dart_18n	d=4 k(<=7)=4	1411
+dart_18n	d=4 level(<=7)=4	1411
+dart_18n	d=4 rho=0	1411
+dart_18n	d=4 v3(c_1)=d-1 exactly	967
+dart_18n	d=5	17
+dart_18n	d=5 k(<=7)=5	17
+dart_18n	d=5 level(<=7)=5	17
+dart_18n	d=5 v3(c_1)=d-1 exactly	11
+dart_18n	d>=5 Q holds	17
+dart_18n	knots	39866095
+dart_19n	d=0	162023011
+dart_19n	d=1	80889426
+dart_19n	d=1 v3(c_1)=d-1 exactly	80889426
+dart_19n	d=2	10198904
+dart_19n	d=2 v3(c_1)=d-1 exactly	6799221
+dart_19n	d=3	395596
+dart_19n	d=3 k(<=7)=3	395596
+dart_19n	d=3 level(<=7)=3	395596
+dart_19n	d=3 v3(c_1)=d-1 exactly	276593
+dart_19n	d=4	3891
+dart_19n	d=4 k(<=7)=4	3891
+dart_19n	d=4 level(<=7)=4	3891
+dart_19n	d=4 rho=0	3891
+dart_19n	d=4 v3(c_1)=d-1 exactly	2823
+dart_19n	knots	253510828
+links_upto11	d=0	2686
+links_upto11	d=1	1352
+links_upto11	d=1 v3(c_1)=d-1 exactly	1352
+links_upto11	d=2	150
+links_upto11	d=2 v3(c_1)=d-1 exactly	102
+links_upto11	knots	4188

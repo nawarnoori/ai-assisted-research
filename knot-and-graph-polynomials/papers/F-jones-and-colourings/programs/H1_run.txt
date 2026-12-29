@@ -1,0 +1,6 @@
+strands 5 {'c2 = D*T mod 9': 300, 'kappa(k_j) is a basis of the left kernel': 300, 'trace version = W version of Q': 300, 'c2 = D*T (W version)': 300, 'Q symmetric': 300, 'Bianchi sum 0 mod 9': 300, 'Q = lambda*vol mod 3': 300, 'T = -3 lambda^2 mod 9': 300, 'V in J_4, 3|c3,27|c0,9|c1': 300, 'alpha = D mod 3': 300, 'rho = -lambda^2': 300, 'rho=2': 176, 'rho=0': 124}
+failures {}
+strands 7 {'c2 = D*T mod 9': 300, 'kappa(k_j) is a basis of the left kernel': 300, 'trace version = W version of Q': 300, 'c2 = D*T (W version)': 300, 'Q symmetric': 300, 'Bianchi sum 0 mod 9': 300, 'Q = lambda*vol mod 3': 300, 'T = -3 lambda^2 mod 9': 300, 'V in J_4, 3|c3,27|c0,9|c1': 300, 'alpha = D mod 3': 300, 'rho = -lambda^2': 300, 'rho=0': 216, 'rho=2': 84}
+failures {}
+strands 9 {'c2 = D*T mod 9': 15, 'kappa(k_j) is a basis of the left kernel': 15, 'trace version = W version of Q': 15, 'c2 = D*T (W version)': 15, 'Q symmetric': 15, 'Bianchi sum 0 mod 9': 15, 'Q = lambda*vol mod 3': 15, 'T = -3 lambda^2 mod 9': 15, 'V in J_4, 3|c3,27|c0,9|c1': 15, 'alpha = D mod 3': 15, 'rho = -lambda^2': 15, 'rho=0': 11, 'rho=2': 4}
+failures {}

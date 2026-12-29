@@ -1,0 +1,8 @@
+Drube-Pongtanapaisan polynomial, x = A^4, equals +-(1+t)f: True
+Corollary 5.2 (2): content of V-1 equal for j = 1 and j = 3 in 60 of 60 cases
+Table 1, w = 10 : printed up to a = 13 but the row w = 11 forces a = 14
+Table 1, w = 9 : printed up to a = 13 but the row w = 10 forces a = 15
+Table 1, w = 8 : printed up to a = 13 but the row w = 9 forces a = 16
+Table 1, w = 7 : printed up to a = 13 but the row w = 8 forces a = 17
+18nh_15683979 crossing 5 : the row of 3 that gives the knot for 5 is in direction H ; antiparallel direction is U
+18nh_09893293 crossing 7 : the row of -11 that gives the knot for 5 is in direction U ; antiparallel direction is H

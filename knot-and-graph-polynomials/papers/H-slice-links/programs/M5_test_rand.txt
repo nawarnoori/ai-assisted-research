@@ -1,0 +1,5 @@
+family rand seed 14 limit 60: made 700058, two components with linking number 0: 476409, of these V(-1)=0: 476409, different (W,mu,v1,v2): 4450
+  counterexamples 0  (mu not divisible by 4: 0)  W-v not 0 mod 32: 1352  a knotted component with V(-1)!=1: 3184  a_3 and Delta(-1)=0 confirmed by the Alexander matrix: 4404  largest |mu| 140
+  mu=0: 1966  mu=4 mod 8: 1352  mu=0 mod 8, not 0: 1132
+  classes (mu/4 mod 2, eps1 mod 2, eps2 mod 2, mu=0): {(0, 0, 0, false): 800, (0, 0, 0, true): 1764, (0, 1, 1, false): 332, (0, 1, 1, true): 202, (1, 0, 1, false): 678, (1, 1, 0, false): 674}
+  |mu| histogram: {0: 1966, 4: 968, 8: 675, 12: 244, 16: 221, 20: 48, 24: 92, 28: 30, 32: 47, 36: 31, 40: 40, 44: 10, 48: 21, 52: 7, 56: 11, 60: 7, 64: 11, 68: 2, 72: 5, 80: 2, 84: 4, 88: 2, 96: 1, 104: 1, 112: 1, 120: 1, 136: 1, 140: 1}

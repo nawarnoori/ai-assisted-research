@@ -1,0 +1,37 @@
+../s4: 154 tasks (154 different), 703 cases, 83 complete sets, 572 Naji tests, largest |f| 5, 0.0 s processor time, longest task 0.0 s, found [(4, 8), (5, 4)]
+../s5: 1840 tasks (1840 different), 29280 cases, 3903 complete sets, 26956 Naji tests, largest |f| 8, 0.4 s processor time, longest task 0.0 s, found [(6, 18), (7, 26), (8, 7)]
+../s6: 32260 tasks (32260 different), 2114536 cases, 248327 complete sets, 2318610 Naji tests, largest |f| 13, 61.2 s processor time, longest task 0.2 s, found [(9, 210), (10, 94), (11, 42), (12, 22), (13, 11)]
+second7.txt: 951401 tasks (951401 different), 228982948 cases, 24434455 complete sets, 307908704 Naji tests, largest |f| 21, 12258.1 s processor time, longest task 9.9 s, found [(14, 647), (15, 573), (16, 301), (17, 161), (18, 82), (19, 86), (21, 22)]
+plain4_0.txt: 254 graphs read, 162 meet the conditions, 15 classes; by |f|: 0:2 1:4 2:3 3:3 4:2 5:1
+prune4_0.txt: 157 graphs read, 157 meet the conditions, 15 classes; by |f|: 0:2 1:4 2:3 3:3 4:2 5:1
+second4_0.txt: 83 graphs read, 83 meet the conditions, 15 classes; by |f|: 0:2 1:4 2:3 3:3 4:2 5:1
+plain4_0.txt against WORK/N_work/prune4_0.txt: 0 classes only in the first, 0 only in the second
+plain4_0.txt against WORK/N_work/second4_0.txt: 0 classes only in the first, 0 only in the second
+plain5_0.txt: 11441 graphs read, 6232 meet the conditions, 145 classes; by |f|: 0:31 1:39 2:31 3:19 4:13 5:8 6:2 7:1 8:1
+prune5_0.txt: 4518 graphs read, 4508 meet the conditions, 145 classes; by |f|: 0:31 1:39 2:31 3:19 4:13 5:8 6:2 7:1 8:1
+second5_0.txt: 3903 graphs read, 3903 meet the conditions, 145 classes; by |f|: 0:31 1:39 2:31 3:19 4:13 5:8 6:2 7:1 8:1
+plain5_0.txt against WORK/N_work/prune5_0.txt: 0 classes only in the first, 0 only in the second
+plain5_0.txt against WORK/N_work/second5_0.txt: 0 classes only in the first, 0 only in the second
+plain6_0.txt: 865485 graphs read, 374880 meet the conditions, 2145 classes; by |f|: 0:295 1:534 2:481 3:379 4:227 5:116 6:56 7:30 8:13 9:7 10:4 11:1 12:1 13:1
+prune6_0.txt: 162241 graphs read, 158145 meet the conditions, 2145 classes; by |f|: 0:295 1:534 2:481 3:379 4:227 5:116 6:56 7:30 8:13 9:7 10:4 11:1 12:1 13:1
+second6_0.txt: 248327 graphs read, 248327 meet the conditions, 2145 classes; by |f|: 0:295 1:534 2:481 3:379 4:227 5:116 6:56 7:30 8:13 9:7 10:4 11:1 12:1 13:1
+plain6_0.txt against WORK/N_work/prune6_0.txt: 0 classes only in the first, 0 only in the second
+plain6_0.txt against WORK/N_work/second6_0.txt: 0 classes only in the first, 0 only in the second
+../o4: 12 graphs read, 12 meet the conditions, 3 classes; by |f|: 4:2 5:1
+../o41: 12 graphs read, 12 meet the conditions, 3 classes; by |f|: 4:2 5:1
+../s4: 12 graphs read, 12 meet the conditions, 3 classes; by |f|: 4:2 5:1
+../o4 against WORK/N_work/../o41: 0 classes only in the first, 0 only in the second
+../o4 against WORK/N_work/../s4: 0 classes only in the first, 0 only in the second
+../o5: 28 graphs read, 28 meet the conditions, 4 classes; by |f|: 6:2 7:1 8:1
+../o51: 28 graphs read, 28 meet the conditions, 4 classes; by |f|: 6:2 7:1 8:1
+../s5: 51 graphs read, 51 meet the conditions, 4 classes; by |f|: 6:2 7:1 8:1
+../o5 against WORK/N_work/../o51: 0 classes only in the first, 0 only in the second
+../o5 against WORK/N_work/../s5: 0 classes only in the first, 0 only in the second
+../o6: 145 graphs read, 145 meet the conditions, 14 classes; by |f|: 9:7 10:4 11:1 12:1 13:1
+../o61: 145 graphs read, 145 meet the conditions, 14 classes; by |f|: 9:7 10:4 11:1 12:1 13:1
+../s6: 379 graphs read, 379 meet the conditions, 14 classes; by |f|: 9:7 10:4 11:1 12:1 13:1
+../o6 against WORK/N_work/../o61: 0 classes only in the first, 0 only in the second
+../o6 against WORK/N_work/../s6: 0 classes only in the first, 0 only in the second
+first7.txt: 425 graphs read, 425 meet the conditions, 28 classes; by |f|: 14:8 15:9 16:6 17:2 18:1 19:1 21:1
+second7.txt: 1872 graphs read, 1872 meet the conditions, 28 classes; by |f|: 14:8 15:9 16:6 17:2 18:1 19:1 21:1
+first7.txt against WORK/N_work/second7.txt: 0 classes only in the first, 0 only in the second

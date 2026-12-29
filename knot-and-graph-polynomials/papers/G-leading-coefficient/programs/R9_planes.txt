@@ -1,0 +1,2 @@
+R of Sigma and of Sigma' on P: entries 6227 not 0 1125 failures 0
+insertions 351 entries of Q 8422 not 0 1762 failures 0

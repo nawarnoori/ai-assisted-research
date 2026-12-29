@@ -1,0 +1,136 @@
+⚠ [9041/9189] Replayed Canon.Lemmas.Manifold.Morse.Basic
+warning: Canon/Lemmas/Manifold/Morse/Basic.lean:84:20: This simp argument is unused:
+  hmd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hcrit, hdf, hH, ne_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Canon/Lemmas/Manifold/Morse/Basic.lean:84:25: This simp argument is unused:
+  hdf
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hcrit, hmd, hH, ne_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9352/9624] Replayed Canon.LinkPoly.JonesValues.Statements
+warning: Canon/LinkPoly/JonesValues/Statements.lean:32:8: declaration uses `sorry`
+warning: Canon/LinkPoly/JonesValues/Statements.lean:50:8: declaration uses `sorry`
+⚠ [9371/9624] Replayed Canon.Knot.Arf.Statements
+warning: Canon/Knot/Arf/Statements.lean:35:8: declaration uses `sorry`
+⚠ [9989/10084] Replayed Canon.Lemmas.Skein.Embedding
+warning: Canon/Lemmas/Skein/Embedding.lean:253:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [10020/10084] Replayed Canon.Lemmas.Skein.TrivialKnot
+warning: Canon/Lemmas/Skein/TrivialKnot.lean:432:0: automatically included section variable(s) unused in theorem `Skein.SkeinModule.mk_tiltedBand`:
+  [IsManifold I ∞ M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold I ∞ M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Canon/Lemmas/Skein/TrivialKnot.lean:432:8: Overlapping instance parameters in `mk_tiltedBand`:
+
+⚠️ There are 2 `[IsManifold I ∞ M]` instances; one is sufficient.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+⚠ [10268/10278] Replayed Canon.LinkPoly.JonesBranchedCover.Statements
+warning: Canon/LinkPoly/JonesBranchedCover/Statements.lean:47:8: declaration uses `sorry`
+warning: Canon/LinkPoly/JonesBranchedCover/Statements.lean:77:8: declaration uses `sorry`
+warning: Canon/LinkPoly/JonesBranchedCover/Statements.lean:106:8: declaration uses `sorry`
+⚠ [10269/10403] Built OurWork.Divisibility.Statements (7.7s)
+warning: OurWork/Divisibility/Statements.lean:36:8: declaration uses `sorry`
+warning: OurWork/Divisibility/Statements.lean:48:8: declaration uses `sorry`
+⚠ [10270/10403] Built OurWork.SinglePower.Statements (4.2s)
+warning: OurWork/SinglePower/Statements.lean:24:8: declaration uses `sorry`
+warning: OurWork/SinglePower/Statements.lean:34:8: declaration uses `sorry`
+warning: OurWork/SinglePower/Statements.lean:51:8: declaration uses `sorry`
+⚠ [10397/10415] Built OurWork.SinglePower.SixthRootStatements (4.3s)
+warning: OurWork/SinglePower/SixthRootStatements.lean:45:8: declaration uses `sorry`
+⚠ [10398/10415] Built OurWork.Consequences.Statements (2.5s)
+warning: OurWork/Consequences/Statements.lean:32:8: declaration uses `sorry`
+warning: OurWork/Consequences/Statements.lean:41:8: declaration uses `sorry`
+warning: OurWork/Consequences/Statements.lean:50:8: declaration uses `sorry`
+warning: OurWork/Consequences/Statements.lean:57:8: declaration uses `sorry`
+warning: OurWork/Consequences/Statements.lean:66:8: declaration uses `sorry`
+warning: OurWork/Consequences/Statements.lean:74:8: declaration uses `sorry`
+warning: OurWork/Consequences/Statements.lean:85:8: declaration uses `sorry`
+warning: OurWork/Consequences/Statements.lean:97:8: declaration uses `sorry`
+warning: OurWork/Consequences/Statements.lean:106:8: declaration uses `sorry`
+⚠ [10399/10415] Built OurWork.Divisibility.Algebra (14s)
+warning: OurWork/Divisibility/Algebra.lean:168:4: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [10400/10415] Built OurWork.ResidueClasses.Statements (4.8s)
+warning: OurWork/ResidueClasses/Statements.lean:29:8: declaration uses `sorry`
+warning: OurWork/ResidueClasses/Statements.lean:49:8: declaration uses `sorry`
+warning: OurWork/ResidueClasses/Statements.lean:54:8: declaration uses `sorry`
+warning: OurWork/ResidueClasses/Statements.lean:65:8: declaration uses `sorry`
+warning: OurWork/ResidueClasses/Statements.lean:71:8: declaration uses `sorry`
+warning: OurWork/ResidueClasses/Statements.lean:76:8: declaration uses `sorry`
+warning: OurWork/ResidueClasses/Statements.lean:81:8: declaration uses `sorry`
+warning: OurWork/ResidueClasses/Statements.lean:87:8: declaration uses `sorry`
+⚠ [10401/10415] Built OurWork.Divisibility.Core (7.0s)
+warning: OurWork/Divisibility/Core.lean:126:26: This simp argument is unused:
+  Polynomial.eval₂_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [F₁, Polynomial.eval₂_mul, Polynomial.eval₂_pow, Polynomial.eval₂_sub, Polynomial.eval₂_X,
+    Polynomial.eval₂_add, Polynomial.eval₂_one, aeval_def, algebraMap_int_eq, I', Units.val_mk0, eq_intCast,
+    Int.cast_one, Int.cast_natCast, Polynomial.eval₂_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [10402/10415] Built OurWork.SinglePower.Core (6.7s)
+✔ [10403/10415] Built OurWork.Divisibility.Proofs (7.2s)
+ℹ [10404/10415] Built OurCheck.Divisibility (4.1s)
+info: OurCheck/Divisibility.lean:10:0: 'OurWork.jones_sub_one_factor_of_knot_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/Divisibility.lean:14:0: 'OurWork.jones_sub_one_factor_of_modEq_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [10405/10415] Built OurWork.SinglePower.Proofs (4.8s)
+⚠ [10406/10415] Built OurWork.SinglePower.SixthRootProofs (7.6s)
+warning: OurWork/SinglePower/SixthRootProofs.lean:253:44: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, map_mul, map_sub, map_one, map_natCast, subst2_T, mul_one, T_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [10407/10415] Built OurWork.Consequences.Imports (3.4s)
+ℹ [10408/10415] Built OurCheck.SinglePower (3.5s)
+info: OurCheck/SinglePower.lean:12:0: 'OurWork.six_mul_dvd_of_jones_single_power_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/SinglePower.lean:16:0: 'OurWork.eval_I_of_jones_single_power_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/SinglePower.lean:20:0: 'OurWork.eq_zero_of_jones_eq_power_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/SinglePower.lean:23:0: 'OurWork.jones_sixthRoot_of_modEq_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [10409/10415] Built OurWork.Consequences.Proofs (5.7s)
+ℹ [10410/10415] Built OurCheck.Consequences (3.8s)
+info: OurCheck/Consequences.lean:9:0: 'OurWork.jones_connectedSum_mirror_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/Consequences.lean:12:0: 'OurWork.jones_iteratedConnectedSum_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/Consequences.lean:15:0: 'OurWork.natAbs_le_of_coeff_jones_ne_zero_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/Consequences.lean:18:0: 'OurWork.four_mul_le_numCrossings_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/Consequences.lean:21:0: 'OurWork.four_mul_le_crossingNumber_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/Consequences.lean:24:0: 'OurWork.determinant_of_jones_single_power_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/Consequences.lean:27:0: 'OurWork.not_three_dvd_determinant_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/Consequences.lean:30:0: 'OurWork.isLeast_three_pow_proved' depends on axioms: [propext]
+info: OurCheck/Consequences.lean:33:0: 'OurWork.dimH1Mod3_eq_zero_or_le_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [10411/10415] Built OurWork.ResidueClasses.Values (6.3s)
+✔ [10412/10415] Built OurWork.ResidueClasses.Proofs (7.9s)
+✔ [10413/10415] Built OurWork.ResidueClasses.Window (4.5s)
+⚠ [10414/10415] Built OurWork.ResidueClasses.Two (8.0s)
+warning: OurWork/ResidueClasses/Two.lean:37:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ℹ [10415/10415] Built OurCheck.ResidueClasses (3.5s)
+info: OurCheck/ResidueClasses.lean:9:0: 'OurWork.coeff_red_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/ResidueClasses.lean:12:0: 'OurWork.card_jonesClasses_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/ResidueClasses.lean:15:0: 'OurWork.card_jonesClasses_three_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/ResidueClasses.lean:18:0: 'OurWork.card_jonesWindow_le_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/ResidueClasses.lean:21:0: 'OurWork.card_jonesWindow_three_le_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/ResidueClasses.lean:24:0: 'OurWork.card_jonesClasses_two_le_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/ResidueClasses.lean:27:0: 'OurWork.card_jonesWindow_two_le_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OurCheck/ResidueClasses.lean:30:0: 'OurWork.card_jonesWindow_shift_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (10415 jobs).
+exit=0

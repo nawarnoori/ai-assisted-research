@@ -1,0 +1,44 @@
+I unknot mu 1 crossings 0 lk [] alex 0 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J unknot u 0 n 0
+I unlink4 mu 4 crossings 0 lk [0, 0, 0, 0, 0, 0] alex 3 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J unlink4 u 0 u 1 u 2 u 3 n 3 n 2 n 1 n 0
+I trefoil mu 1 crossings 3 lk [] alex 0 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J trefoil u 0 u 1 + 0 + 0 + 0 n 1 n 0
+I hopf mu 2 crossings 2 lk [1] alex 0 milnor(non-repeated, length<=6) [2, 2, ((2, 1), 1)] milnor(all, length<=5) [2, 2, ((2, 1), 1)]
+J hopf u 0 u 1 + 0 + 0 n 1 n 0
+I whitehead mu 2 crossings 5 lk [0] alex 0 milnor(non-repeated, length<=6) None milnor(all, length<=5) [4, 6, ((2, 1, 2, 1), -2)]
+J whitehead u 0 u 1 u 2 + 0 + 0 - 1 + 0 - 1 n 2 n 1 n 0
+I borromean mu 3 crossings 6 lk [0, 0, 0] alex 0 milnor(non-repeated, length<=6) [3, 6, ((3, 2, 1), -1)] milnor(all, length<=5) [3, 6, ((3, 2, 1), -1)]
+J borromean u 0 u 1 u 2 + 0 - 1 + 0 - 1 + 0 - 1 n 2 n 1 n 0
+I T33 mu 3 crossings 6 lk [1, 1, 1] alex 0 milnor(non-repeated, length<=6) [2, 6, ((3, 1), 1)] milnor(all, length<=5) [2, 6, ((3, 1), 1)]
+J T33 u 0 u 1 u 2 + 0 + 1 + 0 + 1 + 0 + 1 n 2 n 1 n 0
+I T36 mu 3 crossings 12 lk [2, 2, 2] alex 0 milnor(non-repeated, length<=6) [2, 6, ((3, 1), 2)] milnor(all, length<=5) [2, 6, ((3, 1), 2)]
+J T36 u 0 u 1 u 2 + 0 + 1 + 0 + 1 + 0 + 1 + 0 + 1 + 0 + 1 + 0 + 1 n 2 n 1 n 0
+I ribbon_conj mu 3 crossings 8 lk [0, 0, 0] alex 0 milnor(non-repeated, length<=6) [3, 6, ((2, 3, 1), -1)] milnor(all, length<=5) [3, 6, ((2, 3, 1), -1)]
+J ribbon_conj u 0 u 1 u 2 + 0 + 1 + 1 - 0 - 0 - 1 - 1 + 0 n 2 n 1 n 0
+I trefoilplat mu 1 crossings 3 lk [] alex 0 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J trefoilplat u 0 u 2 + 1 + 1 + 1 n 0 n 0
+I BDunknot mu 2 crossings 4 lk [0] alex 1 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J BDunknot u 0 u 1 u 1 - 0 - 2 n 1 u 1 + 0 + 2 n 1 n 1 n 0
+I Whunknot mu 1 crossings 2 lk [] alex 0 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J Whunknot u 0 u 1 u 1 - 0 - 2 n 1 n 1 n 0
+I BDhopf1 mu 3 crossings 8 lk [0, 0, 0] alex 0 milnor(non-repeated, length<=6) [3, 6, ((3, 2, 1), -1)] milnor(all, length<=5) [3, 6, ((3, 2, 1), -1)]
+J BDhopf1 u 0 u 1 u 1 + 0 + 2 n 1 u 1 - 0 - 2 n 1 u 2 + 1 + 0 + 0 + 1 n 2 n 1 n 0
+I BDhopf12 mu 4 crossings 16 lk [0, 0, 0, 0, 0, 0] alex 1 milnor(non-repeated, length<=6) [4, 16, ((2, 4, 3, 1), 1)] milnor(all, length<=5) [4, 16, ((2, 4, 3, 1), 1)]
+J BDhopf12 u 0 u 1 u 1 - 0 - 2 n 1 u 1 + 0 + 2 n 1 u 2 u 3 u 3 + 2 + 4 n 3 u 3 - 2 - 4 n 3 + 1 + 2 + 0 + 1 + 1 + 2 + 0 + 1 n 3 n 2 n 1 n 0
+I Whhopf1 mu 2 crossings 6 lk [0] alex 0 milnor(non-repeated, length<=6) None milnor(all, length<=5) [4, 6, ((2, 2, 1, 1), 1)]
+J Whhopf1 u 0 u 1 u 1 + 0 + 2 n 1 u 2 + 1 + 0 + 0 + 1 n 2 n 1 n 0
+I Whhopf12 mu 2 crossings 12 lk [0] alex 1 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J Whhopf12 u 0 u 1 u 1 + 0 + 2 n 1 u 2 u 3 u 3 + 2 + 4 n 3 + 1 + 2 + 0 + 1 + 1 + 2 + 0 + 1 n 3 n 2 n 1 n 0
+I BDtrefoil mu 2 crossings 22 lk [0] alex 1 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J BDtrefoil u 0 u 1 - 0 - 0 - 0 - 0 - 0 - 0 u 1 - 0 - 2 n 1 u 1 + 0 + 2 n 1 u 2 u 3 + 1 + 2 + 0 + 1 + 1 + 2 + 0 + 1 + 1 + 2 + 0 + 1 n 3 n 2 n 1 n 0
+I Whtrefoil mu 1 crossings 20 lk [] alex 0 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J Whtrefoil u 0 u 1 - 0 - 0 - 0 - 0 - 0 - 0 u 1 - 0 - 2 n 1 u 2 u 3 + 1 + 2 + 0 + 1 + 1 + 2 + 0 + 1 + 1 + 2 + 0 + 1 n 3 n 2 n 1 n 0
+I BDwhitehead12 mu 4 crossings 30 lk [0, 0, 0, 0, 0, 0] alex 3 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J BDwhitehead12 u 0 u 1 - 0 - 0 u 1 + 0 + 2 n 1 u 1 - 0 - 2 n 1 u 2 u 3 u 3 - 2 - 4 n 3 u 3 + 2 + 4 n 3 u 4 u 5 + 1 + 2 + 0 + 1 + 1 + 2 + 0 + 1 - 3 - 4 - 2 - 3 + 1 + 2 + 0 + 1 - 3 - 4 - 2 - 3 n 5 n 4 n 3 n 2 n 1 n 0
+I BDbor1 mu 4 crossings 14 lk [0, 0, 0, 0, 0, 0] alex 1 milnor(non-repeated, length<=6) [4, 16, ((2, 4, 3, 1), -1)] milnor(all, length<=5) [4, 16, ((2, 4, 3, 1), -1)]
+J BDbor1 u 0 u 1 u 1 + 0 + 2 n 1 u 1 - 0 - 2 n 1 u 2 u 3 + 1 + 0 - 2 - 1 + 0 - 1 - 2 + 0 + 1 - 2 n 3 n 2 n 1 n 0
+I BDbor mu 6 crossings 36 lk [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] alex 5 milnor(non-repeated, length<=6) [6, 96, ((2, 4, 3, 6, 5, 1), 1)] milnor(all, length<=5) -
+J BDbor u 0 u 1 u 1 + 0 + 2 n 1 u 1 - 0 - 2 n 1 u 2 u 3 u 3 + 2 + 4 n 3 u 3 - 2 - 4 n 3 u 4 u 5 u 5 + 4 + 6 n 5 u 5 - 4 - 6 n 5 + 1 + 2 + 0 + 1 - 3 - 4 - 2 - 3 + 1 + 2 + 0 + 1 - 3 - 4 - 2 - 3 + 1 + 2 + 0 + 1 - 3 - 4 - 2 - 3 n 5 n 4 n 3 n 2 n 1 n 0
+I Whbor mu 3 crossings 30 lk [0, 0, 0] alex 2 milnor(non-repeated, length<=6) None milnor(all, length<=5) None
+J Whbor u 0 u 1 u 1 - 0 - 2 n 1 u 2 u 3 u 3 - 2 - 4 n 3 u 4 u 5 u 5 + 4 + 6 n 5 + 1 + 2 + 0 + 1 - 3 - 4 - 2 - 3 + 1 + 2 + 0 + 1 - 3 - 4 - 2 - 3 + 1 + 2 + 0 + 1 - 3 - 4 - 2 - 3 n 5 n 4 n 3 n 2 n 1 n 0

@@ -1,0 +1,10 @@
+two-component pretzel links with Euler number 0: 317
+lk 0 and not congruent mod 32: (-26, -26, 13) W -4355 prod 13 Delta(1) 13 Delta(i) 1
+lk 0 and not congruent mod 32: (-22, -22, 11) W 2629 prod -11 Delta(1) 11 Delta(i) -1
+lk 0 and not congruent mod 32: (-21, -7, -7, 6, 6) W -53739 prod 1029 Delta(1) 21 Delta(i) 1
+lk 0 and not congruent mod 32: (-15, -6, -3, 5, 5, 6) W -75915 prod 1125 Delta(1) 45 Delta(i) 1
+lk 0 and not congruent mod 32: (-15, -3, -2, 2, 5, 5) W -7435 prod 1125 Delta(1) 5 Delta(i) 1
+lk 0 and not congruent mod 32: (-13, 26, 26) W -4355 prod 13 Delta(1) 13 Delta(i) 1
+lk 0 and not congruent mod 32: (-11, 22, 22) W 2629 prod -11 Delta(1) 11 Delta(i) -1
+lk 0 and not congruent mod 32: (-10, -10, 5) W -235 prod 5 Delta(1) 5 Delta(i) 1
+{'links': 317, 'Lemma 4 ok': 317, 'Delta not constant': 295, 'Lemma 5 ok': 317, 'Lemma 6 ok': 317, 'lk 0': 139, 'lk 0, W=prod mod 16': 139, 'lk 0, equivalence of Prop 7 ok': 139, 'lk 0, fail mod 32': 28}
