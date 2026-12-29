@@ -1,6 +1,6 @@
 # Seven preprints on the Jones polynomial and the Tutte polynomial: sources, programs and results
 
-This folder belongs to seven papers by Nawar Noori. The papers are also archived on Zenodo as soon as the table below names a DOI. Here are the PDFs, their LaTeX sources, the programs, the computed results, the proofs that were checked by the proof assistant Lean, and some general programs. The address of this folder is https://github.com/nawarnoori/ai-assisted-research/tree/main/knot-and-graph-polynomials.
+This folder belongs to seven papers by Nawar Noori. The papers are archived on Zenodo, where they were published on 29 December 2026; the table below gives their DOIs. Here are the PDFs, their LaTeX sources, the programs, the computed results, the proofs that were checked by the proof assistant Lean, and some general programs. The address of this folder is https://github.com/nawarnoori/ai-assisted-research/tree/main/knot-and-graph-polynomials.
 
 ## Status of these papers
 
@@ -10,13 +10,13 @@ The results, proofs, programs and texts were produced by AI models (Claude, by A
 
 | | folder | title | DOI on Zenodo |
 |---|---|---|---|
-| A | [A-jones-one-modulo-m](papers/A-jones-one-modulo-m) | Knots whose Jones or HOMFLY-PT polynomial is trivial modulo an integer | not yet known |
-| B | [B-jones-modulo-2](papers/B-jones-modulo-2) | The Jones polynomials of knots modulo 2 | not yet known |
-| C | [C-end-coefficients](papers/C-end-coefficients) | Extreme coefficients of the Jones polynomial of links whose crossing number is close to the span | not yet known |
-| F | [F-jones-and-colourings](papers/F-jones-and-colourings) | The Jones polynomial near t = −1, the double branched cover and Fox colourings | not yet known |
-| G | [G-leading-coefficient](papers/G-leading-coefficient) | The first coefficient of the Jones polynomial at t = −1 and the Bianchi–Massey tensor of the double branched cover | not yet known |
-| H | [H-slice-links](papers/H-slice-links) | The Jones polynomial of slice links | not yet known |
-| I | [I-tutte-sandpile](papers/I-tutte-sandpile) | The Tutte polynomial and the invariant factors of the sandpile group | not yet known |
+| A | [A-jones-one-modulo-m](papers/A-jones-one-modulo-m) | Knots whose Jones or HOMFLY-PT polynomial is trivial modulo an integer | [10.5281/zenodo.25760550](https://doi.org/10.5281/zenodo.25760550) |
+| B | [B-jones-modulo-2](papers/B-jones-modulo-2) | The Jones polynomials of knots modulo 2 | [10.5281/zenodo.25760496](https://doi.org/10.5281/zenodo.25760496) |
+| C | [C-end-coefficients](papers/C-end-coefficients) | Extreme coefficients of the Jones polynomial of links whose crossing number is close to the span | [10.5281/zenodo.25760559](https://doi.org/10.5281/zenodo.25760559) |
+| F | [F-jones-and-colourings](papers/F-jones-and-colourings) | The Jones polynomial near t = −1, the double branched cover and Fox colourings | [10.5281/zenodo.25760581](https://doi.org/10.5281/zenodo.25760581) |
+| G | [G-leading-coefficient](papers/G-leading-coefficient) | The first coefficient of the Jones polynomial at t = −1 and the Bianchi–Massey tensor of the double branched cover | [10.5281/zenodo.25760583](https://doi.org/10.5281/zenodo.25760583) |
+| H | [H-slice-links](papers/H-slice-links) | The Jones polynomial of slice links | [10.5281/zenodo.25760629](https://doi.org/10.5281/zenodo.25760629) |
+| I | [I-tutte-sandpile](papers/I-tutte-sandpile) | The Tutte polynomial and the invariant factors of the sandpile group | [10.5281/zenodo.25760631](https://doi.org/10.5281/zenodo.25760631) |
 
 The letters D and E belonged to two earlier drafts that Paper F replaces. They are not in this folder.
 
