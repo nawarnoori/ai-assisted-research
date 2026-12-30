@@ -1,5 +1,7 @@
 # jones-mod-p
 
+This copy is the state of 29 December 2026 and is kept for the record; the maintained library is at https://github.com/nawarnoori/jones-mod-p. A review on 30 December 2026 found that this copy gives a wrong polynomial, without a message, modulo a number that is not a power of 2 for a link with more than about 130 components without crossings (for example `jones --braid "" --strands 200 --mod 5`), and that it prints a meaningless polynomial for some bad input, such as a planar diagram code that cannot be drawn in the plane or the text `s1^2` as a braid word. `CHANGELOG.md` of the maintained library lists all corrections.
+
 Fast Jones polynomials of closed braids and link diagrams, over the integers and modulo m. The package is a Rust library with three programs:
 
 - `jones` prints the polynomial of one link, or of a list of links.
@@ -55,7 +57,7 @@ Every program explains its options with `--help`.
 
 ## Use in the papers
 
-The papers' numbers were produced by the earlier programs, which lie unchanged in `release/papers/`. This package does the same steps faster, and gave equal output wherever it was compared (see `BENCHMARKS.md`).
+The papers' numbers were produced by the earlier programs, which lie unchanged in the papers' folders, with one exception: the table of the search in Remark 21.4 of Paper F (its file `outputs/braid_search_reducible_class.txt`) was made with the program `braid-search` of this package, and for 20 and 24 letters with a faster copy of it, which lies in the folder of Paper F. The fault that the first paragraph describes needs a link with more than about 130 components and cannot occur in that search, which has 5 strands; the corrected library gave the same counts for 6 to 20 letters. This package does the same steps faster, and gave equal output wherever it was compared (see `BENCHMARKS.md`).
 
 | Paper | Step | Earlier program | Here |
 |---|---|---|---|

@@ -54,7 +54,7 @@ Files that were never part of this collection because of their size are listed i
 
 ## General programs
 
-The folder `tools/` holds faster or more general versions of programs used in the papers. The numbers in the papers were not produced by them. `jones-mod-p` computes Jones polynomials, `circle-graphs` lists the graphs of Paper C, and `distributed-run` holds scripts for a long job on several machines. The folder `data/` only says where each paper keeps its data.
+The folder `tools/` holds faster or more general versions of programs used in the papers. The numbers in the papers were produced by each paper's own programs, with one exception: the table of the search in Remark 21.4 of Paper F was made with the program `braid-search` of `jones-mod-p` (for 20 and 24 letters with a faster copy of that program, which lies in the folder of Paper F). `jones-mod-p` computes Jones polynomials, `circle-graphs` lists the graphs of Paper C, and `distributed-run` holds scripts for a long job on several machines. The folder `data/` only says where each paper keeps its data.
 
 ## Licence
 
