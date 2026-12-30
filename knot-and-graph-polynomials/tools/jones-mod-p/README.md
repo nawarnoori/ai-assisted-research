@@ -1,6 +1,6 @@
 # jones-mod-p
 
-This copy is the state of 29 December 2026 and is kept for the record; the maintained library is at https://github.com/nawarnoori/jones-mod-p. A review on 30 December 2026 found that this copy gives a wrong polynomial, without a message, modulo a number that is not a power of 2 for a link with more than about 130 components without crossings (for example `jones --braid "" --strands 200 --mod 5`), and that it prints a meaningless polynomial for some bad input, such as a planar diagram code that cannot be drawn in the plane or the text `s1^2` as a braid word. `CHANGELOG.md` of the maintained library lists all corrections.
+This copy is the state of 29 December 2026 and is kept for the record; the maintained library is at https://github.com/nawarnoori/jones-polynomial, where it has the name `jones-polynomial`. A review on 30 December 2026 found that this copy gives a wrong polynomial, without a message, modulo a number that is not a power of 2 for a link with more than about 130 components without crossings (for example `jones --braid "" --strands 200 --mod 5`), and that it prints a meaningless polynomial for some bad input, such as a planar diagram code that cannot be drawn in the plane or the text `s1^2` as a braid word. `CHANGELOG.md` of the maintained library lists all corrections.
 
 Fast Jones polynomials of closed braids and link diagrams, over the integers and modulo m. The package is a Rust library with three programs:
 
